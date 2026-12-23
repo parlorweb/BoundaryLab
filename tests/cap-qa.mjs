@@ -30,14 +30,15 @@ function measure() {
     const [hi, lo] = [luminance(style.fill), surface].sort((a, b) => b - a);
     if ((hi + 0.05) / (lo + 0.05) < 4.5) found.push(`"${name}" is below 4.5:1`);
   }
-  const arrow = svg.querySelector('.cap-arrow');
-  if (arrow) {
-    const length = arrow.getTotalLength();
-    const matrix = arrow.getScreenCTM();
-    for (let i = 0; i <= 40; i += 1) {
-      const p = arrow.getPointAtLength((length * i) / 40).matrixTransform(matrix);
-      const hit = boxes.find(({ box }) => p.x > box.left && p.x < box.right && p.y > box.top && p.y < box.bottom);
-      if (hit) found.push(`the arrow crosses "${hit.name}"`);
+  const gaps = [...svg.querySelectorAll('.cap-gap')].map((el) => el.getBoundingClientRect());
+  const inside = (p, box) => p.x > box.left && p.x < box.right && p.y > box.top && p.y < box.bottom;
+  for (const line of svg.querySelectorAll('.cap-line, .cap-arrow')) {
+    const matrix = line.getScreenCTM();
+    const covered = (p) => line.matches('.cap-line') && gaps.some((gap) => inside(p, gap));
+    for (let i = 0; i <= 100; i += 1) {
+      const p = line.getPointAtLength((line.getTotalLength() * i) / 100).matrixTransform(matrix);
+      const hit = boxes.find(({ box }) => inside(p, box));
+      if (hit && !covered(p)) found.push(`a line crosses "${hit.name}"`);
     }
   }
   for (const [i, a] of boxes.entries()) for (const b of boxes.slice(i + 1)) {

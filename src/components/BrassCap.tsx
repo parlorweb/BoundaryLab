@@ -46,7 +46,7 @@ export function BrassCap({ cap }: { cap: Cap }) {
         <circle className="cap-rim" cx={C} cy={C} r="148" />
         <circle className="cap-face" cx={C} cy={C} r="138" />
         {cap.lines && <path className="cap-line" d="M24 150H276" />}
-        {cap.lines === 'cross' && <path className="cap-line" d="M150 62V216" />}
+        {cap.lines === 'cross' && <path className="cap-line" d={`M150 ${cap.north && cap.north.length > 1 ? 86 : 62}V216`} />}
         {cap.lines === 'teeSouth' && <path className="cap-line" d="M150 150V194" />}
         {layout(cap).filter((mark) => mark.y === C).map(({ text, x }) => {
           const width = text.length * CHAR + 12;
