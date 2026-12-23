@@ -6,7 +6,7 @@ export function strategyTip(question: Question, mode: DrillMode): string {
     return 'Find the controlling statute, rule, or handbook section first, then answer from that authority.';
   }
   if (
-    question.calcKind ||
+    question.calcProblem ||
     question.numericAnswer !== undefined ||
     (/\d/.test(question.prompt) && /(ft|feet|ch|chain|acre|°|dms|azimuth|bearing)/i.test(question.prompt))
   ) {

@@ -412,6 +412,7 @@ input, select {
   border-radius: 10px;
   padding: 9px 10px;
 }
+input[type="range"] { accent-color: var(--accent); }
 .mode-card { display: grid; gap: 10px; min-height: 168px; }
 .mode-card .icon {
   width: 36px; height: 36px; border-radius: 12px;

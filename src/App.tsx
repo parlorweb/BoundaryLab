@@ -58,10 +58,16 @@ import {
 } from './lib/calculator';
 import { dueCount, gradeQuestion, missedCount, recordAnswer, selectQuestions } from './lib/engine';
 import { CALCULATORS, solutionKeys } from './lib/keystrokes';
+import { gradeLookup, lookupOptions, resolveAuthority } from './lib/lookup';
 import { isDue } from './lib/srs';
 import { Storage } from './lib/storage';
 import { strategyTip } from './lib/strategy';
 import type { AppSettings, CalculatorId, DrillMode, ExamId, Question } from './types';
+
+/** Starts a session on the selected track, or on `trackId` when the user clicked a specific one. */
+type StartSession = (mode: DrillMode, count: number, timed?: boolean, topicId?: string, trackId?: ExamId) => void;
+
+const DEFAULT_CONFIDENCE = 3;
 
 type Page = 'dashboard' | 'tracks' | 'quiz' | 'session' | 'techniques' | 'calculator' | 'binder' | 'settings';
 
@@ -113,8 +119,9 @@ export default function App() {
   const examId = settings.selectedExam;
   const refresh = () => setTick((n) => n + 1);
 
-  const start = (mode: DrillMode, count: number, timed = false, topicId?: string) => {
-    setSession({ mode, examId, count, timed, topicId });
+  const start: StartSession = (mode, count, timed = false, topicId, trackId) => {
+    if (trackId) setSettings((current) => ({ ...current, selectedExam: trackId }));
+    setSession({ mode, examId: trackId ?? examId, count, timed, topicId });
     setPage('session');
   };
 
@@ -180,7 +187,7 @@ export default function App() {
         </header>
         <div className="content">
           {page === 'dashboard' && <Dashboard examId={examId} name={settings.displayName} onStart={start} onNavigate={setPage} tick={tick} />}
-          {page === 'tracks' && <Tracks onStart={start} onPick={(id) => setSettings({ ...settings, selectedExam: id })} />}
+          {page === 'tracks' && <Tracks onStart={start} />}
           {page === 'quiz' && <QuizCenter onStart={start} />}
           {page === 'session' && session && (
             <Session
@@ -242,7 +249,7 @@ function topicStats(examId: ExamId | 'all') {
 function Dashboard({ examId, name, onStart, onNavigate, tick }: {
   examId: ExamId | 'all';
   name: string;
-  onStart: (m: DrillMode, n: number, t?: boolean) => void;
+  onStart: StartSession;
   onNavigate: (p: Page) => void;
   tick: number;
 }) {
@@ -346,7 +353,7 @@ function Dashboard({ examId, name, onStart, onNavigate, tick }: {
   );
 }
 
-function Tracks({ onStart, onPick }: { onStart: (m: DrillMode, n: number, t?: boolean, topic?: string) => void; onPick: (id: ExamId) => void }) {
+function Tracks({ onStart }: { onStart: StartSession }) {
   return (
     <div className="grid">
       {EXAM_PACKS.map((pack) => (
@@ -356,12 +363,12 @@ function Tracks({ onStart, onPick }: { onStart: (m: DrillMode, n: number, t?: bo
           <p className="muted">{pack.description}</p>
           <p>{questionsForExam(pack.id).length} questions · {pack.durationMin} min</p>
           <div className="row">
-            <button className="btn primary" onClick={() => { onPick(pack.id); onStart('mcq', 10); }}><Play /> Practice {pack.name}</button>
-            <button className="btn" onClick={() => { onPick(pack.id); onStart('mock', pack.id === 'or' ? 20 : 25, true); }}><Timer /> Timed mock</button>
+            <button className="btn primary" onClick={() => onStart('mcq', 10, false, undefined, pack.id)}><Play /> Practice {pack.name}</button>
+            <button className="btn" onClick={() => onStart('mock', pack.id === 'or' ? 20 : 25, true, undefined, pack.id)}><Timer /> Timed mock</button>
           </div>
           <div className="grid" style={{ marginTop: 14 }}>
             {TOPICS.filter((t) => t.examId === pack.id).map((topic) => (
-              <button key={topic.id} className="choice" onClick={() => { onPick(pack.id); onStart('mcq', 8, false, topic.id); }}>
+              <button key={topic.id} className="choice" onClick={() => onStart('mcq', 8, false, topic.id, pack.id)}>
                 <span className="letter"><Landmark /></span>
                 <span>
                   <strong>{topic.name}</strong>
@@ -376,7 +383,7 @@ function Tracks({ onStart, onPick }: { onStart: (m: DrillMode, n: number, t?: bo
   );
 }
 
-function QuizCenter({ onStart }: { onStart: (m: DrillMode, n: number, t?: boolean) => void }) {
+function QuizCenter({ onStart }: { onStart: StartSession }) {
   const modes: { mode: DrillMode; label: string; count: number; timed?: boolean; blurb: string; icon: ReactNode }[] = [
     { mode: 'mcq', label: 'Multiple Choice', count: 10, blurb: 'Standard exam-style questions with worked solutions.', icon: <ClipboardList /> },
     { mode: 'guided', label: 'Guided Step-by-Step', count: 6, blurb: 'Unlock one hint or step at a time before you answer.', icon: <Lightbulb /> },
@@ -410,15 +417,16 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
   const [fill, setFill] = useState('');
   const [struck, setStruck] = useState<string[]>([]);
   const [flagged, setFlagged] = useState<string[]>([]);
-  const [revealed, setRevealed] = useState(false);
+  const [result, setResult] = useState<'correct' | 'incorrect' | null>(null);
   const [stepsOpen, setStepsOpen] = useState(mode === 'guided' ? 0 : 99);
   const [hintOpen, setHintOpen] = useState(false);
-  const [confidence, setConfidence] = useState(3);
+  const [confidence, setConfidence] = useState(DEFAULT_CONFIDENCE);
   const [score, setScore] = useState({ correct: 0, total: 0 });
   const [seconds, setSeconds] = useState(timed ? (mode === 'mock' ? 45 * 60 : 8 * 60) : 0);
   const [lookupPick, setLookupPick] = useState('');
   const [calcOpen, setCalcOpen] = useState(false);
   const q = questions[index];
+  const revealed = result !== null;
 
   useEffect(() => {
     if (!timed) return;
@@ -446,14 +454,11 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
   }
 
   const submit = () => {
-    const ok = mode === 'lookup'
-      ? lookupPick === (q.lookupAuthorityId || AUTHORITIES.find((a) => q.citation?.includes(a.citation.split(' ')[0]))?.id || '')
-        || Boolean(q.citation && AUTHORITIES.find((a) => a.id === lookupPick)?.citation && q.citation.includes(AUTHORITIES.find((a) => a.id === lookupPick)!.citation.split(' ')[0]))
-      : gradeQuestion(q, selected, fill);
+    const ok = mode === 'lookup' ? gradeLookup(q, lookupPick) : gradeQuestion(q, selected, fill);
     const exam = (examId === 'all' ? q.examIds[0] : examId) as ExamId;
     recordAnswer({ question: q, examId: exam, isCorrect: ok, confidence });
     setScore((s) => ({ correct: s.correct + (ok ? 1 : 0), total: s.total + 1 }));
-    setRevealed(true);
+    setResult(ok ? 'correct' : 'incorrect');
   };
 
   const next = () => {
@@ -465,14 +470,15 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
     setSelected([]);
     setFill('');
     setStruck([]);
-    setRevealed(false);
+    setResult(null);
+    setConfidence(DEFAULT_CONFIDENCE);
     setStepsOpen(mode === 'guided' ? 0 : 99);
     setHintOpen(false);
     setLookupPick('');
   };
 
   const pace = timed ? `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}` : 'Untimed';
-  const answeredCorrectly = mode === 'lookup' ? revealed : gradeQuestion(q, selected, fill);
+  const expectedAuthorityId = mode === 'lookup' ? resolveAuthority(q)?.id : undefined;
 
   return (
     <div className="quiz-shell">
@@ -513,8 +519,13 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
         {mode === 'lookup' ? (
           <div>
             <p className="muted">Which authority should you open first?</p>
-            {AUTHORITIES.filter((a) => examId === 'all' || a.examIds.includes(examId as ExamId) || a.examIds.includes(q.examIds[0])).map((a) => (
-              <button key={a.id} className={`choice ${lookupPick === a.id ? 'selected' : ''}`} onClick={() => setLookupPick(a.id)} style={{ marginBottom: 10 }}>
+            {lookupOptions(q, examId).map((a) => (
+              <button
+                key={a.id}
+                className={`choice ${lookupPick === a.id ? 'selected' : ''} ${revealed && a.id === expectedAuthorityId ? 'correct' : ''} ${revealed && lookupPick === a.id && a.id !== expectedAuthorityId ? 'wrong' : ''}`}
+                onClick={() => { if (!revealed) setLookupPick(a.id); }}
+                style={{ marginBottom: 10 }}
+              >
                 <span className="letter"><Search /></span>
                 <span>{a.label} — {a.citation}</span>
               </button>
@@ -549,6 +560,21 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
             </div>
           ))
         )}
+        {!revealed && (
+          <label className="row" style={{ marginTop: 14 }}>
+            <strong>Confidence</strong>
+            <input
+              type="range"
+              aria-label="Confidence"
+              min={1}
+              max={5}
+              value={confidence}
+              onChange={(e) => setConfidence(Number(e.target.value))}
+            />
+            <span data-testid="confidence-value">{confidence} / 5</span>
+            <span className="muted">How sure are you? This sets when the question comes back for review.</span>
+          </label>
+        )}
         {!revealed ? (
           <div className="quiz-footer">
             <div className="icon-row">
@@ -569,9 +595,8 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
           <WalkthroughReveal
             question={q}
             calculator={calculator}
-            correct={answeredCorrectly}
+            correct={result === 'correct'}
             confidence={confidence}
-            onConfidence={setConfidence}
             onNext={next}
             last={index + 1 === questions.length}
           />
@@ -590,12 +615,11 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
   );
 }
 
-function WalkthroughReveal({ question, calculator, correct, confidence, onConfidence, onNext, last }: {
+function WalkthroughReveal({ question, calculator, correct, confidence, onNext, last }: {
   question: Question;
   calculator: CalculatorId;
   correct: boolean;
   confidence: number;
-  onConfidence: (n: number) => void;
   onNext: () => void;
   last: boolean;
 }) {
@@ -618,7 +642,7 @@ function WalkthroughReveal({ question, calculator, correct, confidence, onConfid
       <div className="walk-card">
         <h3>Calculator keystrokes · {CALCULATORS.find((c) => c.id === calculator)?.short}</h3>
         <div className="key-pills">
-          {solutionKeys(calculator, question.calcKind, question.prompt).map((line, i) => (
+          {solutionKeys(calculator, question.calcProblem, question.prompt).map((line, i) => (
             <span className="key-pill" key={`${question.id}-k-${i}`}>{line}</span>
           ))}
         </div>
@@ -627,12 +651,8 @@ function WalkthroughReveal({ question, calculator, correct, confidence, onConfid
         <h3>Common exam trap</h3>
         <p>{question.walkthrough.trap}</p>
       </div>
-      <label className="row">Confidence
-        <input type="range" min={1} max={5} value={confidence} onChange={(e) => onConfidence(Number(e.target.value))} />
-        {confidence}
-      </label>
       <div className="quiz-footer">
-        <span className="muted">Review the rule, then move on while it is still fresh.</span>
+        <span className="muted">Confidence recorded: {confidence} / 5. Review the rule, then move on while it is still fresh.</span>
         <button className="btn primary" onClick={onNext}>{last ? 'Finish' : 'Next Question'} <ChevronRight /></button>
       </div>
     </div>
@@ -807,7 +827,7 @@ function CalculatorLab({ calculator }: { calculator: CalculatorId }) {
         <p>{drillMsg}</p>
         <h3>Keystroke coach</h3>
         <div className="key-pills">
-          {solutionKeys(calculator, drill.kind, drill.prompt).map((line, i) => (
+          {solutionKeys(calculator, drill.problem, drill.prompt).map((line, i) => (
             <span className="key-pill" key={`${drill.id}-${i}`}>{line}</span>
           ))}
         </div>
@@ -819,7 +839,7 @@ function CalculatorLab({ calculator }: { calculator: CalculatorId }) {
   );
 }
 
-function Binder({ examId, onStart, tick }: { examId: ExamId | 'all'; onStart: (m: DrillMode, n: number, t?: boolean) => void; tick: number }) {
+function Binder({ examId, onStart, tick }: { examId: ExamId | 'all'; onStart: StartSession; tick: number }) {
   const [binder, setBinder] = useState(() => Storage.getBinder());
   const progress = Storage.getProgress();
   void tick;

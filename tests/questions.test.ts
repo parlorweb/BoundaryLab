@@ -78,7 +78,9 @@ describe('verified calculator keystroke coaching', () => {
 
   it('warns that Casio and TI polar keys use math convention', () => {
     expect(recKeystrokes('casio', 40, 250).join(' ')).toMatch(/CCW from East|90/);
-    expect(inverseKeystrokes('ti36x').join(' ')).toMatch(/R►Pr|math angle/);
-    expect(inverseKeystrokes('casio').join(' ')).toContain('Pol(');
+    const from = { n: 5000, e: 10000 };
+    const to = { n: 5340, e: 9780 };
+    expect(inverseKeystrokes('ti36x', from, to).join(' ')).toMatch(/R►Pr|math angle/);
+    expect(inverseKeystrokes('casio', from, to).join(' ')).toContain('Pol(');
   });
 });

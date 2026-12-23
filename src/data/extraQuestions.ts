@@ -1,4 +1,5 @@
 import { makeQ } from './helpers';
+import { bearingToAzimuth } from '../lib/math';
 import type { Question } from '../types';
 
 export const EXTRA_QUESTIONS: Question[] = [
@@ -12,7 +13,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'NCEES FS Handbook — horizontal curves',
     problemType: 'Horizontal curve element',
     steps: ['Identify R and Δ.', 'Compute Δ/2 = 14°.', 'T = 800 × tan(14°) = 199.46 ft.', 'Check: T should be a bit more than R × (Δ/2 in radians) = 195.5 ft.'],
-    calcKind: 'curve', citation: 'FS Handbook curves',
+    calcProblem: { kind: 'curve', radius: 800, delta: 28 },
+    citation: 'FS Handbook curves', lookupAuthorityId: 'fs-handbook',
   }),
   makeQ({
     id: 'FS-HC-02', examIds: ['fs'], topicId: 'fs-cogo', difficulty: 3,
@@ -24,7 +26,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'NCEES FS Handbook — L = RΔ',
     problemType: 'Horizontal curve arc length',
     steps: ['Δ_rad = 28 × π/180 = 0.488692.', 'L = 800 × 0.488692 = 390.95 ft.', 'Sanity: L is slightly longer than the long chord.'],
-    calcKind: 'curve',
+    calcProblem: { kind: 'curve', radius: 800, delta: 28 },
   }),
   makeQ({
     id: 'FS-HC-03', examIds: ['fs'], topicId: 'fs-cogo', difficulty: 4,
@@ -36,7 +38,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'NCEES FS Handbook',
     problemType: 'Horizontal curve chord',
     steps: ['Δ/2 = 14°.', 'sin(14°) ≈ 0.24192190.', 'LC = 2 × 800 × 0.24192190 = 387.08 ft.', 'Sanity: LC is slightly shorter than arc length 390.95 ft.'],
-    calcKind: 'curve',
+    calcProblem: { kind: 'curve', radius: 800, delta: 28 },
   }),
   makeQ({
     id: 'FS-VC-01', examIds: ['fs'], topicId: 'fs-cogo', difficulty: 4,
@@ -48,7 +50,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'NCEES FS Handbook — parabolic vertical curves',
     problemType: 'Vertical curve elevation',
     steps: ['Convert grades: g1=0.02, g2=−0.03, A=−0.05.', 'x=150, L=400.', 'E = 210 + 3.00 − 1.40625 = 211.59 ft.'],
-    calcKind: 'vcurve',
+    calcProblem: { kind: 'vcurve', solve: 'elevation', pvcElev: 210, g1: 0.02, g2: -0.03, length: 400, x: 150 },
   }),
   makeQ({
     id: 'FS-VC-02', examIds: ['fs'], topicId: 'fs-cogo', difficulty: 4,
@@ -60,7 +62,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'NCEES FS Handbook',
     problemType: 'Vertical curve high/low point',
     steps: ['A = −0.05.', 'x = −0.02×400 / −0.05 = 160 ft.', 'Because |g2| > |g1|, the high point is before mid-curve.'],
-    calcKind: 'vcurve',
+    calcProblem: { kind: 'vcurve', solve: 'turning-point', g1: 0.02, g2: -0.03, length: 400 },
   }),
   makeQ({
     id: 'FS-INV-01', examIds: ['fs', 'ps'], topicId: 'fs-cogo', difficulty: 3,
@@ -72,7 +74,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'COGO inverse',
     problemType: 'Coordinate inverse',
     steps: ['ΔN=340, ΔE=−220.', 'Dist=√(340²+220²)=404.97.', 'θ=atan(|ΔE|/|ΔN|)=32.905°=32°54\'.', 'Signs → N 32°54\' W.'],
-    calcKind: 'inverse',
+    calcProblem: { kind: 'inverse', from: { n: 5000, e: 10000 }, to: { n: 5340, e: 9780 } },
   }),
   makeQ({
     id: 'FS-LD-01', examIds: ['fs'], topicId: 'fs-cogo', difficulty: 2,
@@ -85,7 +87,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'COGO lat/dep',
     problemType: 'Bearing and distance to lat/dep',
     steps: ['Quadrant SW → Lat negative, Dep negative.', 'Lat = 250 × cos 40° = 191.51.', 'Dep = 250 × sin 40° = 160.70.'],
-    calcKind: 'latdep',
+    calcProblem: { kind: 'latdep', azimuth: bearingToAzimuth('S', 40, 'W'), distance: 250 },
   }),
   makeQ({
     id: 'FS-CL-01', examIds: ['fs'], topicId: 'fs-cogo', difficulty: 3,
@@ -97,7 +99,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'Traverse closure',
     problemType: 'Linear error of closure',
     steps: ['Square 0.36 and 0.48.', 'Add → 0.36.', 'Square root → 0.60 ft.'],
-    calcKind: 'closure',
+    calcProblem: { kind: 'closure', sumLat: 0.36, sumDep: -0.48 },
   }),
   makeQ({
     id: 'FS-LV-01', examIds: ['fs'], topicId: 'fs-level', difficulty: 2,
@@ -109,7 +111,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'Differential leveling',
     problemType: 'HI / foresight elevation',
     steps: ['HI = BM + BS.', 'Elev = HI − FS.', '510.07 ft is lower than the BM, which matches FS > BS.'],
-    calcKind: 'level',
+    calcProblem: { kind: 'level', solve: 'elevation', benchmark: 512.4, backsight: 4.82, foresight: 7.15 },
   }),
   makeQ({
     id: 'FS-LV-02', examIds: ['fs'], topicId: 'fs-level', difficulty: 3,
@@ -121,7 +123,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'Level loop check',
     problemType: 'Differential leveling loop',
     steps: ['Add backsights.', 'Add foresights.', 'Subtract: 42.186 − 42.214 = −0.028 ft.'],
-    calcKind: 'level',
+    calcProblem: { kind: 'level', solve: 'misclosure', sumBacksights: 42.186, sumForesights: 42.214 },
   }),
   makeQ({
     id: 'FS-ST-01', examIds: ['fs'], topicId: 'fs-math', difficulty: 3,
@@ -265,7 +267,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'BLM Manual 2009 single proportionate measurement',
     problemType: 'Single proportionate measurement',
     steps: ['Confirm the corner is lost and controlled on one line.', 'Record total = 40.00 ch; measured = 40.12 ch.', '20.00 × 40.12 / 40.00 = 20.06 ch.'],
-    calcKind: 'proportion', citation: 'BLM Manual 2009',
+    calcProblem: { kind: 'proportion', recordNear: 20, recordTotal: 40, measuredTotal: 40.12 },
+    citation: 'BLM Manual 2009', lookupAuthorityId: 'blm-single',
   }),
   makeQ({
     id: 'OR1-DP-01', examIds: ['or'], topicId: 'or1', difficulty: 4,
@@ -278,7 +281,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'BLM Manual 2009 §7-10 / double proportion',
     problemType: 'Double proportionate measurement',
     steps: ['Is the corner lost? If obliterated, do not proportion.', 'Is it an interior corner with N-S and E-W control?', 'Yes → double proportion.'],
-    citation: 'BLM Manual 2009',
+    citation: 'BLM Manual 2009', lookupAuthorityId: 'blm-double',
   }),
   makeQ({
     id: 'OR1-DLC-01', examIds: ['or'], topicId: 'or1', difficulty: 3,
@@ -454,7 +457,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'OCRS Handbook; NGS combined factor',
     problemType: 'Combined scale factor',
     steps: ['CSF = k × elevation factor.', '0.99992 × 0.99986 = 0.99978.', 'Ground distance = grid ÷ CSF.'],
-    calcKind: 'csf', citation: 'OCRS Handbook',
+    calcProblem: { kind: 'csf', solve: 'factor', gridScale: 0.99992, elevationFactor: 0.99986 },
+    citation: 'OCRS Handbook', lookupAuthorityId: 'ocrs',
   }),
   makeQ({
     id: 'OR5-GG-01', examIds: ['or'], topicId: 'or5', difficulty: 3,
@@ -466,7 +470,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'Grid-to-ground conversion',
     problemType: 'Grid to ground',
     steps: ['Write ground = grid ÷ CSF.', '1000 / 0.999780 = 1000.220.', 'Ground is longer when CSF < 1.'],
-    calcKind: 'csf',
+    calcProblem: { kind: 'csf', solve: 'ground', gridDistance: 1000, csf: 0.99978 },
   }),
   makeQ({
     id: 'OR5-OCRS-01', examIds: ['or'], topicId: 'or5', difficulty: 3,
@@ -515,7 +519,8 @@ export const EXTRA_QUESTIONS: Question[] = [
     authority: 'DMS conversion',
     problemType: 'DMS to decimal degrees',
     steps: ['15/60 = 0.25.', '30/3600 = 0.008333.', 'Sum = 47.258333°.'],
-    calcKind: 'dms', numericAnswer: 47.258333, numericTolerance: 0.00001,
+    calcProblem: { kind: 'dms', deg: 47, min: 15, sec: 30 },
+    numericAnswer: 47.258333, numericTolerance: 0.00001,
   }),
   makeQ({
     id: 'PS-EASE-01', examIds: ['ps'], topicId: 'ps-law', difficulty: 3,

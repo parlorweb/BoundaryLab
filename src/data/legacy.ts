@@ -3603,8 +3603,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Think statutes and rules."
     },
-    "trapNote": "Think statutes and rules.",
-    "lookupAuthorityId": "ORS 672"
+    "trapNote": "Think statutes and rules."
   },
   {
     "id": "OR-02",
@@ -3660,7 +3659,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Think OSBEELS rules chapter."
     },
     "trapNote": "Think OSBEELS rules chapter.",
-    "lookupAuthorityId": "OAR 820"
+    "lookupAuthorityId": "oar-820"
   },
   {
     "id": "OR-03",
@@ -3715,8 +3714,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Retrieval speed is what matters on exam day."
     },
-    "trapNote": "Retrieval speed is what matters on exam day.",
-    "lookupAuthorityId": "OSBEELS Exam Syllabus"
+    "trapNote": "Retrieval speed is what matters on exam day."
   },
   {
     "id": "OR-04",
@@ -3771,8 +3769,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Official government source."
     },
-    "trapNote": "Official government source.",
-    "lookupAuthorityId": "secure.sos.state.or.us/oard"
+    "trapNote": "Official government source."
   },
   {
     "id": "OR-05",
@@ -3827,8 +3824,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: It is about retrieval speed under pressure."
     },
-    "trapNote": "It is about retrieval speed under pressure.",
-    "lookupAuthorityId": "OSBEELS Exam Syllabus"
+    "trapNote": "It is about retrieval speed under pressure."
   },
   {
     "id": "OR-06",
@@ -3883,8 +3879,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Laws change. Outdated printouts can cost you points."
     },
-    "trapNote": "Laws change. Outdated printouts can cost you points.",
-    "lookupAuthorityId": "plso.org/PLS-Exam-Study"
+    "trapNote": "Laws change. Outdated printouts can cost you points."
   },
   {
     "id": "OR-07",
@@ -3940,7 +3935,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Use the table of contents as your search engine."
     },
     "trapNote": "Use the table of contents as your search engine.",
-    "lookupAuthorityId": "OAR 820 TOC"
+    "lookupAuthorityId": "oar-820"
   },
   {
     "id": "OR-08",
@@ -3995,8 +3990,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Official .gov source."
     },
-    "trapNote": "Official .gov source.",
-    "lookupAuthorityId": "oregon.gov/osbeels/obtaining/pages/licensing-exam-information"
+    "trapNote": "Official .gov source."
   },
   {
     "id": "OR-09",
@@ -4052,7 +4046,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Check the definitions section of ORS 92."
     },
     "trapNote": "Check the definitions section of ORS 92.",
-    "lookupAuthorityId": "ORS 92.010(3)(a)"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-10",
@@ -4108,7 +4102,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Early in ORS 92 — before the plat requirements."
     },
     "trapNote": "Early in ORS 92 — before the plat requirements.",
-    "lookupAuthorityId": "ORS 92.014"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-11",
@@ -4164,7 +4158,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Think about what a developer cannot do before approval."
     },
     "trapNote": "Think about what a developer cannot do before approval.",
-    "lookupAuthorityId": "ORS 92.016"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-12",
@@ -4220,7 +4214,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Similar to 92.016 but the trigger is recording, not just approval."
     },
     "trapNote": "Similar to 92.016 but the trigger is recording, not just approval.",
-    "lookupAuthorityId": "ORS 92.025"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-13",
@@ -4276,7 +4270,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: After the prohibition sections, look for the application process."
     },
     "trapNote": "After the prohibition sections, look for the application process.",
-    "lookupAuthorityId": "ORS 92.040"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-14",
@@ -4332,7 +4326,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Two-part tolerance: absolute and relative."
     },
     "trapNote": "Two-part tolerance: absolute and relative.",
-    "lookupAuthorityId": "ORS 92.050(2)"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-15",
@@ -4388,7 +4382,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Think about monument materials and minimum dimensions."
     },
     "trapNote": "Think about monument materials and minimum dimensions.",
-    "lookupAuthorityId": "ORS 92.060(1)"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-16",
@@ -4444,7 +4438,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Three things: surveyed correctly, monuments set, tract described."
     },
     "trapNote": "Three things: surveyed correctly, monuments set, tract described.",
-    "lookupAuthorityId": "ORS 92.070(1)"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-17",
@@ -4500,7 +4494,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: The \"declaration\" is defined in ORS 92.010(2)."
     },
     "trapNote": "The \"declaration\" is defined in ORS 92.010(2).",
-    "lookupAuthorityId": "ORS 92.075"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-18",
@@ -4556,7 +4550,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Follows the declaration (ORS 92.075) section."
     },
     "trapNote": "Follows the declaration (ORS 92.075) section.",
-    "lookupAuthorityId": "ORS 92.080"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-19",
@@ -4612,7 +4606,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Multiple approvals required — surveyor first."
     },
     "trapNote": "Multiple approvals required — surveyor first.",
-    "lookupAuthorityId": "ORS 92.100"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-20",
@@ -4668,7 +4662,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: The last step in the plat process — recording."
     },
     "trapNote": "The last step in the plat process — recording.",
-    "lookupAuthorityId": "ORS 92.120"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-21",
@@ -4724,7 +4718,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Less than two months."
     },
     "trapNote": "Less than two months.",
-    "lookupAuthorityId": "ORS 209.250(1)"
+    "lookupAuthorityId": "ors-209"
   },
   {
     "id": "OR-22",
@@ -4780,7 +4774,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Partitions are stricter than subdivisions on this point."
     },
     "trapNote": "Partitions are stricter than subdivisions on this point.",
-    "lookupAuthorityId": "ORS 92.060(6)"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "PLSS-01",
@@ -5052,8 +5046,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Pro Tip: Don't forget the caption."
     },
-    "trapNote": "Pro Tip: Don't forget the caption.",
-    "lookupAuthorityId": "Oregon Deed Drafting Standards"
+    "trapNote": "Pro Tip: Don't forget the caption."
   },
   {
     "id": "PD-02",
@@ -5108,8 +5101,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Think about what comes after you return to the POB."
     },
-    "trapNote": "Think about what comes after you return to the POB.",
-    "lookupAuthorityId": "Oregon Deed Drafting Standards"
+    "trapNote": "Think about what comes after you return to the POB."
   },
   {
     "id": "PD-03",
@@ -5164,8 +5156,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: NW bearings: Az = 360° minus the bearing angle."
     },
-    "trapNote": "NW bearings: Az = 360° minus the bearing angle.",
-    "lookupAuthorityId": "Metes & Bounds conventions"
+    "trapNote": "NW bearings: Az = 360° minus the bearing angle."
   },
   {
     "id": "PD-04",
@@ -5220,8 +5211,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Think physical evidence on the ground."
     },
-    "trapNote": "Think physical evidence on the ground.",
-    "lookupAuthorityId": "Oregon boundary law hierarchy"
+    "trapNote": "Think physical evidence on the ground."
   },
   {
     "id": "PD-05",
@@ -5276,8 +5266,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: 1 rod = 16.5 feet."
     },
-    "trapNote": "1 rod = 16.5 feet.",
-    "lookupAuthorityId": "Historic measurement units"
+    "trapNote": "1 rod = 16.5 feet."
   },
   {
     "id": "PD-06",
@@ -5333,7 +5322,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Think about the minimum curve data per ORS 92.050(8)."
     },
     "trapNote": "Think about the minimum curve data per ORS 92.050(8).",
-    "lookupAuthorityId": "ORS 92.050(8)"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "UT-01",
@@ -5389,7 +5378,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Oregon added this requirement in 2009."
     },
     "trapNote": "Oregon added this requirement in 2009.",
-    "lookupAuthorityId": "ORS 105.620(1)(b)"
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "UT-02",
@@ -5445,7 +5434,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: A round number, less than 20."
     },
     "trapNote": "A round number, less than 20.",
-    "lookupAuthorityId": "ORS 105.620(1)(a)"
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "UT-03",
@@ -5501,7 +5490,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: One has a (flawed) document; the other does not."
     },
     "trapNote": "One has a (flawed) document; the other does not.",
-    "lookupAuthorityId": "ORS 105.620(2)(a)"
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "UT-04",
@@ -5556,8 +5545,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Gradual vs. sudden — different rules apply."
     },
-    "trapNote": "Gradual vs. sudden — different rules apply.",
-    "lookupAuthorityId": "ORS 274.025"
+    "trapNote": "Gradual vs. sudden — different rules apply."
   },
   {
     "id": "UT-05",
@@ -5612,8 +5600,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Sudden vs. gradual — which one moves the boundary?"
     },
-    "trapNote": "Sudden vs. gradual — which one moves the boundary?",
-    "lookupAuthorityId": "Common law avulsion doctrine"
+    "trapNote": "Sudden vs. gradual — which one moves the boundary?"
   },
   {
     "id": "UT-06",
@@ -5668,8 +5655,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Read the last paragraph first."
     },
-    "trapNote": "Read the last paragraph first.",
-    "lookupAuthorityId": "Exam strategy — Item 4"
+    "trapNote": "Read the last paragraph first."
   },
   {
     "id": "DG-01",
@@ -5725,7 +5711,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Think about what causes grid vs. ground differences."
     },
     "trapNote": "Think about what causes grid vs. ground differences.",
-    "lookupAuthorityId": "ODOT OCRS page"
+    "lookupAuthorityId": "ocrs"
   },
   {
     "id": "DG-02",
@@ -5780,8 +5766,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: A legislative authorization, not a technical change."
     },
-    "trapNote": "A legislative authorization, not a technical change.",
-    "lookupAuthorityId": "SB 877 (2011)"
+    "trapNote": "A legislative authorization, not a technical change."
   },
   {
     "id": "DG-03",
@@ -5836,8 +5821,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: One is for plan position, the other for height."
     },
-    "trapNote": "One is for plan position, the other for height.",
-    "lookupAuthorityId": "NGS datum definitions"
+    "trapNote": "One is for plan position, the other for height."
   },
   {
     "id": "DG-04",
@@ -5892,8 +5876,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: GPS measures height above the ellipsoid, not sea level."
     },
-    "trapNote": "GPS measures height above the ellipsoid, not sea level.",
-    "lookupAuthorityId": "NGS GEOID18"
+    "trapNote": "GPS measures height above the ellipsoid, not sea level."
   },
   {
     "id": "DG-05",
@@ -5948,8 +5931,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Think about what eliminates the need for your own base."
     },
-    "trapNote": "Think about what eliminates the need for your own base.",
-    "lookupAuthorityId": "ODOT ORGN"
+    "trapNote": "Think about what eliminates the need for your own base."
   },
   {
     "id": "DG-06",
@@ -6006,7 +5988,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: One gives grid distance; the other gives ground distance."
     },
     "trapNote": "One gives grid distance; the other gives ground distance.",
-    "lookupAuthorityId": "ODOT OCRS grid-to-ground guidance"
+    "lookupAuthorityId": "ocrs"
   },
   {
     "id": "MATH-201",
@@ -7206,7 +7188,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Think about corners at the intersection of two survey lines."
     },
     "trapNote": "Think about corners at the intersection of two survey lines.",
-    "lookupAuthorityId": "BLM Manual 2009"
+    "lookupAuthorityId": "blm-double"
   },
   {
     "id": "PLSS-204",
@@ -7799,8 +7781,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Think centimeters, not tenths of a foot."
     },
-    "trapNote": "Think centimeters, not tenths of a foot.",
-    "lookupAuthorityId": "ALTA/NSPS 2021 Standards"
+    "trapNote": "Think centimeters, not tenths of a foot."
   },
   {
     "id": "PS-202",
@@ -7854,8 +7835,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: The client checks the ones they want."
     },
-    "trapNote": "The client checks the ones they want.",
-    "lookupAuthorityId": "ALTA/NSPS 2021 Standards"
+    "trapNote": "The client checks the ones they want."
   },
   {
     "id": "PS-203",
@@ -7963,8 +7943,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Double the single man's allotment."
     },
-    "trapNote": "Double the single man's allotment.",
-    "lookupAuthorityId": "Donation Land Claim Act of 1850"
+    "trapNote": "Double the single man's allotment."
   },
   {
     "id": "OR-202",
@@ -8020,8 +7999,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Which came first — the claims or the grid?"
     },
-    "trapNote": "Which came first — the claims or the grid?",
-    "lookupAuthorityId": "BLM Manual 2009"
+    "trapNote": "Which came first — the claims or the grid?"
   },
   {
     "id": "OR-203",
@@ -8077,7 +8055,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Just over 6 weeks."
     },
     "trapNote": "Just over 6 weeks.",
-    "lookupAuthorityId": "ORS 209.250(1)"
+    "lookupAuthorityId": "ors-209"
   },
   {
     "id": "OR-204",
@@ -8133,7 +8111,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: 30 inches long, with a cap."
     },
     "trapNote": "30 inches long, with a cap.",
-    "lookupAuthorityId": "ORS 92.060(1)"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-205",
@@ -8189,7 +8167,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: A decade of honest belief."
     },
     "trapNote": "A decade of honest belief.",
-    "lookupAuthorityId": "ORS 105.620"
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "OR-206",
@@ -8246,7 +8224,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Oregon added a subjective requirement in 1989."
     },
     "trapNote": "Oregon added a subjective requirement in 1989.",
-    "lookupAuthorityId": "ORS 105.620(1)(d)"
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "OR-207",
@@ -8302,8 +8280,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Both neighbors agree (or at least don't dispute) the line."
     },
-    "trapNote": "Both neighbors agree (or at least don't dispute) the line.",
-    "lookupAuthorityId": "Oregon case law"
+    "trapNote": "Both neighbors agree (or at least don't dispute) the line."
   },
   {
     "id": "OR-208",
@@ -8468,8 +8445,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Senate Bill from 2009."
     },
-    "trapNote": "Senate Bill from 2009.",
-    "lookupAuthorityId": "SB 877 (2009)"
+    "trapNote": "Senate Bill from 2009."
   },
   {
     "id": "OR-211",
@@ -8526,7 +8502,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Scale factor close to 1.0 — no conversion needed."
     },
     "trapNote": "Scale factor close to 1.0 — no conversion needed.",
-    "lookupAuthorityId": "ODOT OCRS Handbook"
+    "lookupAuthorityId": "ocrs"
   },
   {
     "id": "OR-212",
@@ -8582,7 +8558,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: It's about positions, boundaries, and legal descriptions."
     },
     "trapNote": "It's about positions, boundaries, and legal descriptions.",
-    "lookupAuthorityId": "ORS 672.005"
+    "lookupAuthorityId": "ors-672"
   },
   {
     "id": "OR-213",
@@ -8695,7 +8671,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Start with definitions, then move to the platting sections."
     },
     "trapNote": "Start with definitions, then move to the platting sections.",
-    "lookupAuthorityId": "ORS 92.010"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR-302",
@@ -8753,7 +8729,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Think ORS 209 duties, not licensing or taxation."
     },
     "trapNote": "Think ORS 209 duties, not licensing or taxation.",
-    "lookupAuthorityId": "ORS 209.070"
+    "lookupAuthorityId": "ors-209"
   },
   {
     "id": "OR-303",
@@ -8811,7 +8787,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: The Oregon statute is specific on duration and state of mind."
     },
     "trapNote": "The Oregon statute is specific on duration and state of mind.",
-    "lookupAuthorityId": "ORS 105.620"
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "DG-304",
@@ -8869,8 +8845,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: State Plane numbers are meaningless without their reference frame."
     },
-    "trapNote": "State Plane numbers are meaningless without their reference frame.",
-    "lookupAuthorityId": "ORS 209.250"
+    "trapNote": "State Plane numbers are meaningless without their reference frame."
   },
   {
     "id": "PLSS-305",
@@ -8932,7 +8907,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Monuments first, math second."
     },
     "trapNote": "Monuments first, math second.",
-    "lookupAuthorityId": "BLM Manual 2009, §6-4"
+    "lookupAuthorityId": "blm-lost"
   },
   {
     "id": "DLC-306",
@@ -8991,8 +8966,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Apply dignity of calls."
     },
-    "trapNote": "Apply dignity of calls.",
-    "lookupAuthorityId": "BLM Manual 2009, §5-20"
+    "trapNote": "Apply dignity of calls."
   },
   {
     "id": "PD-307",
@@ -9052,7 +9026,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: A curve needs geometry, not just a destination."
     },
     "trapNote": "A curve needs geometry, not just a destination.",
-    "lookupAuthorityId": "ORS 93.310"
+    "lookupAuthorityId": "ors-93"
   },
   {
     "id": "PD-308",
@@ -9111,7 +9085,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Where does the traverse start?"
     },
     "trapNote": "Where does the traverse start?",
-    "lookupAuthorityId": "ORS 93.310"
+    "lookupAuthorityId": "ors-93"
   },
   {
     "id": "UT-309",
@@ -9170,8 +9144,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Think adverse use elements, not permission or express grant."
     },
-    "trapNote": "Think adverse use elements, not permission or express grant.",
-    "lookupAuthorityId": "Thompson v. Scott, 270 Or 542 (1974)"
+    "trapNote": "Think adverse use elements, not permission or express grant."
   },
   {
     "id": "DG-310",
@@ -9230,8 +9203,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Unstated vertical datum is a red flag."
     },
-    "trapNote": "Unstated vertical datum is a red flag.",
-    "lookupAuthorityId": "ORS 209.250"
+    "trapNote": "Unstated vertical datum is a red flag."
   },
   {
     "id": "MATH-301",
@@ -11205,7 +11177,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Setting or restoring public land corners."
     },
     "trapNote": "Setting or restoring public land corners.",
-    "lookupAuthorityId": "ORS 209.250(1)"
+    "lookupAuthorityId": "ors-209"
   },
   {
     "id": "OR2-030",
@@ -11259,7 +11231,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Less than two months."
     },
     "trapNote": "Less than two months.",
-    "lookupAuthorityId": "ORS 209.250(1)"
+    "lookupAuthorityId": "ors-209"
   },
   {
     "id": "OR2-031",
@@ -11313,7 +11285,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Common miss: Two to three parcels."
     },
     "trapNote": "Two to three parcels.",
-    "lookupAuthorityId": "ORS 92.010(9)"
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR2-032",
@@ -11574,8 +11546,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Mutual recognition without formal agreement."
     },
-    "trapNote": "Mutual recognition without formal agreement.",
-    "lookupAuthorityId": "Oregon common law"
+    "trapNote": "Mutual recognition without formal agreement."
   },
   {
     "id": "OR2-037",

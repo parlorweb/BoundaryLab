@@ -7,6 +7,8 @@ import {
   enterRpn,
   equalsAlg,
   inputDigit,
+  memRecall,
+  memStore,
   parseDmsPacked,
   packDms,
   polSurvey,
@@ -105,5 +107,58 @@ describe('practice calculator', () => {
     s = type(s, '5');
     s = setOp(s, '+');
     expect(s.display).toBe('10');
+  });
+});
+
+describe('algebraic chaining with a computed right-hand operand', () => {
+  /** Presses space-separated keys: numbers, + - * /, =, and function names. */
+  function press(keys: string, start = createCalc('alg')) {
+    return keys.split(' ').reduce((s, key) => {
+      if (/^[\d.]+$/.test(key)) return type(s, key);
+      if (['+', '-', '*', '/'].includes(key)) return setOp(s, key);
+      if (key === '=') return equalsAlg(s);
+      if (key === '+/-') return changeSign(s);
+      if (key === 'RCL') return memRecall(s);
+      return unary(s, key);
+    }, start);
+  }
+
+  it.each([
+    ['2 + 9 sqrt + 4 =', 9],
+    ['2 + 9 sqrt =', 5],
+    ['2 + 9 sqrt * 4 =', 20],
+    ['20 - 3 sq - 1 =', 10],
+    ['10 / 4 inv + 2 =', 42],
+    ['2 + 16 sqrt sqrt + 4 =', 8],
+    ['2 + 9 sqrt + 16 sqrt + 1 =', 10],
+    ['100 * 30 sin + 5 =', 55],
+    ['2 + 9 sqrt +/- + 4 =', 3],
+    ['9 sqrt + 4 =', 7],
+  ])('evaluates %s as %d', (keys, expected) => {
+    expect(Number(press(keys).display)).toBeCloseTo(expected, 9);
+  });
+
+  it('shows the running total as soon as the next operator is pressed', () => {
+    expect(press('2 + 9 sqrt +').display).toBe('5');
+  });
+
+  it('replaces the operator when no right-hand operand was given', () => {
+    expect(press('2 + * 3 =').display).toBe('6');
+    expect(press('2 + 3 + * 4 =').display).toBe('20');
+  });
+
+  it('treats a recalled value as the right-hand operand', () => {
+    const stored = clearAll(memStore(press('7')));
+    expect(press('2 + RCL + 1 =', stored).display).toBe('10');
+  });
+
+  it('starts fresh after equals', () => {
+    expect(press('2 + 9 sqrt = + 1 =').display).toBe('6');
+    expect(press('2 + 9 sqrt = 8 + 1 =').display).toBe('9');
+  });
+
+  it('reports a domain error instead of continuing the pending operation', () => {
+    expect(press('2 + 9 +/- sqrt').display).toBe('Error');
+    expect(press('2 + 9 +/- sqrt 5 + 1 =').display).toBe('6');
   });
 });
