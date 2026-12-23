@@ -27,7 +27,7 @@ export function Binder({ examId, onStart }: { examId: ExamId | 'all'; onStart: S
       <PageHeader title="Binder and weak spots">Know where each authority sits, and which questions still beat you.</PageHeader>
 
       <section>
-        <SectionHead title="My Binder Crosswalk" note="Record the physical binder and tab you will actually grab on exam day." />
+        <SectionHead title="Binder crosswalk" note="Record the physical binder and tab you will actually grab on exam day." />
         <div className="binder-head" aria-hidden="true"><span>Authority</span><span>Binder</span><span>Tab</span></div>
         <ul className="rows binder">
           {AUTHORITIES.filter((a) => inTrack(a.examIds)).map((a) => (

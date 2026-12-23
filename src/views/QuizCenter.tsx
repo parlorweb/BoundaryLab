@@ -58,9 +58,9 @@ export function QuizCenter({ examId, onStart }: { examId: ExamId | 'all'; onStar
                     <h3>{m.label}</h3>
                     <p className="muted">{m.blurb}</p>
                   </div>
-                  <p className="mode-figures num">
-                    <span>{available} {available === 1 ? 'question' : 'questions'}</span>
-                    <span>{m.minutes ? `${m.minutes} min` : 'Untimed'}</span>
+                  <p className="mode-figures">
+                    <span className="num">{available} {available === 1 ? 'question' : 'questions'}</span>
+                    <span className={m.minutes ? 'num' : undefined}>{m.minutes ? `${m.minutes} min` : 'Untimed'}</span>
                   </p>
                   <button
                     className={`btn ${m.mode === 'mcq' ? 'primary' : ''}`}

@@ -145,7 +145,7 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
         <button className="btn ghost" onClick={onExit}><X aria-hidden="true" /> Exit</button>
         <div className="quiz-count">
           <span className="num">{index + 1} / {questions.length}</span>
-          <span className={`num ${timed && seconds <= LOW_TIME_SECONDS ? 'low' : ''}`} role={timed ? 'timer' : undefined}>
+          <span className={timed ? `num ${seconds <= LOW_TIME_SECONDS ? 'low' : ''}` : undefined} role={timed ? 'timer' : undefined}>
             <Timer aria-hidden="true" /> {timed ? clock : 'Untimed'}
           </span>
         </div>
@@ -370,7 +370,7 @@ function Review({ question, calculator, correct, confidence, verdictRef }: {
         <h2>Common exam trap</h2>
         <p>{walkthrough.trap}</p>
       </section>
-      <p className="muted">Confidence recorded: <span className="num">{confidence} / 5</span></p>
+      <p className="muted review-confidence">Confidence recorded: <span className="num">{confidence} / 5</span></p>
     </div>
   );
 }
