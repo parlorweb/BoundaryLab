@@ -68,8 +68,12 @@ describe('lookup grading', () => {
 });
 
 describe('authority mappings', () => {
-  // Datum questions whose bank citation, ORS 209.250, is the survey-filing statute rather than where to look them up.
-  const MISCITED = ['DG-304', 'DG-310'];
+  // Left out of lookup drills on purpose, because no single authority is a fair answer.
+  const UNMAPPED = [
+    'OR-01', // Asks for two sources, ORS and OAR, so either pick would be reasonable.
+    'DG-304', // Datum questions whose bank citation, ORS 209.250, is the survey-filing statute.
+    'DG-310',
+  ];
 
   it('maps each question led by an ORS or OAR chapter in the binder to that chapter', () => {
     const chapter = (text: string) => /^(ORS|OAR) \d+/.exec(text)?.[0];
@@ -77,7 +81,11 @@ describe('authority mappings', () => {
     let checked = 0;
     for (const q of QUESTIONS) {
       const expected = byChapter.get(chapter(q.citation ?? '') ?? '');
-      if (!expected || MISCITED.includes(q.id)) continue;
+      if (!expected) continue;
+      if (UNMAPPED.includes(q.id)) {
+        expect(q.lookupAuthorityId, q.id).toBeUndefined();
+        continue;
+      }
       expect(q.lookupAuthorityId, q.id).toBe(expected);
       checked += 1;
     }

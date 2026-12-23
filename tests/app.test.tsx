@@ -148,25 +148,32 @@ describe('confidence rating', () => {
 describe('Timed Authority Lookup', () => {
   const option = (label: string) => screen.getByRole('button', { name: new RegExp(`^${label}`) });
 
-  it('marks a different ORS chapter wrong, records a miss, and shows the expected authority', () => {
+  /** Answers earlier questions until one that expects ORS 92 is on screen. */
+  function openOrs92Question(): Question {
     openApp('or');
     startMode('Timed Authority Lookup');
-    const q = currentQuestion();
-    expect(resolveAuthority(q)?.id).toBe('ors-672');
+    while (resolveAuthority(currentQuestion())?.id !== 'ors-92') {
+      fireEvent.click(option('OAR 820'));
+      click('Submit Answer');
+      click('Next Question');
+    }
+    return currentQuestion();
+  }
+
+  it('marks a different ORS chapter wrong, records a miss, and shows the expected authority', () => {
+    const q = openOrs92Question();
     fireEvent.click(option('ORS 368'));
     click('Submit Answer');
     expect(screen.getByText('Not quite.')).toBeTruthy();
     expect(screen.queryByText('Correct.')).toBeNull();
     expect(option('ORS 368').className).toContain('wrong');
-    expect(option('ORS 672').className).toContain('correct');
+    expect(option('ORS 92').className).toContain('correct');
     expect(progressOf(q, 'or')).toMatchObject({ correct: 0, missed: true });
   });
 
   it('accepts the expected authority and ignores picks made after submitting', () => {
-    openApp('or');
-    startMode('Timed Authority Lookup');
-    const q = currentQuestion();
-    fireEvent.click(option('ORS 672'));
+    const q = openOrs92Question();
+    fireEvent.click(option('ORS 92'));
     click('Submit Answer');
     fireEvent.click(option('ORS 368'));
     expect(option('ORS 368').className).not.toContain('selected');

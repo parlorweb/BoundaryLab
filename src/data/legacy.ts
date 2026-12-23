@@ -3603,8 +3603,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Common miss: Think statutes and rules."
     },
-    "trapNote": "Think statutes and rules.",
-    "lookupAuthorityId": "ors-672"
+    "trapNote": "Think statutes and rules."
   },
   {
     "id": "OR-02",
