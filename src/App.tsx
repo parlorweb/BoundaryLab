@@ -2,7 +2,6 @@ import {
   Calculator,
   ClipboardList,
   FolderKanban,
-  GitBranch,
   GraduationCap,
   LayoutDashboard,
   Menu,
@@ -30,7 +29,6 @@ import { Dashboard } from './views/Dashboard';
 import { QuizCenter } from './views/QuizCenter';
 import { Session } from './views/Session';
 import { Settings } from './views/Settings';
-import { Techniques } from './views/Techniques';
 import { Tracks } from './views/Tracks';
 
 type NavItem = { id: Page; label: string; icon: ReactNode };
@@ -48,7 +46,6 @@ const NAV: { section: string; items: NavItem[] }[] = [
   {
     section: 'Reference',
     items: [
-      { id: 'techniques', label: 'Decision Trees', icon: <GitBranch /> },
       { id: 'calculator', label: 'Calculator Lab', icon: <Calculator /> },
       { id: 'settings', label: 'Settings', icon: <SettingsIcon /> },
     ],
@@ -58,7 +55,6 @@ const NAV: { section: string; items: NavItem[] }[] = [
 const TABS: NavItem[] = [
   { id: 'dashboard', label: 'Home', icon: <LayoutDashboard /> },
   { id: 'quiz', label: 'Quiz', icon: <ClipboardList /> },
-  { id: 'techniques', label: 'Trees', icon: <GitBranch /> },
   { id: 'calculator', label: 'Calc', icon: <Calculator /> },
   { id: 'binder', label: 'Binder', icon: <FolderKanban /> },
 ];
@@ -218,7 +214,6 @@ export default function App() {
               onExit={() => { setSession(null); setPage('dashboard'); }}
             />
           )}
-          {page === 'techniques' && <Techniques key={examId} examId={examId} />}
           {page === 'calculator' && <CalculatorLab calculator={settings.calculator} />}
           {page === 'binder' && <Binder examId={examId} onStart={start} />}
           {page === 'settings' && <Settings settings={settings} onChange={setSettings} themeChoice={choice} onTheme={setChoice} account={account} onSignIn={openSignIn} />}

@@ -129,14 +129,6 @@ assert((await page.getByRole('button', { name: 'FS', exact: true }).getAttribute
 await page.getByRole('button', { name: 'Exit' }).click();
 await page.getByRole('button', { name: 'Oregon', exact: true }).click();
 
-// ---- Decision trees.
-await goTo(page, 'Decision Trees');
-await page.getByRole('button', { name: 'No', exact: true }).click();
-await page.getByRole('button', { name: 'Yes', exact: true }).click();
-await page.getByRole('heading', { name: 'Obliterated corner' }).waitFor();
-await page.getByRole('button', { name: 'Restart' }).click();
-assert((await page.locator('.tree-path > li').count()) === 1, 'restart should return to the first question');
-
 // ---- Calculator lab.
 await goTo(page, 'Calculator Lab');
 const keys = async (...names) => {

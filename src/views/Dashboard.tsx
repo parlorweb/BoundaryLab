@@ -1,4 +1,4 @@
-import { Calculator, ChevronRight, GitBranch, Lightbulb, Play, Wrench } from 'lucide-react';
+import { Calculator, ChevronRight, Lightbulb, Play, Wrench } from 'lucide-react';
 import { SectionHead } from '../components/ui';
 import { SurveySheet } from '../components/SurveySheet';
 import { QUESTIONS, questionsForExam } from '../data/catalog';
@@ -54,7 +54,6 @@ export function Dashboard({ examId, name, onStart, onNavigate }: {
   const tools = [
     { label: `Mistake Clinic (${missed})`, icon: <Wrench />, go: () => onStart('clinic', 8) },
     { label: 'Guided walkthroughs', icon: <Lightbulb />, go: () => onStart('guided', 6) },
-    { label: 'Decision trees', icon: <GitBranch />, go: () => onNavigate('techniques') },
     { label: 'Calculator lab', icon: <Calculator />, go: () => onNavigate('calculator') },
   ];
 

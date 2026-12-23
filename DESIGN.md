@@ -163,8 +163,6 @@ Every button is at least 40px tall, 44px on touch devices and in the quiz action
 
 **Google mark.** Google's brand rules fix its four colours. It is the only artwork that does not use tokens.
 
-**Traverse path.** Decision trees read as a run of stations. Answered questions keep their Yes or No; the open station is terracotta; the result is green.
-
 ---
 
 ## 6. Hard floor (P0)

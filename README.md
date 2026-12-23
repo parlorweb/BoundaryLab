@@ -42,7 +42,7 @@ How it works:
 
 Browser checks run against the built app (`npx playwright install chromium` once, then `npm run preview -- --port 4173`):
 
-- `node tests/browser-qa.mjs` — theme, every quiz mode, calculator, trees, binder, keyboard
+- `node tests/browser-qa.mjs` — theme, every quiz mode, calculator, binder, keyboard
 - `node tests/hint-qa.mjs` — the Hint panel in every quiz mode, desktop and phone
 - `node tests/review-fixes-qa.mjs` — track switching, lookup grading, confidence, keystroke coaching
 - `node tests/visual-qa.mjs` — every screen in both themes at three sizes: overflow, target size, WCAG AA. Writes screenshots to `qa-artifacts/`
