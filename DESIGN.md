@@ -40,7 +40,7 @@ Two first-class themes. Night is a true negative of Paper, not a dimmed copy: in
 | `--correct-wash` | `#EEF3F1` | `#1F2822` | Correct row |
 | `--hint` | `#A66316` | `#E09F3E` | Hint and flag border and mark |
 | `--hint-ink` | `#8A5010` | `#E09F3E` | Hint and flag as text |
-| `--hint-wash` | `#F8F3EC` | `#2B271D` | Hint panel |
+| `--hint-wash` | `#FAF2E1` | `#2B271D` | Hint panel |
 | `--incorrect` | `#B2332F` | `#E05A55` | Incorrect border and mark |
 | `--incorrect-ink` | `#B2332F` | `#EA6F6A` | Incorrect as text |
 | `--incorrect-wash` | `#F9EFEE` | `#2B221F` | Incorrect row |
@@ -137,7 +137,7 @@ Every button is at least 40px tall, 44px on touch devices and in the quiz action
 
 **Ledger row.** Title in Inter 500, supporting text below in `--ink-2`, figures right-aligned in mono, one action at the end.
 
-**Scale bar.** Quiz progress drawn like a map scale: one division per question. Correct divisions fill green, incorrect fill red with a notch, the current one is terracotta, a flag sits above any flagged division.
+**Scale bar.** Quiz progress drawn like a map scale: one division per question. Correct divisions fill solid green, incorrect ones fill only their lower half in red, the current one is terracotta, a flag sits above any flagged division.
 
 **Answer row.** One frame holding two buttons.
 - The left button selects. Letter badge, then the answer.

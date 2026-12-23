@@ -27,7 +27,7 @@
 
   --hint: #a66316;
   --hint-ink: #8a5010;
-  --hint-wash: #f8f3ec;
+  --hint-wash: #faf2e1;
 
   --incorrect: #b2332f;
   --incorrect-ink: #b2332f;
@@ -49,6 +49,7 @@
   --lcd-ink-2: #4c5042;
 
   --shadow-lift: 0 1px 2px rgb(24 24 22 / 0.06), 0 12px 32px rgb(24 24 22 / 0.14);
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235b5850' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
   --scrim: rgb(24 24 22 / 0.42);
 
   --font-display: "Newsreader Variable", "Iowan Old Style", Georgia, serif;
@@ -133,5 +134,6 @@
   --lcd-ink-2: #98a083;
 
   --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.4), 0 16px 40px rgb(0 0 0 / 0.55);
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23a39e93' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
   --scrim: rgb(0 0 0 / 0.6);
 }

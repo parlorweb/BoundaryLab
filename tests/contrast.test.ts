@@ -1,7 +1,6 @@
-import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-
-const css = readFileSync(new URL('../src/styles/tokens.css', import.meta.url), 'utf8');
+import design from '../DESIGN.md?raw';
+import css from '../src/styles/tokens.css?raw';
 
 function tokens(selector: string): Record<string, string> {
   const start = css.indexOf(`${selector} {`);
@@ -60,7 +59,7 @@ describe.each([
 
 describe('locked palette', () => {
   it('matches the hex values in DESIGN.md', () => {
-    const spec = readFileSync(new URL('../DESIGN.md', import.meta.url), 'utf8').toLowerCase();
+    const spec = design.toLowerCase();
     const light = tokens(':root');
     const dark = tokens('[data-theme="dark"]');
     for (const name of Object.keys(light)) {
