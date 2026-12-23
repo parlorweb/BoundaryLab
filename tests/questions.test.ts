@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { QUESTIONS } from '../src/data/catalog';
 import { CALC_DRILLS } from '../src/data/calcDrills';
-import { DECISION_TREES } from '../src/data/trees';
 import { AUTHORITIES } from '../src/data/authorities';
 import { dmsKeystrokes, recKeystrokes, inverseKeystrokes } from '../src/lib/keystrokes';
 
@@ -58,15 +57,7 @@ describe('question bank integrity', () => {
     }
   });
 
-  it('keeps decision trees, authorities, and drills internally consistent', () => {
-    for (const tree of DECISION_TREES) {
-      const ids = new Set(tree.nodes.map((n) => n.id));
-      expect(ids.has(tree.startId)).toBe(true);
-      for (const node of tree.nodes) {
-        if (node.yes) expect(ids.has(node.yes)).toBe(true);
-        if (node.no) expect(ids.has(node.no)).toBe(true);
-      }
-    }
+  it('keeps authorities and drills internally consistent', () => {
     expect(AUTHORITIES.length).toBeGreaterThan(8);
     expect(CALC_DRILLS.every((d) => Number.isFinite(d.answer))).toBe(true);
   });

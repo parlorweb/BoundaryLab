@@ -168,24 +168,6 @@ export interface AppSettings {
   selectedExam: ExamId | 'all';
 }
 
-export interface DecisionNode {
-  id: string;
-  prompt: string;
-  detail?: string;
-  yes?: string;
-  no?: string;
-  result?: string;
-}
-
-export interface DecisionTree {
-  id: string;
-  title: string;
-  examIds: ExamId[];
-  summary: string;
-  startId: string;
-  nodes: DecisionNode[];
-}
-
 export interface Authority {
   id: AuthorityId;
   examIds: ExamId[];
