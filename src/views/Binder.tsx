@@ -1,5 +1,5 @@
 import { ExternalLink, Wrench } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { PageHeader, SectionHead } from '../components/ui';
 import { AUTHORITIES } from '../data/authorities';
 import { QUESTIONS, RESOURCES, topicName } from '../data/catalog';
@@ -10,6 +10,9 @@ import type { BinderEntry, ExamId } from '../types';
 
 export function Binder({ examId, onStart }: { examId: ExamId | 'all'; onStart: StartSession }) {
   const [binder, setBinder] = useState(() => Storage.getBinder());
+  useEffect(() => Storage.subscribe((change) => {
+    if (change === 'replace') setBinder(Storage.getBinder());
+  }), []);
   const inTrack = (ids: ExamId[]) => examId === 'all' || ids.includes(examId);
   const weak = trackProgress(examId).filter((p) => p.missed);
   const resources = RESOURCES.filter((r) => inTrack(r.examIds));

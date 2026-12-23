@@ -12,10 +12,15 @@ import {
   X,
 } from 'lucide-react';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { AccountPanel } from './components/AccountPanel';
+import { AuthDialog } from './components/AuthDialog';
 import { BrandMark } from './components/BrandMark';
 import { Segmented } from './components/ui';
+import { useAccount } from './lib/account';
+import { takeRedirectError } from './lib/auth';
 import { CALCULATORS } from './lib/keystrokes';
 import { Storage } from './lib/storage';
+import { supabase } from './lib/supabase';
 import { useTheme } from './lib/theme';
 import type { Page, StartSession } from './navigation';
 import type { AppSettings, CalculatorId, DrillMode, ExamId } from './types';
@@ -68,6 +73,9 @@ const EXAMS: { id: ExamId | 'all'; label: string }[] = [
 export default function App() {
   const [settings, setSettings] = useState<AppSettings>(() => Storage.getSettings());
   const { theme, choice, setChoice } = useTheme();
+  const account = useAccount();
+  const [redirectError, setRedirectError] = useState(() => (supabase ? takeRedirectError() : null));
+  const [signInOpen, setSignInOpen] = useState(redirectError !== null);
   const [page, setPage] = useState<Page>('dashboard');
   const [menuOpen, setMenuOpen] = useState(false);
   const [session, setSession] = useState<{ mode: DrillMode; examId: ExamId | 'all'; count: number; timed: boolean; topicId?: string } | null>(null);
@@ -78,6 +86,16 @@ export default function App() {
   useEffect(() => {
     Storage.saveSettings(settings);
   }, [settings]);
+
+  // A sync, an import, or another tab replaced what is saved. Rendering again rereads the rest.
+  useEffect(() => Storage.subscribe((change) => {
+    if (change === 'replace') setSettings(Storage.getSettings());
+  }), []);
+
+  const signedIn = account.user !== null;
+  useEffect(() => {
+    if (signedIn) setSignInOpen(false);
+  }, [signedIn]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -103,6 +121,11 @@ export default function App() {
       wide.removeEventListener('change', onWide);
     };
   }, [menuOpen]);
+
+  const openSignIn = () => {
+    setRedirectError(null);
+    setSignInOpen(true);
+  };
 
   const examId = settings.selectedExam;
   const activeNav = page === 'session' ? 'quiz' : page;
@@ -159,6 +182,7 @@ export default function App() {
             {CALCULATORS.map((c) => <option key={c.id} value={c.id}>{c.short}</option>)}
           </select>
         </label>
+        <AccountPanel account={account} onSignIn={openSignIn} />
       </aside>
 
       <div className="main" inert={menuOpen}>
@@ -197,7 +221,7 @@ export default function App() {
           {page === 'techniques' && <Techniques key={examId} examId={examId} />}
           {page === 'calculator' && <CalculatorLab calculator={settings.calculator} />}
           {page === 'binder' && <Binder examId={examId} onStart={start} />}
-          {page === 'settings' && <Settings settings={settings} onChange={setSettings} themeChoice={choice} onTheme={setChoice} />}
+          {page === 'settings' && <Settings settings={settings} onChange={setSettings} themeChoice={choice} onTheme={setChoice} account={account} onSignIn={openSignIn} />}
         </main>
         <nav className="mobile-nav" aria-label="Quick">
           {TABS.map((item) => (
@@ -208,6 +232,7 @@ export default function App() {
           ))}
         </nav>
       </div>
+      {signInOpen && !signedIn && <AuthDialog initialError={redirectError} onClose={() => setSignInOpen(false)} />}
     </div>
   );
 }

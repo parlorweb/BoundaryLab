@@ -127,6 +127,8 @@ a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickn
 .nav-btn[aria-current] { background: var(--recess); color: var(--ink); font-weight: 600; }
 .nav-btn[aria-current] svg { color: var(--accent); }
 .sidebar-calc { margin-top: auto; }
+.sidebar .account { flex: none; padding-top: var(--s4); border-top: 1px solid var(--line); }
+.sidebar .account .btn { flex: 1; padding: 0 var(--s2); }
 
 .topbar {
   position: sticky;
@@ -676,6 +678,65 @@ a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickn
 
 .settings > li { padding: var(--s5) 0; }
 .settings .segmented { justify-self: start; }
+
+.ruled { padding: var(--s4) 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line-subtle); }
+
+/* ---------- Account, backup and sign-in ---------- */
+
+.account { display: grid; gap: var(--s2); min-width: 0; font-size: var(--text-sm); }
+.account > .btn { justify-self: start; }
+.sidebar .account > .btn { justify-self: stretch; }
+.account > .btn, .account > .btn-row { margin-top: var(--s1); }
+.account-who, .account-status { display: flex; align-items: center; gap: var(--s2); }
+.account-who { font-weight: 500; }
+.account-who[title] { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-status { color: var(--ink-2); }
+.account-status > span { display: inline-flex; }
+.account svg { width: 16px; height: 16px; }
+.account-status.synced { color: var(--correct-ink); }
+.account-status.offline { color: var(--hint-ink); }
+.account-status.error { color: var(--incorrect-ink); }
+
+.backup { display: grid; gap: var(--s3); justify-items: start; }
+/* An empty live region has to stay rendered to be announced later, so give back the grid gap instead. */
+.backup > [role="status"]:empty { margin-top: calc(var(--s3) * -1); }
+
+.message { display: flex; gap: var(--s2); font-size: var(--text-sm); font-weight: 500; }
+.message svg { width: 16px; height: 16px; margin-top: 3px; }
+.message.ok { color: var(--correct-ink); }
+.message.bad { color: var(--incorrect-ink); }
+
+.dialog {
+  width: min(440px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sheet);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-lift);
+  animation: rise var(--base) var(--ease);
+}
+.dialog::backdrop { background: var(--scrim); }
+html:has(.dialog[open]) { overflow: hidden; }
+.dialog-body { display: grid; gap: var(--s4); padding: var(--s5); }
+.dialog-body > * { min-width: 0; }
+.dialog-head { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); }
+.dialog-head .icon-btn { flex: none; margin: calc(var(--s2) * -1) calc(var(--s2) * -1) calc(var(--s2) * -1) 0; }
+.dialog .segmented { display: flex; }
+.dialog .segmented button { flex: 1; padding: 0 var(--s2); }
+.or { display: flex; align-items: center; gap: var(--s3); font-size: var(--text-sm); color: var(--ink-2); }
+.or::before, .or::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+.auth-form { display: grid; gap: var(--s4); }
+.auth-form > [role="alert"]:empty { margin-top: calc(var(--s4) * -1); }
+.field input[aria-invalid] { border-color: var(--incorrect); }
+.field-error { color: var(--incorrect-ink); }
+.auth-switch { font-size: var(--text-sm); }
+.link-btn { min-height: var(--control); padding: 0 var(--s1); color: var(--accent-ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+@media (hover: hover) { .link-btn:hover { text-decoration-thickness: 2px; } }
 
 /* ---------- Narrower screens ---------- */
 
