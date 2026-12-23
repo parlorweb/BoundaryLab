@@ -1,27 +1,19 @@
 import { useCallback, useEffect, useState } from 'react';
+import type { Theme } from '../types';
+import { Storage } from './storage';
 
-export type Theme = 'light' | 'dark';
+export type { Theme } from '../types';
 
-/** Mirrored by the inline script in index.html, which applies the theme before first paint. */
-const KEY = 'bl2_theme';
+/** The saved choice is mirrored by the inline script in index.html, which applies the theme before first paint. */
 const CANVAS: Record<Theme, string> = { light: '#f7f5f0', dark: '#111210' };
 const DARK_QUERY = '(prefers-color-scheme: dark)';
-
-function savedTheme(): Theme | null {
-  try {
-    const value = localStorage.getItem(KEY);
-    return value === 'light' || value === 'dark' ? value : null;
-  } catch {
-    return null;
-  }
-}
 
 function deviceTheme(): Theme {
   return window.matchMedia(DARK_QUERY).matches ? 'dark' : 'light';
 }
 
 export function useTheme() {
-  const [choice, setChoiceState] = useState<Theme | null>(savedTheme);
+  const [choice, setChoiceState] = useState<Theme | null>(Storage.getTheme);
   const [device, setDevice] = useState<Theme>(deviceTheme);
   const theme = choice ?? device;
 
@@ -33,26 +25,20 @@ export function useTheme() {
   useEffect(() => {
     const query = window.matchMedia(DARK_QUERY);
     const onDevice = () => setDevice(deviceTheme());
-    const onOtherTab = (event: StorageEvent) => {
-      if (event.key === KEY || event.key === null) setChoiceState(savedTheme());
-    };
+    const unsubscribe = Storage.subscribe((change) => {
+      if (change === 'replace') setChoiceState(Storage.getTheme());
+    });
     query.addEventListener('change', onDevice);
-    window.addEventListener('storage', onOtherTab);
     return () => {
       query.removeEventListener('change', onDevice);
-      window.removeEventListener('storage', onOtherTab);
+      unsubscribe();
     };
   }, []);
 
   /** Pass null to follow the device again. */
   const setChoice = useCallback((next: Theme | null) => {
     setChoiceState(next);
-    try {
-      if (next) localStorage.setItem(KEY, next);
-      else localStorage.removeItem(KEY);
-    } catch {
-      // Private browsing can refuse storage; the choice still holds for this visit.
-    }
+    Storage.saveTheme(next);
   }, []);
 
   return { theme, choice, setChoice };

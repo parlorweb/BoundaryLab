@@ -184,6 +184,10 @@ assert((await page.evaluate(() => document.activeElement.textContent)).includes(
 
 const phone = await open({ width: 390, height: 844, hasTouch: true, isMobile: true });
 await phone.getByRole('button', { name: 'Menu', exact: true }).click();
+for (let i = 0; i < 16; i += 1) {
+  await phone.keyboard.press('Tab');
+  assert((await phone.evaluate(() => document.activeElement?.textContent)) !== 'Skip to content', 'Tab reached the skip link while the menu was open');
+}
 await phone.keyboard.press('Escape');
 assert(!(await phone.locator('.sidebar').isVisible()), 'Escape should close the menu');
 await phone.locator('.mobile-nav').getByRole('button', { name: 'Quiz', exact: true }).click();

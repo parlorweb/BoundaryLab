@@ -168,6 +168,19 @@ export interface AppSettings {
   selectedExam: ExamId | 'all';
 }
 
+export type Theme = 'light' | 'dark';
+
+/** What an account and a backup file carry between devices. Same shape as a `user_study_state` row. */
+export interface StudyState {
+  /** Keyed by `Storage.progressKey`, so one question keeps separate records per exam. */
+  progress: Record<string, QuestionProgress>;
+  sessions: SessionRecord[];
+  binder: Record<string, BinderEntry>;
+  settings: Partial<AppSettings>;
+  /** `system` means no choice was made and the app follows the device. */
+  theme: Theme | 'system';
+}
+
 export interface Authority {
   id: AuthorityId;
   examIds: ExamId[];

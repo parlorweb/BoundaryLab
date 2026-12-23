@@ -106,7 +106,7 @@ All three are self-hosted through Fontsource. No request leaves for a font CDN.
 - Radius: keys 6px, controls 8px, sheets 12px. Nothing is a pill except the meter.
 - **The ink rule.** A list or table opens with a 1px `--ink` rule; its rows are parted by `--line-subtle` hairlines. This is how the app groups things. Reach for it before a box.
 - **Sheets.** `--surface` with a 1px `--line` border and no shadow. A sheet holds the one thing you are working on. Sheets never nest.
-- **Lift.** Only things that float over the page (the menu drawer, the phone calculator) cast `--shadow-lift`.
+- **Lift.** Only things that float over the page (the menu drawer, the phone calculator, a dialog) cast `--shadow-lift`.
 
 ---
 
@@ -155,6 +155,14 @@ Every button is at least 40px tall, 44px on touch devices and in the quiz action
 
 **Instrument.** The calculator is the one moulded object in the book: dark body, keys with a lower edge, a two-line display. In Night the display reverses.
 
+**Account panel.** Sits at the foot of the sidebar under the calculator, and again in Settings with a line of explanation. A guest sees "Guest · local only" and one secondary button, *Sign in to sync*. Nothing ever asks a guest to sign in before studying. Signed in, it shows the email, then a status that always pairs an icon with a word: Synced (`--correct-ink`), Syncing… (`--ink-2`), Offline (`--hint-ink`), Not synced (`--incorrect-ink`).
+
+**Dialog.** `--surface`, `--line` border, 12px radius, `--shadow-lift`, over `--scrim`. 440px at most, 16px clear of a phone's edges. Its title is an `h2` and takes focus on opening. Tab stays inside; Escape, the close button, or a press outside closes it, and focus returns to what opened it. Used only for signing in.
+
+**Message.** One line with a leading icon, in `--correct-ink` or `--incorrect-ink`, placed beside the control it answers. A field error sits under its field and also turns the border `--incorrect`. No toasts.
+
+**Google mark.** Google's brand rules fix its four colours. It is the only artwork that does not use tokens.
+
 ---
 
 ## 6. Hard floor (P0)
@@ -193,4 +201,5 @@ node tests/browser-qa.mjs   # behaviour in every mode
 node tests/visual-qa.mjs    # both themes, three sizes: overflow, axe, target size, screenshots
 node tests/hint-qa.mjs      # the hint panel in every quiz mode
 node tests/review-fixes-qa.mjs  # track switching, lookup grading, confidence, keystrokes
+node tests/auth-qa.mjs      # guest mode, sign-in, sync and backup, against a stand-in Supabase
 ```
