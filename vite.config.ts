@@ -5,6 +5,18 @@ export default defineConfig({
   plugins: [react()],
   base: '/',
   server: { port: 5173, host: true },
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            { name: 'vendor', test: /node_modules/ },
+            { name: 'question-bank', test: /src\/data\/(legacy|extraQuestions)/ },
+          ],
+        },
+      },
+    },
+  },
   test: {
     environment: 'node',
     include: ['tests/**/*.test.{ts,tsx}'],
