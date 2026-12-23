@@ -50,11 +50,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Apply a/sinA = b/sinB.",
         "Using a/sinA = b/sinB => sinB = 12 × sin(45) / 10 = 0.8485. B ≈ 58.1°.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Apply a/sinA = b/sinB."
       ],
-      "trap": "Common miss: Apply a/sinA = b/sinB."
+      "trap": "A common miss is choosing “45.0°” or “32.4°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Apply a/sinA = b/sinB."
+    "trapNote": "A common miss is choosing “45.0°” or “32.4°” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "q4",
@@ -86,11 +86,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "135° is in the SE quadrant.",
         "In the SE quadrant (90-180), Bearing = S (180 - Az) E. 180 - 135 = 45. Result: S 45 E.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Write the answer in the form the prompt asks for. Check: 135° is in the SE quadrant."
       ],
-      "trap": "Common miss: 135° is in the SE quadrant."
+      "trap": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss."
     },
-    "trapNote": "135° is in the SE quadrant."
+    "trapNote": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss."
   },
   {
     "id": "MA01",
@@ -140,11 +140,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Use 1/2 bh.",
         "Area = 1/2 bh = 1/2 × 8 × 5 = 20 sq ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Use 1/2 bh."
       ],
-      "trap": "Common miss: Use 1/2 bh."
+      "trap": "A common miss is choosing “40 sq ft” or “13 sq ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Use 1/2 bh."
+    "trapNote": "A common miss is choosing “40 sq ft” or “13 sq ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MA02",
@@ -194,11 +194,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Multiply by π/180.",
         "Radians = degrees × π/180 = 90 × π/180 = π/2.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Multiply by π/180."
       ],
-      "trap": "Common miss: Multiply by π/180."
+      "trap": "A common miss is choosing “π” or “π/4” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Multiply by π/180."
+    "trapNote": "A common miss is choosing “π” or “π/4” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MA03",
@@ -248,11 +248,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "cos90° = 0.",
         "c² = 9+16 = 25 → c = 5.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: cos90° = 0."
       ],
-      "trap": "Common miss: cos90° = 0."
+      "trap": "A common miss is choosing “6” or “4” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "cos90° = 0."
+    "trapNote": "A common miss is choosing “6” or “4” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "TA01",
@@ -302,11 +302,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Check 90–180 range.",
         "135° lies between 90°–180° → SE quadrant.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 90–180 range."
       ],
-      "trap": "Common miss: Check 90–180 range."
+      "trap": "A common miss is choosing “NE” or “SW” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Check 90–180 range."
+    "trapNote": "A common miss is choosing “NE” or “SW” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "TA02",
@@ -356,11 +356,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Pythagorean theorem.",
         "√(6²+8²) = √100 = 10 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Pythagorean theorem."
       ],
-      "trap": "Common miss: Pythagorean theorem."
+      "trap": "A common miss is choosing “14 ft” or “2 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Pythagorean theorem."
+    "trapNote": "A common miss is choosing “14 ft” or “2 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "TA03",
@@ -410,11 +410,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide length by misclosure.",
         "2000/0.5 = 4000 → 1:4000.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide length by misclosure."
       ],
-      "trap": "Common miss: Divide length by misclosure."
+      "trap": "A common miss is choosing “1:2000” or “1:1000” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide length by misclosure."
+    "trapNote": "A common miss is choosing “1:2000” or “1:1000” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "EA01",
@@ -464,11 +464,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Repeatable bias.",
         "Predictable bias = systematic error.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Repeatable bias."
       ],
-      "trap": "Common miss: Repeatable bias."
+      "trap": "A common miss is choosing “Random” or “Blunder” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Repeatable bias."
+    "trapNote": "A common miss is choosing “Random” or “Blunder” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "LA03",
@@ -516,13 +516,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "Set A",
       "steps": [
-        "Think of the acronym.",
+        "Write the OCEAN elements, then keep only the two the prompt asks you to select.",
         "OCEAN: Open, Continuous, Exclusive, Adverse, Notorious.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "A required element must be open, continuous, exclusive, adverse, and notorious — drop any choice that is only a recording formality."
       ],
-      "trap": "Common miss: Think of the acronym."
+      "trap": "Selecting a deed-recording step instead of an OCEAN possession element."
     },
-    "trapNote": "Think of the acronym."
+    "trapNote": "Selecting a deed-recording step instead of an OCEAN possession element."
   },
   {
     "id": "PA05",
@@ -572,11 +572,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Starts NE at 1, goes West.",
         "Numbering: 1-6 (E to W), then 7-12 (W to E). Section 6 is NW.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Starts NE at 1, goes West."
       ],
-      "trap": "Common miss: Starts NE at 1, goes West."
+      "trap": "A common miss is choosing “Section 1” or “Section 31” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Starts NE at 1, goes West."
+    "trapNote": "A common miss is choosing “Section 1” or “Section 31” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "M001",
@@ -626,11 +626,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Use 1/2 bh.",
         "A = 1/2 × 10 × 6 = 30 sq ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Use 1/2 bh."
       ],
-      "trap": "Common miss: Use 1/2 bh."
+      "trap": "A common miss is choosing “60 sq ft” or “16 sq ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Use 1/2 bh."
+    "trapNote": "A common miss is choosing “60 sq ft” or “16 sq ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "M002",
@@ -680,11 +680,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Multiply by π/180.",
         "120 × π/180 = 2π/3.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Multiply by π/180."
       ],
-      "trap": "Common miss: Multiply by π/180."
+      "trap": "A common miss is choosing “π/3” or “3π/2” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Multiply by π/180."
+    "trapNote": "A common miss is choosing “π/3” or “3π/2” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "M003",
@@ -734,11 +734,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "sin30° = 0.5.",
         "50/sin30° = 50/0.5 = 100.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: sin30° = 0.5."
       ],
-      "trap": "Common miss: sin30° = 0.5."
+      "trap": "A common miss is choosing “25” or “75” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "sin30° = 0.5."
+    "trapNote": "A common miss is choosing “25” or “75” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "M004",
@@ -788,11 +788,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "cos90° = 0.",
         "c² = 81+144 = 225 → c = 15 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: cos90° = 0."
       ],
-      "trap": "Common miss: cos90° = 0."
+      "trap": "A common miss is choosing “21 ft” or “10 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "cos90° = 0."
+    "trapNote": "A common miss is choosing “21 ft” or “10 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "M005",
@@ -842,11 +842,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "1 mile = 5,280 ft.",
         "3 × 5,280 = 15,840 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 1 mile = 5,280 ft."
       ],
-      "trap": "Common miss: 1 mile = 5,280 ft."
+      "trap": "A common miss is choosing “5,280 ft” or “1,760 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "1 mile = 5,280 ft."
+    "trapNote": "A common miss is choosing “5,280 ft” or “1,760 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "M006",
@@ -896,11 +896,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Special angle.",
         "sin(60°) = √3/2 ≈ 0.866.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: sin(60°) is a special-angle value: √3/2, not 1/2."
       ],
-      "trap": "Common miss: Special angle."
+      "trap": "A common miss is choosing “0.500” or “1.000” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Special angle."
+    "trapNote": "A common miss is choosing “0.500” or “1.000” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T001",
@@ -950,11 +950,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Locate 180–270 range.",
         "180°–270° = SW quadrant.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Locate 180–270 range."
       ],
-      "trap": "Common miss: Locate 180–270 range."
+      "trap": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Locate 180–270 range."
+    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T002",
@@ -1004,11 +1004,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Pythagorean theorem.",
         "√(9+16) = 5 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Pythagorean theorem."
       ],
-      "trap": "Common miss: Pythagorean theorem."
+      "trap": "A common miss is choosing “7 ft” or “1 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Pythagorean theorem."
+    "trapNote": "A common miss is choosing “7 ft” or “1 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T003",
@@ -1058,11 +1058,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide total by misclosure.",
         "2500/0.5 = 5000 → 1:5000.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide total by misclosure."
       ],
-      "trap": "Common miss: Divide total by misclosure."
+      "trap": "A common miss is choosing “1:500” or “1:2500” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide total by misclosure."
+    "trapNote": "A common miss is choosing “1:500” or “1:2500” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T004",
@@ -1112,11 +1112,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Use D × cos(θ).",
         "Lat = 100 × cos30° ≈ 86.6 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Use D × cos(θ)."
       ],
-      "trap": "Common miss: Use D × cos(θ)."
+      "trap": "A common miss is choosing “50 ft” or “100 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Use D × cos(θ)."
+    "trapNote": "A common miss is choosing “50 ft” or “100 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T005",
@@ -1166,11 +1166,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Use D × sin(θ).",
         "Dep = 100 × sin30° = 50 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Use D × sin(θ)."
       ],
-      "trap": "Common miss: Use D × sin(θ)."
+      "trap": "A common miss is choosing “86.6 ft” or “70 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Use D × sin(θ)."
+    "trapNote": "A common miss is choosing “86.6 ft” or “70 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T006",
@@ -1220,11 +1220,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Proportional to line length.",
         "Distributes closure in both lat and dep proportional to line length.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Proportional to line length."
       ],
-      "trap": "Common miss: Proportional to line length."
+      "trap": "A common miss is choosing “Only latitudes” or “Only departures” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Proportional to line length."
+    "trapNote": "A common miss is choosing “Only latitudes” or “Only departures” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T007",
@@ -1274,11 +1274,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Add 180° for SW.",
         "SW quadrant: 180° + 45° = 225°.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Add 180° for SW."
       ],
-      "trap": "Common miss: Add 180° for SW."
+      "trap": "A common miss is choosing “135°” or “315°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Add 180° for SW."
+    "trapNote": "A common miss is choosing “135°” or “315°” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T008",
@@ -1328,11 +1328,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Check sign of each component.",
         "Positive lat = north, negative dep = west → NW.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: sign of each component."
       ],
-      "trap": "Common miss: Check sign of each component."
+      "trap": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Check sign of each component."
+    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "E001",
@@ -1380,13 +1380,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "Batch",
       "steps": [
-        "Think predictable bias.",
+        "Ask whether the instrument error repeats in the same direction or scatters around the true value.",
         "Systematic errors follow predictable patterns.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "A calibration bias is systematic: it is repeatable, so averaging alone will not cancel it."
       ],
-      "trap": "Common miss: Think predictable bias."
+      "trap": "Calling a miscalibration a blunder or a random personal error."
     },
-    "trapNote": "Think predictable bias."
+    "trapNote": "Calling a miscalibration a blunder or a random personal error."
   },
   {
     "id": "E002",
@@ -1436,11 +1436,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Apply 0.02 × √distance.",
         "Tolerance ≈ 0.02√1 = 0.02 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Apply 0.02 × √distance."
       ],
-      "trap": "Common miss: Apply 0.02 × √distance."
+      "trap": "A common miss is choosing “0.20 ft” or “0.002 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Apply 0.02 × √distance."
+    "trapNote": "A common miss is choosing “0.20 ft” or “0.002 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "E003",
@@ -1490,11 +1490,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Count significant digits.",
         "Three sig figs: 12.3. Next digit (4) < 5, no round up.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Count significant digits."
       ],
-      "trap": "Common miss: Count significant digits."
+      "trap": "A common miss is choosing “12.35” or “12.34” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Count significant digits."
+    "trapNote": "A common miss is choosing “12.35” or “12.34” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "E004",
@@ -1544,11 +1544,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Repeated consistent bias.",
         "Consistent bias = systematic error.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Repeated consistent bias."
       ],
-      "trap": "Common miss: Repeated consistent bias."
+      "trap": "A common miss is choosing “Random error” or “Blunder” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Repeated consistent bias."
+    "trapNote": "A common miss is choosing “Random error” or “Blunder” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "L001",
@@ -1598,11 +1598,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Physical evidence controls.",
         "Original monuments have higher priority than measurements.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Physical evidence controls."
       ],
-      "trap": "Common miss: Physical evidence controls."
+      "trap": "A common miss is choosing “Area” or “Bearings” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Physical evidence controls."
+    "trapNote": "A common miss is choosing “Area” or “Bearings” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "L002",
@@ -1652,11 +1652,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Chronological priority.",
         "First in time is senior.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Chronological priority."
       ],
-      "trap": "Common miss: Chronological priority."
+      "trap": "A common miss is choosing “Most recent grantee” or “Original grantor” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Chronological priority."
+    "trapNote": "A common miss is choosing “Most recent grantee” or “Original grantor” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "L003",
@@ -1706,11 +1706,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Physical use vs written record.",
         "Occupation evidence may clarify or conflict with record description.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Physical use vs written record."
       ],
-      "trap": "Common miss: Physical use vs written record."
+      "trap": "A common miss is choosing “Parol evidence” or “Junior rights” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Physical use vs written record."
+    "trapNote": "A common miss is choosing “Parol evidence” or “Junior rights” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "P001",
@@ -1760,11 +1760,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide 640 by 4.",
         "640 / 4 = 160 acres.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide 640 by 4."
       ],
-      "trap": "Common miss: Divide 640 by 4."
+      "trap": "A common miss is choosing “80” or “320” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide 640 by 4."
+    "trapNote": "A common miss is choosing “80” or “320” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "P002",
@@ -1814,11 +1814,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide 640 by 16.",
         "640 / 16 = 40 acres.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide 640 by 16."
       ],
-      "trap": "Common miss: Divide 640 by 16."
+      "trap": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide 640 by 16."
+    "trapNote": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "P003",
@@ -1868,11 +1868,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Interior vs exterior rule.",
         "Interior corners use double proportionate measurement.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Interior vs exterior rule."
       ],
-      "trap": "Common miss: Interior vs exterior rule."
+      "trap": "A common miss is choosing “Single proportionate” or “Bearing intersection” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Interior vs exterior rule."
+    "trapNote": "A common miss is choosing “Single proportionate” or “Bearing intersection” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "P004",
@@ -1922,11 +1922,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Township vs range orientation.",
         "Township lines run east-west, spaced 6 miles apart.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Township vs range orientation."
       ],
-      "trap": "Common miss: Township vs range orientation."
+      "trap": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
     },
-    "trapNote": "Township vs range orientation."
+    "trapNote": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
   },
   {
     "id": "DS1-01",
@@ -1976,11 +1976,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Trapezoid: A = (b₁+b₂)/2 × h.",
         "A = (240+180)/2 × 120 = 210 × 120 = 25,200 ft².",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Trapezoid: A = (b₁+b₂)/2 × h."
       ],
-      "trap": "Common miss: Trapezoid: A = (b₁+b₂)/2 × h."
+      "trap": "A common miss is choosing “24,000 ft²” or “26,400 ft²” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Trapezoid: A = (b₁+b₂)/2 × h."
+    "trapNote": "A common miss is choosing “24,000 ft²” or “26,400 ft²” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-02",
@@ -2030,11 +2030,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|.",
         "½|1000(1040−1180)+1120(1180−1000)+1080(1000−1040)| = ½|−140000+201600−43200| = 9,200 ft².",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|."
       ],
-      "trap": "Common miss: Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|."
+      "trap": "A common miss is choosing “7,600 ft²” or “8,400 ft²” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|."
+    "trapNote": "A common miss is choosing “7,600 ft²” or “8,400 ft²” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-03",
@@ -2084,11 +2084,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "For S_E bearings: Az = 180° − θ.",
         "SE quadrant: Az = 180° − 35°20' = 144°40'.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: For S_E bearings: Az = 180° − θ."
       ],
-      "trap": "Common miss: For S_E bearings: Az = 180° − θ."
+      "trap": "A common miss is choosing “35°20'” or “215°20'” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "For S_E bearings: Az = 180° − θ."
+    "trapNote": "A common miss is choosing “35°20'” or “215°20'” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-04",
@@ -2138,11 +2138,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Azimuth 270−360 is NW: θ = 360 − Az.",
         "NW quadrant: θ = 360° − 287°15' = 72°45'. Bearing = N 72°45' W.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Azimuth 270−360 is NW: θ = 360 − Az."
       ],
-      "trap": "Common miss: Azimuth 270−360 is NW: θ = 360 − Az."
+      "trap": "A common miss is choosing “N 72°45' E” or “S 72°45' W” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Azimuth 270−360 is NW: θ = 360 − Az."
+    "trapNote": "A common miss is choosing “N 72°45' E” or “S 72°45' W” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-05",
@@ -2192,11 +2192,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Lat = D×cos(θ), Dep = D×sin(θ).",
         "ΔN = 356.2 × cos28° ≈ 314.5 ft. ΔE = 356.2 × sin28° ≈ 167.2 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Lat = D×cos(θ), Dep = D×sin(θ)."
       ],
-      "trap": "Common miss: Lat = D×cos(θ), Dep = D×sin(θ)."
+      "trap": "A common miss is choosing “ΔN = +167.2, ΔE = +314.5” or “ΔN = −314.5, ΔE = +167.2” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Lat = D×cos(θ), Dep = D×sin(θ)."
+    "trapNote": "A common miss is choosing “ΔN = +167.2, ΔE = +314.5” or “ΔN = −314.5, ΔE = +167.2” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-06",
@@ -2247,11 +2247,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Compute ΔE and ΔN, then distance by Pythagorean and angle by atan.",
         "ΔE=+340, ΔN=−220. Dist = √(340²+220²) = 404.97 ft. SE quadrant, θ = atan(340/220) ≈ 57°06'. Bearing = S 57°06' E.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Compute ΔE and ΔN, then distance by Pythagorean and angle by atan."
       ],
-      "trap": "Common miss: Compute ΔE and ΔN, then distance by Pythagorean and angle by atan."
+      "trap": "A common miss is choosing “404.97 ft, N 57°06' E” or “276.59 ft, S 32°54' E” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Compute ΔE and ΔN, then distance by Pythagorean and angle by atan."
+    "trapNote": "A common miss is choosing “404.97 ft, N 57°06' E” or “276.59 ft, S 32°54' E” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-07",
@@ -2301,11 +2301,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Convert chains to feet first, then divide ft² by 43,560.",
         "2.30 × 66 = 151.8 ft. Area = 151.8 × 165 = 25,047 ft² ÷ 43,560 ≈ 0.58 ac.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Convert chains to feet first, then divide ft² by 43,560."
       ],
-      "trap": "Common miss: Convert chains to feet first, then divide ft² by 43,560."
+      "trap": "A common miss is choosing “0.46 ac” or “0.66 ac” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Convert chains to feet first, then divide ft² by 43,560."
+    "trapNote": "A common miss is choosing “0.46 ac” or “0.66 ac” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-08",
@@ -2355,11 +2355,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "LEC = √(ΣLat² + ΣDep²).",
         "LEC = √(0.84² + 1.12²) = √1.96 = 1.40 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: LEC = √(ΣLat² + ΣDep²)."
       ],
-      "trap": "Common miss: LEC = √(ΣLat² + ΣDep²)."
+      "trap": "A common miss is choosing “0.28 ft” or “1.96 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "LEC = √(ΣLat² + ΣDep²)."
+    "trapNote": "A common miss is choosing “0.28 ft” or “1.96 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-09",
@@ -2409,11 +2409,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Apply the shoelace (coordinate) method.",
         "Shoelace: Σ(xi·yi+1)=230,600; Σ(yi·xi+1)=156,600. A = ½|74,000| = 37,000 ft².",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Apply the shoelace (coordinate) method."
       ],
-      "trap": "Common miss: Apply the shoelace (coordinate) method."
+      "trap": "A common miss is choosing “34,600 ft²” or “35,700 ft²” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Apply the shoelace (coordinate) method."
+    "trapNote": "A common miss is choosing “34,600 ft²” or “35,700 ft²” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS1-10",
@@ -2463,11 +2463,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Left/right is relative to direction of travel.",
         "AB is due east. Station 250 → (1250,1000). Left of east = north (+y). C = (1250, 1075).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Left/right is relative to direction of travel."
       ],
-      "trap": "Common miss: Left/right is relative to direction of travel."
+      "trap": "A common miss is choosing “(1250, 925)” or “(1075, 1250)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Left/right is relative to direction of travel."
+    "trapNote": "A common miss is choosing “(1250, 925)” or “(1075, 1250)” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-01",
@@ -2517,11 +2517,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Interior angle sum = (n−2)×180°.",
         "Theoretical = (6−2)×180° = 720°. Misclosure = 719°58'40\" − 720° = −1'20\".",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Interior angle sum = (n−2)×180°."
       ],
-      "trap": "Common miss: Interior angle sum = (n−2)×180°."
+      "trap": "A common miss is choosing “+1'20\"” or “+0'40\"” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Interior angle sum = (n−2)×180°."
+    "trapNote": "A common miss is choosing “+1'20\"” or “+0'40\"” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-02",
@@ -2571,11 +2571,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide total correction equally among angles.",
         "Correction = +80\"/6 = +13.3\" per angle.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide total correction equally among angles."
       ],
-      "trap": "Common miss: Divide total correction equally among angles."
+      "trap": "A common miss is choosing “−0'13.3\" per angle” or “+0'40\" per angle” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide total correction equally among angles."
+    "trapNote": "A common miss is choosing “−0'13.3\" per angle” or “+0'40\" per angle” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-03",
@@ -2625,11 +2625,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Lat = D×cos(θ), Dep = D×sin(θ).",
         "Lat = 500×cos30° = 433.01, Dep = 500×sin30° = 250.00.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Lat = D×cos(θ), Dep = D×sin(θ)."
       ],
-      "trap": "Common miss: Lat = D×cos(θ), Dep = D×sin(θ)."
+      "trap": "A common miss is choosing “Lat = +250.00, Dep = +433.01” or “Lat = −433.01, Dep = +250.00” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Lat = D×cos(θ), Dep = D×sin(θ)."
+    "trapNote": "A common miss is choosing “Lat = +250.00, Dep = +433.01” or “Lat = −433.01, Dep = +250.00” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-04",
@@ -2679,11 +2679,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Closure vector is the negative of the sum of errors.",
         "Closure = negative of sums: ΔN = −0.45, ΔE = +0.30.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Closure vector is the negative of the sum of errors."
       ],
-      "trap": "Common miss: Closure vector is the negative of the sum of errors."
+      "trap": "A common miss is choosing “ΔN = +0.45, ΔE = −0.30” or “ΔN = +0.30, ΔE = −0.45” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Closure vector is the negative of the sum of errors."
+    "trapNote": "A common miss is choosing “ΔN = +0.45, ΔE = −0.30” or “ΔN = +0.30, ΔE = −0.45” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-05",
@@ -2733,11 +2733,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "LEC = √(ΣLat² + ΣDep²).",
         "LEC = √(0.45² + 0.30²) = √0.2925 ≈ 0.54 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: LEC = √(ΣLat² + ΣDep²)."
       ],
-      "trap": "Common miss: LEC = √(ΣLat² + ΣDep²)."
+      "trap": "A common miss is choosing “0.75 ft” or “0.30 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "LEC = √(ΣLat² + ΣDep²)."
+    "trapNote": "A common miss is choosing “0.75 ft” or “0.30 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-06",
@@ -2787,11 +2787,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Precision = 1:(perimeter/LEC).",
         "2750/0.55 = 5000 → 1:5,000.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Precision = 1:(perimeter/LEC)."
       ],
-      "trap": "Common miss: Precision = 1:(perimeter/LEC)."
+      "trap": "A common miss is choosing “1:500” or “1:1,200” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Precision = 1:(perimeter/LEC)."
+    "trapNote": "A common miss is choosing “1:500” or “1:1,200” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-07",
@@ -2841,11 +2841,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Bowditch lat correction = −(ΣLat error) × (course length / total length).",
         "C = −(+0.50) × (420/2100) = −0.10 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Bowditch lat correction = −(ΣLat error) × (course length / total length)."
       ],
-      "trap": "Common miss: Bowditch lat correction = −(ΣLat error) × (course length / total length)."
+      "trap": "A common miss is choosing “+0.10 ft” or “+0.25 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Bowditch lat correction = −(ΣLat error) × (course length / total length)."
+    "trapNote": "A common miss is choosing “+0.10 ft” or “+0.25 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-08",
@@ -2895,11 +2895,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Same formula, applied to departure.",
         "C = −(−0.30) × (420/2100) = +0.06 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Same formula, applied to departure."
       ],
-      "trap": "Common miss: Same formula, applied to departure."
+      "trap": "A common miss is choosing “−0.06 ft” or “+0.30 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Same formula, applied to departure."
+    "trapNote": "A common miss is choosing “−0.06 ft” or “+0.30 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-09",
@@ -2950,11 +2950,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The closing line is the reverse of the error vector.",
         "Endpoint is SE of start. Closing line reverses: +0.80(N), −0.60(W) = NW.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The closing line is the reverse of the error vector."
       ],
-      "trap": "Common miss: The closing line is the reverse of the error vector."
+      "trap": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The closing line is the reverse of the error vector."
+    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS2-10",
@@ -3004,11 +3004,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Compass Rule = Bowditch.",
         "Bowditch distributes lat & dep corrections proportional to course length; used when angles and distances are of comparable quality.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Compass Rule = Bowditch."
       ],
-      "trap": "Common miss: Compass Rule = Bowditch."
+      "trap": "A common miss is choosing “Bowditch is preferred when angles dominate and distances are rough” or “Transit rule distributes corrections proportional to line length” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Compass Rule = Bowditch."
+    "trapNote": "A common miss is choosing “Bowditch is preferred when angles dominate and distances are rough” or “Transit rule distributes corrections proportional to line length” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-01",
@@ -3058,11 +3058,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Grade = (rise/run) × 100.",
         "Rise = 18.50 ft, Run = 550 ft. Grade = 18.50/550 × 100 = 3.36%.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Grade = (rise/run) × 100."
       ],
-      "trap": "Common miss: Grade = (rise/run) × 100."
+      "trap": "A common miss is choosing “2.36%” or “4.12%” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Grade = (rise/run) × 100."
+    "trapNote": "A common miss is choosing “2.36%” or “4.12%” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-02",
@@ -3112,11 +3112,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Multiply grade (as decimal) by distance.",
         "Distance = 350 ft. Rise = 0.018 × 350 = 6.30 ft. Elev = 255.40 + 6.30 = 261.70 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Multiply grade (as decimal) by distance."
       ],
-      "trap": "Common miss: Multiply grade (as decimal) by distance."
+      "trap": "A common miss is choosing “249.10 ft” or “253.50 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Multiply grade (as decimal) by distance."
+    "trapNote": "A common miss is choosing “249.10 ft” or “253.50 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-03",
@@ -3166,11 +3166,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "A = g₂ − g₁; K = L/|A|.",
         "A = g₂ − g₁ = −1.5 − 3.0 = −4.5%. |A| = 4.5. K = 600/4.5 = 133.3.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: A = g₂ − g₁; K = L/|A|."
       ],
-      "trap": "Common miss: A = g₂ − g₁; K = L/|A|."
+      "trap": "A common miss is choosing “A=1.5, K=400” or “A=−4.5, K=600” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A = g₂ − g₁; K = L/|A|."
+    "trapNote": "A common miss is choosing “A=1.5, K=400” or “A=−4.5, K=600” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-04",
@@ -3220,11 +3220,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "PVC = PVI − L/2; PVT = PVI + L/2.",
         "PVC = 48+20 − 2+50 = 45+70. PVT = 48+20 + 2+50 = 50+70.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: PVC = PVI − L/2; PVT = PVI + L/2."
       ],
-      "trap": "Common miss: PVC = PVI − L/2; PVT = PVI + L/2."
+      "trap": "A common miss is choosing “PVC 46+20, PVT 50+20” or “PVC 45+20, PVT 51+20” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "PVC = PVI − L/2; PVT = PVI + L/2."
+    "trapNote": "A common miss is choosing “PVC 46+20, PVT 50+20” or “PVC 45+20, PVT 51+20” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-05",
@@ -3274,11 +3274,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "PVC elevation = PVI elev − g₁ × (L/2).",
         "PVC is 200 ft before PVI on g₁ tangent. E_PVC = 512.00 − 0.024×200 = 507.20 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: PVC elevation = PVI elev − g₁ × (L/2)."
       ],
-      "trap": "Common miss: PVC elevation = PVI elev − g₁ × (L/2)."
+      "trap": "A common miss is choosing “516.80 ft” or “512.00 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "PVC elevation = PVI elev − g₁ × (L/2)."
+    "trapNote": "A common miss is choosing “516.80 ft” or “512.00 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-06",
@@ -3328,11 +3328,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "x is distance from PVC; A = g₂ − g₁ in decimal.",
         "PVC at 58+00, x=300. A=−0.040. E = 507.20 + 0.024(300) + (−0.040)(90000)/800 = 507.20 + 7.20 − 4.50 = 509.90 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: x is distance from PVC; A = g₂ − g₁ in decimal."
       ],
-      "trap": "Common miss: x is distance from PVC; A = g₂ − g₁ in decimal."
+      "trap": "A common miss is choosing “510.70 ft” or “511.70 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "x is distance from PVC; A = g₂ − g₁ in decimal."
+    "trapNote": "A common miss is choosing “510.70 ft” or “511.70 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-07",
@@ -3382,11 +3382,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Drop = slope × width.",
         "Drop = 0.02 × 12 = 0.24 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Drop = slope × width."
       ],
-      "trap": "Common miss: Drop = slope × width."
+      "trap": "A common miss is choosing “0.12 ft” or “0.48 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Drop = slope × width."
+    "trapNote": "A common miss is choosing “0.12 ft” or “0.48 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-08",
@@ -3436,11 +3436,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "V = (A₁+A₂)/2 × L; divide by 27 for cubic yards.",
         "Avg = (220+340)/2 = 280 sf. Volume = 280 × 100 = 28,000 cf ÷ 27 ≈ 1,037 cy.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: V = (A₁+A₂)/2 × L; divide by 27 for cubic yards."
       ],
-      "trap": "Common miss: V = (A₁+A₂)/2 × L; divide by 27 for cubic yards."
+      "trap": "A common miss is choosing “1,037 cf” or “2,074 cy” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "V = (A₁+A₂)/2 × L; divide by 27 for cubic yards."
+    "trapNote": "A common miss is choosing “1,037 cf” or “2,074 cy” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-09",
@@ -3490,11 +3490,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Bottom width = top + 2×(slope ratio × depth).",
         "Side run = 2×6 = 12 ft each. Bottom = 32+12+12 = 56 ft. Trap area = (32+56)/2 × 6 = 264 sf.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Bottom width = top + 2×(slope ratio × depth)."
       ],
-      "trap": "Common miss: Bottom width = top + 2×(slope ratio × depth)."
+      "trap": "A common miss is choosing “192 sf” or “336 sf” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Bottom width = top + 2×(slope ratio × depth)."
+    "trapNote": "A common miss is choosing “192 sf” or “336 sf” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DS3-10",
@@ -3544,11 +3544,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "V_borrow = V_compacted / (1 − shrink).",
         "Compacted = 90% of borrow. 9,000/0.90 = 10,000 bcy.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: V_borrow = V_compacted / (1 − shrink)."
       ],
-      "trap": "Common miss: V_borrow = V_compacted / (1 − shrink)."
+      "trap": "A common miss is choosing “8,100 bcy” or “9,900 bcy” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "V_borrow = V_compacted / (1 − shrink)."
+    "trapNote": "A common miss is choosing “8,100 bcy” or “9,900 bcy” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-01",
@@ -3597,13 +3597,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "ORS 672; OAR 820",
       "steps": [
-        "Think statutes and rules.",
+        "Separate the Oregon statutes from the board rules before you consider a textbook or county map.",
         "ORS (Oregon Revised Statutes) and OAR (Oregon Administrative Rules) are the two authoritative sources.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Primary practice authority is ORS plus OAR. Study aids can explain them; they do not replace them."
       ],
-      "trap": "Common miss: Think statutes and rules."
+      "trap": "Treating a secondary guide as one of the two primary sources for Oregon practice."
     },
-    "trapNote": "Think statutes and rules."
+    "trapNote": "Treating a secondary guide as one of the two primary sources for Oregon practice."
   },
   {
     "id": "OR-02",
@@ -3652,13 +3652,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "OAR 820",
       "steps": [
-        "Think OSBEELS rules chapter.",
+        "Look in the Oregon Administrative Rules for the chapter OSBEELS uses for professional practice, not an ORS chapter with a similar number.",
         "OAR Chapter 820 contains the rules governing engineering and land surveying practice, administered by OSBEELS.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Confirm the chapter on the OAR tab: surveying practice rules are 820. ORS 92, 209, and 672 are statutes, not this OAR chapter."
       ],
-      "trap": "Common miss: Think OSBEELS rules chapter."
+      "trap": "Choosing 672 or 209 because those numbers appear in the licensing and county-surveyor statutes."
     },
-    "trapNote": "Think OSBEELS rules chapter.",
+    "trapNote": "Choosing 672 or 209 because those numbers appear in the licensing and county-surveyor statutes.",
     "lookupAuthorityId": "oar-820"
   },
   {
@@ -3710,11 +3710,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Retrieval speed is what matters on exam day.",
         "Use them to confirm wording and citations for answers you already roughly know — retrieval speed is key.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Use the printouts to confirm wording and citations you already roughly know, not to learn the topic cold."
       ],
-      "trap": "Common miss: Retrieval speed is what matters on exam day."
+      "trap": "A common miss is choosing “Read them for the first time during the exam” or “Only rely on memory” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Retrieval speed is what matters on exam day."
+    "trapNote": "A common miss is choosing “Read them for the first time during the exam” or “Only rely on memory” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-04",
@@ -3765,11 +3765,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Official government source.",
         "The Oregon Secretary of State website (secure.sos.state.or.us) hosts the official OAR database.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Official Oregon administrative rules are published by the Secretary of State, not a private reprint."
       ],
-      "trap": "Common miss: Official government source."
+      "trap": "A common miss is choosing “Wikipedia” or “Random PDF on a forum” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Official government source."
+    "trapNote": "A common miss is choosing “Wikipedia” or “Random PDF on a forum” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-05",
@@ -3820,11 +3820,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "It is about retrieval speed under pressure.",
         "They require exact statutory wording and there is limited time to find the right section.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: It is about retrieval speed under pressure."
       ],
-      "trap": "Common miss: It is about retrieval speed under pressure."
+      "trap": "A common miss is choosing “They are trick questions with no correct answers” or “They are all math problems” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "It is about retrieval speed under pressure."
+    "trapNote": "A common miss is choosing “They are trick questions with no correct answers” or “They are all math problems” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-06",
@@ -3875,11 +3875,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Laws change. Outdated printouts can cost you points.",
         "Statutes and rules change — always bring the CURRENT edition.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Bring the current edition of the statutes and rules that match the exam syllabus."
       ],
-      "trap": "Common miss: Laws change. Outdated printouts can cost you points."
+      "trap": "A common miss is choosing “Highlight everything” or “Bind in leather” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Laws change. Outdated printouts can cost you points."
+    "trapNote": "A common miss is choosing “Highlight everything” or “Bind in leather” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-07",
@@ -3930,11 +3930,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Use the table of contents as your search engine.",
         "Use the OAR 820 table of contents as your search engine — scan headings for the relevant topic.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: If you do not remember the ORS or OAR number, scan the table of contents for the topic heading."
       ],
-      "trap": "Common miss: Use the table of contents as your search engine."
+      "trap": "A common miss is choosing “Panic” or “Search Google on the exam computer” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Use the table of contents as your search engine.",
+    "trapNote": "A common miss is choosing “Panic” or “Search Google on the exam computer” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "oar-820"
   },
   {
@@ -3986,11 +3986,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Official .gov source.",
         "The syllabus PDF is available on the Oregon.gov OSBEELS licensing exam information page.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The official Oregon-specific exam syllabus is posted on the OSBEELS pages at Oregon.gov."
       ],
-      "trap": "Common miss: Official .gov source."
+      "trap": "A common miss is choosing “Reddit” or “A private Discord” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Official .gov source."
+    "trapNote": "A common miss is choosing “Reddit” or “A private Discord” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-09",
@@ -4041,11 +4041,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Check the definitions section of ORS 92.",
         "A lot or parcel created pursuant to ORS 92.010–92.192, or created in compliance with applicable planning/zoning/subdivision ordinances, or by deed if no such ordinances existed.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: ORS 92 defines a lawfully established unit of land in the definitions section, before the plat rules."
       ],
-      "trap": "Common miss: Check the definitions section of ORS 92."
+      "trap": "A common miss is choosing “Any piece of land with a tax account number” or “Any land described in a deed regardless of ordinances” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Check the definitions section of ORS 92.",
+    "trapNote": "A common miss is choosing “Any piece of land with a tax account number” or “Any land described in a deed regardless of ordinances” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4097,11 +4097,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Early in ORS 92 — before the plat requirements.",
         "ORS 92.014 prohibits creating a street/road for subdivision/partition without city or county approval.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Early in ORS 92 — before the plat requirements."
       ],
-      "trap": "Common miss: Early in ORS 92 — before the plat requirements."
+      "trap": "A common miss is choosing “ORS 92.050” or “ORS 92.100” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Early in ORS 92 — before the plat requirements.",
+    "trapNote": "A common miss is choosing “ORS 92.050” or “ORS 92.100” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4151,13 +4151,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "ORS 92.016",
       "steps": [
-        "Think about what a developer cannot do before approval.",
+        "Read ORS 92.016 for what a developer may not do with lots before the tentative plan is approved.",
         "ORS 92.016 prohibits the sale of or negotiation to sell any lot or parcel in the subdivision/partition before the tentative plan is approved.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "The restriction is on selling or negotiating to sell lots or parcels, not on hiring a surveyor or preparing the tentative plan."
       ],
-      "trap": "Common miss: Think about what a developer cannot do before approval."
+      "trap": "Confusing the pre-approval sale ban with a later recording or monumentation step."
     },
-    "trapNote": "Think about what a developer cannot do before approval.",
+    "trapNote": "Confusing the pre-approval sale ban with a later recording or monumentation step.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4209,11 +4209,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Similar to 92.016 but the trigger is recording, not just approval.",
         "No person may sell any lot or parcel in a subdivision or partition until the plat has been recorded.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Similar to 92.016 but the trigger is recording, not just approval."
       ],
-      "trap": "Common miss: Similar to 92.016 but the trigger is recording, not just approval."
+      "trap": "A common miss is choosing “Surveying the property” or “Grading the road” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Similar to 92.016 but the trigger is recording, not just approval.",
+    "trapNote": "A common miss is choosing “Surveying the property” or “Grading the road” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4265,11 +4265,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "After the prohibition sections, look for the application process.",
         "ORS 92.040 governs the application for approval of a subdivision or partition.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: After the prohibition sections, look for the application process."
       ],
-      "trap": "Common miss: After the prohibition sections, look for the application process."
+      "trap": "A common miss is choosing “ORS 92.070” or “ORS 92.120” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "After the prohibition sections, look for the application process.",
+    "trapNote": "A common miss is choosing “ORS 92.070” or “ORS 92.120” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4321,11 +4321,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Two-part tolerance: absolute and relative.",
         "Measurements must be accurate to within 1/10 of a foot or 1/10,000 of the distance shown, whichever is greater.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Two-part tolerance: absolute and relative."
       ],
-      "trap": "Common miss: Two-part tolerance: absolute and relative."
+      "trap": "A common miss is choosing “1/100 ft or 1/1,000 of distance” or “1/100 ft or 1/100,000 of distance” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Two-part tolerance: absolute and relative.",
+    "trapNote": "A common miss is choosing “1/100 ft or 1/1,000 of distance” or “1/100 ft or 1/100,000 of distance” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4375,13 +4375,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "ORS 92.060(1)",
       "steps": [
-        "Think about monument materials and minimum dimensions.",
+        "Open ORS 92.060 and note both the monument material and the minimum length at the plat initial point.",
         "The initial point must be on the exterior boundary and marked with galvanized iron pipe (≥¾\" ID, 30\" long) or iron/steel rod (≥⅝\" least dimension, 30\" long).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "The initial point must sit on the exterior boundary and meet the pipe or rod size and 30-inch length in the statute."
       ],
-      "trap": "Common miss: Think about monument materials and minimum dimensions."
+      "trap": "Accepting a short rebar, a wooden hub, or a brass disk that the statute does not list for the initial point."
     },
-    "trapNote": "Think about monument materials and minimum dimensions.",
+    "trapNote": "Accepting a short rebar, a wooden hub, or a brass disk that the statute does not list for the initial point.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4433,11 +4433,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Three things: surveyed correctly, monuments set, tract described.",
         "That the surveyor has correctly surveyed and marked with proper monuments the land as represented, placed the initial point monument per ORS 92.060, and accurately described the tract by metes and bounds.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Three things: surveyed correctly, monuments set, tract described."
       ],
-      "trap": "Common miss: Three things: surveyed correctly, monuments set, tract described."
+      "trap": "A common miss is choosing “Only that the plat is drawn to scale” or “That all property owners have been notified” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Three things: surveyed correctly, monuments set, tract described.",
+    "trapNote": "A common miss is choosing “Only that the plat is drawn to scale” or “That all property owners have been notified” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4489,11 +4489,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The \"declaration\" is defined in ORS 92.010(2).",
         "A \"declaration\" — the instrument by which the subdivision or partition plat is created — must be filed.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The \"declaration\" is defined in ORS 92.010(2)."
       ],
-      "trap": "Common miss: The \"declaration\" is defined in ORS 92.010(2)."
+      "trap": "A common miss is choosing “A warranty deed” or “A title insurance policy” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The \"declaration\" is defined in ORS 92.010(2).",
+    "trapNote": "A common miss is choosing “A warranty deed” or “A title insurance policy” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4545,11 +4545,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Follows the declaration (ORS 92.075) section.",
         "ORS 92.080 covers plat preparation requirements.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Follows the declaration (ORS 92.075) section."
       ],
-      "trap": "Common miss: Follows the declaration (ORS 92.075) section."
+      "trap": "A common miss is choosing “ORS 92.050” or “ORS 92.120” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Follows the declaration (ORS 92.075) section.",
+    "trapNote": "A common miss is choosing “ORS 92.050” or “ORS 92.120” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4601,11 +4601,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Multiple approvals required — surveyor first.",
         "The city or county surveyor must approve the plat, then the county assessor and governing body.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Multiple approvals required — surveyor first."
       ],
-      "trap": "Common miss: Multiple approvals required — surveyor first."
+      "trap": "A common miss is choosing “Only the property owner” or “Only OSBEELS” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Multiple approvals required — surveyor first.",
+    "trapNote": "A common miss is choosing “Only the property owner” or “Only OSBEELS” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4657,11 +4657,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The last step in the plat process — recording.",
         "ORS 92.120 governs recording requirements for plats.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The last step in the plat process — recording."
       ],
-      "trap": "Common miss: The last step in the plat process — recording."
+      "trap": "A common miss is choosing “ORS 92.080” or “ORS 92.060” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The last step in the plat process — recording.",
+    "trapNote": "A common miss is choosing “ORS 92.080” or “ORS 92.060” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4713,11 +4713,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Less than two months.",
         "A surveyor must submit a permanent map to the county surveyor within 45 days of establishing or reestablishing a boundary monument.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Less than two months."
       ],
-      "trap": "Common miss: Less than two months."
+      "trap": "A common miss is choosing “30 days” or “60 days” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Less than two months.",
+    "trapNote": "A common miss is choosing “30 days” or “60 days” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-209"
   },
   {
@@ -4769,11 +4769,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Partitions are stricter than subdivisions on this point.",
         "All monuments on the exterior boundary and all parcel corner monuments of partitions must be set BEFORE the partition plat is offered for recording.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Partitions are stricter than subdivisions on this point."
       ],
-      "trap": "Common miss: Partitions are stricter than subdivisions on this point."
+      "trap": "A common miss is choosing “After — they can be set within 1 year of recording” or “Only exterior corners must be set; interior can be deferred” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Partitions are stricter than subdivisions on this point.",
+    "trapNote": "A common miss is choosing “After — they can be set within 1 year of recording” or “Only exterior corners must be set; interior can be deferred” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -4823,13 +4823,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "PLSS-Manual2009",
       "steps": [
-        "Think about the finality of original surveys.",
+        "Ask whether the original monument still controls even if a later measurement finds a technical error.",
         "Original monuments remain fixed in law; courts prioritize evidence of original positions over later-discovered technical errors.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Original corners stay fixed in law. A later, more precise measurement does not move an original monument."
       ],
-      "trap": "Common miss: Think about the finality of original surveys."
+      "trap": "Moving an original corner to a computed coordinate because a resurvey found a technical discrepancy."
     },
-    "trapNote": "Think about the finality of original surveys."
+    "trapNote": "Moving an original corner to a computed coordinate because a resurvey found a technical discrepancy."
   },
   {
     "id": "PLSS-02",
@@ -4879,11 +4879,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "BLM Manual Chapter 7.",
         "Lost corners must be reestablished via proportionate measurement tied to known controlling corners.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: BLM Manual Chapter 7."
       ],
-      "trap": "Common miss: BLM Manual Chapter 7."
+      "trap": "A common miss is choosing “By GPS observation at the record coordinates” or “By the nearest property owner's testimony” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "BLM Manual Chapter 7."
+    "trapNote": "A common miss is choosing “By GPS observation at the record coordinates” or “By the nearest property owner's testimony” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PLSS-03",
@@ -4931,13 +4931,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "PLSS-Manual2009",
       "steps": [
-        "Think about what happens when a river moves.",
+        "Ask what happens to ownership when the ordinary high-water line or tide line shifts.",
         "Ownership follows dynamic OHWM or mean high tide, which shifts as the water body changes.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "An ambulatory water boundary follows the water as it moves; it is not frozen at the last deed call."
       ],
-      "trap": "Common miss: Think about what happens when a river moves."
+      "trap": "Treating a river or tide line as a fixed record monument that never moves."
     },
-    "trapNote": "Think about what happens when a river moves."
+    "trapNote": "Treating a river or tide line as a fixed record monument that never moves."
   },
   {
     "id": "PLSS-04",
@@ -4987,11 +4987,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "No monuments = no official survey.",
         "Protraction diagrams are paper plans extending the rectangular scheme without field monumentation — they depict intended layout only with no on-the-ground evidence.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: No monuments = no official survey."
       ],
-      "trap": "Common miss: No monuments = no official survey."
+      "trap": "A common miss is choosing “They are not drawn to scale” or “They are only used in Alaska” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "No monuments = no official survey."
+    "trapNote": "A common miss is choosing “They are not drawn to scale” or “They are only used in Alaska” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PD-01",
@@ -5042,11 +5042,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Pro Tip: Don't forget the caption.",
         "A legal description must start with a caption — a statement identifying the parcel by its relationship to a section, township, range, and county.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Before the courses, an Oregon description identifies the parcel by section, township, range, and county."
       ],
-      "trap": "Common miss: Pro Tip: Don't forget the caption."
+      "trap": "A common miss is choosing “The area in acres” or “The surveyor's license number” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Pro Tip: Don't forget the caption."
+    "trapNote": "A common miss is choosing “The area in acres” or “The surveyor's license number” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PD-02",
@@ -5095,13 +5095,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "Oregon Deed Drafting Standards",
       "steps": [
-        "Think about what comes after you return to the POB.",
+        "Follow the courses back to the point of beginning, then read what a metes-and-bounds description states last.",
         "After the courses return to the POB, the description ends with \"Containing ___ acres, more or less\" (or similar area statement).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "After the closing call, the description states the contained area, commonly “more or less.”"
       ],
-      "trap": "Common miss: Think about what comes after you return to the POB."
+      "trap": "Stopping at the return to the POB and omitting the area clause."
     },
-    "trapNote": "Think about what comes after you return to the POB."
+    "trapNote": "Stopping at the return to the POB and omitting the area clause."
   },
   {
     "id": "PD-03",
@@ -5152,11 +5152,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "NW bearings: Az = 360° minus the bearing angle.",
         "NW quadrant: Azimuth = 360° − 42°35' = 317°25'.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: NW bearings: Az = 360° minus the bearing angle."
       ],
-      "trap": "Common miss: NW bearings: Az = 360° minus the bearing angle."
+      "trap": "A common miss is choosing “42°35'” or “222°35'” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "NW bearings: Az = 360° minus the bearing angle."
+    "trapNote": "A common miss is choosing “42°35'” or “222°35'” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PD-04",
@@ -5205,13 +5205,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "Oregon boundary law hierarchy",
       "steps": [
-        "Think physical evidence on the ground.",
+        "Rank the conflicting calls: monuments and other physical evidence first, then record adjoiners, then measurements.",
         "The standard hierarchy is: (1) natural monuments, (2) artificial monuments, (3) adjoiners/boundaries of record, (4) courses and distances, (5) area.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "When a monument and a distance disagree, the monument controls. Area is the weakest call."
       ],
-      "trap": "Common miss: Think physical evidence on the ground."
+      "trap": "Letting a deed distance or acreage override a found monument."
     },
-    "trapNote": "Think physical evidence on the ground."
+    "trapNote": "Letting a deed distance or acreage override a found monument."
   },
   {
     "id": "PD-05",
@@ -5262,11 +5262,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "1 rod = 16.5 feet.",
         "1 rod = 16.5 ft. 150 × 16.5 = 2,475 ft. (Also: 150 rods ÷ 4 = 37.5 chains.)",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 1 rod = 16.5 feet."
       ],
-      "trap": "Common miss: 1 rod = 16.5 feet."
+      "trap": "A common miss is choosing “1,500 ft” or “2,250 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "1 rod = 16.5 feet."
+    "trapNote": "A common miss is choosing “1,500 ft” or “2,250 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PD-06",
@@ -5315,13 +5315,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "ORS 92.050(8)",
       "steps": [
-        "Think about the minimum curve data per ORS 92.050(8).",
+        "Open ORS 92.050(8) and list every curve element Oregon requires on the plat.",
         "Oregon requires delta (central angle), radius, arc length, chord bearing, and chord distance. The full set ensures the curve is fully defined on the plat.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Oregon wants the curve fully defined: delta, radius, arc length, and chord bearing and distance."
       ],
-      "trap": "Common miss: Think about the minimum curve data per ORS 92.050(8)."
+      "trap": "Giving only radius and delta, which can be enough in some other states but not on an Oregon plat."
     },
-    "trapNote": "Think about the minimum curve data per ORS 92.050(8).",
+    "trapNote": "Giving only radius and delta, which can be enough in some other states but not on an Oregon plat.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -5373,11 +5373,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Oregon added this requirement in 2009.",
         "ORS 105.620 requires an \"honest belief\" of ownership with an objective basis throughout the 10-year statutory period.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Oregon added this requirement in 2009."
       ],
-      "trap": "Common miss: Oregon added this requirement in 2009."
+      "trap": "A common miss is choosing “Mere occupation without any belief” or “Knowledge that the land belongs to someone else” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Oregon added this requirement in 2009.",
+    "trapNote": "A common miss is choosing “Mere occupation without any belief” or “Knowledge that the land belongs to someone else” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-105"
   },
   {
@@ -5429,11 +5429,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "A round number, less than 20.",
         "ORS 105.620 requires continuous possession for 10 years under the required conditions.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: A round number, less than 20."
       ],
-      "trap": "Common miss: A round number, less than 20."
+      "trap": "A common miss is choosing “5 years” or “7 years” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A round number, less than 20.",
+    "trapNote": "A common miss is choosing “5 years” or “7 years” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-105"
   },
   {
@@ -5485,11 +5485,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "One has a (flawed) document; the other does not.",
         "Color of title means a written instrument (deed) that appears to convey title but is defective. Claim of right is possession under belief of ownership without any written instrument.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: One has a (flawed) document; the other does not."
       ],
-      "trap": "Common miss: One has a (flawed) document; the other does not."
+      "trap": "A common miss is choosing “They are identical legal concepts” or “Color of title applies only to government land” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "One has a (flawed) document; the other does not.",
+    "trapNote": "A common miss is choosing “They are identical legal concepts” or “Color of title applies only to government land” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-105"
   },
   {
@@ -5541,11 +5541,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Gradual vs. sudden — different rules apply.",
         "Gradual accretion belongs to the upland (riparian) owner. The boundary follows the moving ordinary high water mark.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Gradual vs. sudden — different rules apply."
       ],
-      "trap": "Common miss: Gradual vs. sudden — different rules apply."
+      "trap": "A common miss is choosing “The state retains ownership of all new land” or “The county surveyor” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Gradual vs. sudden — different rules apply."
+    "trapNote": "A common miss is choosing “The state retains ownership of all new land” or “The county surveyor” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "UT-05",
@@ -5596,11 +5596,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Sudden vs. gradual — which one moves the boundary?",
         "Avulsion is a sudden change (flood, earthquake). Unlike accretion, boundaries do NOT follow the sudden change — the boundary remains at the pre-event location.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Sudden vs. gradual — which one moves the boundary?."
       ],
-      "trap": "Common miss: Sudden vs. gradual — which one moves the boundary?"
+      "trap": "A common miss is choosing “Boundaries immediately follow the new water line” or “Avulsion and accretion have identical boundary effects” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Sudden vs. gradual — which one moves the boundary?"
+    "trapNote": "A common miss is choosing “Boundaries immediately follow the new water line” or “Avulsion and accretion have identical boundary effects” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "UT-06",
@@ -5651,11 +5651,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Read the last paragraph first.",
         "Case law questions present a 1–2 page court decision. The holding (answer) is almost always in the LAST paragraph.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Read the last paragraph first."
       ],
-      "trap": "Common miss: Read the last paragraph first."
+      "trap": "A common miss is choosing “The first sentence of the document” or “A footnote at the bottom” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Read the last paragraph first."
+    "trapNote": "A common miss is choosing “The first sentence of the document” or “A footnote at the bottom” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DG-01",
@@ -5704,13 +5704,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "ODOT OCRS page; SB 877 (2011)",
       "steps": [
-        "Think about what causes grid vs. ground differences.",
+        "Ask why a low-distortion zone makes a grid distance look like a ground distance.",
         "OCRS zones are scaled to regional terrain heights so grid distances closely match ground distances, minimizing the grid-to-ground correction.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "OCRS zones are scaled to regional terrain height so the grid-to-ground correction stays small."
       ],
-      "trap": "Common miss: Think about what causes grid vs. ground differences."
+      "trap": "Answering with a datum or sea-level slogan instead of the terrain-scale reason OCRS exists."
     },
-    "trapNote": "Think about what causes grid vs. ground differences.",
+    "trapNote": "Answering with a datum or sea-level slogan instead of the terrain-scale reason OCRS exists.",
     "lookupAuthorityId": "ocrs"
   },
   {
@@ -5762,11 +5762,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "A legislative authorization, not a technical change.",
         "SB 877 allows OCRS to be used wherever State Plane coordinates were previously required by law, giving OCRS legal equivalence.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: A legislative authorization, not a technical change."
       ],
-      "trap": "Common miss: A legislative authorization, not a technical change."
+      "trap": "A common miss is choosing “Abolished the use of all coordinate systems” or “Required all surveys to use WGS 84” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A legislative authorization, not a technical change."
+    "trapNote": "A common miss is choosing “Abolished the use of all coordinate systems” or “Required all surveys to use WGS 84” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DG-03",
@@ -5817,11 +5817,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "One is for plan position, the other for height.",
         "NAD 83 defines horizontal positions (latitude/longitude). NAVD 88 defines vertical positions (elevations/orthometric heights).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: One is for plan position, the other for height."
       ],
-      "trap": "Common miss: One is for plan position, the other for height."
+      "trap": "A common miss is choosing “vertical; horizontal” or “tidal; geodetic” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "One is for plan position, the other for height."
+    "trapNote": "A common miss is choosing “vertical; horizontal” or “tidal; geodetic” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DG-04",
@@ -5872,11 +5872,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "GPS measures height above the ellipsoid, not sea level.",
         "GPS gives ellipsoidal heights. A geoid model converts ellipsoidal heights to orthometric (mean sea level) heights by providing the geoid-ellipsoid separation (N value).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: GPS measures height above the ellipsoid, not sea level."
       ],
-      "trap": "Common miss: GPS measures height above the ellipsoid, not sea level."
+      "trap": "A common miss is choosing “It converts horizontal coordinates between datums” or “It eliminates multipath error” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "GPS measures height above the ellipsoid, not sea level."
+    "trapNote": "A common miss is choosing “It converts horizontal coordinates between datums” or “It eliminates multipath error” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "DG-05",
@@ -5925,13 +5925,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "ODOT ORGN; OCRS Toolkit",
       "steps": [
-        "Think about what eliminates the need for your own base.",
+        "Ask what a statewide GNSS network supplies that a lone rover does not.",
         "ORGN is a network of permanent GNSS base stations across Oregon that provides real-time corrections for RTK surveying, eliminating the need for a surveyor's own base station.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "ORGN broadcasts real-time corrections from permanent bases, so the crew does not need its own base station."
       ],
-      "trap": "Common miss: Think about what eliminates the need for your own base."
+      "trap": "Describing ORGN as a mapping website or a boundary-adjudication service."
     },
-    "trapNote": "Think about what eliminates the need for your own base."
+    "trapNote": "Describing ORGN as a mapping website or a boundary-adjudication service."
   },
   {
     "id": "DG-06",
@@ -5983,11 +5983,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "One gives grid distance; the other gives ground distance.",
         "Compare a GNSS baseline distance (grid) against a total station ground measurement. The difference reveals the grid-to-ground scale factor for that location.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: One gives grid distance; the other gives ground distance."
       ],
-      "trap": "Common miss: One gives grid distance; the other gives ground distance."
+      "trap": "A common miss is choosing “Two different GPS receivers at the same point” or “Compass bearing vs. magnetic declination” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "One gives grid distance; the other gives ground distance.",
+    "trapNote": "A common miss is choosing “Two different GPS receivers at the same point” or “Compass bearing vs. magnetic declination” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ocrs"
   },
   {
@@ -6038,11 +6038,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Minutes ÷ 60, seconds ÷ 3600.",
         "47 + 15/60 + 30/3600 = 47 + 0.25 + 0.00833 = 47.2583°.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Minutes ÷ 60, seconds ÷ 3600."
       ],
-      "trap": "Common miss: Minutes ÷ 60, seconds ÷ 3600."
+      "trap": "A common miss is choosing “47.1530°” or “47.3083°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Minutes ÷ 60, seconds ÷ 3600."
+    "trapNote": "A common miss is choosing “47.1530°” or “47.3083°” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-202",
@@ -6093,11 +6093,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "First find s = half-perimeter.",
         "s=(150+200+250)/2=300. A=√(300×150×100×50)=√(225,000,000)=15,000 sq units.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: First find s = half-perimeter."
       ],
-      "trap": "Common miss: First find s = half-perimeter."
+      "trap": "A common miss is choosing “12,500 sq units” or “18,750 sq units” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "First find s = half-perimeter."
+    "trapNote": "A common miss is choosing “12,500 sq units” or “18,750 sq units” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-203",
@@ -6148,11 +6148,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "SW quadrant: subtract 180.",
         "225° is in the SW quadrant (180-270). Bearing = 225-180 = S 45° W.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: SW quadrant: subtract 180."
       ],
-      "trap": "Common miss: SW quadrant: subtract 180."
+      "trap": "A common miss is choosing “N 45° W” or “S 45° E” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "SW quadrant: subtract 180."
+    "trapNote": "A common miss is choosing “N 45° W” or “S 45° E” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-204",
@@ -6202,11 +6202,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "cos(60°) = 0.5.",
         "c²=100²+80²−2(100)(80)cos60°=10000+6400−16000(0.5)=16400−8000=8400. c=√8400≈91.65.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: cos(60°) = 0.5."
       ],
-      "trap": "Common miss: cos(60°) = 0.5."
+      "trap": "A common miss is choosing “86.60” or “100.00” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "cos(60°) = 0.5."
+    "trapNote": "A common miss is choosing “86.60” or “100.00” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-205",
@@ -6256,11 +6256,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Set up sinB/b = sinA/a.",
         "sinB/150 = sin40°/120. sinB = 150×sin40°/120 = 150×0.6428/120 = 0.8035. B = arcsin(0.8035) ≈ 53.5°.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Set up sinB/b = sinA/a."
       ],
-      "trap": "Common miss: Set up sinB/b = sinA/a."
+      "trap": "A common miss is choosing “50.0°” or “60.2°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Set up sinB/b = sinA/a."
+    "trapNote": "A common miss is choosing “50.0°” or “60.2°” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-206",
@@ -6311,11 +6311,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "NE quadrant is the simplest conversion.",
         "NE quadrant: azimuth equals the bearing angle. Azimuth = 72°.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: NE quadrant is the simplest conversion."
       ],
-      "trap": "Common miss: NE quadrant is the simplest conversion."
+      "trap": "A common miss is choosing “108°” or “288°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "NE quadrant is the simplest conversion."
+    "trapNote": "A common miss is choosing “108°” or “288°” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T-201",
@@ -6365,11 +6365,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Latitude = distance × cosine of bearing angle.",
         "Latitude = dist × cos(bearing) = 400 × cos30° = 400 × 0.866 = 346.4 ft South (negative).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Latitude = distance × cosine of bearing angle."
       ],
-      "trap": "Common miss: Latitude = distance × cosine of bearing angle."
+      "trap": "A common miss is choosing “+346.4 ft” or “-200.0 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Latitude = distance × cosine of bearing angle."
+    "trapNote": "A common miss is choosing “+346.4 ft” or “-200.0 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T-202",
@@ -6420,11 +6420,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide closure by total distance, express as a ratio.",
         "Relative precision = closure/perimeter = 0.15/1500 = 1/10,000.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide closure by total distance, express as a ratio."
       ],
-      "trap": "Common miss: Divide closure by total distance, express as a ratio."
+      "trap": "A common miss is choosing “1:15,000” or “1:5,000” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide closure by total distance, express as a ratio."
+    "trapNote": "A common miss is choosing “1:15,000” or “1:5,000” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T-203",
@@ -6474,11 +6474,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The correction is proportional to the length of each course.",
         "Compass Rule: correction = −(closure × course length / total perimeter). Proportional to course length.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The correction is proportional to the length of each course."
       ],
-      "trap": "Common miss: The correction is proportional to the length of each course."
+      "trap": "A common miss is choosing “Closure × (course latitude / total latitude)” or “Closure / number of courses” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The correction is proportional to the length of each course."
+    "trapNote": "A common miss is choosing “Closure × (course latitude / total latitude)” or “Closure / number of courses” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T-204",
@@ -6528,11 +6528,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Departure = distance × sine of bearing angle.",
         "Departure = dist × sin(bearing) = 200 × sin45° = 200 × 0.7071 = 141.4 ft East.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Departure = distance × sine of bearing angle."
       ],
-      "trap": "Common miss: Departure = distance × sine of bearing angle."
+      "trap": "A common miss is choosing “-141.4 ft” or “+100.0 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Departure = distance × sine of bearing angle."
+    "trapNote": "A common miss is choosing “-141.4 ft” or “+100.0 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "ERR-201",
@@ -6582,11 +6582,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide by the square root of the number of measurements.",
         "σ_mean = σ/√n = 0.02/√16 = 0.02/4 = ±0.005 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide by the square root of the number of measurements."
       ],
-      "trap": "Common miss: Divide by the square root of the number of measurements."
+      "trap": "A common miss is choosing “±0.010 ft” or “±0.001 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide by the square root of the number of measurements."
+    "trapNote": "A common miss is choosing “±0.010 ft” or “±0.001 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "ERR-202",
@@ -6636,11 +6636,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The formula is 0.574M² where M is in miles.",
         "C&R ≈ 0.574M² where M is distance in miles. 0.574×1² = 0.574 ft ≈ 0.57 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The formula is 0.574M² where M is in miles."
       ],
-      "trap": "Common miss: The formula is 0.574M² where M is in miles."
+      "trap": "A common miss is choosing “0.07 ft” or “1.14 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The formula is 0.574M² where M is in miles."
+    "trapNote": "A common miss is choosing “0.07 ft” or “1.14 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "ERR-203",
@@ -6688,13 +6688,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "Gen-FS-PS",
       "steps": [
-        "Think about balancing sight distances in leveling.",
+        "In differential leveling, ask which instrument error cancels when backsights and foresights are the same length.",
         "Collimation error (line-of-sight not parallel to the telescope axis) cancels when BS and FS distances are equal.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Equal sight distances cancel collimation error. They do not cancel a bad rod reading or settlement."
       ],
-      "trap": "Common miss: Think about balancing sight distances in leveling."
+      "trap": "Naming a personal or temperature error instead of the collimation error that equal sights remove."
     },
-    "trapNote": "Think about balancing sight distances in leveling."
+    "trapNote": "Naming a personal or temperature error instead of the collimation error that equal sights remove."
   },
   {
     "id": "ERR-204",
@@ -6742,13 +6742,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "Gen-FS-PS",
       "steps": [
-        "Think constant bias, not random scatter.",
+        "Ask whether the error follows a pattern that a calibration or formula can remove.",
         "Systematic errors follow a pattern and can be corrected by applying formulas, calibration, or field procedures. They accumulate in one direction.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "A systematic error repeats in one direction. A random error is equally likely to be high or low."
       ],
-      "trap": "Common miss: Think constant bias, not random scatter."
+      "trap": "Describing a systematic error as scatter that cancels over many measurements."
     },
-    "trapNote": "Think constant bias, not random scatter."
+    "trapNote": "Describing a systematic error as scatter that cancels over many measurements."
   },
   {
     "id": "ERR-205",
@@ -6798,11 +6798,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Square root of sum of squares for independent errors.",
         "Propagation of random errors in addition: σ_sum = √(0.03² + 0.02²) = √(0.0009+0.0004) = √0.0013 = ±0.036 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Square root of sum of squares for independent errors."
       ],
-      "trap": "Common miss: Square root of sum of squares for independent errors."
+      "trap": "A common miss is choosing “±0.050 ft” or “±0.025 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Square root of sum of squares for independent errors."
+    "trapNote": "A common miss is choosing “±0.050 ft” or “±0.025 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "BL-201",
@@ -6851,13 +6851,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "Gen-FS-PS",
       "steps": [
-        "Think about the hierarchy of calls in boundary law.",
+        "When a monument and a measured distance disagree, apply the hierarchy of calls.",
         "The hierarchy of calls places natural monuments first, then artificial monuments, then adjoiners, then courses and distances, then area. Monuments control over distances.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "The found monument controls over the distance written in the deed."
       ],
-      "trap": "Common miss: Think about the hierarchy of calls in boundary law."
+      "trap": "Holding the deed distance because it was measured or recorded more recently."
     },
-    "trapNote": "Think about the hierarchy of calls in boundary law."
+    "trapNote": "Holding the deed distance because it was measured or recorded more recently."
   },
   {
     "id": "BL-202",
@@ -6907,11 +6907,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "First in time is first in right.",
         "The first (older) conveyance is the \"senior\" deed. Senior rights take priority over junior (later) conveyances when there is a conflict or overlap.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: First in time is first in right."
       ],
-      "trap": "Common miss: First in time is first in right."
+      "trap": "A common miss is choosing “The larger parcel always takes priority” or “The conveyance with the most monuments takes priority” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "First in time is first in right."
+    "trapNote": "A common miss is choosing “The larger parcel always takes priority” or “The conveyance with the most monuments takes priority” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "BL-203",
@@ -6962,11 +6962,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Five letters, five requirements.",
         "OCEAN: Open, Continuous, Exclusive, Adverse/hostile, Notorious. All five must be met for the statutory period.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Five letters, five requirements."
       ],
-      "trap": "Common miss: Five letters, five requirements."
+      "trap": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
     },
-    "trapNote": "Five letters, five requirements."
+    "trapNote": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
   },
   {
     "id": "BL-204",
@@ -7017,11 +7017,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "What is usually the most unreliable element of a description?",
         "Hierarchy: natural monuments > artificial monuments > adjoiners > course & distance > area. Area (quantity) has the lowest priority.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: What is usually the most unreliable element of a description?."
       ],
-      "trap": "Common miss: What is usually the most unreliable element of a description?"
+      "trap": "A common miss is choosing “Natural monuments” or “Bearings and distances” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "What is usually the most unreliable element of a description?"
+    "trapNote": "A common miss is choosing “Natural monuments” or “Bearings and distances” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PLSS-201",
@@ -7072,11 +7072,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Start northeast, snake westward.",
         "Section 1 is in the NE corner, numbering goes west to 6, drops south, snakes east to 12, etc.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Start northeast, snake westward."
       ],
-      "trap": "Common miss: Start northeast, snake westward."
+      "trap": "A common miss is choosing “Northwest” or “Southeast” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Start northeast, snake westward."
+    "trapNote": "A common miss is choosing “Northwest” or “Southeast” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PLSS-202",
@@ -7127,11 +7127,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The boundary follows water, not the surveyed line.",
         "Meander lines are NOT boundaries. They are survey lines run to approximate the sinuosities of a bank or shoreline. The actual boundary is the water body itself (OHWM).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The boundary follows water, not the surveyed line."
       ],
-      "trap": "Common miss: The boundary follows water, not the surveyed line."
+      "trap": "A common miss is choosing “A fixed legal boundary along a waterway” or “The high-water mark permanently” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The boundary follows water, not the surveyed line."
+    "trapNote": "A common miss is choosing “A fixed legal boundary along a waterway” or “The high-water mark permanently” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PLSS-203",
@@ -7181,13 +7181,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "BLM Manual 2009",
       "steps": [
-        "Think about corners at the intersection of two survey lines.",
+        "Ask whether the missing corner sits on one line or at the crossing of two lines.",
         "Double proportion is used at the intersection of two lines (e.g., section corners at interior positions) where control exists in four directions.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Double proportion needs control in four directions at the intersection. Single proportion stays on one line."
       ],
-      "trap": "Common miss: Think about corners at the intersection of two survey lines."
+      "trap": "Using double proportion for two missing corners on the same line, or for a meander corner."
     },
-    "trapNote": "Think about corners at the intersection of two survey lines.",
+    "trapNote": "Using double proportion for two missing corners on the same line, or for a meander corner.",
     "lookupAuthorityId": "blm-double"
   },
   {
@@ -7239,11 +7239,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "One square mile.",
         "A standard section is 1 mile × 1 mile = 640 acres.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: One square mile."
       ],
-      "trap": "Common miss: One square mile."
+      "trap": "A common miss is choosing “320” or “160” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "One square mile."
+    "trapNote": "A common miss is choosing “320” or “160” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PLSS-205",
@@ -7294,11 +7294,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Each quarter division cuts the acreage by 4.",
         "¼ of a section = 160 acres. ¼ of ¼ = 40 acres.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Each quarter division cuts the acreage by 4."
       ],
-      "trap": "Common miss: Each quarter division cuts the acreage by 4."
+      "trap": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Each quarter division cuts the acreage by 4."
+    "trapNote": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "GEO-201",
@@ -7348,11 +7348,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "It defines horizontal positions, not elevations.",
         "NAD83 (North American Datum of 1983) is a horizontal geodetic datum based on the GRS-80 ellipsoid. It defines latitude and longitude for North America.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: It defines horizontal positions, not elevations."
       ],
-      "trap": "Common miss: It defines horizontal positions, not elevations."
+      "trap": "A common miss is choosing “Vertical geodetic datum” or “Tidal datum” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "It defines horizontal positions, not elevations."
+    "trapNote": "A common miss is choosing “Vertical geodetic datum” or “Tidal datum” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "GEO-202",
@@ -7402,11 +7402,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Single tidal benchmark in Canada.",
         "NAVD88 (North American Vertical Datum of 1988) is based on a single tidal benchmark at Father Point/Rimouski, Quebec, Canada.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Single tidal benchmark in Canada."
       ],
-      "trap": "Common miss: Single tidal benchmark in Canada."
+      "trap": "A common miss is choosing “Mean sea level averaged across 26 tide gauges” or “The GRS-80 ellipsoid” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Single tidal benchmark in Canada."
+    "trapNote": "A common miss is choosing “Mean sea level averaged across 26 tide gauges” or “The GRS-80 ellipsoid” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "GEO-203",
@@ -7457,11 +7457,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "One for north-south states, one for east-west states.",
         "SPCS uses Transverse Mercator (for states elongated N-S) and Lambert Conformal Conic (for states elongated E-W).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: One for north-south states, one for east-west states."
       ],
-      "trap": "Common miss: One for north-south states, one for east-west states."
+      "trap": "A common miss is choosing “Mercator and Polar Stereographic” or “UTM and Albers Equal Area” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "One for north-south states, one for east-west states."
+    "trapNote": "A common miss is choosing “Mercator and Polar Stereographic” or “UTM and Albers Equal Area” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-201",
@@ -7510,11 +7510,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "It combines two instruments into one.",
         "A total station combines an electronic theodolite (angles) with an EDM (distances) to measure both horizontal/vertical angles and slope distances.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: It combines two instruments into one."
       ],
-      "trap": "Common miss: It combines two instruments into one."
+      "trap": "A common miss is choosing “Only horizontal angles” or “Only distances” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "It combines two instruments into one."
+    "trapNote": "A common miss is choosing “Only horizontal angles” or “Only distances” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-202",
@@ -7563,11 +7563,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "It measures satellite geometry quality.",
         "PDOP = Position Dilution of Precision. It describes the geometric strength of satellite configuration. Lower PDOP = better geometry = better positions.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: It measures satellite geometry quality."
       ],
-      "trap": "Common miss: It measures satellite geometry quality."
+      "trap": "A common miss is choosing “Positional Data Output Protocol” or “Point Distribution of Parameters” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "It measures satellite geometry quality."
+    "trapNote": "A common miss is choosing “Positional Data Output Protocol” or “Point Distribution of Parameters” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-203",
@@ -7616,11 +7616,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Add backsight to get HI, subtract foresight for new elevation.",
         "HI = known elev + BS. TP elev = HI − FS. So TP = (known elev + BS) − FS.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Add backsight to get HI, subtract foresight for new elevation."
       ],
-      "trap": "Common miss: Add backsight to get HI, subtract foresight for new elevation."
+      "trap": "A common miss is choosing “HI plus foresight reading” or “Backsight minus foresight” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Add backsight to get HI, subtract foresight for new elevation."
+    "trapNote": "A common miss is choosing “HI plus foresight reading” or “Backsight minus foresight” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-204",
@@ -7669,11 +7669,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Three for position, one more for the clock.",
         "Four satellites are needed: three to determine X, Y, Z coordinates and a fourth to solve for the receiver clock error.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Three for position, one more for the clock."
       ],
-      "trap": "Common miss: Three for position, one more for the clock."
+      "trap": "A common miss is choosing “3” or “5” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Three for position, one more for the clock."
+    "trapNote": "A common miss is choosing “3” or “5” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-205",
@@ -7723,11 +7723,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Two faces cancel instrument misalignment.",
         "Observing on both faces averages out systematic instrument errors including collimation, trunnion axis tilt, and vertical index error.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Two faces cancel instrument misalignment."
       ],
-      "trap": "Common miss: Two faces cancel instrument misalignment."
+      "trap": "A common miss is choosing “Atmospheric refraction” or “Centering errors” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Two faces cancel instrument misalignment."
+    "trapNote": "A common miss is choosing “Atmospheric refraction” or “Centering errors” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PS-201",
@@ -7775,13 +7775,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "ALTA/NSPS 2021 Standards",
       "steps": [
-        "Think centimeters, not tenths of a foot.",
+        "Read the ALTA/NSPS relative positional precision in the units and confidence level the standard actually uses.",
         "The 2021 ALTA/NSPS Standards require a relative positional precision of 2 cm (0.07 ft) at the 95% confidence level.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "The 2021 standard is 2 cm (0.07 ft) at 95% confidence, not a tenth of a foot at 68%."
       ],
-      "trap": "Common miss: Think centimeters, not tenths of a foot."
+      "trap": "Quoting a one-tenth-foot or 68% figure that the current ALTA/NSPS standard does not use."
     },
-    "trapNote": "Think centimeters, not tenths of a foot."
+    "trapNote": "Quoting a one-tenth-foot or 68% figure that the current ALTA/NSPS standard does not use."
   },
   {
     "id": "PS-202",
@@ -7831,11 +7831,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The client checks the ones they want.",
         "Table A contains optional items that the client can request, such as flood zone determination, setback lines, or utility locations. They are NOT automatic.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The client checks the ones they want."
       ],
-      "trap": "Common miss: The client checks the ones they want."
+      "trap": "A common miss is choosing “Mandatory requirements for all ALTA surveys” or “Items the surveyor must decline” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The client checks the ones they want."
+    "trapNote": "A common miss is choosing “Mandatory requirements for all ALTA surveys” or “Items the surveyor must decline” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PS-203",
@@ -7884,11 +7884,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Removing material to reach grade.",
         "Cut means the existing ground is above the planned grade — material must be removed. Fill means ground is below grade — material must be added.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Removing material to reach grade."
       ],
-      "trap": "Common miss: Removing material to reach grade."
+      "trap": "A common miss is choosing “Existing ground is below grade; material must be added” or “The distance from the stake to the building corner” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Removing material to reach grade."
+    "trapNote": "A common miss is choosing “Existing ground is below grade; material must be added” or “The distance from the stake to the building corner” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-201",
@@ -7939,11 +7939,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Double the single man's allotment.",
         "A married couple could claim 640 acres (one square mile) — 320 to the husband and 320 in the wife's name. Single men could claim 320 acres.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Double the single man's allotment."
       ],
-      "trap": "Common miss: Double the single man's allotment."
+      "trap": "A common miss is choosing “320 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Double the single man's allotment."
+    "trapNote": "A common miss is choosing “320 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-202",
@@ -7995,11 +7995,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Which came first — the claims or the grid?",
         "DLCs were claimed and settled BEFORE the PLSS survey was extended into Oregon. Settlers established their claims using natural features and custom descriptions, which rarely aligned with the later rectangular survey.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Which came first — the claims or the grid?."
       ],
-      "trap": "Common miss: Which came first — the claims or the grid?"
+      "trap": "A common miss is choosing “The PLSS was intentionally designed to avoid DLCs” or “DLCs used metric measurements” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Which came first — the claims or the grid?"
+    "trapNote": "A common miss is choosing “The PLSS was intentionally designed to avoid DLCs” or “DLCs used metric measurements” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-203",
@@ -8050,11 +8050,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Just over 6 weeks.",
         "ORS 209.250(1) requires filing within 45 days of establishing or reestablishing any boundary monument.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Just over 6 weeks."
       ],
-      "trap": "Common miss: Just over 6 weeks."
+      "trap": "A common miss is choosing “30 days” or “90 days” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Just over 6 weeks.",
+    "trapNote": "A common miss is choosing “30 days” or “90 days” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-209"
   },
   {
@@ -8106,11 +8106,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "30 inches long, with a cap.",
         "ORS 92.060(1) specifies galvanized iron pipe at least ¾\" ID, 30\" long, OR iron rod at least ⅝\" diameter, 30\" long, with cap showing surveyor info.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 30 inches long, with a cap."
       ],
-      "trap": "Common miss: 30 inches long, with a cap."
+      "trap": "A common miss is choosing “Any iron pin at least 24\" long” or “Concrete monument 4\" × 4\" × 24\"” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "30 inches long, with a cap.",
+    "trapNote": "A common miss is choosing “Any iron pin at least 24\" long” or “Concrete monument 4\" × 4\" × 24\"” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -8162,11 +8162,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "A decade of honest belief.",
         "Oregon requires 10 years continuous possession with an honest belief, held on an objectively reasonable basis, that the claimant is the owner.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: A decade of honest belief."
       ],
-      "trap": "Common miss: A decade of honest belief."
+      "trap": "A common miss is choosing “7 years with color of title” or “20 years with hostile intent” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A decade of honest belief.",
+    "trapNote": "A common miss is choosing “7 years with color of title” or “20 years with hostile intent” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-105"
   },
   {
@@ -8219,11 +8219,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Oregon added a subjective requirement in 1989.",
         "Oregon is one of very few states requiring \"honest belief\" — the claimant must genuinely believe they own the land, with an objectively reasonable basis for that belief. Most states allow hostile/intentional adverse possession.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Oregon added a subjective requirement in 1989."
       ],
-      "trap": "Common miss: Oregon added a subjective requirement in 1989."
+      "trap": "A common miss is choosing “A shorter statutory period than other states” or “No requirement for continuous possession” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Oregon added a subjective requirement in 1989.",
+    "trapNote": "A common miss is choosing “A shorter statutory period than other states” or “No requirement for continuous possession” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-105"
   },
   {
@@ -8276,11 +8276,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Both neighbors agree (or at least don't dispute) the line.",
         "Boundary by acquiescence requires neighboring owners to accept and treat a line as the boundary for the statutory period (10 years in Oregon). Unlike adverse possession, no hostile intent or honest belief is required — just mutual acceptance.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Both neighbors agree (or at least don't dispute) the line."
       ],
-      "trap": "Common miss: Both neighbors agree (or at least don't dispute) the line."
+      "trap": "A common miss is choosing “A written agreement between neighbors” or “Court-ordered boundary determination” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Both neighbors agree (or at least don't dispute) the line."
+    "trapNote": "A common miss is choosing “A written agreement between neighbors” or “Court-ordered boundary determination” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-208",
@@ -8331,11 +8331,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Start with where, describe the path, end with how much.",
         "A proper legal description includes: caption (name/location), point of beginning (POB), courses and distances around the parcel, returning to POB, then the containing clause (area).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Start with where, describe the path, end with how much."
       ],
-      "trap": "Common miss: Start with where, describe the path, end with how much."
+      "trap": "A common miss is choosing “Containing clause → POB → Courses & Distances → Caption” or “POB → Caption → Containing clause → Courses” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Start with where, describe the path, end with how much."
+    "trapNote": "A common miss is choosing “Containing clause → POB → Courses & Distances → Caption” or “POB → Caption → Containing clause → Courses” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-209",
@@ -8386,11 +8386,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Five elements fully define a curve.",
         "Complete curve data includes: radius, arc length, central (delta) angle, chord bearing, and chord distance. Tangent length may also be included but is redundant with the other elements.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Five elements fully define a curve."
       ],
-      "trap": "Common miss: Five elements fully define a curve."
+      "trap": "A common miss is choosing “Radius and chord bearing only” or “Arc length and tangent length only” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Five elements fully define a curve."
+    "trapNote": "A common miss is choosing “Radius and chord bearing only” or “Arc length and tangent length only” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-210",
@@ -8441,11 +8441,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Senate Bill from 2009.",
         "OCRS was created by Senate Bill 877 (2009) which authorized ODOT to establish and maintain low-distortion map projections for Oregon.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Senate Bill from 2009."
       ],
-      "trap": "Common miss: Senate Bill from 2009."
+      "trap": "A common miss is choosing “ORS 209.150” or “Executive Order 99-01” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Senate Bill from 2009."
+    "trapNote": "A common miss is choosing “ORS 209.150” or “Executive Order 99-01” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-211",
@@ -8497,11 +8497,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Scale factor close to 1.0 — no conversion needed.",
         "OCRS zones are designed with much smaller areas so the scale factor stays very close to 1.0 (low distortion). Standard State Plane zones cover larger areas and can have scale factors of 1:10,000 or worse, requiring grid-to-ground corrections.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Scale factor close to 1.0 — no conversion needed."
       ],
-      "trap": "Common miss: Scale factor close to 1.0 — no conversion needed."
+      "trap": "A common miss is choosing “They use a different ellipsoid” or “They eliminate the need for GPS” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Scale factor close to 1.0 — no conversion needed.",
+    "trapNote": "A common miss is choosing “They use a different ellipsoid” or “They eliminate the need for GPS” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ocrs"
   },
   {
@@ -8553,11 +8553,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "It's about positions, boundaries, and legal descriptions.",
         "ORS 672 defines land surveying as determining positions of points on the earth's surface, establishing property boundaries, platting, and preparing maps and descriptions for boundary determination.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: It's about positions, boundaries, and legal descriptions."
       ],
-      "trap": "Common miss: It's about positions, boundaries, and legal descriptions."
+      "trap": "A common miss is choosing “Only construction layout and staking” or “Only topographic mapping” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "It's about positions, boundaries, and legal descriptions.",
+    "trapNote": "A common miss is choosing “Only construction layout and staking” or “Only topographic mapping” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-672"
   },
   {
@@ -8609,11 +8609,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Slow and imperceptible vs. sudden and dramatic.",
         "Accretion is the gradual and imperceptible addition of land by natural water action. The boundary moves with the water. Avulsion is sudden (flood, earthquake) and the boundary does NOT move.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Slow and imperceptible vs. sudden and dramatic."
       ],
-      "trap": "Common miss: Slow and imperceptible vs. sudden and dramatic."
+      "trap": "A common miss is choosing “A sudden change caused by flood or earthquake” or “An intentional change made by the landowner” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Slow and imperceptible vs. sudden and dramatic."
+    "trapNote": "A common miss is choosing “A sudden change caused by flood or earthquake” or “An intentional change made by the landowner” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR-301",
@@ -8666,11 +8666,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Start with definitions, then move to the platting sections.",
         "A partition plat is required when land is partitioned as defined by ORS 92.010 and must be surveyed and platted under ORS 92.050-.060 before recordation. Deeds alone do not replace statutory plat requirements. Tax lot map updates are administrative, not statutory substitutes. Lot count drives subdivision vs partition classification, but qualifying partition actions still require compliance.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Start with definitions, then move to the platting sections."
       ],
-      "trap": "Common miss: Start with definitions, then move to the platting sections."
+      "trap": "A common miss is choosing “A partition plat is optional if all parties consent in writing” or “A partition plat is only required when a new public road is dedicated” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Start with definitions, then move to the platting sections.",
+    "trapNote": "A common miss is choosing “A partition plat is optional if all parties consent in writing” or “A partition plat is only required when a new public road is dedicated” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -8722,13 +8722,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "ORS 209.070; ORS 209.250",
       "steps": [
-        "Think ORS 209 duties, not licensing or taxation.",
+        "Match the duty to the office: county survey records live under ORS 209, not licensing or tax mapping.",
         "County surveyor duties under ORS chapter 209 include maintaining survey records and related county surveying functions. Tax assessment mapping is different from survey record duties. OSBEELS licenses practitioners but does not maintain county archives. Circuit courts adjudicate disputes but do not perform routine filing.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "OSBEELS licenses surveyors. The county surveyor keeps the county survey records."
       ],
-      "trap": "Common miss: Think ORS 209 duties, not licensing or taxation."
+      "trap": "Sending a filing or archive question to OSBEELS, the assessor, or the circuit court clerk."
     },
-    "trapNote": "Think ORS 209 duties, not licensing or taxation.",
+    "trapNote": "Sending a filing or archive question to OSBEELS, the assessor, or the circuit court clerk.",
     "lookupAuthorityId": "ors-209"
   },
   {
@@ -8782,11 +8782,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The Oregon statute is specific on duration and state of mind.",
         "ORS 105.620 requires open/notorious, exclusive, hostile, continuous possession for 10 years, plus honest belief of actual ownership at inception. 7 years is not the statutory period. Occasional permissive use fails hostility/continuity. Written color of title is not universally required.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The Oregon statute is specific on duration and state of mind."
       ],
-      "trap": "Common miss: The Oregon statute is specific on duration and state of mind."
+      "trap": "A common miss is choosing “Continuous possession for at least 7 years” or “Any intermittent use if neighbors do not object” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The Oregon statute is specific on duration and state of mind.",
+    "trapNote": "A common miss is choosing “Continuous possession for at least 7 years” or “Any intermittent use if neighbors do not object” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-105"
   },
   {
@@ -8841,11 +8841,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "State Plane numbers are meaningless without their reference frame.",
         "Coordinate values are datum-dependent. A professional report should identify the governing datum/realization and epoch. Projection alone is insufficient. County location does not guarantee datum consistency. Instrument class does not remove datum disclosure requirements.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: State Plane numbers are meaningless without their reference frame."
       ],
-      "trap": "Common miss: State Plane numbers are meaningless without their reference frame."
+      "trap": "A common miss is choosing “Accept it; State Plane implies a single universal datum” or “Use county tax map coordinates as the legal datum substitute” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "State Plane numbers are meaningless without their reference frame."
+    "trapNote": "A common miss is choosing “Accept it; State Plane implies a single universal datum” or “Use county tax map coordinates as the legal datum substitute” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PLSS-305",
@@ -8902,11 +8902,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Monuments first, math second.",
         "Under BLM principles, original monumented evidence controls over proportionate calculations. Measurements are subordinate to original controlling evidence. GNSS precision does not supersede legal priority of original evidence. Record bearings alone do not outrank existent original corner evidence.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Monuments first, math second."
       ],
-      "trap": "Common miss: Monuments first, math second."
+      "trap": "A common miss is choosing “Always apply double proportion before evaluating found evidence” or “Replace all historic corners with GNSS-derived positions” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Monuments first, math second.",
+    "trapNote": "A common miss is choosing “Always apply double proportion before evaluating found evidence” or “Replace all historic corners with GNSS-derived positions” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "blm-lost"
   },
   {
@@ -8962,11 +8962,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Apply dignity of calls.",
         "Calls to controlling monuments/recognized lines (including established claim boundaries) prevail over conflicting distance calls. Distance is lower dignity. Tax maps are not controlling legal instruments. Private intent cannot override legal interpretation of deed calls absent reformation.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Apply dignity of calls."
       ],
-      "trap": "Common miss: Apply dignity of calls."
+      "trap": "A common miss is choosing “Measured distance controls because it is numeric and objective” or “Tax lot map depiction controls if recently updated” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Apply dignity of calls."
+    "trapNote": "A common miss is choosing “Measured distance controls because it is numeric and objective” or “Tax lot map depiction controls if recently updated” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "PD-307",
@@ -9021,11 +9021,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "A curve needs geometry, not just a destination.",
         "A legally defensible curve call identifies direction and sufficient geometric elements (radius, arc length, often with central angle/chord data) to locate it unambiguously. \"To a point\" gives no geometry. Bearing-only lacks curvature definition. Area statement alone cannot fix boundary geometry.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: A curve needs geometry, not just a destination."
       ],
-      "trap": "Common miss: A curve needs geometry, not just a destination."
+      "trap": "A common miss is choosing “Thence along a curve to a point” or “Thence northerly by curve” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A curve needs geometry, not just a destination.",
+    "trapNote": "A common miss is choosing “Thence along a curve to a point” or “Thence northerly by curve” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-93"
   },
   {
@@ -9080,11 +9080,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Where does the traverse start?",
         "The Point of Beginning (POB) establishes the starting location for the boundary traverse. Area is descriptive but not a controlling start location. Tax account identifiers are administrative. Owner name is not a geometric control element.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Where does the traverse start?."
       ],
-      "trap": "Common miss: Where does the traverse start?"
+      "trap": "A common miss is choosing “Statement of gross acreage only” or “County tax lot number” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Where does the traverse start?",
+    "trapNote": "A common miss is choosing “Statement of gross acreage only” or “County tax lot number” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-93"
   },
   {
@@ -9138,13 +9138,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "Thompson v. Scott, 270 Or 542 (1974)",
       "steps": [
-        "Think adverse use elements, not permission or express grant.",
+        "List the prescriptive-easement elements, then drop any choice that is permission or a recorded grant.",
         "Prescriptive easement requires open/notorious use, adverse/hostile use under claim of right, and continuity for the prescriptive period. Permission defeats adversity. A recorded deed grant is express easement creation, not unwritten transfer.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Open, adverse, continuous use supports prescription. Permission or a deed grant is a different theory."
       ],
-      "trap": "Common miss: Think adverse use elements, not permission or express grant."
+      "trap": "Checking a recorded easement deed or a permitted use as if it proved prescription."
     },
-    "trapNote": "Think adverse use elements, not permission or express grant."
+    "trapNote": "Checking a recorded easement deed or a permitted use as if it proved prescription."
   },
   {
     "id": "DG-310",
@@ -9199,11 +9199,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Unstated vertical datum is a red flag.",
         "Vertical data should not be merged when datum control is unknown. The unstated dataset must be resolved to a known vertical datum before integration. Unit matching alone does not resolve datum mismatch. County location does not guarantee shared vertical reference. Averaging incompatible elevations creates systematic error.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Unstated vertical datum is a red flag."
       ],
-      "trap": "Common miss: Unstated vertical datum is a red flag."
+      "trap": "A common miss is choosing “Combine directly if both are in feet” or “Treat unstated vertical datum as NAVD88 by default” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Unstated vertical datum is a red flag."
+    "trapNote": "A common miss is choosing “Combine directly if both are in feet” or “Treat unstated vertical datum as NAVD88 by default” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-301",
@@ -9254,11 +9254,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Subtract the square corner, add back the quarter circle.",
         "Full rectangle = 60×120 = 7,200. Remove the 20×20 square corner = 7,200−400 = 6,800. Add back the quarter-circle = π(20²)/4 = 314.16. Total = 6,800 + 314 ≈ 7,114.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Subtract the square corner, add back the quarter circle."
       ],
-      "trap": "Common miss: Subtract the square corner, add back the quarter circle."
+      "trap": "A common miss is choosing “6,886” or “7,200” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Subtract the square corner, add back the quarter circle."
+    "trapNote": "A common miss is choosing “6,886” or “7,200” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-302",
@@ -9309,11 +9309,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Rearrange the triangle area formula solving for c.",
         "43,560 = c²·sin50·sin55 / (2·sin75). c² = 2·43,560·sin75 / (sin50·sin55) = 2·43,560·0.9659 / (0.7660·0.8192) = 84,164.7 / 0.6276 = 134,104. c = √134,104 ≈ 366.2 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Rearrange the triangle area formula solving for c."
       ],
-      "trap": "Common miss: Rearrange the triangle area formula solving for c."
+      "trap": "A common miss is choosing “299.96 ft” or “352.84 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Rearrange the triangle area formula solving for c."
+    "trapNote": "A common miss is choosing “299.96 ft” or “352.84 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-303",
@@ -9362,11 +9362,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Remember (y−(−2)) = (y+2), and r² = 16 not 4.",
         "(x−h)² + (y−k)² = r². With h=5, k=−2, r=4: (x−5)² + (y+2)² = 16, or (x−5)² + (y+2)² − 16 = 0.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Remember (y−(−2)) = (y+2), and r² = 16 not 4."
       ],
-      "trap": "Common miss: Remember (y−(−2)) = (y+2), and r² = 16 not 4."
+      "trap": "A common miss is choosing “(x−5)² + (y−2)² − 4 = 0” or “(x+5)² + (y+2)² − 4 = 0” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Remember (y−(−2)) = (y+2), and r² = 16 not 4."
+    "trapNote": "A common miss is choosing “(x−5)² + (y−2)² − 4 = 0” or “(x+5)² + (y+2)² − 4 = 0” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "ERR-301",
@@ -9417,11 +9417,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "For multiplication: multiply each side by the OTHER side's error, then RSS.",
         "Error propagation for products: σ_A = √((144×0.04)² + (120×0.05)²) = √(5.76² + 6.0²) = √(33.18 + 36.0) = √69.18 ≈ 8.3 sq ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: For multiplication: multiply each side by the OTHER side's error, then RSS."
       ],
-      "trap": "Common miss: For multiplication: multiply each side by the OTHER side's error, then RSS."
+      "trap": "A common miss is choosing “±4.7 sq ft” or “±49.7 sq ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "For multiplication: multiply each side by the OTHER side's error, then RSS."
+    "trapNote": "A common miss is choosing “±4.7 sq ft” or “±49.7 sq ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "ERR-302",
@@ -9471,11 +9471,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide σ by the square root of n.",
         "σ_mean = σ/√n = 3.05/√12 = 3.05/3.464 = ±0.88\". Round to ±0.9\".",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide σ by the square root of n."
       ],
-      "trap": "Common miss: Divide σ by the square root of n."
+      "trap": "A common miss is choosing “±1.5\"” or “±2.8\"” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide σ by the square root of n."
+    "trapNote": "A common miss is choosing “±1.5\"” or “±2.8\"” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-301",
@@ -9525,11 +9525,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "A tilted rod reads too high. Multiply FS by cosine of tilt angle.",
         "HI = 644.00 + 8.76 = 652.76. True FS reading = 3.21 × cos10° = 3.21 × 0.9848 = 3.16. BM B = 652.76 − 3.16 = 649.60 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: A tilted rod reads too high. Multiply FS by cosine of tilt angle."
       ],
-      "trap": "Common miss: A tilted rod reads too high. Multiply FS by cosine of tilt angle."
+      "trap": "A common miss is choosing “638.40 ft” or “649.50 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A tilted rod reads too high. Multiply FS by cosine of tilt angle."
+    "trapNote": "A common miss is choosing “638.40 ft” or “649.50 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-302",
@@ -9579,11 +9579,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Set up a proportion: known/measured = x/nominal.",
         "By proportion: 99.96/99.99 = x/100.00. x = 100.00 × 99.96/99.99 = 99.97 ft. The tape is slightly long.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Set up a proportion: known/measured = x/nominal."
       ],
-      "trap": "Common miss: Set up a proportion: known/measured = x/nominal."
+      "trap": "A common miss is choosing “99.95 ft” or “100.03 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Set up a proportion: known/measured = x/nominal."
+    "trapNote": "A common miss is choosing “99.95 ft” or “100.03 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-303",
@@ -9633,11 +9633,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "D+R should equal exactly 360°. The difference split equally is the index error.",
         "D+R should = 360°. Sum = 36°12'18\" + 323°47'36\" = 359°59'54\". Short by 6\". Index error = 6\"/2 = 3\" per reading. Adjusted D = 36°12'21\".",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: D+R should equal exactly 360°. The difference split equally is the index error."
       ],
-      "trap": "Common miss: D+R should equal exactly 360°. The difference split equally is the index error."
+      "trap": "A common miss is choosing “6\" (full discrepancy)” or “0\" (no error)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "D+R should equal exactly 360°. The difference split equally is the index error."
+    "trapNote": "A common miss is choosing “6\" (full discrepancy)” or “0\" (no error)” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-304",
@@ -9688,11 +9688,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Upward-inclined sight adds too much to both BS and FS, but unequally.",
         "Per setup: BS error = 200×0.012/100 = 0.024. FS error = 150×0.012/100 = 0.018. Net per setup = 0.024−0.018 = 0.006 too much. Total = 20×0.006 = 0.12. Corrected = 50.035−0.12 = 49.915.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Upward-inclined sight adds too much to both BS and FS, but unequally."
       ],
-      "trap": "Common miss: Upward-inclined sight adds too much to both BS and FS, but unequally."
+      "trap": "A common miss is choosing “50.023 ft” or “50.029 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Upward-inclined sight adds too much to both BS and FS, but unequally."
+    "trapNote": "A common miss is choosing “50.023 ft” or “50.029 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-305",
@@ -9742,11 +9742,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Multiply measured distance by R/(R+H).",
         "Sea level factor = R/(R+H) = 20,906,000/20,911,280 = 0.999747. SLD = 5,280 × 0.999747 = 5,278.67 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Multiply measured distance by R/(R+H)."
       ],
-      "trap": "Common miss: Multiply measured distance by R/(R+H)."
+      "trap": "A common miss is choosing “5,270.02 ft” or “5,280.00 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Multiply measured distance by R/(R+H)."
+    "trapNote": "A common miss is choosing “5,270.02 ft” or “5,280.00 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-304",
@@ -9795,11 +9795,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divide each object's size by its distance. Largest ratio = largest angle.",
         "Compare size/distance ratios: Tree 18ft/300ft=0.060. House 12ft/180ft=0.067. Coin 0.5in/10in=0.050. Moon 2170mi/240000mi=0.009. The house has the greatest ratio.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divide each object's size by its distance. Largest ratio = largest angle."
       ],
-      "trap": "Common miss: Divide each object's size by its distance. Largest ratio = largest angle."
+      "trap": "A common miss is choosing “A tree 18 ft tall at 100 yards” or “A ½-inch coin at 10 inches” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divide each object's size by its distance. Largest ratio = largest angle."
+    "trapNote": "A common miss is choosing “A tree 18 ft tall at 100 yards” or “A ½-inch coin at 10 inches” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-305",
@@ -9848,11 +9848,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Formula: (n+2) × 180°.",
         "Sum of exterior angles = (n+2)×180 = (8+2)×180 = 1,800°. Alternatively, exterior angle = 360° for convex + interior sum.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Formula: (n+2) × 180°."
       ],
-      "trap": "Common miss: Formula: (n+2) × 180°."
+      "trap": "A common miss is choosing “1,440°” or “1,080°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Formula: (n+2) × 180°."
+    "trapNote": "A common miss is choosing “1,440°” or “1,080°” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-306",
@@ -9901,11 +9901,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Exponent first, then multiply and divide left to right, then add.",
         "Following order of operations: B*C = 2×0.5 = 1. C^2 = 0.25. D/C^2 = 127/0.25 = 508. A = 1 + 508 = 509.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Exponent first, then multiply and divide left to right, then add."
       ],
-      "trap": "Common miss: Exponent first, then multiply and divide left to right, then add."
+      "trap": "A common miss is choosing “512” or “130,050” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Exponent first, then multiply and divide left to right, then add."
+    "trapNote": "A common miss is choosing “512” or “130,050” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "T-301",
@@ -9957,11 +9957,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Compute ΔN and ΔE, then use inverse tangent.",
         "ΔN = −11.92−100 = −111.92. ΔE = 609.50−100 = 509.50. Dist = √(111.92²+509.50²) = √(12526+259550) = √272076 ≈ 521.6 ft. Bearing angle = atan(509.50/111.92) = atan(4.553) = 77°37'. Direction: S (negative N) and E (positive E) = S 77°37' E.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Compute ΔN and ΔE, then use inverse tangent."
       ],
-      "trap": "Common miss: Compute ΔN and ΔE, then use inverse tangent."
+      "trap": "A common miss is choosing “517.06 ft, S 80°06' E” or “521.65 ft, S 12°23' E” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Compute ΔN and ΔE, then use inverse tangent."
+    "trapNote": "A common miss is choosing “517.06 ft, S 80°06' E” or “521.65 ft, S 12°23' E” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "FS-306",
@@ -10011,11 +10011,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Interpolate the revised grade at the stake station.",
         "Rise = 1229.27−1228.69 = 0.58 over 247.55 ft. Grade = 0.58/247.55 = 0.002343 ft/ft. At Sta 1+25 (125 ft from MH1): invert = 1228.69 + 125×0.002343 = 1228.69 + 0.29 = 1228.98. Cut = 1235.06 − 1228.98 = 6.08 ft.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Interpolate the revised grade at the stake station."
       ],
-      "trap": "Common miss: Interpolate the revised grade at the stake station."
+      "trap": "A common miss is choosing “5.98 ft” or “6.18 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Interpolate the revised grade at the stake station."
+    "trapNote": "A common miss is choosing “5.98 ft” or “6.18 ft” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "MATH-307",
@@ -10065,11 +10065,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "First correct the reading, then convert.",
         "Correct F = 46−3 = 43°F. C = 5/9 × (43−32) = 5/9 × 11 = 55/9 ≈ 6.1°C.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: First correct the reading, then convert."
       ],
-      "trap": "Common miss: First correct the reading, then convert."
+      "trap": "A common miss is choosing “7.8°C” or “9.4°C” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "First correct the reading, then convert."
+    "trapNote": "A common miss is choosing “7.8°C” or “9.4°C” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "BL-301",
@@ -10120,11 +10120,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "One is decided by judges, the other by surveyors.",
         "What boundaries ARE is a question of law (legal interpretation of deeds, statutes, rights). Where boundaries ARE is a question of fact (physical location determined by survey evidence).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: One is decided by judges, the other by surveyors."
       ],
-      "trap": "Common miss: One is decided by judges, the other by surveyors."
+      "trap": "A common miss is choosing “Federal law vs. state law” or “Original survey vs. retracement” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "One is decided by judges, the other by surveyors."
+    "trapNote": "A common miss is choosing “Federal law vs. state law” or “Original survey vs. retracement” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "BL-302",
@@ -10174,11 +10174,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The most complete form of property ownership.",
         "Fee simple absolute is the highest form of ownership. \"Fee\" = inheritable, \"simple\" = no restrictions on heirs, \"absolute\" = no conditions or time limits. It can continue forever.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The most complete form of property ownership."
       ],
-      "trap": "Common miss: The most complete form of property ownership."
+      "trap": "A common miss is choosing “An ownership that expires after a fixed term” or “An easement that runs with the land” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The most complete form of property ownership."
+    "trapNote": "A common miss is choosing “An ownership that expires after a fixed term” or “An easement that runs with the land” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "BL-303",
@@ -10227,13 +10227,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "Browns-BCC",
       "steps": [
-        "Think \"permission to do\" vs \"prohibition from doing.\"",
+        "Ask whether the easement lets the holder do something on the other parcel, or only stops the owner from doing something.",
         "An affirmative (positive) easement permits the holder to perform acts on another's land (e.g., cross it, run utilities). The land benefiting is the dominant estate; the burdened land is the servient estate.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "An affirmative easement permits an act, such as crossing the servient land. A negative easement restricts the owner."
       ],
-      "trap": "Common miss: Think \"permission to do\" vs \"prohibition from doing.\""
+      "trap": "Calling a permission-to-cross easement a covenant or a negative easement."
     },
-    "trapNote": "Think \"permission to do\" vs \"prohibition from doing.\""
+    "trapNote": "Calling a permission-to-cross easement a covenant or a negative easement."
   },
   {
     "id": "BL-304",
@@ -10283,13 +10283,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "FS/PS fundamentals",
       "authority": "Browns-BCC",
       "steps": [
-        "Think about the principle of retracement.",
+        "Ask how many original surveys a parcel can have, and what every later survey is doing.",
         "Law provides for only ONE original survey and description of a parcel. All subsequent surveys are retracements that follow the footsteps of the original surveyor. The original survey controls.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "There is one original survey. Later surveys retrace that original work; they do not create a new original."
       ],
-      "trap": "Common miss: Think about the principle of retracement."
+      "trap": "Treating a resurvey or a new plat as a second original survey of the same parcel."
     },
-    "trapNote": "Think about the principle of retracement."
+    "trapNote": "Treating a resurvey or a new plat as a second original survey of the same parcel."
   },
   {
     "id": "BL-305",
@@ -10339,11 +10339,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "It's the document/vehicle, not the land itself.",
         "Title is the means or vehicle (usually documents like deeds) by which a person acquires an estate or interest in real property. It is not the property itself, nor is it synonymous with a boundary.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: It's the document/vehicle, not the land itself."
       ],
-      "trap": "Common miss: It's the document/vehicle, not the land itself."
+      "trap": "A common miss is choosing “The physical boundary of a parcel” or “A survey monument set at a corner” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "It's the document/vehicle, not the land itself."
+    "trapNote": "A common miss is choosing “The physical boundary of a parcel” or “A survey monument set at a corner” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-009",
@@ -10389,13 +10389,13 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "BLM Manual 2009",
       "steps": [
-        "Think of the baseline as 0.",
+        "Place the baseline at zero, then number townships north and south from that line.",
         "Townships are numbered North and South from the baseline. Township 1 North is immediately north of the baseline.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Township 1 North is the first township north of the baseline. Numbering does not start at a county line or the coast."
       ],
-      "trap": "Common miss: Think of the baseline as 0."
+      "trap": "Numbering townships from a county seat, the coast, or the Willamette Stone as if it were a range line."
     },
-    "trapNote": "Think of the baseline as 0."
+    "trapNote": "Numbering townships from a county seat, the coast, or the Willamette Stone as if it were a range line."
   },
   {
     "id": "OR1-010",
@@ -10443,11 +10443,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The meridian is the N-S reference line.",
         "Ranges are numbered East and West from the principal meridian. Range 1 East is the first column east of the principal meridian.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The meridian is the N-S reference line."
       ],
-      "trap": "Common miss: The meridian is the N-S reference line."
+      "trap": "A common miss is choosing “The baseline” or “The nearest correction line” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The meridian is the N-S reference line."
+    "trapNote": "A common miss is choosing “The baseline” or “The nearest correction line” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-011",
@@ -10495,11 +10495,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Township = 6 miles × 6 miles = 36 sections.",
         "A standard township contains 36 sections, each nominally 1 mile square (640 acres).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Township = 6 miles × 6 miles = 36 sections."
       ],
-      "trap": "Common miss: Township = 6 miles × 6 miles = 36 sections."
+      "trap": "A common miss is choosing “24” or “16” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Township = 6 miles × 6 miles = 36 sections."
+    "trapNote": "A common miss is choosing “24” or “16” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-012",
@@ -10547,11 +10547,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Numbering starts NE, goes west.",
         "PLSS section numbering begins at Section 1 in the NE corner, proceeds west to Section 6 in the NW corner, then drops south and east in a boustrophedon (snake) pattern.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Numbering starts NE, goes west."
       ],
-      "trap": "Common miss: Numbering starts NE, goes west."
+      "trap": "A common miss is choosing “Northeast” or “Southwest” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Numbering starts NE, goes west."
+    "trapNote": "A common miss is choosing “Northeast” or “Southwest” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-013",
@@ -10599,11 +10599,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Shortages accumulate at the north and west edges.",
         "Deficiency sections appear along the north and west boundaries of a township, where the full 640-acre section cannot fit due to convergence or boundary irregularities.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Shortages accumulate at the north and west edges."
       ],
-      "trap": "Common miss: Shortages accumulate at the north and west edges."
+      "trap": "A common miss is choosing “South and east boundaries” or “All four boundaries equally” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Shortages accumulate at the north and west edges."
+    "trapNote": "A common miss is choosing “South and east boundaries” or “All four boundaries equally” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-014",
@@ -10651,11 +10651,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Near Portland.",
         "The Willamette Meridian initial point is located on the summit of Willamette Stone, near Portland, Oregon. It controls all PLSS surveys in Oregon and Washington.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Near Portland."
       ],
-      "trap": "Common miss: Near Portland."
+      "trap": "A common miss is choosing “Salem, Oregon” or “Near Eugene, Oregon” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Near Portland."
+    "trapNote": "A common miss is choosing “Salem, Oregon” or “Near Eugene, Oregon” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-015",
@@ -10703,11 +10703,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Federal land grants, 1850s.",
         "Oregon DLCs are land grants issued under the Donation Land Act of 1850, allowing settlers to claim up to 320 acres (640 acres for married couples) in Oregon Territory. They predate the PLSS survey in many areas and are surveyed independently.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Federal land grants, 1850s."
       ],
-      "trap": "Common miss: Federal land grants, 1850s."
+      "trap": "A common miss is choosing “Tax-exempt parcels under Oregon law” or “State trust lands granted to counties” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Federal land grants, 1850s."
+    "trapNote": "A common miss is choosing “Tax-exempt parcels under Oregon law” or “State trust lands granted to counties” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-016",
@@ -10755,11 +10755,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Original monuments > field notes > testimony > proportion.",
         "The order is: (1) original monuments (found or proven), (2) collateral evidence including field notes and plats, (3) testimony of credible witnesses, (4) proportionate measurement. Original evidence always prevails.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Original monuments > field notes > testimony > proportion."
       ],
-      "trap": "Common miss: Original monuments > field notes > testimony > proportion."
+      "trap": "A common miss is choosing “Proportionate measurement, field notes, monuments, testimony” or “Testimony, field notes, monuments, proportionate measurement” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Original monuments > field notes > testimony > proportion."
+    "trapNote": "A common miss is choosing “Proportionate measurement, field notes, monuments, testimony” or “Testimony, field notes, monuments, proportionate measurement” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-017",
@@ -10807,11 +10807,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "No physical evidence whatsoever.",
         "A lost corner has no remaining physical evidence of its original position and cannot be identified by any means short of rerunning the lines. If any acceptable evidence remains, the corner is \"obliterated,\" not \"lost.\"",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: No physical evidence whatsoever."
       ],
-      "trap": "Common miss: No physical evidence whatsoever."
+      "trap": "A common miss is choosing “Witness trees alone” or “The original field notes” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "No physical evidence whatsoever."
+    "trapNote": "A common miss is choosing “Witness trees alone” or “The original field notes” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-018",
@@ -10859,11 +10859,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "A corner on a single line between two known endpoints.",
         "Single proportionate measurement is used for corners on a line between two fixed points, such as quarter-section corners or closing corners on a range or township line.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: A corner on a single line between two known endpoints."
       ],
-      "trap": "Common miss: A corner on a single line between two known endpoints."
+      "trap": "A common miss is choosing “Interior section corners controlled by four corners” or “Township corners at the intersection of multiple lines” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A corner on a single line between two known endpoints."
+    "trapNote": "A common miss is choosing “Interior section corners controlled by four corners” or “Township corners at the intersection of multiple lines” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-019",
@@ -10911,11 +10911,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Corners at the intersection of two lines.",
         "Double proportionate measurement is used for interior section corners that are on lines running in both N-S and E-W directions. It requires controlling corners in all four cardinal directions.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Corners at the intersection of two lines."
       ],
-      "trap": "Common miss: Corners at the intersection of two lines."
+      "trap": "A common miss is choosing “Corner between two fixed points on a single line” or “Any lost corner near water” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Corners at the intersection of two lines."
+    "trapNote": "A common miss is choosing “Corner between two fixed points on a single line” or “Any lost corner near water” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-020",
@@ -10963,11 +10963,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "640 ÷ 4 = ?",
         "A standard section is 640 acres. The NE¼ is 1/4 of that = 160 acres.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 640 ÷ 4 = ?."
       ],
-      "trap": "Common miss: 640 ÷ 4 = ?"
+      "trap": "A common miss is choosing “80 acres” or “320 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "640 ÷ 4 = ?"
+    "trapNote": "A common miss is choosing “80 acres” or “320 acres” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-021",
@@ -11015,11 +11015,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Divides the section in half.",
         "A half-section corner (also called a quarter-section corner or \"QQ\" corner) lies on the line running between opposite quarter-section corners, dividing the section into north and south halves (or east and west halves).",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Divides the section in half."
       ],
-      "trap": "Common miss: Divides the section in half."
+      "trap": "A common miss is choosing “The township exterior boundary” or “The range line” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Divides the section in half."
+    "trapNote": "A common miss is choosing “The township exterior boundary” or “The range line” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR1-022",
@@ -11067,11 +11067,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Separate numbering from PLSS.",
         "DLCs were assigned notification numbers (e.g., \"DLC No. 41\") and were surveyed with arbitrary reference points separate from the PLSS township-range system. They are referenced by claimant name, county, and notification number.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Separate numbering from PLSS."
       ],
-      "trap": "Common miss: Separate numbering from PLSS."
+      "trap": "A common miss is choosing “Section-township-range designations only” or “Sequential parcel numbers by county” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Separate numbering from PLSS."
+    "trapNote": "A common miss is choosing “Section-township-range designations only” or “Sequential parcel numbers by county” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-028",
@@ -11119,11 +11119,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Compensation or public use.",
         "ORS 672.010 requires a licensed PLS for any person who practices land surveying — determining boundaries, describing parcels of land, or performing surveys for public records — for compensation or public use.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Compensation or public use."
       ],
-      "trap": "Common miss: Compensation or public use."
+      "trap": "A common miss is choosing “Only county surveyors” or “Only those who prepare plats” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Compensation or public use."
+    "trapNote": "A common miss is choosing “Only county surveyors” or “Only those who prepare plats” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-029",
@@ -11172,11 +11172,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Setting or restoring public land corners.",
         "ORS 209.250 requires a PLS who establishes or reestablishes a boundary monument to submit a permanent map of the survey to the county surveyor. Public land survey corner work must also comply with ORS 209.070, 209.130, and 209.200.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Setting or restoring public land corners."
       ],
-      "trap": "Common miss: Setting or restoring public land corners."
+      "trap": "A common miss is choosing “Prepares any plat for recording” or “Performs construction staking only” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Setting or restoring public land corners.",
+    "trapNote": "A common miss is choosing “Prepares any plat for recording” or “Performs construction staking only” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-209"
   },
   {
@@ -11226,11 +11226,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Less than two months.",
         "ORS 209.250(1) requires the permanent map to be submitted within 45 days. OAR 820-030-0060 starts that clock when the first monument is set.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Less than two months."
       ],
-      "trap": "Common miss: Less than two months."
+      "trap": "A common miss is choosing “30 days” or “60 days” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Less than two months.",
+    "trapNote": "A common miss is choosing “30 days” or “60 days” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-209"
   },
   {
@@ -11280,11 +11280,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Two to three parcels.",
         "ORS 92.010 defines partitioning land as dividing land to create not more than three parcels within a calendar year. Subdividing land creates four or more lots within a calendar year.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Two to three parcels."
       ],
-      "trap": "Common miss: Two to three parcels."
+      "trap": "A common miss is choosing “Four or more parcels” or “Any number of parcels over 5 acres each” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Two to three parcels.",
+    "trapNote": "A common miss is choosing “Four or more parcels” or “Any number of parcels over 5 acres each” — those choices answer a nearby idea, not the question that was asked.",
     "lookupAuthorityId": "ors-92"
   },
   {
@@ -11333,11 +11333,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "City or county governing body first.",
         "Under ORS 92, a subdivision plat must be approved by the governing body (city or county planning authority) and filed with the county clerk/assessor after the surveyor certifies it.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: City or county governing body first."
       ],
-      "trap": "Common miss: City or county governing body first."
+      "trap": "A common miss is choosing “The Oregon State Board of Examiners directly” or “The Oregon Department of Transportation” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "City or county governing body first."
+    "trapNote": "A common miss is choosing “The Oregon State Board of Examiners directly” or “The Oregon Department of Transportation” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-033",
@@ -11385,11 +11385,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Sign, date, and seal all documents for public use.",
         "OAR 820-005-0015 requires a PLS to sign, date, and seal all documents (plats, survey maps, reports) that they are responsible for and that are intended for filing or public use.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Sign, date, and seal all documents for public use."
       ],
-      "trap": "Common miss: Sign, date, and seal all documents for public use."
+      "trap": "A common miss is choosing “Only final plats submitted for recording” or “Only corner records” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Sign, date, and seal all documents for public use."
+    "trapNote": "A common miss is choosing “Only final plats submitted for recording” or “Only corner records” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-034",
@@ -11437,11 +11437,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Negligence, fraud, or public safety endangerment.",
         "OSBEELS can discipline or revoke a license for gross negligence, incompetence, dishonesty, fraud, violation of ORS Chapter 672, or conduct that endangers public safety.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Negligence, fraud, or public safety endangerment."
       ],
-      "trap": "Common miss: Negligence, fraud, or public safety endangerment."
+      "trap": "A common miss is choosing “Late CE credit submission only” or “Any minor surveying error” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Negligence, fraud, or public safety endangerment."
+    "trapNote": "A common miss is choosing “Late CE credit submission only” or “Any minor surveying error” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-035",
@@ -11489,11 +11489,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Perpetuate corners and maintain records.",
         "ORS 209.250 establishes that the County Surveyor must perpetuate public land survey corners, maintain survey records, and provide technical assistance within the county.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Perpetuate corners and maintain records."
       ],
-      "trap": "Common miss: Perpetuate corners and maintain records."
+      "trap": "A common miss is choosing “Approve all private surveys before filing” or “Issue building permits for new construction” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Perpetuate corners and maintain records."
+    "trapNote": "A common miss is choosing “Approve all private surveys before filing” or “Issue building permits for new construction” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-036",
@@ -11542,11 +11542,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Mutual recognition without formal agreement.",
         "Boundary by acquiescence is recognized in Oregon case law when adjoining owners mutually treat a line as the boundary over time. It is distinct from statutory adverse possession under ORS 105.620.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Mutual recognition without formal agreement."
       ],
-      "trap": "Common miss: Mutual recognition without formal agreement."
+      "trap": "A common miss is choosing “A boundary fixed only by court order” or “A boundary determined by GPS alone” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Mutual recognition without formal agreement."
+    "trapNote": "A common miss is choosing “A boundary fixed only by court order” or “A boundary determined by GPS alone” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-037",
@@ -11594,11 +11594,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Engineering design is excluded from the land surveying definition.",
         "ORS 672.002 defines land surveying as determining the location of boundaries, preparing plats, and locating or describing real property. It does NOT include routine construction staking or engineering design.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Engineering design is excluded from the land surveying definition."
       ],
-      "trap": "Common miss: Engineering design is excluded from the land surveying definition."
+      "trap": "A common miss is choosing “Determining boundaries of real property” or “Preparing plats for recording” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Engineering design is excluded from the land surveying definition."
+    "trapNote": "A common miss is choosing “Determining boundaries of real property” or “Preparing plats for recording” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-038",
@@ -11646,11 +11646,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "30 hours every two years.",
         "Oregon PLSs must complete 30 PDH (Professional Development Hours) per two-year renewal cycle under OAR 820.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 30 hours every two years."
       ],
-      "trap": "Common miss: 30 hours every two years."
+      "trap": "A common miss is choosing “15 PDH per year” or “20 PDH per two-year cycle” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "30 hours every two years."
+    "trapNote": "A common miss is choosing “15 PDH per year” or “20 PDH per two-year cycle” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-039",
@@ -11698,11 +11698,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Surveyor cert + dedication + boundaries + approvals.",
         "ORS 92.060 requires that a recorded subdivision plat include: the surveyor's certificate, dedication of public rights-of-way, bearing and distance of all boundaries, and approval signatures from the governing body.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Surveyor cert + dedication + boundaries + approvals."
       ],
-      "trap": "Common miss: Surveyor cert + dedication + boundaries + approvals."
+      "trap": "A common miss is choosing “Only the surveyor seal and parcel areas” or “Topographic contours and building footprints” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Surveyor cert + dedication + boundaries + approvals."
+    "trapNote": "A common miss is choosing “Only the surveyor seal and parcel areas” or “Topographic contours and building footprints” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-040",
@@ -11750,11 +11750,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Courts resolve disputes; surveyors provide evidence.",
         "In Oregon, only a court of competent jurisdiction (circuit court) can legally resolve a disputed boundary. Surveyors establish the best evidence of the boundary but cannot adjudicate title disputes.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Courts resolve disputes; surveyors provide evidence."
       ],
-      "trap": "Common miss: Courts resolve disputes; surveyors provide evidence."
+      "trap": "A common miss is choosing “The County Surveyor” or “The Oregon Board of Examiners” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Courts resolve disputes; surveyors provide evidence."
+    "trapNote": "A common miss is choosing “The County Surveyor” or “The Oregon Board of Examiners” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-041",
@@ -11802,11 +11802,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "10 years is Oregon's adverse possession period.",
         "ORS 105.620 requires 10 years of continuous, open, notorious, exclusive, and hostile possession to establish a claim of adverse possession in Oregon.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 10 years is Oregon's adverse possession period."
       ],
-      "trap": "Common miss: 10 years is Oregon's adverse possession period."
+      "trap": "A common miss is choosing “5 years” or “20 years” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "10 years is Oregon's adverse possession period."
+    "trapNote": "A common miss is choosing “5 years” or “20 years” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-042",
@@ -11854,11 +11854,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Offer of dedication; acceptance is still required.",
         "Under ORS 92.090, dedication of streets shown on a recorded plat constitutes an offer of dedication to the public. Acceptance by the governing body is required to complete the dedication.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Offer of dedication; acceptance is still required."
       ],
-      "trap": "Common miss: Offer of dedication; acceptance is still required."
+      "trap": "A common miss is choosing “Automatically public right-of-way upon recording” or “Private roads unless separately deeded” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Offer of dedication; acceptance is still required."
+    "trapNote": "A common miss is choosing “Automatically public right-of-way upon recording” or “Private roads unless separately deeded” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-043",
@@ -11906,11 +11906,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "4 years under a PLS.",
         "ORS 672.025 requires a minimum of 4 years of progressive surveying experience under a licensed PLS before examination for licensure.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 4 years under a PLS."
       ],
-      "trap": "Common miss: 4 years under a PLS."
+      "trap": "A common miss is choosing “2 years” or “6 years” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "4 years under a PLS."
+    "trapNote": "A common miss is choosing “2 years” or “6 years” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-044",
@@ -11958,11 +11958,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Chapter 672.",
         "ORS Chapter 672 governs the licensure of engineers and land surveyors in Oregon, including the powers and duties of OSBEELS.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Chapter 672."
       ],
-      "trap": "Common miss: Chapter 672."
+      "trap": "A common miss is choosing “ORS Chapter 92” or “ORS Chapter 209” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Chapter 672."
+    "trapNote": "A common miss is choosing “ORS Chapter 92” or “ORS Chapter 209” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR2-045",
@@ -12010,11 +12010,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Monument description, ties, method, PLS seal.",
         "ORS 209.076 requires a corner record to include: the description of the monument found or set, ties to witness monuments, the method used to establish the position, and the PLS signature and seal.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Monument description, ties, method, PLS seal."
       ],
-      "trap": "Common miss: Monument description, ties, method, PLS seal."
+      "trap": "A common miss is choosing “Only the GPS coordinates and date” or “A full boundary survey plat” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Monument description, ties, method, PLS seal."
+    "trapNote": "A common miss is choosing “Only the GPS coordinates and date” or “A full boundary survey plat” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-011",
@@ -12062,11 +12062,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Measurements vs. monuments.",
         "In metes and bounds, \"metes\" refers to the measurements (bearing and distance) of each line. \"Bounds\" refers to the boundaries or monuments.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Measurements vs. monuments."
       ],
-      "trap": "Common miss: Measurements vs. monuments."
+      "trap": "A common miss is choosing “The monuments marking boundaries” or “Area calculations” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Measurements vs. monuments."
+    "trapNote": "A common miss is choosing “The monuments marking boundaries” or “Area calculations” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-012",
@@ -12114,11 +12114,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "POC is a starting reference; TPOB is where the boundary begins.",
         "This uses a Point of Commencement (POC) to locate the True Point of Beginning (TPOB). The POC is a known reference point; the description then defines the course to the TPOB where the actual parcel boundary begins.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: POC is a starting reference; TPOB is where the boundary begins."
       ],
-      "trap": "Common miss: POC is a starting reference; TPOB is where the boundary begins."
+      "trap": "A common miss is choosing “A bearing and distance description starting from a GLO corner” or “An aliquot part description” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "POC is a starting reference; TPOB is where the boundary begins."
+    "trapNote": "A common miss is choosing “A bearing and distance description starting from a GLO corner” or “An aliquot part description” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-013",
@@ -12148,11 +12148,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The description must close back to its starting point.",
         "A closed legal description must have a mathematical closure — the sum of departures (E-W components) and latitudes (N-S components) must equal zero. This confirms the description closes on itself.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Write the answer in the form the prompt asks for. Check: The description must close back to its starting point."
       ],
-      "trap": "Common miss: The description must close back to its starting point."
+      "trap": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss."
     },
-    "trapNote": "The description must close back to its starting point."
+    "trapNote": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss."
   },
   {
     "id": "OR3-014",
@@ -12200,11 +12200,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "160 ÷ 2 = ?",
         "NE¼ of a section = 160 acres. S½ of that = 80 acres.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 160 ÷ 2 = ?."
       ],
-      "trap": "Common miss: 160 ÷ 2 = ?"
+      "trap": "A common miss is choosing “40 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "160 ÷ 2 = ?"
+    "trapNote": "A common miss is choosing “40 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-015",
@@ -12252,11 +12252,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Radius, delta, arc length, and chord.",
         "A circular curve requires: the radius, the delta angle (central angle), the chord bearing and length, and the arc length. Some descriptions also add the tangent length. At minimum, radius + delta + arc or chord are needed.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Radius, delta, arc length, and chord."
       ],
-      "trap": "Common miss: Radius, delta, arc length, and chord."
+      "trap": "A common miss is choosing “Only the chord bearing and distance” or “Only the arc length and radius” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Radius, delta, arc length, and chord."
+    "trapNote": "A common miss is choosing “Only the chord bearing and distance” or “Only the arc length and radius” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-016",
@@ -12304,11 +12304,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Claimant name and notification number.",
         "DLC parcels are identified by the claimant's name, the notification number, the county, and the quarter-section of the DLC. Because DLCs predate PLSS, they are referenced independently from the township-range system.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Claimant name and notification number."
       ],
-      "trap": "Common miss: Claimant name and notification number."
+      "trap": "A common miss is choosing “Section-township-range only” or “County assessor map number only” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Claimant name and notification number."
+    "trapNote": "A common miss is choosing “Section-township-range only” or “County assessor map number only” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-017",
@@ -12356,11 +12356,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Identifies the geographic location in the public framework.",
         "The caption identifies the state, county, township, range, section, and principal meridian — it locates the parcel within the public record framework before the detailed description begins.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Identifies the geographic location in the public framework."
       ],
-      "trap": "Common miss: Identifies the geographic location in the public framework."
+      "trap": "A common miss is choosing “Lists the area in acres or square feet” or “Defines the metes and bounds courses” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Identifies the geographic location in the public framework."
+    "trapNote": "A common miss is choosing “Lists the area in acres or square feet” or “Defines the metes and bounds courses” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-018",
@@ -12408,11 +12408,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Area is approximate; the boundary calls control.",
         "\"More or less\" is a qualifier indicating the area is approximate. The actual boundary is controlled by the metes and bounds or other calls — not the area stated. Courts give more weight to bearing/distance calls than to area.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Area is approximate; the boundary calls control."
       ],
-      "trap": "Common miss: Area is approximate; the boundary calls control."
+      "trap": "A common miss is choosing “The parcel area is guaranteed by the county assessor” or “The description is legally invalid” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Area is approximate; the boundary calls control."
+    "trapNote": "A common miss is choosing “The parcel area is guaranteed by the county assessor” or “The description is legally invalid” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-019",
@@ -12460,11 +12460,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "The adjacent parcel's boundary controls the line.",
         "A call for adjoiners defines a boundary line as coinciding with the boundary of an adjacent parcel (e.g., \"along the easterly line of the Smith Tract\"). Adjoiners outrank bearing/distance calls in the hierarchy of calls.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: The adjacent parcel's boundary controls the line."
       ],
-      "trap": "Common miss: The adjacent parcel's boundary controls the line."
+      "trap": "A common miss is choosing “A deed recorded in the same year” or “A calculated bearing from COGO” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "The adjacent parcel's boundary controls the line."
+    "trapNote": "A common miss is choosing “A deed recorded in the same year” or “A calculated bearing from COGO” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR3-020",
@@ -12512,11 +12512,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Natural > Artificial > Adjoiners > B&D > Area.",
         "The standard hierarchy is: (1) Natural monuments (rivers, ridgelines), (2) Artificial monuments (iron pipes, set stones), (3) Adjoiners, (4) Bearings and distances, (5) Area or quantity. Natural monuments carry the most weight.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Natural > Artificial > Adjoiners > B&D > Area."
       ],
-      "trap": "Common miss: Natural > Artificial > Adjoiners > B&D > Area."
+      "trap": "A common miss is choosing “Area, bearings/distances, adjoiners, monuments” or “Bearings/distances, monuments, adjoiners, area” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Natural > Artificial > Adjoiners > B&D > Area."
+    "trapNote": "A common miss is choosing “Area, bearings/distances, adjoiners, monuments” or “Bearings/distances, monuments, adjoiners, area” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-013",
@@ -12564,11 +12564,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Open, notorious, continuous, hostile — no exclusivity needed.",
         "A prescriptive easement in Oregon requires open, notorious, continuous, hostile (without permission), and adverse use for the statutory period (10 years). Unlike adverse possession, no exclusivity is required.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Open, notorious, continuous, hostile — no exclusivity needed."
       ],
-      "trap": "Common miss: Open, notorious, continuous, hostile — no exclusivity needed."
+      "trap": "A common miss is choosing “Exclusive, notorious, hostile for 5 years” or “With the owner's permission for 20 years” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Open, notorious, continuous, hostile — no exclusivity needed."
+    "trapNote": "A common miss is choosing “Exclusive, notorious, hostile for 5 years” or “With the owner's permission for 20 years” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-014",
@@ -12616,11 +12616,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Sudden change = boundary stays.",
         "Avulsion is the sudden and perceptible change of a watercourse. Unlike accretion (which moves the boundary), avulsion does NOT move the boundary — the original thread of the stream remains the boundary, even if the stream has moved to a new channel.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Sudden change = boundary stays."
       ],
-      "trap": "Common miss: Sudden change = boundary stays."
+      "trap": "A common miss is choosing “The boundary moves to the new channel immediately” or “The county must reset the boundary by survey” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Sudden change = boundary stays."
+    "trapNote": "A common miss is choosing “The boundary moves to the new channel immediately” or “The county must reset the boundary by survey” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-015",
@@ -12668,11 +12668,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Gradual buildup = boundary moves with it.",
         "Accretion is the gradual and imperceptible buildup of soil along a riverbank. For non-tidal navigable waters, the riparian owner gains title to the accreted land, and the boundary moves with the water.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Gradual buildup = boundary moves with it."
       ],
-      "trap": "Common miss: Gradual buildup = boundary moves with it."
+      "trap": "A common miss is choosing “The boundary stays fixed regardless of deposition” or “The state takes ownership of all accreted land” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Gradual buildup = boundary moves with it."
+    "trapNote": "A common miss is choosing “The boundary stays fixed regardless of deposition” or “The state takes ownership of all accreted land” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-016",
@@ -12720,11 +12720,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Exclusivity is unique to adverse possession.",
         "Adverse possession requires exclusivity — the claimant must possess the land to the exclusion of the true owner and the public. Prescriptive easement does NOT require exclusivity.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Exclusivity is unique to adverse possession."
       ],
-      "trap": "Common miss: Exclusivity is unique to adverse possession."
+      "trap": "A common miss is choosing “Hostility” or “Continuity” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Exclusivity is unique to adverse possession."
+    "trapNote": "A common miss is choosing “Hostility” or “Continuity” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-017",
@@ -12772,11 +12772,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Uncertainty + mutual agreement + recognition.",
         "The agreed boundary doctrine applies when: (1) the true boundary is uncertain, (2) both parties agree to fix a boundary line, and (3) they recognize and treat that line as the true boundary. The agreement may be oral.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Uncertainty + mutual agreement + recognition."
       ],
-      "trap": "Common miss: Uncertainty + mutual agreement + recognition."
+      "trap": "A common miss is choosing “A recorded deed and survey” or “Court approval and 10-year use” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Uncertainty + mutual agreement + recognition."
+    "trapNote": "A common miss is choosing “A recorded deed and survey” or “Court approval and 10-year use” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-018",
@@ -12824,11 +12824,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Water recedes, exposing new dry land.",
         "Reliction (also called dereliction) occurs when water recedes permanently, exposing new dry land. The newly exposed land generally goes to the adjacent riparian owner, similar to accretion.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Water recedes, exposing new dry land."
       ],
-      "trap": "Common miss: Water recedes, exposing new dry land."
+      "trap": "A common miss is choosing “Water suddenly floods adjacent land permanently” or “A road easement lapses due to non-use” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Water recedes, exposing new dry land."
+    "trapNote": "A common miss is choosing “Water suddenly floods adjacent land permanently” or “A road easement lapses due to non-use” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-019",
@@ -12876,11 +12876,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Can't contradict what you previously represented.",
         "Estoppel in boundary law prevents a party from asserting a position contrary to one they previously represented to another party who relied on that representation to their detriment. A landowner who represented a boundary location cannot later dispute it.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Can't contradict what you previously represented."
       ],
-      "trap": "Common miss: Can't contradict what you previously represented."
+      "trap": "A common miss is choosing “The court can stop a survey from proceeding” or “Adverse possession cannot proceed while a survey is ongoing” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Can't contradict what you previously represented."
+    "trapNote": "A common miss is choosing “The court can stop a survey from proceeding” or “Adverse possession cannot proceed while a survey is ongoing” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-020",
@@ -12928,11 +12928,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Long-standing fence + mutual recognition = possible boundary by acquiescence.",
         "A fence maintained in a location different from the title boundary, recognized by both parties as the boundary for 10+ years, may establish a boundary by acquiescence or practical location in Oregon courts.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Long-standing fence + mutual recognition = possible boundary by acquiescence."
       ],
-      "trap": "Common miss: Long-standing fence + mutual recognition = possible boundary by acquiescence."
+      "trap": "A common miss is choosing “A trespass that must be immediately corrected” or “An implied easement only, not a boundary” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Long-standing fence + mutual recognition = possible boundary by acquiescence."
+    "trapNote": "A common miss is choosing “A trespass that must be immediately corrected” or “An implied easement only, not a boundary” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR4-021",
@@ -12980,11 +12980,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "HB 2971 / 2007 — good faith belief required.",
         "Oregon HB 2971 (2007), codified at ORS 105.620, added the requirement that an adverse possession claimant must have had an honest, good faith belief that they owned the property — eliminating \"intentional trespass\" adverse possession claims.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: HB 2971 / 2007 — good faith belief required."
       ],
-      "trap": "Common miss: HB 2971 / 2007 — good faith belief required."
+      "trap": "A common miss is choosing “ORS 672 — surveyor licensing law” or “ORS 92 — subdivision plat law” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "HB 2971 / 2007 — good faith belief required."
+    "trapNote": "A common miss is choosing “ORS 672 — surveyor licensing law” or “ORS 92 — subdivision plat law” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-011",
@@ -13032,11 +13032,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "1:50,000 (20 ppm) maximum distortion.",
         "OCRS was designed with small zones to limit scale distortion to 1:50,000 or less (20 ppm), making it more practical for local surveys than the statewide Oregon Lambert projection.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: 1:50,000 (20 ppm) maximum distortion."
       ],
-      "trap": "Common miss: 1:50,000 (20 ppm) maximum distortion."
+      "trap": "A common miss is choosing “1:10,000 (approximately 100 ppm)” or “1:100,000 (approximately 10 ppm)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "1:50,000 (20 ppm) maximum distortion."
+    "trapNote": "A common miss is choosing “1:10,000 (approximately 100 ppm)” or “1:100,000 (approximately 10 ppm)” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-012",
@@ -13084,11 +13084,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "North American Vertical Datum, 1988.",
         "NAVD 88 stands for North American Vertical Datum of 1988. It replaced NGVD 29 and is referenced to a tidal benchmark in Rimouski, Quebec.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: North American Vertical Datum, 1988."
       ],
-      "trap": "Common miss: North American Vertical Datum, 1988."
+      "trap": "A common miss is choosing “National Average Vertical Datum 1988” or “North American Vertical Distribution 1988” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "North American Vertical Datum, 1988."
+    "trapNote": "A common miss is choosing “National Average Vertical Datum 1988” or “North American Vertical Distribution 1988” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-013",
@@ -13136,11 +13136,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "h = ellipsoid, H = geoid (sea level). H = h − N.",
         "Ellipsoidal height (h) is the geometric height above the reference ellipsoid (WGS84 or GRS80), measured along the ellipsoid normal. Orthometric height (H) is the height above the geoid (mean sea level). The relationship is: H = h − N, where N is the geoid undulation.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: h = ellipsoid, H = geoid (sea level). H = h − N."
       ],
-      "trap": "Common miss: h = ellipsoid, H = geoid (sea level). H = h − N."
+      "trap": "A common miss is choosing “h and H are the same unless in mountainous terrain” or “H is above the ellipsoid; h is above the geoid” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "h = ellipsoid, H = geoid (sea level). H = h − N."
+    "trapNote": "A common miss is choosing “h and H are the same unless in mountainous terrain” or “H is above the ellipsoid; h is above the geoid” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-014",
@@ -13188,11 +13188,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Lambert Conformal Conic — one zone for all Oregon.",
         "The Oregon Lambert Coordinate System uses a Lambert Conformal Conic projection. It is a single-zone system covering all of Oregon, suitable for statewide GIS but with higher distortion than SPCS or OCRS zones.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Lambert Conformal Conic — one zone for all Oregon."
       ],
-      "trap": "Common miss: Lambert Conformal Conic — one zone for all Oregon."
+      "trap": "A common miss is choosing “Transverse Mercator” or “Universal Transverse Mercator (UTM)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Lambert Conformal Conic — one zone for all Oregon."
+    "trapNote": "A common miss is choosing “Transverse Mercator” or “Universal Transverse Mercator (UTM)” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-015",
@@ -13240,11 +13240,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "GRS80 ellipsoid; geocentric; GPS compatible.",
         "NAD 83 uses the GRS80 ellipsoid, which is geocentric (Earth-centered), making it more accurate globally and compatible with GNSS (GPS). NAD 27 used the Clarke 1866 ellipsoid, referenced to a station in Kansas.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: GRS80 ellipsoid; geocentric; GPS compatible."
       ],
-      "trap": "Common miss: GRS80 ellipsoid; geocentric; GPS compatible."
+      "trap": "A common miss is choosing “Is referenced to mean sea level rather than the ellipsoid” or “Is only valid in Oregon and Washington” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "GRS80 ellipsoid; geocentric; GPS compatible."
+    "trapNote": "A common miss is choosing “Is referenced to mean sea level rather than the ellipsoid” or “Is only valid in Oregon and Washington” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-016",
@@ -13292,11 +13292,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Two zones: North and South.",
         "Oregon has two State Plane Coordinate System zones: Oregon North and Oregon South. Both use the Lambert Conformal Conic projection.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Two zones: North and South."
       ],
-      "trap": "Common miss: Two zones: North and South."
+      "trap": "A common miss is choosing “1 (single statewide zone)” or “3 (North, Central, South)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Two zones: North and South."
+    "trapNote": "A common miss is choosing “1 (single statewide zone)” or “3 (North, Central, South)” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-017",
@@ -13344,11 +13344,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Negative values; about −25 meters in Oregon.",
         "In Oregon, geoid undulations (N) range approximately from −22 meters to −30 meters (roughly −72 to −98 feet below the ellipsoid). This means orthometric heights are significantly greater than ellipsoidal heights in Oregon.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Negative values; about −25 meters in Oregon."
       ],
-      "trap": "Common miss: Negative values; about −25 meters in Oregon."
+      "trap": "A common miss is choosing “+10 to +20 meters” or “0 to −5 meters” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Negative values; about −25 meters in Oregon."
+    "trapNote": "A common miss is choosing “+10 to +20 meters” or “0 to −5 meters” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-018",
@@ -13396,11 +13396,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Lower is better. Satellite geometry quality.",
         "PDOP stands for Position Dilution of Precision. It is a measure of satellite geometry quality — a lower PDOP (ideally <4) means better satellite geometry and more accurate positioning.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Lower is better. Satellite geometry quality."
       ],
-      "trap": "Common miss: Lower is better. Satellite geometry quality."
+      "trap": "A common miss is choosing “Precision Data Output Point” or “Periodic Data Output Protocol” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Lower is better. Satellite geometry quality."
+    "trapNote": "A common miss is choosing “Precision Data Output Point” or “Periodic Data Output Protocol” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-019",
@@ -13448,11 +13448,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "Corrections broadcast from a known point to the rover.",
         "In RTK (Real-Time Kinematic) GPS, the base station sits on a known point and broadcasts real-time correction data (carrier phase corrections) to the rover. This allows the rover to achieve centimeter-level accuracy.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: Corrections broadcast from a known point to the rover."
       ],
-      "trap": "Common miss: Corrections broadcast from a known point to the rover."
+      "trap": "A common miss is choosing “Battery power to the rover unit” or “A list of satellite IDs for download” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "Corrections broadcast from a known point to the rover."
+    "trapNote": "A common miss is choosing “Battery power to the rover unit” or “A list of satellite IDs for download” — those choices answer a nearby idea, not the question that was asked."
   },
   {
     "id": "OR5-020",
@@ -13500,11 +13500,11 @@ export const LEGACY_QUESTIONS: Question[] = [
       "steps": [
         "CORS = GNSS satellite-based; total station = optical from occupied point.",
         "CORS (Continuously Operating Reference Stations) provide GNSS control by continuous GPS observations at fixed reference stations; surveyors connect to these remotely for network corrections. A total station performs angle and distance measurements from a physically occupied point using optical/electronic methods.",
-        "Sanity-check units, quadrant, and whether the result is physically plausible."
+        "Check: CORS = GNSS satellite-based; total station = optical from occupied point."
       ],
-      "trap": "Common miss: CORS = GNSS satellite-based; total station = optical from occupied point."
+      "trap": "A common miss is choosing “CORS is less accurate than total stations in all cases” or “Total stations can work in any weather; CORS only works in clear sky” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "CORS = GNSS satellite-based; total station = optical from occupied point."
+    "trapNote": "A common miss is choosing “CORS is less accurate than total stations in all cases” or “Total stations can work in any weather; CORS only works in clear sky” — those choices answer a nearby idea, not the question that was asked."
   }
 ];
 

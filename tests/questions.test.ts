@@ -17,6 +17,12 @@ describe('question bank integrity', () => {
       expect(q.hint.trim(), `${q.id} hint`).not.toMatch(/^(think of the acronym|think statutes and rules|official government source|special angle)\.?$/i);
       expect(q.walkthrough.steps.length).toBeGreaterThan(0);
       expect(q.walkthrough.trap.length).toBeGreaterThan(0);
+      for (const step of q.walkthrough.steps) {
+        expect(step, `${q.id} step`).not.toMatch(/^Think /i);
+        expect(step, `${q.id} step`).not.toBe('Sanity-check units, quadrant, and whether the result is physically plausible.');
+      }
+      expect(q.walkthrough.trap, `${q.id} trap`).not.toMatch(/^Common miss:/i);
+      expect(q.trapNote ?? '', `${q.id} trapNote`).not.toMatch(/^Think /i);
       const correct = q.choices.filter((c) => c.isCorrect);
       if (q.type === 'single') expect(correct, q.id).toHaveLength(1);
       if (q.type === 'multi' || q.type === 'fill') expect(correct.length).toBeGreaterThan(0);

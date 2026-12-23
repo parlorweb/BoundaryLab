@@ -12,8 +12,9 @@ const PILL: Record<ExamId, string> = { fs: 'FS', ps: 'PS', or: 'Oregon' };
 
 const click = (name: string | RegExp) => fireEvent.click(screen.getByRole('button', { name }));
 const nav = (name: string) => fireEvent.click(screen.getAllByRole('button', { name })[0]);
-const slider = () => screen.getByRole('slider', { name: 'Confidence' }) as HTMLInputElement;
-const setConfidence = (value: number) => fireEvent.change(slider(), { target: { value: String(value) } });
+const ratings = () => screen.getByRole('group', { name: /^Confidence/ });
+const confidence = () => within(ratings()).getByRole('button', { pressed: true }).textContent;
+const setConfidence = (value: number) => fireEvent.click(within(ratings()).getByRole('button', { name: String(value) }));
 const progressOf = (q: Question, examId: ExamId) => Storage.getProgress()[Storage.progressKey(examId, q.id)];
 
 function currentQuestion(): Question {
@@ -41,7 +42,7 @@ function openApp(selectedExam: ExamId | 'all' = 'or') {
 
 function startMode(title: string) {
   nav('Quiz Center');
-  const card = screen.getByRole('heading', { name: title }).closest<HTMLElement>('.card')!;
+  const card = screen.getByRole('heading', { name: title }).closest<HTMLElement>('.mode-row')!;
   fireEvent.click(within(card).getByRole('button'));
 }
 
@@ -49,10 +50,15 @@ beforeEach(() => {
   localStorage.clear();
   // Keeps shuffled sets in bank order so each test sees known questions.
   vi.spyOn(Math, 'random').mockReturnValue(0.999999);
+  // jsdom has no layout, so it leaves these out.
+  vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener: () => undefined, removeEventListener: () => undefined }));
+  vi.stubGlobal('scrollTo', () => undefined);
+  Element.prototype.scrollIntoView = () => undefined;
 });
 afterEach(() => {
   cleanup();
   vi.restoreAllMocks();
+  vi.unstubAllGlobals();
 });
 
 describe('starting a session from Exam Tracks', () => {
@@ -60,7 +66,7 @@ describe('starting a session from Exam Tracks', () => {
 
   function expectSessionOn(examId: ExamId) {
     expect(currentQuestion().examIds).toContain(examId);
-    expect(screen.getByRole('button', { name: PILL[examId] }).className).toContain('active');
+    expect(screen.getByRole('button', { name: PILL[examId], pressed: true })).toBeTruthy();
     expect(Storage.getSettings().selectedExam).toBe(examId);
     const q = currentQuestion();
     answer(q, true);
@@ -103,17 +109,17 @@ describe('confidence rating', () => {
     openApp('fs');
     click('Quick Practice');
     const first = currentQuestion();
-    expect(slider().value).toBe('3');
+    expect(confidence()).toBe('3');
     setConfidence(5);
     answer(first, true);
     expect(progressOf(first, 'fs')).toMatchObject({ attempts: 1, confidence: 5, lastQuality: 5, ease: 2.6 });
-    expect(screen.getByText(/Confidence recorded: 5 \/ 5/)).toBeTruthy();
-    expect(screen.queryByRole('slider')).toBeNull();
+    expect(screen.getByText(/Confidence recorded/).textContent).toContain('5 / 5');
+    expect(screen.queryByRole('group', { name: /^Confidence/ })).toBeNull();
 
     click('Next Question');
     const second = currentQuestion();
     expect(second.id).not.toBe(first.id);
-    expect(slider().value).toBe('3');
+    expect(confidence()).toBe('3');
     answer(second, true);
     expect(progressOf(second, 'fs')).toMatchObject({ attempts: 1, confidence: 3, lastQuality: 4 });
     expect(progressOf(first, 'fs')).toMatchObject({ attempts: 1, confidence: 5 });
@@ -146,7 +152,7 @@ describe('confidence rating', () => {
 });
 
 describe('Timed Authority Lookup', () => {
-  const option = (label: string) => screen.getByRole('button', { name: new RegExp(`^${label}`) });
+  const option = (label: string) => screen.getByRole('button', { name: new RegExp(`^[A-Z] ${label}`) });
 
   /** Answers earlier questions until one that expects ORS 92 is on screen. */
   function openOrs92Question(): Question {
@@ -185,12 +191,12 @@ describe('Timed Authority Lookup', () => {
 describe('Calculator Lab', () => {
   const display = () => screen.getByTestId('calc-display').textContent;
   const keys = (...names: string[]) => names.forEach((name) => fireEvent.click(screen.getByRole('button', { name })));
-  const coach = () => [...document.querySelectorAll('.key-pill')].map((el) => el.textContent).join(' ');
+  const coach = () => [...document.querySelectorAll('.keystrokes li')].map((el) => el.textContent).join(' ');
 
   it('keeps the pending addition when a square root is chained: 2 + 9 √ + 4', () => {
     openApp();
     nav('Calculator Lab');
-    keys('Algebraic', '2', '+', '9', 'sqrt', '+');
+    keys('Algebraic', '2', '+', '9', '√x', '+');
     expect(display()).toBe('5');
     keys('4', 'ENTER');
     expect(display()).toBe('9');

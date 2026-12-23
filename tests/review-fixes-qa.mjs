@@ -44,8 +44,8 @@ function check(condition, message) {
 const page = await newPage(viewport);
 const button = (name, exact = true) => page.getByRole('button', { name, exact });
 const progress = () => page.evaluate(() => JSON.parse(localStorage.getItem('bl2_progress') || '{}'));
-const activeTrack = () => page.locator('.exam-pills .active').innerText();
-const coach = async () => (await page.locator('.key-pill').allInnerTexts()).join(' | ');
+const activeTrack = () => page.locator('.exam-picker [aria-pressed="true"]').innerText();
+const coach = async () => (await page.locator('.keystrokes li').allInnerTexts()).join(' | ');
 const shot = (name) => page.screenshot({ path: `${outDir}/${name}.png`, fullPage: true });
 
 // 1. Track switching, starting from the default Oregon selection
@@ -60,34 +60,33 @@ await button('Hint').click();
 check((await page.getByTestId('hint-panel').innerText()).includes('a/sinA'), 'Hint shows question-specific text');
 await button('Hide Hint').click();
 await page.locator('.choice').first().click();
-const slider = page.getByRole('slider', { name: 'Confidence' });
-await slider.hover();
-await slider.fill('5');
+const ratings = page.getByRole('group', { name: /^Confidence/ });
+await ratings.getByRole('button', { name: '5' }).click();
 await shot('confidence-before-submit');
 await button('Submit Answer').click();
 let saved = await progress();
 check(Object.keys(saved).join() === 'fs:q1', 'the answer is recorded once, under FS');
 check(saved['fs:q1'].confidence === 5 && saved['fs:q1'].lastQuality === 5, 'confidence 5 reaches the SM-2 schedule');
 await button('Next Question').click();
-check((await slider.inputValue()) === '3', 'confidence resets for the next question');
+check((await ratings.locator('[aria-pressed="true"]').innerText()) === '3', 'confidence resets for the next question');
 await button('Exit').click();
 
 await button('Exam Tracks').click();
 await page.getByRole('button', { name: /Item 4: Unwritten Transfers/ }).click();
 check((await activeTrack()) === 'Oregon', 'an Oregon topic opened from FS switches the track back');
-check((await page.locator('.quiz-top .pill').first().innerText()).includes('Item 4'), 'the topic set has its own questions');
+check((await page.locator('.question-meta').innerText()).includes('Item 4'), 'the topic set has its own questions');
 await button('Exit').click();
 
 // 2 and 3. Lookup questions are answerable and graded by exact authority
 await button('Quiz Center').click();
-await page.locator('.card', { hasText: 'Timed Authority Lookup' }).getByRole('button').click();
+await page.locator('.mode-row', { hasText: 'Timed Authority Lookup' }).getByRole('button').click();
 for (let i = 0; i < 2; i += 1) {
-  await page.getByRole('button', { name: /^OAR 820/ }).click();
+  await page.getByRole('button', { name: /^[A-Z] OAR 820/ }).click();
   await button('Submit Answer').click();
   check(await page.getByText('Correct.', { exact: true }).isVisible(), `lookup ${i + 1}: the exact authority is accepted`);
   await button('Next Question').click();
 }
-await page.getByRole('button', { name: /^ORS 368/ }).click();
+await page.getByRole('button', { name: /^[A-Z] ORS 368/ }).click();
 await button('Submit Answer').click();
 check(await page.getByText('Not quite.').isVisible(), 'ORS 368 is wrong when ORS 92 is expected');
 check((await page.locator('.choice.correct').innerText()).includes('ORS 92'), 'the expected authority is highlighted');
@@ -99,22 +98,21 @@ await button('Exit').click();
 
 // 5. Keystroke coaching follows the drill, on every calculator
 await button('Calculator Lab').click();
-await button('Next drill', false).click();
+await button('Next drill').click();
 for (const calc of ['casio', 'ti36x', 'hp35s-alg', 'hp35s-rpn']) {
   await page.getByLabel('My Allowed Calculator').selectOption(calc);
   check((await coach()).includes('azimuth = 180 + 40 = 220°'), `${calc}: S 40° W is coached as azimuth 220°`);
 }
 await shot('keystrokes-latitude');
-for (let i = 0; i < 3; i += 1) await button('Next drill', false).click();
+for (let i = 0; i < 3; i += 1) await button('Next drill').click();
 check(/40\.2 ×/.test(await coach()) && !(await coach()).includes('40.12'), 'double proportion is coached with 40.20');
 
 // 6. Algebraic chaining
 const display = () => page.getByTestId('calc-display').innerText();
 await button('Algebraic').click();
-for (const key of ['2', '+', '9', 'sqrt', '+']) await button(key).click();
+for (const key of ['2', '+', '9', '√x', '+']) await page.locator('.keypad').getByRole('button', { name: key, exact: true }).click();
 check((await display()) === '5', '2 + 9 √ + shows the running total 5');
-await button('4').click();
-await button('ENTER').click();
+for (const key of ['4', 'ENTER']) await page.locator('.keypad').getByRole('button', { name: key, exact: true }).click();
 check((await display()) === '9', '2 + 9 √ + 4 = 9');
 await shot('calculator-chaining');
 await page.context().close();
@@ -122,7 +120,7 @@ await page.context().close();
 // Mobile: the new confidence row fits
 const mobile = await newPage({ width: 390, height: 844 });
 await mobile.getByRole('button', { name: 'Quick Practice' }).click();
-await mobile.getByRole('slider', { name: 'Confidence' }).scrollIntoViewIfNeeded();
+await mobile.getByRole('group', { name: /^Confidence/ }).scrollIntoViewIfNeeded();
 const overflow = await mobile.evaluate(() => document.documentElement.scrollWidth - innerWidth);
 check(overflow <= 0, 'the quiz has no horizontal overflow on mobile');
 await mobile.screenshot({ path: `${outDir}/mobile-confidence.png`, fullPage: true });

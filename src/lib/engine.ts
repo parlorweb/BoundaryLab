@@ -1,5 +1,5 @@
 import type { DrillMode, ExamId, Question, QuestionProgress } from '../types';
-import { questionsForExam } from '../data/catalog';
+import { QUESTIONS, questionsForExam } from '../data/catalog';
 import { resolveAuthority } from './lookup';
 import { isDue, qualityFromAnswer, scheduleSm2 } from './srs';
 import { Storage } from './storage';
@@ -11,6 +11,22 @@ export function shuffle<T>(items: T[]): T[] {
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
   return copy;
+}
+
+/**
+ * Present answer choices in a session-specific order. Letter badges follow the
+ * displayed order; ids stay with the choice text so grading, strike-out, and
+ * review still key off the same answers. Fill-in items keep their accepted texts.
+ */
+export function shuffleChoices(question: Question): Question {
+  if (question.type === 'fill' || question.choices.length < 2) return question;
+  return {
+    ...question,
+    choices: shuffle(question.choices).map((choice, i) => ({
+      ...choice,
+      choiceKey: String.fromCharCode(65 + i),
+    })),
+  };
 }
 
 export function selectQuestions(opts: {
@@ -41,10 +57,7 @@ export function selectQuestions(opts: {
     pool = shuffle(pool);
   }
 
-  if (opts.mode === 'mock') {
-    return shuffle(pool).slice(0, Math.min(opts.count, pool.length));
-  }
-  return shuffle(pool).slice(0, Math.min(opts.count, pool.length));
+  return shuffle(pool).slice(0, Math.min(opts.count, pool.length)).map(shuffleChoices);
 }
 
 export function gradeQuestion(question: Question, selectedIds: string[], fillText?: string): boolean {
@@ -105,11 +118,18 @@ export function recordAnswer(opts: {
   return next;
 }
 
+const inBank = new Set(QUESTIONS.map((q) => q.id));
+
+/** Saved progress for a track. Skips questions since dropped from the bank: they can never be asked again. */
+export function trackProgress(examId: ExamId | 'all'): QuestionProgress[] {
+  return Object.values(Storage.getProgress())
+    .filter((p) => inBank.has(p.questionId) && (examId === 'all' || p.examId === examId));
+}
+
 export function dueCount(examId: ExamId | 'all'): number {
-  const progress = Object.values(Storage.getProgress());
-  return progress.filter((p) => (examId === 'all' || p.examId === examId) && isDue(p.dueAt)).length;
+  return trackProgress(examId).filter((p) => isDue(p.dueAt)).length;
 }
 
 export function missedCount(examId: ExamId | 'all'): number {
-  return Object.values(Storage.getProgress()).filter((p) => p.missed && (examId === 'all' || p.examId === examId)).length;
+  return trackProgress(examId).filter((p) => p.missed).length;
 }

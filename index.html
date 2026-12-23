@@ -1,14 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BoundaryLab — Surveying Licensure Learning Center</title>
-    <meta name="theme-color" content="#080b12" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📐</text></svg>" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,800&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+    <meta name="theme-color" content="#f7f5f0" />
+    <script>
+      // Runs before first paint so a reload never flashes the wrong theme. Keep in step with src/lib/theme.ts.
+      (function () {
+        var theme = null;
+        try {
+          theme = localStorage.getItem('bl2_theme');
+          if (theme !== 'light' && theme !== 'dark') {
+            theme = null;
+            // The old app saved dark:true for everyone by default, so only dark:false was ever a real choice.
+            var old = JSON.parse(localStorage.getItem('bl2_settings') || '{}');
+            if (old && old.dark === false) {
+              theme = 'light';
+              localStorage.setItem('bl2_theme', theme);
+            }
+          }
+        } catch (e) {}
+        if (!theme) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#111210' : '#f7f5f0';
+      })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23b84a27'/><path d='M16 6.5 26 24H6Z' fill='none' stroke='white' stroke-width='2.4' stroke-linejoin='round'/><circle cx='16' cy='18' r='2.2' fill='white'/></svg>" />
   </head>
   <body>
     <div id="root"></div>

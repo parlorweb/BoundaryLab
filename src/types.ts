@@ -165,7 +165,6 @@ export interface BinderEntry {
 export interface AppSettings {
   displayName: string;
   calculator: CalculatorId;
-  dark: boolean;
   selectedExam: ExamId | 'all';
 }
 

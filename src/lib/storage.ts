@@ -19,7 +19,6 @@ const KEYS = {
 const defaultSettings: AppSettings = {
   displayName: 'Surveyor',
   calculator: 'hp35s-rpn',
-  dark: true,
   selectedExam: 'or',
 };
 
@@ -38,7 +37,9 @@ function write(key: string, value: unknown): void {
 
 export const Storage = {
   getSettings(): AppSettings {
-    return { ...defaultSettings, ...read<Partial<AppSettings>>(KEYS.settings, {}) };
+    // Older versions kept the theme here as `dark`. It now lives in lib/theme.
+    const { dark: _dark, ...saved } = read<Partial<AppSettings> & { dark?: boolean }>(KEYS.settings, {});
+    return { ...defaultSettings, ...saved };
   },
   saveSettings(settings: AppSettings): void {
     write(KEYS.settings, settings);
