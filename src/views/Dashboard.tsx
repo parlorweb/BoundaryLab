@@ -3,9 +3,8 @@ import { SectionHead } from '../components/ui';
 import { SurveySheet } from '../components/SurveySheet';
 import { QUESTIONS, questionsForExam } from '../data/catalog';
 import { TOPICS } from '../data/packs';
-import { dueCount, missedCount } from '../lib/engine';
+import { dueCount, missedCount, trackProgress } from '../lib/engine';
 import { isDue } from '../lib/srs';
-import { Storage } from '../lib/storage';
 import type { Page, StartSession } from '../navigation';
 import type { ExamId } from '../types';
 
@@ -17,7 +16,7 @@ const EXAM_DETAIL: Record<ExamId | 'all', string> = {
 };
 
 function topicStats(examId: ExamId | 'all') {
-  const progress = Object.values(Storage.getProgress());
+  const progress = trackProgress(examId);
   return TOPICS.filter((t) => examId === 'all' || t.examId === examId)
     .map((topic) => {
       const questions = QUESTIONS.filter((q) => q.topicId === topic.id);
@@ -38,7 +37,7 @@ export function Dashboard({ examId, name, onStart, onNavigate }: {
   const due = dueCount(examId);
   const missed = missedCount(examId);
   const count = questionsForExam(examId).length;
-  const progress = Object.values(Storage.getProgress()).filter((p) => examId === 'all' || p.examId === examId);
+  const progress = trackProgress(examId);
   const attempts = progress.reduce((sum, p) => sum + p.attempts, 0);
   const correct = progress.reduce((sum, p) => sum + p.correct, 0);
   const mastered = progress.filter((p) => p.repetitions >= 2 && !p.missed).length;
@@ -127,7 +126,7 @@ export function Dashboard({ examId, name, onStart, onNavigate }: {
               <ul className="rows">
                 {queue.map((item) => (
                   <li key={`${item.examId}-${item.questionId}`}>
-                    {QUESTIONS.find((q) => q.id === item.questionId)?.prompt ?? item.questionId}
+                    {QUESTIONS.find((q) => q.id === item.questionId)?.prompt}
                   </li>
                 ))}
               </ul>

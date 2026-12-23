@@ -51,7 +51,7 @@ for (const size of SIZES) {
   for (const theme of ['light', 'dark']) {
     const page = await open({
       ...size, theme,
-      seed: { bl2_settings: { selectedExam: 'or' }, bl2_progress: missed('or', ['UT-309', 'or_dms1']) },
+      seed: { bl2_settings: { selectedExam: 'or' }, bl2_progress: missed('or', ['UT-309', 'PD-02']) },
     });
     const minTarget = size.name === 'phone' ? 40 : 32;
     const snap = async (view) => {

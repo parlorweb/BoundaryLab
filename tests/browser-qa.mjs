@@ -111,6 +111,15 @@ for (const label of MODES) {
   assert((await clinic.locator('.choice-row.selected').count()) === 2, 'select-all should keep both answers');
 }
 
+// ---- Progress for a question no longer in the bank is not listed or counted.
+{
+  const stale = await open({ seed: { bl2_settings: { selectedExam: 'or' }, bl2_progress: missed('or', ['UT-309', 'retired-1']) } });
+  await stale.getByRole('button', { name: 'Review due items (1)' }).waitFor();
+  assert(!(await stale.locator('main').innerText()).includes('retired-1'), 'dashboard shows a raw question id');
+  await goTo(stale, 'Binder & Weak Spots');
+  assert(!(await stale.locator('main').innerText()).includes('retired-1'), 'binder shows a raw question id');
+}
+
 // ---- Exam tracks start the track you press, whatever was selected before.
 await page.getByRole('button', { name: 'Oregon', exact: true }).click();
 await goTo(page, 'Exam Tracks');

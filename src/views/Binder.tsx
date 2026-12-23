@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { PageHeader, SectionHead } from '../components/ui';
 import { AUTHORITIES } from '../data/authorities';
 import { QUESTIONS, RESOURCES, topicName } from '../data/catalog';
+import { trackProgress } from '../lib/engine';
 import { Storage } from '../lib/storage';
 import type { StartSession } from '../navigation';
 import type { BinderEntry, ExamId } from '../types';
@@ -10,7 +11,7 @@ import type { BinderEntry, ExamId } from '../types';
 export function Binder({ examId, onStart }: { examId: ExamId | 'all'; onStart: StartSession }) {
   const [binder, setBinder] = useState(() => Storage.getBinder());
   const inTrack = (ids: ExamId[]) => examId === 'all' || ids.includes(examId);
-  const weak = Object.values(Storage.getProgress()).filter((p) => p.missed && inTrack([p.examId]));
+  const weak = trackProgress(examId).filter((p) => p.missed);
   const resources = RESOURCES.filter((r) => inTrack(r.examIds));
   const shelves = [...new Set(resources.map((r) => r.category))];
 
@@ -63,7 +64,7 @@ export function Binder({ examId, onStart }: { examId: ExamId | 'all'; onStart: S
               const q = QUESTIONS.find((item) => item.id === p.questionId);
               return (
                 <li key={`${p.examId}-${p.questionId}`}>
-                  {q?.prompt ?? p.questionId}
+                  {q?.prompt}
                   {q && <span className="muted">{topicName(q.topicId)}</span>}
                 </li>
               );
