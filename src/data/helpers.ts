@@ -1,4 +1,4 @@
-import type { Choice, Difficulty, ExamId, Question, QuestionType, Walkthrough } from '../types';
+import type { AuthorityId, CalcProblem, Choice, Difficulty, ExamId, Question, QuestionType, Walkthrough } from '../types';
 
 export function choices(correct: string, distractors: string[], id: string): Choice[] {
   const all = [correct, ...distractors.slice(0, 3)];
@@ -26,8 +26,8 @@ export function makeQ(opts: {
   difficulty?: Difficulty;
   citation?: string;
   type?: QuestionType;
-  calcKind?: string;
-  lookupAuthorityId?: string;
+  calcProblem?: CalcProblem;
+  lookupAuthorityId?: AuthorityId;
   numericAnswer?: number;
   numericTolerance?: number;
 }): Question {
@@ -53,7 +53,7 @@ export function makeQ(opts: {
     conceptIds: [],
     walkthrough,
     trapNote: opts.trap,
-    calcKind: opts.calcKind,
+    calcProblem: opts.calcProblem,
     lookupAuthorityId: opts.lookupAuthorityId,
     numericAnswer: opts.numericAnswer,
     numericTolerance: opts.numericTolerance,
