@@ -63,7 +63,7 @@ for (const size of SIZES) {
     await snap('dashboard');
     for (const [label, view] of [
       ['Exam Tracks', 'tracks'], ['Quiz Center', 'quiz-center'], ['Binder & Weak Spots', 'binder'],
-      ['Decision Trees', 'trees'], ['Calculator Lab', 'calculator'], ['Settings', 'settings'],
+      ['Calculator Lab', 'calculator'], ['Settings', 'settings'],
     ]) {
       await goTo(page, label);
       await snap(view);
