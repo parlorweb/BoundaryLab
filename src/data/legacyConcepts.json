@@ -1,0 +1,355 @@
+[
+  {
+    "id": "c1",
+    "topicId": "t1",
+    "slug": "law-of-sines",
+    "name": "Law of Sines",
+    "summary": "Solves triangles when one side and two angles (ASA/AAS) or two sides and an opposite angle (SSA) are known.",
+    "formula": "a/sin(A) = b/sin(B) = c/sin(C)",
+    "isActive": true
+  },
+  {
+    "id": "c8",
+    "topicId": "t1",
+    "slug": "law-of-cosines",
+    "name": "Law of Cosines",
+    "summary": "Solves triangles given two sides and the included angle (SAS) or three sides (SSS).",
+    "formula": "c² = a² + b² - 2ab cos(C)",
+    "isActive": true
+  },
+  {
+    "id": "c9",
+    "topicId": "t1",
+    "slug": "herons-formula",
+    "name": "Heron's Formula",
+    "summary": "Calculates the area of a triangle given all three side lengths.",
+    "formula": "Area = sqrt(s(s-a)(s-b)(s-c)) where s=(a+b+c)/2",
+    "isActive": true
+  },
+  {
+    "id": "c2",
+    "topicId": "t1",
+    "slug": "bearing-quadrant",
+    "name": "Bearing Quadrant",
+    "summary": "Converting between 0-360 azimuths and quadrant bearings (NE, SE, SW, NW).",
+    "formula": "Az 0-90: NE; 90-180: S(180-Az)E; 180-270: S(Az-180)W; 270-360: N(360-Az)W",
+    "isActive": true
+  },
+  {
+    "id": "c16",
+    "topicId": "t1",
+    "slug": "triangle-area",
+    "name": "Triangle Area",
+    "summary": "Basic geometric area calculation for triangles.",
+    "formula": "Area = 1/2 * b * h",
+    "isActive": true
+  },
+  {
+    "id": "c17",
+    "topicId": "t1",
+    "slug": "radians-degrees",
+    "name": "Radians & Degrees",
+    "summary": "Conversion between angular measurement systems.",
+    "formula": "Rad = Deg × (π / 180)",
+    "isActive": true
+  },
+  {
+    "id": "c3",
+    "topicId": "t2",
+    "slug": "compass-rule",
+    "name": "Compass Rule",
+    "summary": "Distributes closure error proportional to the length of each course.",
+    "formula": "Correction = -(Total Error × Course Length / Total Perimeter)",
+    "isActive": true
+  },
+  {
+    "id": "c10",
+    "topicId": "t2",
+    "slug": "leoc",
+    "name": "Linear Error of Closure",
+    "summary": "The vector distance between the starting and calculated end point of a closed traverse.",
+    "formula": "LEOC = sqrt((ΣLat)² + (ΣDep)²)",
+    "isActive": true
+  },
+  {
+    "id": "c11",
+    "topicId": "t2",
+    "slug": "latitude-departure",
+    "name": "Latitude & Departure",
+    "summary": "Converting polar components to rectangular components.",
+    "formula": "Lat = Dist × cos(Brg); Dep = Dist × sin(Brg)",
+    "isActive": true
+  },
+  {
+    "id": "c18",
+    "topicId": "t2",
+    "slug": "relative-error",
+    "name": "Relative Error",
+    "summary": "The ratio of linear misclosure to the total perimeter.",
+    "formula": "Precision = 1 : (Perimeter / LEOC)",
+    "isActive": true
+  },
+  {
+    "id": "c19",
+    "topicId": "t2",
+    "slug": "azimuth-conversion",
+    "name": "Azimuth Conversion",
+    "summary": "Switching between North-based and South-based azimuths.",
+    "isActive": true
+  },
+  {
+    "id": "c20",
+    "topicId": "t2",
+    "slug": "closure-error",
+    "name": "Closure Error",
+    "summary": "The total vector of error in a closed traverse.",
+    "isActive": true
+  },
+  {
+    "id": "c6",
+    "topicId": "t3",
+    "slug": "standard-deviation",
+    "name": "Standard Deviation",
+    "summary": "A measure of precision for a set of random observations.",
+    "formula": "σ = sqrt(Σ(v²) / (n-1))",
+    "isActive": true
+  },
+  {
+    "id": "c12",
+    "topicId": "t3",
+    "slug": "error-propagation",
+    "name": "Error Propagation",
+    "summary": "Determining the error in a calculated value based on the errors of its components.",
+    "formula": "E_total = sqrt(e1² + e2² + ... + en²)",
+    "isActive": true
+  },
+  {
+    "id": "c13",
+    "topicId": "t3",
+    "slug": "curvature-refraction",
+    "name": "Curvature & Refraction",
+    "summary": "Correction for the Earth's curvature and atmospheric refraction.",
+    "formula": "C+R = 0.0206 × d² (d in thousands of feet)",
+    "isActive": true
+  },
+  {
+    "id": "c21",
+    "topicId": "t3",
+    "slug": "random-systematic-blunders",
+    "name": "Error Types",
+    "summary": "Classification of errors into Random, Systematic, and Blunders.",
+    "isActive": true
+  },
+  {
+    "id": "c22",
+    "topicId": "t3",
+    "slug": "significant-figures",
+    "name": "Significant Figures",
+    "summary": "Rules for precision and rounding in engineering calculations.",
+    "isActive": true
+  },
+  {
+    "id": "c4",
+    "topicId": "t4",
+    "slug": "unwritten-rights",
+    "name": "Unwritten Rights",
+    "summary": "Transfer of title without a written deed through long-term possession.",
+    "formula": "OCEAN: Open, Continuous, Exclusive, Adverse, Notorious",
+    "isActive": true
+  },
+  {
+    "id": "c14",
+    "topicId": "t4",
+    "slug": "senior-rights",
+    "name": "Senior Rights",
+    "summary": "The first person to receive title from a common grantor has a superior claim.",
+    "formula": "Senior Deed > Junior Deed",
+    "isActive": true
+  },
+  {
+    "id": "c23",
+    "topicId": "t4",
+    "slug": "monuments-vs-measurements",
+    "name": "Monuments vs Measurements",
+    "summary": "The legal hierarchy of evidence in boundary retracement.",
+    "isActive": true
+  },
+  {
+    "id": "c7",
+    "topicId": "t5",
+    "slug": "section-layout",
+    "name": "Section Numbering",
+    "summary": "The grid numbering system for sections within a 36-section township.",
+    "formula": "Start NE (1), snake west to 6, south to 7, east to 12...",
+    "isActive": true
+  },
+  {
+    "id": "c5",
+    "topicId": "t5",
+    "slug": "meander-corners",
+    "name": "Meander Corners",
+    "summary": "Established at the intersection of township or section lines with navigable water bodies.",
+    "isActive": true
+  },
+  {
+    "id": "c15",
+    "topicId": "t5",
+    "slug": "single-proportion",
+    "name": "Single Proportion",
+    "summary": "Method for restoring lost corners on a line.",
+    "formula": "D_new = D_orig × (Total_new / Total_orig)",
+    "isActive": true
+  },
+  {
+    "id": "c24",
+    "topicId": "t5",
+    "slug": "aliquot-parts",
+    "name": "Aliquot Parts",
+    "summary": "The fractional subdivision of a section based on halves and quarters.",
+    "isActive": true
+  },
+  {
+    "id": "cor1a",
+    "topicId": "or1",
+    "slug": "blm-manual-2009",
+    "name": "BLM Manual 2009",
+    "summary": "Manual of Surveying Instructions — monument hierarchy, proportioning, retracement procedures.",
+    "isActive": true
+  },
+  {
+    "id": "cor1b",
+    "topicId": "or1",
+    "slug": "dlc-history",
+    "name": "Donation Land Claims",
+    "summary": "Oregon DLC history, boundaries, Willamette Meridian, interaction with PLSS.",
+    "isActive": true
+  },
+  {
+    "id": "cor1c",
+    "topicId": "or1",
+    "slug": "township-section-mechanics",
+    "name": "Township & Section Mechanics",
+    "summary": "Township exteriors, section subdivision, corner types, restoration methods.",
+    "isActive": true
+  },
+  {
+    "id": "cor2a",
+    "topicId": "or2",
+    "slug": "ors-92-subdivisions",
+    "name": "ORS 92 Subdivisions",
+    "summary": "Subdivision and partition statutes — definitions, plat requirements, monumentation.",
+    "isActive": true
+  },
+  {
+    "id": "cor2b",
+    "topicId": "or2",
+    "slug": "ors-209-county-surveyors",
+    "name": "ORS 209 County Surveyors",
+    "summary": "County surveyor duties, survey filing requirements, monument protection.",
+    "isActive": true
+  },
+  {
+    "id": "cor2c",
+    "topicId": "or2",
+    "slug": "ors-672-oar-820",
+    "name": "ORS 672 / OAR 820",
+    "summary": "Licensure, OSBEELS rules, professional practice standards.",
+    "isActive": true
+  },
+  {
+    "id": "cor2d",
+    "topicId": "or2",
+    "slug": "exam-strategy",
+    "name": "Open-Book Strategy",
+    "summary": "Tab placement, retrieval speed, citation lookup under time pressure.",
+    "isActive": true
+  },
+  {
+    "id": "cor3a",
+    "topicId": "or3",
+    "slug": "metes-bounds-writing",
+    "name": "Metes & Bounds Writing",
+    "summary": "Caption, POB, courses & distances, closure, containing clause.",
+    "isActive": true
+  },
+  {
+    "id": "cor3b",
+    "topicId": "or3",
+    "slug": "curve-data",
+    "name": "Curve Data Requirements",
+    "summary": "Oregon curve labeling requirements — radius, arc, chord, delta, tangent.",
+    "isActive": true
+  },
+  {
+    "id": "cor3c",
+    "topicId": "or3",
+    "slug": "aliquot-descriptions",
+    "name": "Aliquot & DLC Descriptions",
+    "summary": "Aliquot part calls, DLC references, strip descriptions.",
+    "isActive": true
+  },
+  {
+    "id": "cor4a",
+    "topicId": "or4",
+    "slug": "adverse-possession-or",
+    "name": "Adverse Possession (OR)",
+    "summary": "ORS 105.620 — honest belief, 10-year period, elements, color of title vs. claim of right.",
+    "isActive": true
+  },
+  {
+    "id": "cor4b",
+    "topicId": "or4",
+    "slug": "prescription-acquiescence",
+    "name": "Prescription & Acquiescence",
+    "summary": "Prescriptive easements, boundary by acquiescence, practical location.",
+    "isActive": true
+  },
+  {
+    "id": "cor4c",
+    "topicId": "or4",
+    "slug": "accretion-avulsion",
+    "name": "Accretion & Avulsion",
+    "summary": "Acts of nature — gradual vs. sudden changes to riparian boundaries.",
+    "isActive": true
+  },
+  {
+    "id": "cor4d",
+    "topicId": "or4",
+    "slug": "case-law-reading",
+    "name": "Case Law Reading",
+    "summary": "Reading short court decisions — identifying parties, facts, holding.",
+    "isActive": true
+  },
+  {
+    "id": "cor5a",
+    "topicId": "or5",
+    "slug": "ocrs-zones",
+    "name": "OCRS / State Plane",
+    "summary": "Oregon Coordinate Reference System zones, low-distortion projections, SB 877.",
+    "isActive": true
+  },
+  {
+    "id": "cor5b",
+    "topicId": "or5",
+    "slug": "nad83-navd88",
+    "name": "NAD 83 / NAVD 88",
+    "summary": "Horizontal and vertical datums, geoid models, datum transformations.",
+    "isActive": true
+  },
+  {
+    "id": "cor5c",
+    "topicId": "or5",
+    "slug": "gps-techniques",
+    "name": "GPS/GNSS Techniques",
+    "summary": "RTK, static, ORGN network, base station procedures, error sources.",
+    "isActive": true
+  },
+  {
+    "id": "c25",
+    "topicId": "t5",
+    "slug": "township-range-section",
+    "name": "Township/Range System",
+    "summary": "The primary organizational units of the PLSS.",
+    "isActive": true
+  }
+]

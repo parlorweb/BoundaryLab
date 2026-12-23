@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# BoundaryLab
 
-# Run and deploy your AI Studio app
+Land surveying licensure learning center for the NCEES FS, NCEES PS, and Oregon OSBEELS state-specific PLS exams.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/drive/11U036A5b5UEdXPs6DW5wd1qVhkX1NPLe
+```bash
+npm install
+npm run dev
+```
 
-## Run Locally
+Open the URL Vite prints (default `http://127.0.0.1:5173`). Progress, spaced-repetition queues, binder tabs, and settings persist in `localStorage`. No API keys or database are required.
 
-**Prerequisites:**  Node.js
+## Scripts
 
+- `npm run dev` — local app
+- `npm run typecheck` — TypeScript
+- `npm test` — math, SM-2, and question-bank tests
+- `npm run build` — typecheck + production build
+- `npm run preview` — serve the production build
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## What is inside
+
+- Exam tracks for FS, PS, and Oregon PLS, with room to add other state modules
+- Spaced repetition (SM-2), guided walkthroughs, mistake clinic, and timed mock exams
+- Decision trees for lost/obliterated corners, hierarchy of calls, grid/ground, curves, and Oregon statutes
+- Calculator lab with RPN/algebraic practice, keystroke coaching, and speed drills
+- Binder crosswalk for open-book Oregon lookup practice

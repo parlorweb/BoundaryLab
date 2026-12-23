@@ -1,1 +1,0 @@
-// Next.js configuration removed to revert to SPA structure.

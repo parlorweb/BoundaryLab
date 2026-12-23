@@ -1,0 +1,406 @@
+[
+  {
+    "id": "r-osbeels",
+    "title": "OSBEELS — Licensing & Exam Info",
+    "category": "Official",
+    "url": "https://www.oregon.gov/osbeels/obtaining/Pages/Licensing-Exam-Information.aspx",
+    "description": "Registration, dates, and requirements. Exam offered twice a year.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-syllabus",
+    "title": "Oregon PLS Exam Syllabus (PDF)",
+    "category": "Official",
+    "url": "https://www.oregon.gov/osbeels/Documents/Syllabus/OR%20Specific%20Land%20Surveying%20Syllabus%20EDITED%2012-01-2025.pdf",
+    "description": "Official OSBEELS exam syllabus — the blueprint for what you'll be tested on.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-breakdown",
+    "title": "Exam Breakdown (Google Drive)",
+    "category": "Official",
+    "url": "https://drive.google.com/drive/folders/1SoATwizpUMU-YvOYxSn8-GwcU_Gk5hEo",
+    "description": "PLSO-compiled exam topic breakdown and study guidance.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ncees",
+    "title": "NCEES FS Reference Handbook",
+    "category": "Official",
+    "url": "https://ncees.org",
+    "description": "The primary reference allowed during the FS exam.",
+    "examIds": [
+      "fs"
+    ]
+  },
+  {
+    "id": "r-ors",
+    "title": "Oregon Revised Statutes (ORS)",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx",
+    "description": "Full ORS — always use the CURRENT version.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-oar",
+    "title": "Oregon Administrative Rules (OAR)",
+    "category": "Statutes",
+    "url": "https://secure.sos.state.or.us/oard/processLogin.action",
+    "description": "Official OAR database hosted by the Secretary of State.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors92",
+    "title": "ORS 92 — Subdivisions & Partitions",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors092.html",
+    "description": "Plat requirements, monumentation, definitions.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors93",
+    "title": "ORS 93 — Conveyancing & Recording",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors093.html",
+    "description": "Deed and recording requirements.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors105",
+    "title": "ORS 105 — Property Rights (Adverse Possession)",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors105.html",
+    "description": "Adverse possession (105.620), honest belief test.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors209",
+    "title": "ORS 209 — County Surveyors",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors209.html",
+    "description": "Survey filing (209.250), monument protection, right of entry.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors672",
+    "title": "ORS 672 — Engineers & Land Surveyors",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors672.html",
+    "description": "Licensure, OSBEELS authority, professional practice.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-oar820",
+    "title": "OAR 820 — OSBEELS Rules",
+    "category": "Statutes",
+    "url": "https://secure.sos.state.or.us/oard/displayChapterRules.action?selectedChapter=6",
+    "description": "Administrative rules for surveying practice & discipline.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-blm",
+    "title": "BLM Manual of Surveying Instructions (2009)",
+    "category": "Books",
+    "url": "https://www.blm.gov",
+    "description": "The fundamental PLSS guide. PDF available. ISBN 9780615348308.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-blm-lost",
+    "title": "BLM Lost & Obliterated Corners",
+    "category": "Books",
+    "url": "https://drive.google.com/drive/folders/12q30XzMtfQH5438Qn34ZZWTyMBQi4N20",
+    "description": "Corner restoration reference. PDF available via PLSO Google Drive.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-harbin",
+    "title": "Surveyor Reference Manual — Harbin",
+    "category": "Books",
+    "url": "#",
+    "description": "Comprehensive exam prep. ISBN 9781591261742.",
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "r-vansickle",
+    "title": "Surveying Solved Problems — Van Sickle",
+    "category": "Books",
+    "url": "#",
+    "description": "FS & PS worked problems. ISBN 9781591264873.",
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "r-wattles",
+    "title": "Writing Legal Descriptions — Wattles",
+    "category": "Books",
+    "url": "#",
+    "description": "Legal description writing guide. ISBN 9780960696284.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-brown",
+    "title": "Brown's Boundary Control & Legal Principles",
+    "category": "Books",
+    "url": "#",
+    "description": "Boundary law reference. ISBN 9781118431436.",
+    "examIds": [
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-blacks",
+    "title": "Black's Law Dictionary — Garner",
+    "category": "Books",
+    "url": "#",
+    "description": "Legal definitions. ISBN 9780314613004.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-white",
+    "title": "Casebook of Oregon DLCs — C. Albert White",
+    "category": "Books",
+    "url": "https://store2284171.ecwid.com/A-Casebook-of-Oregon-Donation-Land-Claims-By-C-Albert-White-p24939274",
+    "description": "Oregon Donation Land Claim history & casework.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-gd-legal",
+    "title": "Legal Descriptions (PLSO Drive)",
+    "category": "PLSO Drive",
+    "url": "https://drive.google.com/drive/folders/1hqkmWgmXZJYjRNV0JAJK3eyBZ_FIfaBR",
+    "description": "Sample legal descriptions recorded in Oregon + boundary references.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-gd-blm",
+    "title": "BLM PDFs (PLSO Drive)",
+    "category": "PLSO Drive",
+    "url": "https://drive.google.com/drive/folders/12q30XzMtfQH5438Qn34ZZWTyMBQi4N20",
+    "description": "BLM Manual PDF + corner restoration reference.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-gd-geodetic",
+    "title": "Geodetic / OCRS (PLSO Drive)",
+    "category": "PLSO Drive",
+    "url": "https://drive.google.com/drive/folders/1kGroVOLx69bxvHkG_Oua3aqYAYrgcReG",
+    "description": "OCRS Handbook, GNSS info, map projection references.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-gd-water",
+    "title": "Water Boundaries (PLSO Drive)",
+    "category": "PLSO Drive",
+    "url": "https://drive.google.com/drive/folders/1HHievIu6BmUNUbsu41r3vGSmWdDp-fua",
+    "description": "Historical water boundary resources for Oregon.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ocrs",
+    "title": "OCRS Handbook (ODOT)",
+    "category": "Geodetic",
+    "url": "https://www.oregon.gov/ODOT/ETA/Pages/OCRS.aspx",
+    "description": "Oregon Coordinate Reference System — low-distortion projections, SB 877.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-plso",
+    "title": "PLSO PLS Exam Study Hub",
+    "category": "Community",
+    "url": "https://plso.org/PLS-Exam-Study",
+    "description": "PLSO & OrYSN compiled study resources for the Oregon PLS exam.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-dzign",
+    "title": "D'Zign Surveying Solutions (HP 35s)",
+    "category": "Calculator",
+    "url": "https://www.calculatorsource.com/dz-35s-survey.html",
+    "description": "Best beginner HP 35s program guide. Programs build on each other, includes sample problems. Recommended #1 by most surveyors. (~$30)",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-easycogo",
+    "title": "Easycogo HP 35s Programs",
+    "category": "Calculator",
+    "url": "https://www.easycogo.com/hp35s.htm",
+    "description": "Feature-rich: menu system, 350-point storage, traverse chaining, curve traverse. (~$50)",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-mndot",
+    "title": "MnDOT HP-35s Program Suite (FREE)",
+    "category": "Calculator",
+    "url": "https://www.dot.state.mn.us/surveying/software/hp35s-programs.pdf",
+    "description": "FREE comprehensive PDF. Inverse, intersections, traverse, curves, resections. Best free option.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-foose",
+    "title": "Jason Foose / American Surveyor HP 35s Series (FREE)",
+    "category": "Calculator",
+    "url": "https://cdn.ymaws.com/www.mnsurveyor.com/resource/resmgr/2020-annual-meeting/hp_35s_calculator_article_co.pdf",
+    "description": "FREE multi-part series teaching HP 35s programming. Traverse, curve traverse, COGO from scratch.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-wollindina",
+    "title": "Wollindina HP-35s Collection (FREE PDFs)",
+    "category": "Calculator",
+    "url": "https://www.wollindina.com/index.php/hp-calculators/hp-35s-calculator",
+    "description": "FREE: closure with area, triangles, resection, Crandall adjustment. Well-documented.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-hp33s",
+    "title": "HP 33s/35s Surveyor Programs",
+    "category": "Calculator",
+    "url": "https://www.hp33ssurveyor.com/",
+    "description": "Programs for HP 33s and 35s with video tutorials. South azimuth option. (~$40)",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-manual",
+    "title": "HP 35s Official User Manual (PDF)",
+    "category": "Calculator",
+    "url": "https://support.hp.com/us-en/product/hp-35s-scientific-calculator/3226058/manuals",
+    "description": "Official HP 35s guide — programming, flag registers, subroutines, all keystroke sequences.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-ti36x-guide",
+    "title": "TI-36X Pro Reference Guide (NCEES Approved)",
+    "category": "Calculator",
+    "url": "https://education.ti.com/en/guidebook/details/en/DC02EEDDB46140A38804E5E9FCBB51A8/ti36xpro",
+    "description": "TI-36X Pro is NCEES-approved for FS/PS. Not programmable but handles DMS, trig, stats, complex numbers.",
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "r-book-brown",
+    "title": "Brown's Boundary Control and Legal Principles",
+    "category": "Books",
+    "url": "https://www.amazon.com/dp/1118431430",
+    "description": "Standard boundary law reference. Hierarchy of calls, monuments, senior/junior rights, retracement. ISBN 9781118431436.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-book-blacks",
+    "title": "Black's Law Dictionary",
+    "category": "Books",
+    "url": "https://www.amazon.com/dp/031498741X",
+    "description": "Essential legal dictionary for open-book Oregon exam. Adverse possession, easement, conveyance. ISBN 9780314613004.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors12",
+    "title": "ORS 12 — Limitations of Actions",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors012.html",
+    "description": "Statute of limitations — adverse possession and prescriptive easement timing.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors271",
+    "title": "ORS 271 — Public Ways and Works",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors271.html",
+    "description": "Vacation of streets, ROW abandonment. Plat and boundary relevance.",
+    "examIds": [
+      "or"
+    ]
+  }
+]

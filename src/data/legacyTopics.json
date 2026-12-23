@@ -1,0 +1,156 @@
+[
+  {
+    "id": "t1",
+    "slug": "math-trig",
+    "name": "Math & Trig",
+    "description": "Fundamental mathematics, trigonometry, and geometry for surveying.",
+    "sortOrder": 1,
+    "isActive": true,
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "t2",
+    "slug": "traverse-cogo",
+    "name": "Traverse/COGO",
+    "description": "Coordinate geometry, traverse calculations, and closure.",
+    "sortOrder": 2,
+    "isActive": true,
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "t3",
+    "slug": "error-adjustments",
+    "name": "Error & Adjustments",
+    "description": "Measurement theory, error propagation, and adjustments.",
+    "sortOrder": 3,
+    "isActive": true,
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "t4",
+    "slug": "boundary-law",
+    "name": "Boundary Law Basics",
+    "description": "Legal principles, evidence, and property law.",
+    "sortOrder": 4,
+    "isActive": true,
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "t5",
+    "slug": "plss",
+    "name": "PLSS",
+    "description": "Public Land Survey System layout, numbering, and restoration.",
+    "sortOrder": 5,
+    "isActive": true,
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "t6",
+    "slug": "instrumentation",
+    "name": "Instrumentation & Field",
+    "description": "GNSS/GPS, total stations, levels, and field procedures.",
+    "sortOrder": 6,
+    "isActive": true,
+    "examIds": [
+      "fs"
+    ]
+  },
+  {
+    "id": "t7",
+    "slug": "geodesy-datums",
+    "name": "Geodesy & Datums",
+    "description": "Coordinate systems, datums, projections, and geoid models.",
+    "sortOrder": 7,
+    "isActive": true,
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "t8",
+    "slug": "ps-practice",
+    "name": "PS Practice & Standards",
+    "description": "ALTA/NSPS surveys, construction surveys, route surveys, and plats.",
+    "sortOrder": 8,
+    "isActive": true,
+    "examIds": [
+      "ps"
+    ]
+  },
+  {
+    "id": "or1",
+    "slug": "or-plss-dlc",
+    "name": "Item 1: PLSS & DLCs",
+    "description": "US Public Land Survey System including Donation Land Claims. BLM Manual of Surveying Instructions 2009.",
+    "sortOrder": 9,
+    "isActive": true,
+    "examIds": [
+      "or"
+    ],
+    "weight": 20
+  },
+  {
+    "id": "or2",
+    "slug": "or-statutes-rules",
+    "name": "Item 2: OR Statutes & Rules",
+    "description": "Oregon Revised Statutes and Oregon Administrative Rules. ORS 92, 105, 209, 672; OAR 820. Must cite specific statutes.",
+    "sortOrder": 10,
+    "isActive": true,
+    "examIds": [
+      "or"
+    ],
+    "weight": 20
+  },
+  {
+    "id": "or3",
+    "slug": "or-legal-descriptions",
+    "name": "Item 3: Property Descriptions",
+    "description": "Writing and interpreting legal descriptions — captions, metes & bounds, curves, aliquot parts, DLC references.",
+    "sortOrder": 11,
+    "isActive": true,
+    "examIds": [
+      "or"
+    ],
+    "weight": 20
+  },
+  {
+    "id": "or4",
+    "slug": "or-unwritten-transfers",
+    "name": "Item 4: Unwritten Transfers",
+    "description": "Adverse possession, prescription, acquiescence, acts of nature. ORS 105.620. May include short case law documents.",
+    "sortOrder": 12,
+    "isActive": true,
+    "examIds": [
+      "or"
+    ],
+    "weight": 20
+  },
+  {
+    "id": "or5",
+    "slug": "or-datums-gps-ocrs",
+    "name": "Item 5: Datums, GPS & OCRS",
+    "description": "Horizontal/vertical datums, geodesy, map projections, Oregon Coordinate Reference System, GPS techniques.",
+    "sortOrder": 13,
+    "isActive": true,
+    "examIds": [
+      "or"
+    ],
+    "weight": 20
+  }
+]

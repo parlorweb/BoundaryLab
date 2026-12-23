@@ -1,1 +1,0 @@
-// Reverted to root index.html and index.tsx.
