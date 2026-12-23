@@ -2,6 +2,8 @@ import type { BrassCap as Cap } from '../types';
 
 const C = 150;
 const LEADING = 25;
+/** Advance of one 17px JetBrains Mono character. */
+const CHAR = 10.2;
 const COMPASS = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'];
 
 interface Mark { text: string; x: number; y: number }
@@ -46,6 +48,10 @@ export function BrassCap({ cap }: { cap: Cap }) {
         {cap.lines && <path className="cap-line" d="M24 150H276" />}
         {cap.lines === 'cross' && <path className="cap-line" d="M150 62V216" />}
         {cap.lines === 'teeSouth' && <path className="cap-line" d="M150 150V194" />}
+        {layout(cap).filter((mark) => mark.y === C).map(({ text, x }) => {
+          const width = text.length * CHAR + 12;
+          return <rect key={x} className="cap-gap" x={x - width / 2} y={C - 12} width={width} height="24" />;
+        })}
         {layout(cap).map((mark) => <text key={`${mark.x}-${mark.y}`} x={mark.x} y={mark.y}>{spaced(mark.text)}</text>)}
         {cap.arrow && <Arrow {...cap.arrow} />}
       </svg>

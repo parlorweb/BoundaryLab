@@ -414,6 +414,7 @@ a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickn
 .cap figcaption { max-width: 22ch; padding-bottom: var(--s2); font-size: var(--text-sm); color: var(--ink-2); }
 .cap-rim { fill: var(--recess); stroke: var(--ink); stroke-width: 1.5; }
 .cap-face { fill: var(--surface); stroke: var(--line-control); stroke-width: 1; }
+.cap-gap { fill: var(--surface); }
 .cap-line { stroke: var(--line-control); stroke-width: 1.5; }
 .cap-arrow { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .cap text {
@@ -423,10 +424,6 @@ a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickn
   text-anchor: middle;
   dominant-baseline: central;
   fill: var(--ink);
-  stroke: var(--surface);
-  stroke-width: 8;
-  stroke-linejoin: round;
-  paint-order: stroke;
 }
 
 .answers { display: grid; gap: 10px; }
