@@ -228,6 +228,23 @@ a { color: var(--accent); }
 }
 .progress { height: 8px; background: var(--surface3); border-radius: 99px; overflow: hidden; }
 .progress > span { display: block; height: 100%; background: linear-gradient(90deg, #e07a5f, #f0a090); }
+.hint-panel {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: var(--accent-soft);
+  color: var(--text);
+}
+.hint-panel strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--accent);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.hint-panel p { margin: 0; line-height: 1.45; }
 .tip {
   display: flex;
   gap: 10px;

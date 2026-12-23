@@ -481,7 +481,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "multi",
     "prompt": "Which are required for Adverse Possession (OCEAN)? Select two.",
     "explanation": "OCEAN: Open, Continuous, Exclusive, Adverse, Notorious.",
-    "hint": "Think of the acronym.",
+    "hint": "OCEAN names the adverse-possession elements: open, continuous, exclusive, adverse, and notorious.",
     "source": "Set A",
     "choices": [
       {
@@ -859,7 +859,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "What is the value of sin(60°)?",
     "explanation": "sin(60°) = √3/2 ≈ 0.866.",
-    "hint": "Special angle.",
+    "hint": "sin(60°) is a special-angle value: √3/2, not 1/2.",
     "source": "Batch",
     "choices": [
       {
@@ -1345,7 +1345,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Which error type results from instrument miscalibration?",
     "explanation": "Systematic errors follow predictable patterns.",
-    "hint": "Think predictable bias.",
+    "hint": "Instrument miscalibration produces a repeatable bias, which is a systematic error.",
     "source": "Batch",
     "choices": [
       {
@@ -3561,7 +3561,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Which two primary sources are authoritative for Oregon licensure and surveying practice?",
     "explanation": "ORS (Oregon Revised Statutes) and OAR (Oregon Administrative Rules) are the two authoritative sources.",
-    "hint": "Think statutes and rules.",
+    "hint": "Oregon practice authority is split between the statutes and the administrative rules.",
     "source": "ORS-OAR-Kit1",
     "citation": "ORS 672; OAR 820",
     "choices": [
@@ -3617,7 +3617,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "What OAR chapter number governs the practice of land surveying in Oregon?",
     "explanation": "OAR Chapter 820 contains the rules governing engineering and land surveying practice, administered by OSBEELS.",
-    "hint": "Think OSBEELS rules chapter.",
+    "hint": "Land-surveying practice rules sit in the OAR chapter administered by OSBEELS, not in ORS 92.",
     "source": "ORS-OAR-Kit1",
     "citation": "OAR 820",
     "choices": [
@@ -3673,7 +3673,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "On an open-book Oregon exam, what is the best way to use your ORS/OAR printouts?",
     "explanation": "Use them to confirm wording and citations for answers you already roughly know — retrieval speed is key.",
-    "hint": "Retrieval speed is what matters on exam day.",
+    "hint": "Use the printouts to confirm wording and citations you already roughly know, not to learn the topic cold.",
     "source": "ORS-OAR-Kit1",
     "citation": "OSBEELS Exam Syllabus",
     "choices": [
@@ -3729,7 +3729,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Which is the correct Oregon source for official OAR text?",
     "explanation": "The Oregon Secretary of State website (secure.sos.state.or.us) hosts the official OAR database.",
-    "hint": "Official government source.",
+    "hint": "Official Oregon administrative rules are published by the Secretary of State, not a private reprint.",
     "source": "ORS-OAR-Kit1",
     "citation": "secure.sos.state.or.us/oard",
     "choices": [
@@ -3841,7 +3841,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "PLSO recommends bringing printed statutes/rules matching the exam syllabus. What is the most important attached instruction?",
     "explanation": "Statutes and rules change — always bring the CURRENT edition.",
-    "hint": "Laws change. Outdated printouts can cost you points.",
+    "hint": "Bring the current edition of the statutes and rules that match the exam syllabus.",
     "source": "ORS-OAR-Kit1",
     "citation": "plso.org/PLS-Exam-Study",
     "choices": [
@@ -3897,7 +3897,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "You see a question asking for a specific ORS/OAR reference but don't remember the number. Fastest move?",
     "explanation": "Use the OAR 820 table of contents as your search engine — scan headings for the relevant topic.",
-    "hint": "Use the table of contents as your search engine.",
+    "hint": "If you do not remember the ORS or OAR number, scan the table of contents for the topic heading.",
     "source": "ORS-OAR-Kit1",
     "citation": "OAR 820 TOC",
     "choices": [
@@ -3953,7 +3953,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Where does OSBEELS host the official Oregon-Specific Land Surveying exam syllabus?",
     "explanation": "The syllabus PDF is available on the Oregon.gov OSBEELS licensing exam information page.",
-    "hint": "Official .gov source.",
+    "hint": "The official Oregon-specific exam syllabus is posted on the OSBEELS pages at Oregon.gov.",
     "source": "ORS-OAR-Kit1",
     "citation": "oregon.gov/osbeels/obtaining/pages/licensing-exam-information",
     "choices": [
@@ -4009,7 +4009,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Under ORS 92, what is a \"lawfully established unit of land\"?",
     "explanation": "A lot or parcel created pursuant to ORS 92.010–92.192, or created in compliance with applicable planning/zoning/subdivision ordinances, or by deed if no such ordinances existed.",
-    "hint": "Check the definitions section of ORS 92.",
+    "hint": "ORS 92 defines a lawfully established unit of land in the definitions section, before the plat rules.",
     "source": "ORS-92-Seeds",
     "citation": "ORS 92.010(3)(a)",
     "choices": [
@@ -4121,7 +4121,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Before a tentative plan is approved, what does ORS 92.016 restrict?",
     "explanation": "ORS 92.016 prohibits the sale of or negotiation to sell any lot or parcel in the subdivision/partition before the tentative plan is approved.",
-    "hint": "Think about what a developer cannot do before approval.",
+    "hint": "ORS 92.016 restricts selling or negotiating to sell lots before the tentative plan is approved.",
     "source": "ORS-92-Seeds",
     "citation": "ORS 92.016",
     "choices": [
@@ -4345,7 +4345,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Under ORS 92.060, what must mark the initial point (point of beginning) of a plat?",
     "explanation": "The initial point must be on the exterior boundary and marked with galvanized iron pipe (≥¾\" ID, 30\" long) or iron/steel rod (≥⅝\" least dimension, 30\" long).",
-    "hint": "Think about monument materials and minimum dimensions.",
+    "hint": "ORS 92.060 specifies the pipe or rod, and the minimum length, required at the plat initial point.",
     "source": "ORS-92-Seeds",
     "citation": "ORS 92.060(1)",
     "choices": [
@@ -4793,7 +4793,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "What legal effect does monumentation of an original survey corner have, even if technical errors later surface?",
     "explanation": "Original monuments remain fixed in law; courts prioritize evidence of original positions over later-discovered technical errors.",
-    "hint": "Think about the finality of original surveys.",
+    "hint": "An original monument stays fixed in law even if a later measurement finds a technical error.",
     "source": "PLSS-Manual2009",
     "choices": [
       {
@@ -4902,7 +4902,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Why are water boundaries called \"ambulatory\"?",
     "explanation": "Ownership follows dynamic OHWM or mean high tide, which shifts as the water body changes.",
-    "hint": "Think about what happens when a river moves.",
+    "hint": "A water boundary moves with the ordinary high-water line or tide line as the water body changes.",
     "source": "PLSS-Manual2009",
     "choices": [
       {
@@ -5010,7 +5010,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "A proper Oregon legal description begins with what element before any courses and distances?",
     "explanation": "A legal description must start with a caption — a statement identifying the parcel by its relationship to a section, township, range, and county.",
-    "hint": "Pro Tip: Don't forget the caption.",
+    "hint": "Before the courses, an Oregon description identifies the parcel by section, township, range, and county.",
     "source": "PropertyDesc",
     "citation": "Oregon Deed Drafting Standards",
     "choices": [
@@ -5066,7 +5066,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "What is the standard closing clause at the end of a metes-and-bounds legal description?",
     "explanation": "After the courses return to the POB, the description ends with \"Containing ___ acres, more or less\" (or similar area statement).",
-    "hint": "Think about what comes after you return to the POB.",
+    "hint": "After the courses close on the point of beginning, the description states the contained area.",
     "source": "PropertyDesc",
     "citation": "Oregon Deed Drafting Standards",
     "choices": [
@@ -5178,7 +5178,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "When a legal description has conflicting calls, courts generally prioritize which type of evidence highest?",
     "explanation": "The standard hierarchy is: (1) natural monuments, (2) artificial monuments, (3) adjoiners/boundaries of record, (4) courses and distances, (5) area.",
-    "hint": "Think physical evidence on the ground.",
+    "hint": "When calls conflict, monuments and other physical evidence outrank measured distances and area.",
     "source": "PropertyDesc",
     "citation": "Oregon boundary law hierarchy",
     "choices": [
@@ -5290,7 +5290,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Oregon and Washington differ on curve labeling in legal descriptions. Which curve element does Oregon typically require that is not always required elsewhere?",
     "explanation": "Oregon requires delta (central angle), radius, arc length, chord bearing, and chord distance. The full set ensures the curve is fully defined on the plat.",
-    "hint": "Think about the minimum curve data per ORS 92.050(8).",
+    "hint": "Oregon plat curve data includes the central angle, radius, arc length, and chord bearing and length.",
     "source": "PropertyDesc",
     "citation": "ORS 92.050(8)",
     "choices": [
@@ -5682,7 +5682,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "What is the primary advantage of Oregon's low-distortion OCRS projections over legacy State Plane?",
     "explanation": "OCRS zones are scaled to regional terrain heights so grid distances closely match ground distances, minimizing the grid-to-ground correction.",
-    "hint": "Think about what causes grid vs. ground differences.",
+    "hint": "OCRS zones are scaled to local terrain so grid distances stay close to ground distances.",
     "source": "DatumsGPS",
     "citation": "ODOT OCRS page; SB 877 (2011)",
     "choices": [
@@ -5906,7 +5906,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "The Oregon Real-time GPS Network (ORGN) provides what service to surveyors?",
     "explanation": "ORGN is a network of permanent GNSS base stations across Oregon that provides real-time corrections for RTK surveying, eliminating the need for a surveyor's own base station.",
-    "hint": "Think about what eliminates the need for your own base.",
+    "hint": "ORGN is a statewide network of permanent GNSS base stations that broadcasts real-time corrections.",
     "source": "DatumsGPS",
     "citation": "ODOT ORGN; OCRS Toolkit",
     "choices": [
@@ -6671,7 +6671,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Which type of error is eliminated by taking equal numbers of foresight and backsight readings?",
     "explanation": "Collimation error (line-of-sight not parallel to the telescope axis) cancels when BS and FS distances are equal.",
-    "hint": "Think about balancing sight distances in leveling.",
+    "hint": "Equal foresight and backsight distances cancel collimation error in differential leveling.",
     "source": "Gen-FS-PS",
     "choices": [
       {
@@ -6725,7 +6725,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "A systematic error is one that:",
     "explanation": "Systematic errors follow a pattern and can be corrected by applying formulas, calibration, or field procedures. They accumulate in one direction.",
-    "hint": "Think constant bias, not random scatter.",
+    "hint": "A systematic error repeats in the same direction and can be modeled or calibrated out.",
     "source": "Gen-FS-PS",
     "choices": [
       {
@@ -6834,7 +6834,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "In a conflict between a monument and a measured distance, which controls?",
     "explanation": "The hierarchy of calls places natural monuments first, then artificial monuments, then adjoiners, then courses and distances, then area. Monuments control over distances.",
-    "hint": "Think about the hierarchy of calls in boundary law.",
+    "hint": "A found monument controls over a conflicting measured distance.",
     "source": "Gen-FS-PS",
     "choices": [
       {
@@ -7163,7 +7163,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Single proportionate measure is used to restore a corner on a line between two existing corners. Double proportion is used when:",
     "explanation": "Double proportion is used at the intersection of two lines (e.g., section corners at interior positions) where control exists in four directions.",
-    "hint": "Think about corners at the intersection of two survey lines.",
+    "hint": "Double proportion restores a corner controlled by intersecting lines in both cardinal directions.",
     "source": "Gen-FS-PS",
     "citation": "BLM Manual 2009",
     "choices": [
@@ -7757,7 +7757,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "What is the minimum positional tolerance for an ALTA/NSPS Land Title Survey?",
     "explanation": "The 2021 ALTA/NSPS Standards require a relative positional precision of 2 cm (0.07 ft) at the 95% confidence level.",
-    "hint": "Think centimeters, not tenths of a foot.",
+    "hint": "ALTA/NSPS relative positional precision is stated in centimeters at the 95% confidence level.",
     "source": "Gen-PS",
     "citation": "ALTA/NSPS 2021 Standards",
     "choices": [
@@ -8708,7 +8708,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "Which office is statutorily central to Oregon survey record maintenance and filing oversight at the county level?",
     "explanation": "County surveyor duties under ORS chapter 209 include maintaining survey records and related county surveying functions. Tax assessment mapping is different from survey record duties. OSBEELS licenses practitioners but does not maintain county archives. Circuit courts adjudicate disputes but do not perform routine filing.",
-    "hint": "Think ORS 209 duties, not licensing or taxation.",
+    "hint": "County survey records and filing oversight are county-surveyor duties under ORS 209.",
     "source": "ORS-209",
     "citation": "ORS 209.070; ORS 209.250",
     "choices": [
@@ -9125,7 +9125,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "multi",
     "prompt": "Select all that are generally associated with proving a prescriptive easement claim in Oregon.",
     "explanation": "Prescriptive easement requires open/notorious use, adverse/hostile use under claim of right, and continuity for the prescriptive period. Permission defeats adversity. A recorded deed grant is express easement creation, not unwritten transfer.",
-    "hint": "Think adverse use elements, not permission or express grant.",
+    "hint": "A prescriptive easement needs open, adverse, continuous use. Permission or a deed grant is a different theory.",
     "source": "Case-Law",
     "citation": "Thompson v. Scott, 270 Or 542 (1974)",
     "choices": [
@@ -10219,7 +10219,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "An easement that permits one person to do something on another's land is called:",
     "explanation": "An affirmative (positive) easement permits the holder to perform acts on another's land (e.g., cross it, run utilities). The land benefiting is the dominant estate; the burdened land is the servient estate.",
-    "hint": "Think \"permission to do\" vs \"prohibition from doing.\"",
+    "hint": "An easement that lets the holder do something on another's land is affirmative, not negative.",
     "source": "Browns-BCC",
     "choices": [
       {
@@ -10275,7 +10275,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "How many original boundary surveys can exist for a single parcel?",
     "explanation": "Law provides for only ONE original survey and description of a parcel. All subsequent surveys are retracements that follow the footsteps of the original surveyor. The original survey controls.",
-    "hint": "Think about the principle of retracement.",
+    "hint": "A parcel has one original survey. Later surveys retrace that original survey.",
     "source": "Browns-BCC",
     "choices": [
       {
@@ -10384,7 +10384,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "type": "single",
     "prompt": "In PLSS, townships are numbered in relation to a baseline. Which direction does township numbering increase?",
     "explanation": "Townships are numbered North and South from the baseline. Township 1 North is immediately north of the baseline.",
-    "hint": "Think of the baseline as 0.",
+    "hint": "Township numbers increase north and south from the baseline, starting at Township 1.",
     "source": "BLM Manual 2009",
     "choices": [
       {

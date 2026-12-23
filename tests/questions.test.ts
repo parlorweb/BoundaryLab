@@ -13,6 +13,8 @@ describe('question bank integrity', () => {
       ids.add(q.id);
       expect(q.prompt.length).toBeGreaterThan(8);
       expect(q.explanation.length).toBeGreaterThan(8);
+      expect(q.hint.trim().length, `${q.id} hint`).toBeGreaterThan(0);
+      expect(q.hint.trim(), `${q.id} hint`).not.toMatch(/^(think of the acronym|think statutes and rules|official government source|special angle)\.?$/i);
       expect(q.walkthrough.steps.length).toBeGreaterThan(0);
       expect(q.walkthrough.trap.length).toBeGreaterThan(0);
       const correct = q.choices.filter((c) => c.isCorrect);
@@ -20,6 +22,25 @@ describe('question bank integrity', () => {
       if (q.type === 'multi' || q.type === 'fill') expect(correct.length).toBeGreaterThan(0);
     }
     expect(QUESTIONS.length).toBeGreaterThan(280);
+  });
+
+  it('gives every question a non-empty, question-specific hint', () => {
+    const generic = /^(think of the acronym\.?|think statutes and rules\.?|official government source\.?|official \.gov source\.?|special angle\.?|retrieval speed is what matters on exam day\.?)$/i;
+    for (const exam of ['fs', 'ps', 'or'] as const) {
+      const pool = QUESTIONS.filter((q) => q.examIds.includes(exam));
+      expect(pool.length).toBeGreaterThan(20);
+      for (const q of pool) {
+        expect(q.hint.trim().length, q.id).toBeGreaterThan(0);
+        expect(generic.test(q.hint.trim()), `${q.id}: ${q.hint}`).toBe(false);
+      }
+    }
+    for (const item of ['or1', 'or2', 'or3', 'or4', 'or5']) {
+      for (const q of QUESTIONS.filter((question) => question.topicId === item)) {
+        expect(q.hint.trim().length, q.id).toBeGreaterThan(0);
+      }
+    }
+    const traverse = QUESTIONS.find((q) => q.prompt.includes('Traverse total length 2,750 ft'));
+    expect(traverse?.hint).toMatch(/perimeter|LEC|precision/i);
   });
 
   it('covers FS, PS, and every Oregon syllabus item', () => {

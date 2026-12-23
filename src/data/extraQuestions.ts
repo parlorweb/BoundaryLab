@@ -187,7 +187,7 @@ export const EXTRA_QUESTIONS: Question[] = [
     correct: 'A special flood hazard area with base flood elevations determined',
     distractors: ['An area of minimal flood hazard', 'A coastal high-hazard V zone', 'That the parcel is outside any mapped floodplain'],
     explanation: 'Zone AE is a special flood hazard area where base flood elevations have been determined. Zone X is moderate/minimal hazard; V/VE are coastal high hazard.',
-    hint: 'A vs X vs V.',
+    hint: 'FEMA zone letters distinguish high-risk flood areas from moderate- and minimal-risk areas.',
     trap: 'Treating AE as “no flood hazard.”',
     authority: 'FEMA flood zone designations',
     problemType: 'Floodplain identification',
