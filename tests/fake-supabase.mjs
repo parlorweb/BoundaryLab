@@ -19,7 +19,9 @@ const encode = (value) => Buffer.from(JSON.stringify(value)).toString('base64url
 export function fakeSupabase() {
   const users = new Map();
   const rows = new Map();
-  const server = { users, rows, google: false, confirmEmail: false, down: false, upserts: 0, requests: [] };
+  let tick = 0;
+  const stamp = () => `2026-12-23T18:00:00.${String(++tick).padStart(3, '0')}Z`;
+  const server = { users, rows, google: false, confirmEmail: false, down: false, upserts: 0, requests: [], writeDelay: 0 };
 
   server.addUser = (email, password) => {
     const user = {
@@ -71,15 +73,32 @@ export function fakeSupabase() {
       }
       case '/rest/v1/user_study_state': {
         const id = userOf(request);
+        const representation = (request.headers().prefer ?? '').includes('return=representation');
+        const shown = (row) => (representation ? [Object.fromEntries(Object.entries(row).reverse())] : []);
         if (request.method() === 'GET') {
           const row = rows.get(id);
           return { json: row ? [row] : [] };
         }
-        if (body.user_id !== id) return refuse(403, '42501');
-        server.upserts += 1;
-        // jsonb does not keep key order, so hand the keys back in another one.
-        rows.set(id, Object.fromEntries(Object.entries(body).reverse()));
-        return { status: 201 };
+        if (server.writeDelay) await new Promise((resolve) => setTimeout(resolve, server.writeDelay));
+        if (request.method() === 'POST') {
+          if (body.user_id !== id) return refuse(403, '42501');
+          if (rows.has(id)) return { status: 409, json: { code: '23505', message: 'duplicate key value violates unique constraint' } };
+          server.upserts += 1;
+          const row = { ...body, updated_at: stamp() };
+          // jsonb does not keep key order, so hand the keys back in another one.
+          rows.set(id, Object.fromEntries(Object.entries(row).reverse()));
+          return { status: 201, json: shown(rows.get(id)) };
+        }
+        if (request.method() === 'PATCH') {
+          const current = rows.get(id);
+          const expected = url.searchParams.get('updated_at')?.replace(/^eq\./, '');
+          if (!current || (expected && current.updated_at !== expected)) return { json: [] };
+          server.upserts += 1;
+          const row = { ...current, ...body, user_id: id, updated_at: stamp() };
+          rows.set(id, Object.fromEntries(Object.entries(row).reverse()));
+          return { json: shown(rows.get(id)) };
+        }
+        return refuse(405, 'method_not_allowed');
       }
       default:
         return refuse(404, 'not_found');

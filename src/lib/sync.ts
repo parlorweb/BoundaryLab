@@ -2,6 +2,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import type { AppSettings, BinderEntry, QuestionProgress, SessionRecord, StudyState } from '../types';
 import { CALCULATORS } from './keystrokes';
 import { defaultSettings, Storage } from './storage';
+import { scheduleSm2 } from './srs';
 
 // ---------- Reading untrusted state: a database row or a backup file ----------
 
@@ -174,6 +175,8 @@ export interface SyncOwner {
   /** Last time this browser matched the account, or the moment of sign-out. Later activity is guest activity. */
   at: string;
   base: SyncBase;
+  /** Full study state as it stood at sign-out. Guest work is the difference from this snapshot. */
+  held: StudyState;
 }
 
 export function readOwner(): SyncOwner | null {
@@ -181,45 +184,95 @@ export function readOwner(): SyncOwner | null {
     const saved: unknown = JSON.parse(localStorage.getItem(OWNER_KEY) ?? 'null');
     if (!isRecord(saved) || typeof saved.userId !== 'string' || !isDate(saved.at)) return null;
     const { binder, settings, theme } = readStudyState(saved.base);
-    return { userId: saved.userId, at: saved.at, base: { binder, settings, theme } };
+    const held = isRecord(saved.held) ? readStudyState(saved.held) : readStudyState(saved.base);
+    return { userId: saved.userId, at: saved.at, base: { binder, settings, theme }, held };
   } catch {
     return null;
   }
 }
 
-function saveOwner(userId: string, { binder, settings, theme }: SyncBase): void {
-  const owner: SyncOwner = { userId, at: new Date().toISOString(), base: { binder, settings, theme } };
+function saveOwner(userId: string, { binder, settings, theme }: SyncBase, held?: StudyState): void {
+  const previous = readOwner();
+  const owner = {
+    userId,
+    at: new Date().toISOString(),
+    base: { binder, settings, theme },
+    held: held ?? (previous?.userId === userId ? previous.held : readStudyState(null)),
+  };
   localStorage.setItem(OWNER_KEY, JSON.stringify(owner));
 }
 
 /** Everything studied after this moment, until the next sign-in, counts as guest activity. */
 export function markSignedOut(): void {
   const owner = readOwner();
-  if (owner) saveOwner(owner.userId, owner.base);
+  if (owner) saveOwner(owner.userId, owner.base, Storage.getStudyState());
+}
+
+/** Guest answers on a question the previous account already tried: keep only the new attempts. */
+function guestProgress(local: QuestionProgress, prior: QuestionProgress | undefined, since: string): QuestionProgress | null {
+  if (!prior) return time(local.lastSeenAt) > time(since) ? local : null;
+  const attempts = local.attempts - prior.attempts;
+  if (attempts <= 0) return null;
+  const correct = Math.min(attempts, Math.max(0, local.correct - prior.correct));
+  const scheduled = scheduleSm2(null, local.lastQuality, new Date(local.lastSeenAt));
+  return {
+    ...local,
+    attempts,
+    correct,
+    missed: correct < attempts,
+    ease: scheduled.ease,
+    intervalDays: scheduled.intervalDays,
+    repetitions: scheduled.repetitions,
+    dueAt: scheduled.dueAt,
+  };
+}
+
+/** Only the binder fields a guest actually changed. Unchanged fields from the previous account stay behind. */
+function guestBinder(local: StudyState['binder'], held: StudyState['binder']): StudyState['binder'] {
+  const next: StudyState['binder'] = {};
+  for (const [authorityId, entry] of Object.entries(local)) {
+    const was = held[authorityId];
+    if (!was) {
+      if (entry.binder || entry.tab || entry.notes) next[authorityId] = entry;
+      continue;
+    }
+    const binder = entry.binder !== was.binder ? entry.binder : '';
+    const tab = entry.tab !== was.tab ? entry.tab : '';
+    const notes = entry.notes !== was.notes ? entry.notes : '';
+    if (entry.binder !== was.binder || entry.tab !== was.tab || entry.notes !== was.notes) {
+      next[authorityId] = { authorityId, binder, tab, notes };
+    }
+  }
+  return next;
 }
 
 /**
  * What a guest added after another account signed out of this browser. Without this, the next person to
  * sign in on a shared computer would have the last person's answers merged into their account for good.
+ * Cumulative counts and unchanged binder fields stay with the previous account; only the guest's own
+ * delta is offered to the next one.
  */
 export function guestActivitySince(local: StudyState, owner: SyncOwner): StudyState {
   const after = (iso: string) => time(iso) > time(owner.at);
+  const held = owner.held;
   const settings = { ...defaultSettings, ...local.settings };
-  const before = { ...defaultSettings, ...owner.base.settings };
-  const changedBinder = Object.values(local.binder).filter((entry) => {
-    const was = owner.base.binder[entry.authorityId];
-    return !was || (['binder', 'tab', 'notes'] as const).some((name) => entry[name] !== was[name]);
-  });
+  const before = { ...defaultSettings, ...held.settings };
+  const progress: StudyState['progress'] = {};
+  for (const [key, record] of Object.entries(local.progress)) {
+    const guest = guestProgress(record, held.progress[key], owner.at);
+    if (guest) progress[key] = guest;
+  }
+  const heldSessions = new Set(held.sessions.map((session) => session.id));
   return {
-    progress: Object.fromEntries(Object.entries(local.progress).filter(([, p]) => after(p.lastSeenAt))),
-    sessions: local.sessions.filter((s) => after(s.startedAt)),
-    binder: Object.fromEntries(changedBinder.map((entry) => [entry.authorityId, entry])),
+    progress,
+    sessions: local.sessions.filter((session) => !heldSessions.has(session.id) && after(session.startedAt)),
+    binder: guestBinder(local.binder, held.binder),
     settings: {
       displayName: settings.displayName !== before.displayName ? settings.displayName : defaultSettings.displayName,
       calculator: settings.calculator !== before.calculator ? settings.calculator : defaultSettings.calculator,
       selectedExam: settings.selectedExam !== before.selectedExam ? settings.selectedExam : defaultSettings.selectedExam,
     },
-    theme: local.theme !== owner.base.theme ? local.theme : 'system',
+    theme: local.theme !== held.theme ? local.theme : 'system',
   };
 }
 
@@ -228,17 +281,19 @@ export function guestActivitySince(local: StudyState, owner: SyncOwner): StudySt
 export type SyncStatus = 'syncing' | 'synced' | 'offline' | 'error';
 
 const TABLE = 'user_study_state';
-const COLUMNS = 'progress, sessions, binder, settings, theme';
+const COLUMNS = 'progress, sessions, binder, settings, theme, updated_at';
 const DEBOUNCE_MS = 800;
 const RETRY_MS = 30_000;
 /** Coming back to the tab checks for work from other devices, but not more often than this. */
 const REFRESH_MS = 15_000;
+/** A stale `updated_at` means another device wrote; re-pull and merge this many times. */
+const WRITE_ATTEMPTS = 4;
 
 /**
  * Syncs one signed-in user. The browser copy is always written first by `Storage`; this only follows it.
  *
- * Every pass reads the account, merges, then writes. A plain write would drop whatever another device
- * saved since this one last looked.
+ * Every pass reads the account, merges, then writes only if `updated_at` is still the value that was
+ * read. A plain upsert would drop whatever another device saved in between, even after a fresh read.
  */
 export class StudySync {
   private timer: ReturnType<typeof setTimeout> | undefined;
@@ -326,31 +381,60 @@ export class StudySync {
 
   private async pass(): Promise<SyncStatus> {
     try {
-      const pulled = await this.client.from(TABLE).select(COLUMNS).eq('user_id', this.userId).retry(false).maybeSingle();
-      if (this.stopped) return 'offline';
-      if (pulled.error) return failure(pulled.status);
-      const remote = pulled.data ? readStudyState(pulled.data) : null;
+      for (let attempt = 0; attempt < WRITE_ATTEMPTS; attempt += 1) {
+        const pulled = await this.client.from(TABLE).select(COLUMNS).eq('user_id', this.userId).retry(false).maybeSingle();
+        if (this.stopped) return 'offline';
+        if (pulled.error) return failure(pulled.status);
+        const remote = pulled.data ? readStudyState(pulled.data) : null;
+        const remoteUpdatedAt = typeof pulled.data?.updated_at === 'string' ? pulled.data.updated_at : null;
+        if (remote && !remoteUpdatedAt) return 'error';
 
-      // No await between reading this browser's state and writing the merge, so an edit cannot slip between.
-      const owner = readOwner();
-      const saved = Storage.getStudyState();
-      const foreign = owner !== null && owner.userId !== this.userId;
-      const local = foreign ? guestActivitySince(saved, owner) : saved;
-      const base = remote && owner && !foreign ? owner.base : undefined;
-      const merged = remote ? mergeStudyState(local, remote, base) : local;
-      if (!sameState(saved, merged)) this.apply(merged);
-      if (remote) saveOwner(this.userId, remote);
+        // No await between reading this browser's state and writing the merge, so an edit cannot slip between.
+        const owner = readOwner();
+        const saved = Storage.getStudyState();
+        const foreign = owner !== null && owner.userId !== this.userId;
+        const local = foreign ? guestActivitySince(saved, owner) : saved;
+        const base = remote && owner && !foreign ? owner.base : undefined;
+        const merged = remote ? mergeStudyState(local, remote, base) : local;
+        if (!sameState(saved, merged)) this.apply(merged);
+        if (remote) saveOwner(this.userId, remote);
 
-      if (!remote || !sameState(remote, merged)) {
-        const pushed = await this.client.from(TABLE).upsert({ user_id: this.userId, ...merged });
-        if (pushed.error) return failure(pushed.status);
+        if (!remote || !sameState(remote, merged)) {
+          const written = await this.write(merged, remote ? remoteUpdatedAt : null);
+          if (written === 'conflict') continue;
+          if (written !== 'ok') return written;
+        }
+        if (this.stopped) return 'offline';
+        saveOwner(this.userId, merged);
+        return 'synced';
       }
-      if (this.stopped) return 'offline';
-      saveOwner(this.userId, merged);
-      return 'synced';
+      return 'error';
     } catch {
       return 'error';
     }
+  }
+
+  /**
+   * Writes `merged` only when the row is still the one we read. `null` remoteUpdatedAt means insert.
+   * A unique conflict on insert, or 0 rows on update, is a conflict: the caller re-pulls and retries.
+   */
+  private async write(merged: StudyState, remoteUpdatedAt: string | null): Promise<SyncStatus | 'ok' | 'conflict'> {
+    if (remoteUpdatedAt) {
+      const pushed = await this.client.from(TABLE)
+        .update({ ...merged })
+        .eq('user_id', this.userId)
+        .eq('updated_at', remoteUpdatedAt)
+        .select('updated_at')
+        .maybeSingle();
+      if (pushed.error) return failure(pushed.status);
+      return pushed.data ? 'ok' : 'conflict';
+    }
+    const inserted = await this.client.from(TABLE)
+      .insert({ user_id: this.userId, ...merged })
+      .select('updated_at')
+      .maybeSingle();
+    if (inserted.error) return conflict(inserted.error, inserted.status) ? 'conflict' : failure(inserted.status);
+    return 'ok';
   }
 
   private apply(state: StudyState): void {
@@ -366,4 +450,8 @@ export class StudySync {
 /** supabase-js reports a request that never reached the server as status 0. */
 function failure(status: number): SyncStatus {
   return status === 0 || !navigator.onLine ? 'offline' : 'error';
+}
+
+function conflict(error: { code?: string }, status: number): boolean {
+  return status === 409 || error.code === '23505';
 }

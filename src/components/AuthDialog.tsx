@@ -117,7 +117,7 @@ function SignIn({ client, initialError, onClose }: { client: SupabaseClient; ini
 
   return (
     <Dialog key="form" title={isNew ? 'Create an account to sync' : 'Sign in to sync'} onClose={onClose}>
-      <p className="muted">Your local guest progress automatically merges into your account when you sign in.</p>
+      <p className="muted">Progress in this browser merges into your account. If someone else used this computer, only work done after they signed out is added.</p>
 
       <button type="button" className="btn" onClick={() => void google()}>
         <GoogleMark /> {busy === 'google' ? 'Opening Google…' : 'Continue with Google'}

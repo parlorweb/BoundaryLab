@@ -244,30 +244,57 @@ describe('backup file', () => {
   });
 });
 
-/** Just enough of supabase-js to hold one table in memory. */
-function fakeAccounts(rows: Record<string, Partial<StudyState>> = {}) {
+type StoredRow = Partial<StudyState> & { updated_at?: string };
+
+/** Just enough of supabase-js to hold one table in memory, with `updated_at` checks on write. */
+function fakeAccounts(rows: Record<string, StoredRow> = {}) {
+  let tick = 0;
+  const stamp = () => `2026-12-23T15:00:00.${String(++tick).padStart(3, '0')}Z`;
   const server = { rows, upserts: 0, down: false, onSelect: () => undefined as void };
+  const ensure = (id: string) => {
+    const row = server.rows[id];
+    if (row && !row.updated_at) row.updated_at = stamp();
+    return row ?? null;
+  };
   const client = {
-    from: () => ({
-      select: () => ({
-        eq: (_column: string, id: string) => ({
-          retry: () => ({
-            maybeSingle: async () => {
-              if (server.down) return { data: null, error: { message: 'down' }, status: 500 };
-              const data = structuredClone(server.rows[id] ?? null);
-              server.onSelect();
-              return { data, error: null, status: 200 };
-            },
-          }),
-        }),
-      }),
-      upsert: async ({ user_id, ...row }: { user_id: string } & StudyState) => {
-        if (server.down) return { error: { message: 'down' }, status: 500 };
+    from: () => {
+      const filters: Record<string, string> = {};
+      let action: 'select' | 'insert' | 'update' = 'select';
+      let payload: Record<string, unknown> | null = null;
+      const run = async () => {
+        if (server.down) return { data: null, error: { message: 'down' }, status: 500 };
+        const id = filters.user_id;
+        if (action === 'select') {
+          const data = structuredClone(ensure(id));
+          server.onSelect();
+          return { data, error: null, status: 200 };
+        }
+        if (action === 'insert') {
+          const userId = String(payload?.user_id ?? '');
+          if (server.rows[userId]) return { data: null, error: { code: '23505', message: 'duplicate' }, status: 409 };
+          const { user_id: _userId, ...rest } = payload ?? {};
+          server.upserts += 1;
+          server.rows[userId] = { ...structuredClone(rest), updated_at: stamp() };
+          return { data: { updated_at: server.rows[userId].updated_at }, error: null, status: 201 };
+        }
+        const current = ensure(id);
+        if (!current || (filters.updated_at && current.updated_at !== filters.updated_at)) {
+          return { data: null, error: null, status: 200 };
+        }
         server.upserts += 1;
-        server.rows[user_id] = structuredClone(row);
-        return { error: null, status: 201 };
-      },
-    }),
+        server.rows[id] = { ...structuredClone(payload ?? {}), updated_at: stamp() };
+        return { data: { updated_at: server.rows[id].updated_at }, error: null, status: 200 };
+      };
+      const builder = {
+        select: () => builder,
+        insert: (row: Record<string, unknown>) => { action = 'insert'; payload = row; return builder; },
+        update: (row: Record<string, unknown>) => { action = 'update'; payload = row; return builder; },
+        eq: (column: string, value: string) => { filters[column] = value; return builder; },
+        retry: () => builder,
+        maybeSingle: run,
+      };
+      return builder;
+    },
   } as unknown as SupabaseClient;
   return { server, client };
 }
@@ -337,6 +364,24 @@ describe('StudySync', () => {
     expect(Object.keys(server.rows.ann.progress!).sort()).toEqual(['or:desk', 'or:phone']);
   });
 
+  it('retries when another device writes between the read and the update, keeping both answers', async () => {
+    const { server, client } = fakeAccounts();
+    const { sync } = signIn(client);
+    await sync.sync();
+    Storage.saveProgress(progress(answered('desk', 1)));
+    server.onSelect = () => {
+      server.onSelect = () => undefined;
+      server.rows.ann = {
+        ...server.rows.ann,
+        progress: { ...server.rows.ann.progress, ...progress(answered('phone', 1)) },
+        updated_at: '2026-12-23T16:00:00.000Z',
+      };
+    };
+    expect(await sync.sync()).toBe(true);
+    expect(Object.keys(server.rows.ann.progress!).sort()).toEqual(['or:desk', 'or:phone']);
+    expect(Object.keys(Storage.getProgress()).sort()).toEqual(['or:desk', 'or:phone']);
+  });
+
   it('keeps an answer given while a sync is on its way', async () => {
     const { server, client } = fakeAccounts({ ann: { progress: progress(answered('q1', 1)) } });
     server.onSelect = () => {
@@ -393,6 +438,26 @@ describe('StudySync', () => {
     expect(readOwner()?.userId).toBe('bob');
   });
 
+  it('does not carry the previous account’s cumulative attempts or unchanged binder fields to the next one', async () => {
+    const { server, client } = fakeAccounts();
+    Storage.saveProgress(progress(answered('q1', 20, T1, { correct: 8 })));
+    Storage.saveBinder(binder(entry('ors-209', 'Blue', 'Tab 2', 'Ann notes')));
+    const ann = signIn(client, 'ann');
+    await ann.sync.sync();
+    ann.sync.stop();
+    markSignedOut();
+    const later = new Date(Date.now() + 60_000).toISOString();
+    Storage.saveProgress(progress(answered('q1', 21, later, { correct: 9, lastQuality: 5 })));
+    Storage.saveBinder(binder(entry('ors-209', 'Blue', 'Tab 9', 'Ann notes')));
+
+    await signIn(client, 'bob').sync.sync();
+    expect(server.rows.bob.progress!['or:q1'].attempts).toBe(1);
+    expect(server.rows.bob.progress!['or:q1'].correct).toBe(1);
+    expect(server.rows.bob.binder?.['ors-209']).toEqual(entry('ors-209', '', 'Tab 9', ''));
+    expect(server.rows.ann.progress!['or:q1'].attempts).toBe(20);
+    expect(Storage.getProgress()['or:q1'].attempts).toBe(1);
+  });
+
   it('merges everything when the same person signs back in', async () => {
     const { server, client } = fakeAccounts();
     const first = signIn(client);
@@ -406,7 +471,14 @@ describe('StudySync', () => {
   });
 
   it('guestActivitySince keeps only what changed after sign-out', () => {
-    const owner = { userId: 'ann', at: T2, base: { binder: binder(entry('a', 'x')), settings: { ...defaultSettings, calculator: 'casio' as const }, theme: 'dark' as const } };
+    const held = state({
+      progress: progress(answered('old', 9, T1)), sessions: [session('old', T1)],
+      binder: binder(entry('a', 'x')), settings: { ...defaultSettings, calculator: 'casio' }, theme: 'dark',
+    });
+    const owner = {
+      userId: 'ann', at: T2, held,
+      base: { binder: held.binder, settings: held.settings, theme: held.theme },
+    };
     const local = state({
       progress: progress(answered('old', 9, T1), answered('new', 1, T3)), sessions: [session('old', T1), session('new', T3)],
       binder: binder(entry('a', 'x'), entry('b', 'y')), settings: { ...defaultSettings, calculator: 'casio', selectedExam: 'fs' }, theme: 'dark',
@@ -415,6 +487,22 @@ describe('StudySync', () => {
       progress: progress(answered('new', 1, T3)), sessions: [session('new', T3)], binder: binder(entry('b', 'y')),
       settings: { ...defaultSettings, selectedExam: 'fs' },
     }));
+  });
+
+  it('guestActivitySince subtracts the previous account’s attempts and unchanged binder fields', () => {
+    const held = state({
+      progress: progress(answered('q1', 20, T1, { correct: 8 })),
+      binder: binder(entry('ors-209', 'Blue', 'Tab 2', 'Ann notes')),
+    });
+    const owner = { userId: 'ann', at: T2, held, base: { binder: held.binder, settings: held.settings, theme: held.theme } };
+    const local = state({
+      progress: progress(answered('q1', 21, T3, { correct: 9, lastQuality: 5 })),
+      binder: binder(entry('ors-209', 'Blue', 'Tab 9', 'Ann notes')),
+    });
+    const guest = guestActivitySince(local, owner);
+    expect(guest.progress['or:q1'].attempts).toBe(1);
+    expect(guest.progress['or:q1'].correct).toBe(1);
+    expect(guest.binder['ors-209']).toEqual(entry('ors-209', '', 'Tab 9', ''));
   });
 });
 

@@ -674,6 +674,12 @@ a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickn
 .shelves .rows > li:last-child,
 .shelves .rows > li:nth-last-child(2):nth-child(odd) { border-bottom: 0; }
 .shelves a, .shelves strong { font-weight: 500; }
+.shelves a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: 24px;
+}
 .shelves a svg { width: 13px; height: 13px; vertical-align: -1px; }
 
 .settings > li { padding: var(--s5) 0; }
@@ -863,6 +869,7 @@ html:has(.dialog[open]) { overflow: hidden; }
   .binder > li > div { grid-column: 1 / -1; }
   .shelves .rows { grid-template-columns: minmax(0, 1fr); }
   .shelves .rows > li:nth-last-child(2):nth-child(odd) { border-bottom: 1px solid var(--line-subtle); }
+  .shelves a { min-height: var(--control); }
   .settings .segmented { display: flex; justify-self: stretch; }
   .settings .segmented button { flex: 1; padding: 0 var(--s2); }
 }

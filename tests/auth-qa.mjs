@@ -4,7 +4,7 @@
 // Screenshots go to QA_SHOTS (default qa-artifacts/).
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fakeSupabase, serveConfigured } from './fake-supabase.mjs';
-import { answerAny, assert, goTo, inspect, launch, missed, showSidebar } from './qa-helpers.mjs';
+import { answerAny, assert, goTo, inspect, launch, missed, showSidebar, startMode } from './qa-helpers.mjs';
 
 const shots = process.env.QA_SHOTS || 'qa-artifacts';
 mkdirSync(shots, { recursive: true });
@@ -13,7 +13,7 @@ const SIZES = [
   { name: 'desktop', width: 1440, height: 900 },
   { name: 'phone', width: 390, height: 844, hasTouch: true, isMobile: true },
 ];
-const NOTE = 'Your local guest progress automatically merges into your account when you sign in.';
+const NOTE = 'Progress in this browser merges into your account. If someone else used this computer, only work done after they signed out is added.';
 const PASSWORD = 'traverse-closes';
 
 const app = await serveConfigured();
@@ -220,6 +220,74 @@ for (const size of SIZES) {
   const bob = server.rows.get(server.users.get('bob@example.com').id);
   assert(Object.keys(bob.progress).length === 0 && bob.settings.displayName === 'Surveyor', 'another account inherited the last one’s work');
   assert(Object.keys(row().progress).length === merged.size, 'the first account changed');
+}
+
+// ---- Two devices write at once: both answers stay in the account after both report Synced.
+{
+  const server = fakeSupabase();
+  server.addUser('ann@example.com', PASSWORD);
+  server.writeDelay = 80;
+  const desk = await visit(server);
+  await signIn(desk, 'ann@example.com');
+  await waitStatus(desk, 'Synced');
+  const phone = await visit(server, SIZES[1]);
+  await signIn(phone, 'ann@example.com');
+  await waitStatus(phone, 'Synced');
+  await phone.getByRole('button', { name: 'Close menu' }).click();
+
+  await desk.getByRole('button', { name: 'Quick Practice' }).click();
+  await answerAny(desk);
+  await phone.getByRole('button', { name: 'Quick Practice' }).click();
+  await answerAny(phone);
+  await Promise.all([
+    desk.getByRole('button', { name: 'Submit Answer' }).click(),
+    phone.getByRole('button', { name: 'Submit Answer' }).click(),
+  ]);
+  await waitStatus(desk, 'Synced');
+  await showSidebar(phone);
+  await waitStatus(phone, 'Synced');
+  const row = server.rows.get(server.users.get('ann@example.com').id);
+  const deskKeys = Object.keys(await stored(desk, 'bl2_progress'));
+  const phoneKeys = Object.keys(await stored(phone, 'bl2_progress'));
+  for (const key of new Set([...deskKeys, ...phoneKeys])) {
+    assert(row.progress[key], `concurrent sync dropped ${key}`);
+  }
+}
+
+// ---- Shared browser: guest work after sign-out must not carry the previous account’s counts or binder.
+{
+  const server = fakeSupabase();
+  server.addUser('ann@example.com', PASSWORD);
+  server.addUser('bob@example.com', PASSWORD);
+  const prior = missed('or', ['UT-309']);
+  prior['or:UT-309'].attempts = 20;
+  prior['or:UT-309'].correct = 5;
+  const page = await visit(server, { seed: { bl2_progress: prior } });
+  await signIn(page, 'ann@example.com');
+  await waitStatus(page, 'Synced');
+  await goTo(page, 'Binder & Weak Spots');
+  await page.getByLabel('Binder for ORS 209 County Surveyors').fill('Blue');
+  await page.getByLabel('Tab for ORS 209 County Surveyors').fill('Tab 2');
+  await waitStatus(page, 'Synced');
+  await sidebar(page).getByRole('button', { name: 'Sign out' }).click();
+  await sidebar(page).getByText('Guest · local only').waitFor();
+
+  await startMode(page, 'Mistake Clinic');
+  await answerAny(page);
+  await page.getByRole('button', { name: 'Submit Answer' }).click();
+  await page.getByRole('button', { name: 'Exit' }).click();
+  await goTo(page, 'Binder & Weak Spots');
+  await page.getByLabel('Tab for ORS 209 County Surveyors').fill('Tab 9');
+
+  await signIn(page, 'bob@example.com');
+  await waitStatus(page, 'Synced');
+  const bob = server.rows.get(server.users.get('bob@example.com').id);
+  const guest = bob.progress['or:UT-309'];
+  assert(guest && guest.attempts === 1, `Bob inherited ${guest?.attempts ?? 0} attempts, not the guest’s 1`);
+  assert((bob.binder['ors-209']?.binder ?? '') !== 'Blue', 'Bob inherited Ann’s binder name');
+  assert((bob.binder['ors-209']?.tab ?? '') === 'Tab 9', 'the guest’s tab change should reach Bob');
+  const ann = server.rows.get(server.users.get('ann@example.com').id);
+  assert(ann.progress['or:UT-309'].attempts === 20, 'Ann’s account lost her prior attempts');
 }
 
 // ---- Links back into the app: a good magic link signs in, an expired one explains itself.

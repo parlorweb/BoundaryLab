@@ -146,7 +146,7 @@ export default function App() {
 
   return (
     <div className={`app ${page === 'session' ? 'in-session' : ''}`}>
-      <a className="skip-link" href="#content">Skip to content</a>
+      <a className="skip-link" href="#content" inert={menuOpen}>Skip to content</a>
       {menuOpen && <div className="scrim" onClick={closeMenu} />}
       <aside className={`sidebar ${menuOpen ? 'open' : ''}`} aria-label="Navigation">
         <div className="brand">

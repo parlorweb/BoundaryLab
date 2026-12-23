@@ -28,9 +28,9 @@ In the Supabase dashboard:
 How it works:
 
 - The schema is in `supabase/migrations/`. It is already applied to the hosted project. (`schema.sql` is from an older prototype and is not used.)
-- `src/lib/sync.ts` merges and syncs. Every change is written to `localStorage` first, then to the account about 800 ms later. Each sync reads the account, merges, and writes, so two devices do not overwrite each other.
+- `src/lib/sync.ts` merges and syncs. Every change is written to `localStorage` first, then to the account about 800 ms later. Each sync reads the account, merges, and writes only if the row is still the one that was read, so two devices do not overwrite each other.
 - Merging keeps the record with more attempts for each question, or the newer one on a tie. It never drops an answered question.
-- Signing out leaves progress in the browser. If someone else signs in there next, only what was done after that sign-out goes to their account.
+- Signing out leaves progress in the browser. If someone else signs in there next, only the guest’s own new attempts and changed binder fields go to their account.
 - **Settings > Backup** exports and imports a JSON file with the same merge rules.
 
 ## Scripts
