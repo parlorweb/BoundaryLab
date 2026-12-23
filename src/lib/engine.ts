@@ -1,0 +1,114 @@
+import type { DrillMode, ExamId, Question, QuestionProgress } from '../types';
+import { questionsForExam } from '../data/catalog';
+import { isDue, qualityFromAnswer, scheduleSm2 } from './srs';
+import { Storage } from './storage';
+
+export function shuffle<T>(items: T[]): T[] {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+export function selectQuestions(opts: {
+  examId: ExamId | 'all';
+  mode: DrillMode;
+  count: number;
+  topicId?: string;
+}): Question[] {
+  let pool = questionsForExam(opts.examId);
+  if (opts.topicId) pool = pool.filter((q) => q.topicId === opts.topicId);
+  const progress = Storage.getProgress();
+
+  if (opts.mode === 'clinic') {
+    const missed = pool.filter((q) => Object.values(progress).some((p) => p.questionId === q.id && p.missed));
+    pool = missed.length ? missed : pool;
+  } else if (opts.mode === 'review') {
+    const due = pool.filter((q) =>
+      Object.values(progress).some((p) => p.questionId === q.id && isDue(p.dueAt)),
+    );
+    pool = due.length ? due : pool;
+  } else if (opts.mode === 'lookup') {
+    pool = pool.filter((q) => q.citation || q.lookupAuthorityId || q.examIds.includes('or'));
+  } else if (opts.mode === 'trap') {
+    pool = pool.filter((q) => q.trapNote || q.walkthrough.trap);
+  } else if (opts.mode === 'calc') {
+    pool = pool.filter((q) => q.calcKind || q.numericAnswer !== undefined);
+  } else if (opts.mode === 'interleaved') {
+    pool = shuffle(pool);
+  }
+
+  if (opts.mode === 'mock') {
+    return shuffle(pool).slice(0, Math.min(opts.count, pool.length));
+  }
+  return shuffle(pool).slice(0, Math.min(opts.count, pool.length));
+}
+
+export function gradeQuestion(question: Question, selectedIds: string[], fillText?: string): boolean {
+  if (question.type === 'fill') {
+    const expected = question.choices.filter((c) => c.isCorrect).map((c) => c.text.trim().toLowerCase());
+    return expected.includes((fillText ?? selectedIds[0] ?? '').trim().toLowerCase());
+  }
+  const correct = question.choices.filter((c) => c.isCorrect).map((c) => c.id).sort();
+  const chosen = [...selectedIds].sort();
+  return correct.length === chosen.length && correct.every((id, i) => id === chosen[i]);
+}
+
+export function recordAnswer(opts: {
+  question: Question;
+  examId: ExamId;
+  isCorrect: boolean;
+  confidence: number;
+}): QuestionProgress {
+  const all = Storage.getProgress();
+  const key = Storage.progressKey(opts.examId, opts.question.id);
+  const prev = all[key];
+  const quality = qualityFromAnswer(opts.isCorrect, opts.confidence);
+  const scheduled = scheduleSm2(
+    prev
+      ? { ease: prev.ease, intervalDays: prev.intervalDays, repetitions: prev.repetitions, dueAt: prev.dueAt }
+      : null,
+    quality,
+  );
+  const next: QuestionProgress = {
+    questionId: opts.question.id,
+    examId: opts.examId,
+    attempts: (prev?.attempts ?? 0) + 1,
+    correct: (prev?.correct ?? 0) + (opts.isCorrect ? 1 : 0),
+    confidence: opts.confidence,
+    ease: scheduled.ease,
+    intervalDays: scheduled.intervalDays,
+    repetitions: scheduled.repetitions,
+    dueAt: scheduled.dueAt,
+    lastQuality: quality,
+    lastSeenAt: new Date().toISOString(),
+    missed: !opts.isCorrect || (prev?.missed === true && (prev.correct + (opts.isCorrect ? 1 : 0)) < prev.attempts),
+  };
+  if (opts.isCorrect && prev?.missed) {
+    next.missed = next.correct < next.attempts && next.repetitions < 2;
+  }
+  if (!opts.isCorrect) next.missed = true;
+  all[key] = next;
+  Storage.saveProgress(all);
+
+  const syllabus = Storage.getSyllabus();
+  const itemId = opts.question.syllabusItem || opts.question.topicId;
+  const current = syllabus[itemId] ?? { itemId, attempts: 0, correct: 0, confidenceSum: 0 };
+  current.attempts += 1;
+  if (opts.isCorrect) current.correct += 1;
+  current.confidenceSum += opts.confidence;
+  syllabus[itemId] = current;
+  Storage.saveSyllabus(syllabus);
+  return next;
+}
+
+export function dueCount(examId: ExamId | 'all'): number {
+  const progress = Object.values(Storage.getProgress());
+  return progress.filter((p) => (examId === 'all' || p.examId === examId) && isDue(p.dueAt)).length;
+}
+
+export function missedCount(examId: ExamId | 'all'): number {
+  return Object.values(Storage.getProgress()).filter((p) => p.missed && (examId === 'all' || p.examId === examId)).length;
+}
