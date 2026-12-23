@@ -24,7 +24,7 @@ export interface Account {
 export function useAccount(): Account {
   const [ready, setReady] = useState(supabase === null);
   const [user, setUser] = useState<AccountUser | null>(null);
-  const [status, setStatus] = useState<SyncStatus>('syncing');
+  const [report, setReport] = useState<{ userId: string; status: SyncStatus } | null>(null);
   const sync = useRef<StudySync | null>(null);
 
   useEffect(() => {
@@ -42,14 +42,17 @@ export function useAccount(): Account {
   }, []);
 
   const userId = user?.id;
+  // The last account's "Synced" says nothing about the next one.
+  const status = report && report.userId === userId ? report.status : 'syncing';
   useEffect(() => {
     if (!supabase || !userId) return;
-    const current = new StudySync(supabase, userId, setStatus);
+    const current = new StudySync(supabase, userId, (status) => setReport({ userId, status }));
     sync.current = current;
     current.start();
     return () => {
       current.stop();
       sync.current = null;
+      setReport(null);
     };
   }, [userId]);
 

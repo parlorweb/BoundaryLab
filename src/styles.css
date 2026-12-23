@@ -697,8 +697,8 @@ a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickn
 .account-status.offline { color: var(--hint-ink); }
 .account-status.error { color: var(--incorrect-ink); }
 
-.backup { display: grid; gap: var(--s3); justify-items: start; }
-/* An empty live region has to stay rendered to be announced later, so give back the grid gap instead. */
+.backup { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s3); }
+/* An empty live region has to stay rendered to be announced later, so give back the gap instead. */
 .backup > [role="status"]:empty { margin-top: calc(var(--s3) * -1); }
 
 .message { display: flex; gap: var(--s2); font-size: var(--text-sm); font-weight: 500; }
@@ -730,7 +730,7 @@ html:has(.dialog[open]) { overflow: hidden; }
 .dialog .segmented button { flex: 1; padding: 0 var(--s2); }
 .or { display: flex; align-items: center; gap: var(--s3); font-size: var(--text-sm); color: var(--ink-2); }
 .or::before, .or::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
-.auth-form { display: grid; gap: var(--s4); }
+.auth-form { display: flex; flex-direction: column; gap: var(--s4); }
 .auth-form > [role="alert"]:empty { margin-top: calc(var(--s4) * -1); }
 .field input[aria-invalid] { border-color: var(--incorrect); }
 .field-error { color: var(--incorrect-ink); }
