@@ -175,7 +175,10 @@ export interface SyncOwner {
   /** Last time this browser matched the account, or the moment of sign-out. Later activity is guest activity. */
   at: string;
   base: SyncBase;
-  /** Full study state as it stood at sign-out. Guest work is the difference from this snapshot. */
+  /**
+   * Everything in this browser that belongs to the account. Guest work is the difference from this snapshot.
+   * Taken on every sync, because a session can also expire or be replaced without a sign-out.
+   */
   held: StudyState;
 }
 
@@ -191,14 +194,8 @@ export function readOwner(): SyncOwner | null {
   }
 }
 
-function saveOwner(userId: string, { binder, settings, theme }: SyncBase, held?: StudyState): void {
-  const previous = readOwner();
-  const owner = {
-    userId,
-    at: new Date().toISOString(),
-    base: { binder, settings, theme },
-    held: held ?? (previous?.userId === userId ? previous.held : readStudyState(null)),
-  };
+function saveOwner(userId: string, { binder, settings, theme }: SyncBase, held: StudyState): void {
+  const owner: SyncOwner = { userId, at: new Date().toISOString(), base: { binder, settings, theme }, held };
   localStorage.setItem(OWNER_KEY, JSON.stringify(owner));
 }
 
@@ -397,7 +394,8 @@ export class StudySync {
         const base = remote && owner && !foreign ? owner.base : undefined;
         const merged = remote ? mergeStudyState(local, remote, base) : local;
         if (!sameState(saved, merged)) this.apply(merged);
-        if (remote) saveOwner(this.userId, remote);
+        // Claim the guest's work before writing: once applied, a retry would subtract the last account from it again.
+        if (remote || foreign) saveOwner(this.userId, remote ?? readStudyState(null), merged);
 
         if (!remote || !sameState(remote, merged)) {
           const written = await this.write(merged, remote ? remoteUpdatedAt : null);
@@ -405,7 +403,7 @@ export class StudySync {
           if (written !== 'ok') return written;
         }
         if (this.stopped) return 'offline';
-        saveOwner(this.userId, merged);
+        saveOwner(this.userId, merged, merged);
         return 'synced';
       }
       return 'error';

@@ -458,6 +458,43 @@ describe('StudySync', () => {
     expect(Storage.getProgress()['or:q1'].attempts).toBe(1);
   });
 
+  it('keeps the guest’s answer when the next person’s first save fails', async () => {
+    const { server, client } = fakeAccounts();
+    Storage.saveProgress(progress(answered('q1', 20, T1)));
+    const ann = signIn(client, 'ann');
+    await ann.sync.sync();
+    ann.sync.stop();
+    markSignedOut();
+    const later = new Date(Date.now() + 60_000).toISOString();
+    Storage.saveProgress(progress(answered('q1', 21, later)));
+
+    server.onSelect = () => { server.down = true; };
+    const bob = signIn(client, 'bob');
+    expect(await bob.sync.sync()).toBe(false);
+    server.onSelect = () => undefined;
+    server.down = false;
+    expect(await bob.sync.sync()).toBe(true);
+    expect(server.rows.bob.progress!['or:q1']?.attempts).toBe(1);
+    expect(Storage.getProgress()['or:q1']?.attempts).toBe(1);
+  });
+
+  it('keeps accounts apart when the last session ended without a sign-out', async () => {
+    const { server, client } = fakeAccounts();
+    Storage.saveProgress(progress(answered('q1', 20, T1)));
+    Storage.saveSettings({ ...defaultSettings, displayName: 'Ann' });
+    Storage.saveBinder(binder(entry('ors-209', 'Blue', 'Tab 2', 'Ann notes')));
+    const ann = signIn(client, 'ann');
+    await ann.sync.sync();
+    ann.sync.stop();
+    const later = new Date(Date.now() + 60_000).toISOString();
+    Storage.saveProgress(progress(answered('q1', 21, later)));
+
+    await signIn(client, 'bob').sync.sync();
+    expect(server.rows.bob.progress!['or:q1'].attempts).toBe(1);
+    expect(server.rows.bob.binder).toEqual({});
+    expect(server.rows.bob.settings!.displayName).toBe('Surveyor');
+  });
+
   it('merges everything when the same person signs back in', async () => {
     const { server, client } = fakeAccounts();
     const first = signIn(client);
