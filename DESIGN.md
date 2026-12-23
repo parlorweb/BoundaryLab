@@ -145,6 +145,8 @@ Every button is at least 40px tall, 44px on touch devices and in the quiz action
 - Struck text takes a line and drops to `--ink-2`. It stays above 4.5:1, because a test-taker may want to re-read it.
 - After submitting, `×` gives way to a verdict: a check with "Correct answer", or a cross with "Your answer".
 
+**Brass cap.** A survey cap drawn from the marks in the question (`cap`), between the prompt and the answers. North is up and the year is at the south, the way a cap is stamped. Marks are mono in `--ink` on `--surface`, scribed lines are `--line-control`, the arrow is `--accent`, and the rim is `--recess`. It is 272px at most, so marks stay above the 13px floor on phones. The drawing carries a text reading of the same marks for screen readers, and never says what the corner is.
+
 **Confidence row.** Under the answers, before Submit, because the rating is saved with the answer and sets the review date. A 1 to 5 segmented control that resets to 3 on each question. After submitting it becomes one line of text.
 
 **Hint panel.** Available in every quiz mode. It opens directly above the action bar, beside the button that opened it, and scrolls itself into view. Hint wash, hint border, bulb icon, `role="status"`.
@@ -199,6 +201,7 @@ npm run build
 npm run preview -- --port 4173 &
 node tests/browser-qa.mjs   # behaviour in every mode
 node tests/visual-qa.mjs    # both themes, three sizes: overflow, axe, target size, screenshots
+node tests/cap-qa.mjs       # every brass cap: legibility, fit, overflow and axe in both themes
 node tests/hint-qa.mjs      # the hint panel in every quiz mode
 node tests/review-fixes-qa.mjs  # track switching, lookup grading, confidence, keystrokes
 node tests/auth-qa.mjs      # guest mode, sign-in, sync and backup, against a stand-in Supabase
