@@ -412,6 +412,7 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
   const [flagged, setFlagged] = useState<string[]>([]);
   const [revealed, setRevealed] = useState(false);
   const [stepsOpen, setStepsOpen] = useState(mode === 'guided' ? 0 : 99);
+  const [hintOpen, setHintOpen] = useState(false);
   const [confidence, setConfidence] = useState(3);
   const [score, setScore] = useState({ correct: 0, total: 0 });
   const [seconds, setSeconds] = useState(timed ? (mode === 'mock' ? 45 * 60 : 8 * 60) : 0);
@@ -466,6 +467,7 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
     setStruck([]);
     setRevealed(false);
     setStepsOpen(mode === 'guided' ? 0 : 99);
+    setHintOpen(false);
     setLookupPick('');
   };
 
@@ -492,6 +494,12 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
       <div className="card">
         <div className="tip"><CircleHelp /> <span>{strategyTip(q, mode)}</span></div>
         <h2 className="prompt">{q.prompt}</h2>
+        {hintOpen && (
+          <div className="hint-panel" data-testid="hint-panel" role="status">
+            <strong>Hint</strong>
+            <p>{q.hint}</p>
+          </div>
+        )}
         {mode === 'guided' && (
           <div className="walkthrough">
             {q.walkthrough.steps.slice(0, stepsOpen).map((step, i) => (
@@ -544,7 +552,13 @@ function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
         {!revealed ? (
           <div className="quiz-footer">
             <div className="icon-row">
-              {mode !== 'guided' && <button className="btn" onClick={() => setStepsOpen(1)}><Lightbulb /> Hint</button>}
+              <button
+                className={`btn ${hintOpen ? 'primary' : ''}`}
+                aria-expanded={hintOpen}
+                onClick={() => setHintOpen((open) => !open)}
+              >
+                <Lightbulb /> {hintOpen ? 'Hide Hint' : 'Hint'}
+              </button>
               <button className="btn" onClick={() => setCalcOpen((v) => !v)}><Calculator /> Calculator</button>
             </div>
             <button className="btn primary" onClick={submit} disabled={mode === 'lookup' ? !lookupPick : q.type === 'fill' ? !fill : selected.length === 0}>
