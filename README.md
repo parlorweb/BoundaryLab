@@ -13,10 +13,30 @@ npm run dev
 
 Open the URL Vite prints (usually `http://localhost:5173`). Progress is stored in the browser with `localStorage`. No account or API key is required.
 
+## Accounts and sync
+
+Everyone starts in Guest Mode. Signing in is optional and carries progress between devices. Without Supabase settings the app runs in Guest Mode only, and the sign-in dialog offers a JSON backup instead.
+
+To turn accounts on, copy `.env.example` to `.env.local` and fill in both values. For deployed builds, set the same two names in Vercel and redeploy; Vite reads them at build time.
+
+In the Supabase dashboard:
+
+- **Authentication > URL Configuration**: set the Site URL to the production address and add every other address people sign in from (previews, `http://localhost:5173`) to Redirect URLs. Links in emails go to the Site URL otherwise.
+- **Authentication > Providers > Google**: turn on to enable *Continue with Google*. Until then the button says it is not turned on.
+- **Authentication > SMTP Settings**: the built-in sender only delivers to members of the Supabase organization, so add a mail provider before inviting anyone else.
+
+How it works:
+
+- The schema is in `supabase/migrations/`. It is already applied to the hosted project. (`schema.sql` is from an older prototype and is not used.)
+- `src/lib/sync.ts` merges and syncs. Every change is written to `localStorage` first, then to the account about 800 ms later. Each sync reads the account, merges, and writes, so two devices do not overwrite each other.
+- Merging keeps the record with more attempts for each question, or the newer one on a tie. It never drops an answered question.
+- Signing out leaves progress in the browser. If someone else signs in there next, only what was done after that sign-out goes to their account.
+- **Settings > Backup** exports and imports a JSON file with the same merge rules.
+
 ## Scripts
 
 - `npm run dev` — start the app
-- `npm test` — math, spaced-repetition, question-bank, and choice-shuffle checks
+- `npm test` — math, spaced-repetition, question-bank, choice-shuffle, and sync checks
 - `npm run typecheck` — TypeScript
 - `npm run build` — production build
 
@@ -26,6 +46,7 @@ Browser checks run against the built app (`npx playwright install chromium` once
 - `node tests/hint-qa.mjs` — the Hint panel in every quiz mode, desktop and phone
 - `node tests/review-fixes-qa.mjs` — track switching, lookup grading, confidence, keystroke coaching
 - `node tests/visual-qa.mjs` — every screen in both themes at three sizes: overflow, target size, WCAG AA. Writes screenshots to `qa-artifacts/`
+- `node tests/auth-qa.mjs` — Guest Mode, sign-in, two-device sync, offline, and backup, in both themes. Builds and serves its own copy against a stand-in for Supabase, so it never touches the real project
 - `node tests/stage2-interactive-qa.mjs` — clicks every nav, quiz mode, calculator, and settings control on desktop and phone, in both themes
 
 ## Design
