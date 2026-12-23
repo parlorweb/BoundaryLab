@@ -82,4 +82,27 @@ describe('brass caps', () => {
     const standard = caps.find((q) => q.cap!.north?.includes('SC'))!.cap!;
     expect(place(Number(standard.north!.join(' ').match(/S (\d+)$/)![1])).row).toBe(5);
   });
+
+  it('places township and range the way the Chapter IV figures stamp them', () => {
+    const byId = Object.fromEntries(caps.map((q) => [q.id, q.cap!]));
+    expect(byId['MON-CAP-01'].nw).toEqual(['T 22 N', 'S 32']);
+    expect(byId['MON-CAP-01'].ne).toEqual(['R 14 E', 'S 33']);
+    expect(byId['MON-CAP-01'].south).toEqual(['T 21 N']);
+    expect(byId['MON-CAP-02'].north).toEqual(['T 15 N']);
+    expect(byId['MON-CAP-02'].nw?.[0]).toBe('R 18 E');
+    expect(byId['MON-CAP-02'].ne?.[0]).toBe('R 19 E');
+    expect(byId['MON-CAP-04'].south).toEqual(['CC']);
+    expect(byId['MON-CAP-04'].sw).toEqual(['S 4', 'T 12 N']);
+    expect(byId['MON-CAP-04'].se).toEqual(['S 3', 'R 8 E']);
+    expect(byId['MON-CAP-05'].west).toBe('MC');
+    expect(byId['MON-CAP-05'].north).toEqual(['T 9 S']);
+    expect(byId['MON-CAP-05'].south).toEqual(['R 3 W']);
+    expect(byId['MON-CAP-05'].ne).toEqual(['S 16']);
+    expect(byId['MON-CAP-05'].se).toEqual(['S 21']);
+    expect(byId['MON-CAP-06'].north).toEqual(['T 12 S R 5 W']);
+    expect(byId['MON-CAP-06'].center).toEqual(['C', '1/4', 'S 9']);
+    expect(byId['MON-CAP-08'].north).toEqual(['WC']);
+    expect(byId['MON-CAP-08'].nw).toEqual(['T 6 S', 'S 10']);
+    expect(byId['MON-CAP-08'].ne).toEqual(['R 11 W', 'S 11']);
+  });
 });
