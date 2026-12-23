@@ -1,5 +1,6 @@
 import type { DrillMode, ExamId, Question, QuestionProgress } from '../types';
 import { questionsForExam } from '../data/catalog';
+import { lookupAnswers } from './lookup';
 import { isDue, qualityFromAnswer, scheduleSm2 } from './srs';
 import { Storage } from './storage';
 
@@ -31,7 +32,7 @@ export function selectQuestions(opts: {
     );
     pool = due.length ? due : pool;
   } else if (opts.mode === 'lookup') {
-    pool = pool.filter((q) => q.citation || q.lookupAuthorityId || q.examIds.includes('or'));
+    pool = pool.filter((q) => lookupAnswers(q).length > 0);
   } else if (opts.mode === 'trap') {
     pool = pool.filter((q) => q.trapNote || q.walkthrough.trap);
   } else if (opts.mode === 'calc') {
