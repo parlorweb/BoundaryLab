@@ -15,14 +15,12 @@ const NAV = [
   ['Exam Tracks', 'Exam tracks'],
   ['Quiz Center', 'Quiz center'],
   ['Binder & Weak Spots', 'Binder and weak spots'],
-  ['Decision Trees', 'Decision trees'],
   ['Calculator Lab', 'Calculator lab'],
   ['Settings', 'Settings'],
 ];
 const PHONE_TABS = [
   ['Home', 'Welcome back'],
   ['Quiz', 'Quiz center'],
-  ['Trees', 'Decision trees'],
   ['Calc', 'Calculator lab'],
   ['Binder', 'Binder and weak spots'],
 ];
@@ -198,9 +196,6 @@ async function exerciseRest(page, where, size) {
   await page.getByRole('button', { name: 'Guided walkthroughs' }).click();
   await page.getByRole('button', { name: 'Unlock next step' }).click();
   await page.getByRole('button', { name: 'Exit' }).click();
-  await page.getByRole('button', { name: 'Decision trees', exact: true }).click();
-  await page.getByRole('heading', { name: 'Decision trees' }).waitFor();
-  await goTo(page, 'Dashboard');
   await page.getByRole('button', { name: 'Calculator lab', exact: true }).click();
   await page.getByRole('heading', { name: 'Calculator lab' }).waitFor();
 
@@ -220,20 +215,6 @@ async function exerciseRest(page, where, size) {
   await page.getByRole('timer').waitFor();
   await page.getByRole('button', { name: 'Flag', exact: true }).click();
   await page.getByRole('button', { name: 'Exit' }).click();
-
-  await goTo(page, 'Decision Trees');
-  const trees = page.locator('.tree-list button');
-  const treeCount = await trees.count();
-  assert(treeCount > 0, `${where}: no decision trees`);
-  for (let i = 0; i < treeCount; i += 1) {
-    await trees.nth(i).click();
-    const yes = page.getByRole('button', { name: 'Yes', exact: true });
-    const no = page.getByRole('button', { name: 'No', exact: true });
-    if (await no.count()) await no.click();
-    else if (await yes.count()) await yes.click();
-    const restart = page.getByRole('button', { name: 'Restart' });
-    if (await restart.isEnabled()) await restart.click();
-  }
 
   await goTo(page, 'Binder & Weak Spots');
   const summaries = page.locator('.shelves summary');
