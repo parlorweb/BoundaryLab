@@ -13,6 +13,22 @@ export function shuffle<T>(items: T[]): T[] {
   return copy;
 }
 
+/**
+ * Present answer choices in a session-specific order. Letter badges follow the
+ * displayed order; ids stay with the choice text so grading, strike-out, and
+ * review still key off the same answers. Fill-in items keep their accepted texts.
+ */
+export function shuffleChoices(question: Question): Question {
+  if (question.type === 'fill' || question.choices.length < 2) return question;
+  return {
+    ...question,
+    choices: shuffle(question.choices).map((choice, i) => ({
+      ...choice,
+      choiceKey: String.fromCharCode(65 + i),
+    })),
+  };
+}
+
 export function selectQuestions(opts: {
   examId: ExamId | 'all';
   mode: DrillMode;
@@ -41,10 +57,7 @@ export function selectQuestions(opts: {
     pool = shuffle(pool);
   }
 
-  if (opts.mode === 'mock') {
-    return shuffle(pool).slice(0, Math.min(opts.count, pool.length));
-  }
-  return shuffle(pool).slice(0, Math.min(opts.count, pool.length));
+  return shuffle(pool).slice(0, Math.min(opts.count, pool.length)).map(shuffleChoices);
 }
 
 export function gradeQuestion(question: Question, selectedIds: string[], fillText?: string): boolean {
