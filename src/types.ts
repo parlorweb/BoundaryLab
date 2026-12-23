@@ -14,6 +14,41 @@ export type DrillMode =
 export type QuestionType = 'single' | 'multi' | 'fill';
 export type Difficulty = 1 | 2 | 3 | 4 | 5;
 
+/** Ids of the authorities in `data/authorities.ts` that a lookup drill can ask for. */
+export type AuthorityId =
+  | 'blm-lost'
+  | 'blm-single'
+  | 'blm-double'
+  | 'ors-92'
+  | 'ors-93'
+  | 'ors-209'
+  | 'ors-368'
+  | 'ors-672'
+  | 'oar-820'
+  | 'ors-105'
+  | 'ors-12'
+  | 'wattles'
+  | 'ocrs'
+  | 'fs-handbook';
+
+/**
+ * The numerical givens of a calculation, used to generate keystrokes for that exact problem.
+ * Angles are decimal degrees, azimuths run clockwise from north, and grades are decimal, not percent.
+ */
+export type CalcProblem =
+  | { kind: 'dms'; deg: number; min: number; sec: number }
+  | { kind: 'latdep'; azimuth: number; distance: number }
+  | { kind: 'inverse'; from: { n: number; e: number }; to: { n: number; e: number } }
+  | { kind: 'curve'; radius: number; delta: number }
+  | { kind: 'proportion'; recordNear: number; recordTotal: number; measuredTotal: number }
+  | { kind: 'csf'; solve: 'factor'; gridScale: number; elevationFactor: number }
+  | { kind: 'csf'; solve: 'ground'; gridDistance: number; csf: number }
+  | { kind: 'vcurve'; solve: 'elevation'; pvcElev: number; g1: number; g2: number; length: number; x: number }
+  | { kind: 'vcurve'; solve: 'turning-point'; g1: number; g2: number; length: number }
+  | { kind: 'closure'; sumLat: number; sumDep: number }
+  | { kind: 'level'; solve: 'elevation'; benchmark: number; backsight: number; foresight: number }
+  | { kind: 'level'; solve: 'misclosure'; sumBacksights: number; sumForesights: number };
+
 export interface Choice {
   id: string;
   text: string;
@@ -44,8 +79,8 @@ export interface Question {
   conceptIds: string[];
   walkthrough: Walkthrough;
   trapNote?: string;
-  calcKind?: string;
-  lookupAuthorityId?: string;
+  calcProblem?: CalcProblem;
+  lookupAuthorityId?: AuthorityId;
   numericAnswer?: number;
   numericTolerance?: number;
 }
@@ -152,7 +187,7 @@ export interface DecisionTree {
 }
 
 export interface Authority {
-  id: string;
+  id: AuthorityId;
   examIds: ExamId[];
   label: string;
   citation: string;
@@ -163,7 +198,7 @@ export interface Authority {
 
 export interface CalcDrill {
   id: string;
-  kind: string;
+  problem: CalcProblem;
   title: string;
   prompt: string;
   answer: number;

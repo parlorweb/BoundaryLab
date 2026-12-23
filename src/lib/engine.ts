@@ -1,6 +1,6 @@
 import type { DrillMode, ExamId, Question, QuestionProgress } from '../types';
 import { QUESTIONS, questionsForExam } from '../data/catalog';
-import { lookupAnswers } from './lookup';
+import { resolveAuthority } from './lookup';
 import { isDue, qualityFromAnswer, scheduleSm2 } from './srs';
 import { Storage } from './storage';
 
@@ -32,11 +32,11 @@ export function selectQuestions(opts: {
     );
     pool = due.length ? due : pool;
   } else if (opts.mode === 'lookup') {
-    pool = pool.filter((q) => lookupAnswers(q).length > 0);
+    pool = pool.filter((q) => resolveAuthority(q) !== undefined);
   } else if (opts.mode === 'trap') {
     pool = pool.filter((q) => q.trapNote || q.walkthrough.trap);
   } else if (opts.mode === 'calc') {
-    pool = pool.filter((q) => q.calcKind || q.numericAnswer !== undefined);
+    pool = pool.filter((q) => q.calcProblem || q.numericAnswer !== undefined);
   } else if (opts.mode === 'interleaved') {
     pool = shuffle(pool);
   }

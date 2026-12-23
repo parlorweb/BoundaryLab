@@ -12,6 +12,7 @@ import { strategyTip } from '../lib/strategy';
 import type { CalculatorId, DrillMode, ExamId, Question } from '../types';
 
 const LOW_TIME_SECONDS = 60;
+const DEFAULT_CONFIDENCE = 3;
 
 export function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
   mode: DrillMode;
@@ -31,7 +32,7 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
   const [revealed, setRevealed] = useState(false);
   const [stepsOpen, setStepsOpen] = useState(0);
   const [hintOpen, setHintOpen] = useState(false);
-  const [confidence, setConfidence] = useState(3);
+  const [confidence, setConfidence] = useState(DEFAULT_CONFIDENCE);
   const [results, setResults] = useState<Record<string, boolean>>({});
   const [seconds, setSeconds] = useState(timed ? (mode === 'mock' ? 45 * 60 : 8 * 60) : 0);
   const [lookupPick, setLookupPick] = useState('');
@@ -128,6 +129,7 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
     setFill('');
     setStruck([]);
     setRevealed(false);
+    setConfidence(DEFAULT_CONFIDENCE);
     setStepsOpen(0);
     setHintOpen(false);
     setLookupPick('');
@@ -215,9 +217,20 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
             calculator={calculator}
             correct={results[q.id]}
             confidence={confidence}
-            onConfidence={setConfidence}
             verdictRef={verdictRef}
           />
+        )}
+
+        {!revealed && (
+          <div className="confidence">
+            <p>How sure are you? <span className="muted">Sets the review date.</span></p>
+            <Segmented
+              label="Confidence, 1 low to 5 high"
+              value={confidence}
+              options={[1, 2, 3, 4, 5].map((n) => ({ id: n, label: String(n) }))}
+              onChange={setConfidence}
+            />
+          </div>
         )}
 
         {hintOpen && !revealed && (
@@ -315,12 +328,11 @@ function GuidedSteps({ steps, open, onUnlock }: { steps: string[]; open: number;
   );
 }
 
-function Review({ question, calculator, correct, confidence, onConfidence, verdictRef }: {
+function Review({ question, calculator, correct, confidence, verdictRef }: {
   question: Question;
   calculator: CalculatorId;
   correct: boolean;
   confidence: number;
-  onConfidence: (n: number) => void;
   verdictRef: RefObject<HTMLDivElement | null>;
 }) {
   const { walkthrough } = question;
@@ -345,12 +357,12 @@ function Review({ question, calculator, correct, confidence, onConfidence, verdi
         <h2>Step-by-step</h2>
         <ol className="steps">{walkthrough.steps.map((step, i) => <li key={i}>{step}</li>)}</ol>
       </section>
-      {question.calcKind && (
+      {question.calcProblem && (
         <section>
           <h2>Calculator keystrokes</h2>
           <p className="muted">{CALCULATORS.find((c) => c.id === calculator)?.short}</p>
           <ol className="keystrokes">
-            {solutionKeys(calculator, question.calcKind, question.prompt).map((line, i) => <li key={i}>{line}</li>)}
+            {solutionKeys(calculator, question.calcProblem, question.prompt).map((line, i) => <li key={i}>{line}</li>)}
           </ol>
         </section>
       )}
@@ -358,15 +370,7 @@ function Review({ question, calculator, correct, confidence, onConfidence, verdi
         <h2>Common exam trap</h2>
         <p>{walkthrough.trap}</p>
       </section>
-      <section className="confidence">
-        <h2>Confidence</h2>
-        <Segmented
-          label="Confidence, 1 low to 5 high"
-          value={confidence}
-          options={[1, 2, 3, 4, 5].map((n) => ({ id: n, label: String(n) }))}
-          onChange={onConfidence}
-        />
-      </section>
+      <p className="muted">Confidence recorded: <span className="num">{confidence} / 5</span></p>
     </div>
   );
 }

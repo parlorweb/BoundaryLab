@@ -145,6 +145,8 @@ Every button is at least 40px tall, 44px on touch devices and in the quiz action
 - Struck text takes a line and drops to `--ink-2`. It stays above 4.5:1, because a test-taker may want to re-read it.
 - After submitting, `×` gives way to a verdict: a check with "Correct answer", or a cross with "Your answer".
 
+**Confidence row.** Under the answers, before Submit, because the rating is saved with the answer and sets the review date. A 1 to 5 segmented control that resets to 3 on each question. After submitting it becomes one line of text.
+
 **Hint panel.** Available in every quiz mode. It opens directly above the action bar, beside the button that opened it, and scrolls itself into view. Hint wash, hint border, bulb icon, `role="status"`.
 
 **Action bar.** Hint and Calculator on the left, Submit or Next on the right. It sticks to the bottom of the viewport while the question is taller than the screen. On phones it replaces the tab bar for the length of the session.
@@ -192,4 +194,5 @@ npm run preview -- --port 4173 &
 node tests/browser-qa.mjs   # behaviour in every mode
 node tests/visual-qa.mjs    # both themes, three sizes: overflow, axe, target size, screenshots
 node tests/hint-qa.mjs      # the hint panel in every quiz mode
+node tests/review-fixes-qa.mjs  # track switching, lookup grading, confidence, keystrokes
 ```

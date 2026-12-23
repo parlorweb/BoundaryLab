@@ -8,6 +8,8 @@ export interface CalcState {
   pendingOp: string | null;
   accumulator: number | null;
   entering: boolean;
+  /** Algebraic mode: the display holds a right-hand operand for `pendingOp`, whether typed, recalled, or computed. */
+  hasOperand: boolean;
   liftEnabled: boolean;
   angleMode: 'deg' | 'rad';
   error: string | null;
@@ -24,6 +26,7 @@ export function createCalc(mode: CalcMode = 'alg'): CalcState {
     pendingOp: null,
     accumulator: null,
     entering: false,
+    hasOperand: false,
     liftEnabled: true,
     angleMode: 'deg',
     error: null,
@@ -45,7 +48,7 @@ export function showNumber(n: number): string {
 }
 
 function fail(state: CalcState, message: string): CalcState {
-  return { ...state, display: 'Error', error: message, entering: false, liftEnabled: true };
+  return { ...state, display: 'Error', error: message, entering: false, hasOperand: false, liftEnabled: true };
 }
 
 function applyOp(op: string, y: number, x: number): number {
@@ -110,7 +113,7 @@ export function inputDigit(state: CalcState, digit: string): CalcState {
       stack = [0, state.stack[0], state.stack[1], state.stack[2]];
     }
     const display = digit === '.' ? '0.' : digit === '-' ? '-' : digit;
-    return { ...state, stack, display, entering: true, error: null };
+    return { ...state, stack, display, entering: true, hasOperand: true, error: null };
   }
   if (digit === '-' ) {
     if (state.display === '0' || state.display === '') return { ...state, display: '-' };
@@ -130,7 +133,7 @@ export function changeSign(state: CalcState): CalcState {
     return { ...state, display: state.display === '0' ? '-0' : `-${state.display}` };
   }
   const x = -current(state);
-  return { ...state, display: showNumber(x), stack: [x, state.stack[1], state.stack[2], state.stack[3]] };
+  return { ...state, display: showNumber(x), stack: [x, state.stack[1], state.stack[2], state.stack[3]], hasOperand: true };
 }
 
 export function clearAll(state: CalcState): CalcState {
@@ -166,19 +169,19 @@ export function setOp(state: CalcState, op: string): CalcState {
     };
   }
   const x = current(state);
-  if (state.pendingOp && state.accumulator !== null && state.entering) {
+  if (state.pendingOp && state.accumulator !== null && state.hasOperand) {
     const result = applyOp(state.pendingOp, state.accumulator, x);
     if (!Number.isFinite(result)) return fail(state, 'Math error');
-    return { ...state, display: showNumber(result), accumulator: result, pendingOp: op, entering: false };
+    return { ...state, display: showNumber(result), accumulator: result, pendingOp: op, entering: false, hasOperand: false };
   }
-  return { ...state, accumulator: x, pendingOp: op, entering: false };
+  return { ...state, accumulator: x, pendingOp: op, entering: false, hasOperand: false };
 }
 
 export function equalsAlg(state: CalcState): CalcState {
   if (state.mode !== 'alg' || !state.pendingOp || state.accumulator === null) return state;
   const result = applyOp(state.pendingOp, state.accumulator, current(state));
   if (!Number.isFinite(result)) return fail(state, 'Math error');
-  return { ...state, display: showNumber(result), accumulator: null, pendingOp: null, entering: false, error: null };
+  return { ...state, display: showNumber(result), accumulator: null, pendingOp: null, entering: false, hasOperand: false, error: null };
 }
 
 export function unary(state: CalcState, fn: string): CalcState {
@@ -226,6 +229,7 @@ export function unary(state: CalcState, fn: string): CalcState {
     display: showNumber(result),
     stack: [result, ready.stack[1], ready.stack[2], ready.stack[3]],
     entering: false,
+    hasOperand: true,
     liftEnabled: true,
     error: null,
   };
@@ -240,6 +244,7 @@ export function recSurvey(state: CalcState, azimuth: number, distance: number): 
     memory: dep,
     stack: [lat, dep, state.stack[0], state.stack[1]],
     entering: false,
+    hasOperand: true,
     liftEnabled: true,
     lastRec: { lat, dep },
     error: null,
@@ -256,6 +261,7 @@ export function polSurvey(state: CalcState, dN: number, dE: number): CalcState {
     memory: azimuth,
     stack: [distance, azimuth, state.stack[0], state.stack[1]],
     entering: false,
+    hasOperand: true,
     liftEnabled: true,
     lastPol: { distance, azimuth },
     error: null,
@@ -265,13 +271,13 @@ export function polSurvey(state: CalcState, dN: number, dE: number): CalcState {
 export function swapXY(state: CalcState): CalcState {
   const ready = state.entering ? finishEntry(state) : state;
   const [x, y, z, t] = ready.stack;
-  return { ...ready, stack: [y, x, z, t], display: showNumber(y), entering: false, liftEnabled: true };
+  return { ...ready, stack: [y, x, z, t], display: showNumber(y), entering: false, hasOperand: true, liftEnabled: true };
 }
 
 export function rollDown(state: CalcState): CalcState {
   const ready = state.entering ? finishEntry(state) : state;
   const [x, y, z, t] = ready.stack;
-  return { ...ready, stack: [y, z, t, x], display: showNumber(y), entering: false, liftEnabled: true };
+  return { ...ready, stack: [y, z, t, x], display: showNumber(y), entering: false, hasOperand: true, liftEnabled: true };
 }
 
 export function memStore(state: CalcState): CalcState {
@@ -284,11 +290,12 @@ export function memRecall(state: CalcState): CalcState {
     display: showNumber(state.memory),
     stack: [state.memory, state.stack[1], state.stack[2], state.stack[3]],
     entering: false,
+    hasOperand: true,
     liftEnabled: true,
   };
 }
 
 export function dropX(state: CalcState): CalcState {
   const [, y, z, t] = state.stack;
-  return { ...state, stack: [y, z, t, t], display: showNumber(y), entering: false, liftEnabled: true };
+  return { ...state, stack: [y, z, t, t], display: showNumber(y), entering: false, hasOperand: true, liftEnabled: true };
 }

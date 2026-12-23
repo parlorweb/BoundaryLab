@@ -181,7 +181,7 @@ function Drill({ calculator }: { calculator: CalculatorId }) {
       <h3>Keystroke coach</h3>
       <p className="muted">{CALCULATORS.find((c) => c.id === calculator)?.label}</p>
       <ol className="keystrokes">
-        {solutionKeys(calculator, drill.kind, drill.prompt).map((line, i) => <li key={i}>{line}</li>)}
+        {solutionKeys(calculator, drill.problem, drill.prompt).map((line, i) => <li key={i}>{line}</li>)}
       </ol>
     </section>
   );

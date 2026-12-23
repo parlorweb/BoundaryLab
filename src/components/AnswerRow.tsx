@@ -29,7 +29,7 @@ export function AnswerRow({ letter, children, selected, struck, revealed, correc
         aria-disabled={revealed || undefined}
         onClick={() => { if (!revealed) onSelect(); }}
       >
-        <span className="letter">{letter}</span>
+        <span className="letter">{letter}</span>{' '}
         <span className="choice-text">{children}</span>
       </button>
       {!revealed && (

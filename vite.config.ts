@@ -7,7 +7,7 @@ export default defineConfig({
   server: { port: 5173, host: true },
   test: {
     environment: 'node',
-    include: ['tests/**/*.test.ts'],
+    include: ['tests/**/*.test.{ts,tsx}'],
     css: { include: [/tokens\.css/] },
   },
 });

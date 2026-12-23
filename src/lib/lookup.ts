@@ -1,33 +1,23 @@
 import { AUTHORITIES } from '../data/authorities';
 import type { Authority, ExamId, Question } from '../types';
 
-/** "ORS 105.620" → "ORS 105", "BLM Manual 2009" → "BLM". */
-function family(citation: string): string {
-  return citation.match(/^(ORS|OAR) \d+/)?.[0] ?? citation.split(' ')[0];
+/**
+ * The one authority a lookup drill expects, or undefined when the question has no mapped authority.
+ * A citation alone is not enough: "BLM Manual 2009" fits three binder entries, and many cited works fit none.
+ */
+export function resolveAuthority(question: Question): Authority | undefined {
+  return AUTHORITIES.find((a) => a.id === question.lookupAuthorityId);
 }
 
-function cites(source: string, authority: Authority): boolean {
-  const key = family(authority.citation);
-  return new RegExp(`(^|[^A-Za-z])${key}(?!\\d)`).test(source);
-}
-
-/** Authorities that answer this question. Empty when the bank gives no citation to grade against. */
-export function lookupAnswers(question: Question): Authority[] {
-  const source = `${question.lookupAuthorityId ?? ''}; ${question.citation ?? ''}`;
-  return AUTHORITIES.filter((a) => a.id === question.lookupAuthorityId || cites(source, a));
-}
-
+/**
+ * Authorities offered for a question. Includes every exam the question belongs to, so a question shared
+ * between exams keeps its expected authority selectable from any of its tracks.
+ */
 export function lookupOptions(question: Question, examId: ExamId | 'all'): Authority[] {
-  const answers = lookupAnswers(question);
-  return AUTHORITIES.filter(
-    (a) =>
-      examId === 'all' ||
-      a.examIds.includes(examId) ||
-      a.examIds.includes(question.examIds[0]) ||
-      answers.includes(a),
-  );
+  if (examId === 'all') return AUTHORITIES;
+  return AUTHORITIES.filter((a) => a.examIds.some((id) => id === examId || question.examIds.includes(id)));
 }
 
 export function gradeLookup(question: Question, authorityId: string): boolean {
-  return lookupAnswers(question).some((a) => a.id === authorityId);
+  return resolveAuthority(question)?.id === authorityId;
 }
