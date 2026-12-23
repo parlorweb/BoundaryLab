@@ -1,0 +1,372 @@
+import { ArrowRight, Calculator, Check, Flag, Lightbulb, Timer, X } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { AnswerRow } from '../components/AnswerRow';
+import { MiniCalc } from '../components/Keypad';
+import { ScaleBar } from '../components/ScaleBar';
+import { Segmented, scrollBehavior } from '../components/ui';
+import { topicName } from '../data/catalog';
+import { gradeQuestion, recordAnswer, selectQuestions } from '../lib/engine';
+import { CALCULATORS, solutionKeys } from '../lib/keystrokes';
+import { gradeLookup, lookupOptions } from '../lib/lookup';
+import { strategyTip } from '../lib/strategy';
+import type { CalculatorId, DrillMode, ExamId, Question } from '../types';
+
+const LOW_TIME_SECONDS = 60;
+
+export function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
+  mode: DrillMode;
+  examId: ExamId | 'all';
+  count: number;
+  timed: boolean;
+  topicId?: string;
+  calculator: CalculatorId;
+  onExit: () => void;
+}) {
+  const questions = useMemo(() => selectQuestions({ examId, mode, count, topicId }), [examId, mode, count, topicId]);
+  const [index, setIndex] = useState(0);
+  const [selected, setSelected] = useState<string[]>([]);
+  const [fill, setFill] = useState('');
+  const [struck, setStruck] = useState<string[]>([]);
+  const [flagged, setFlagged] = useState<string[]>([]);
+  const [revealed, setRevealed] = useState(false);
+  const [stepsOpen, setStepsOpen] = useState(0);
+  const [hintOpen, setHintOpen] = useState(false);
+  const [confidence, setConfidence] = useState(3);
+  const [results, setResults] = useState<Record<string, boolean>>({});
+  const [seconds, setSeconds] = useState(timed ? (mode === 'mock' ? 45 * 60 : 8 * 60) : 0);
+  const [lookupPick, setLookupPick] = useState('');
+  const [calcOpen, setCalcOpen] = useState(false);
+  const promptRef = useRef<HTMLHeadingElement>(null);
+  const hintRef = useRef<HTMLDivElement>(null);
+  const verdictRef = useRef<HTMLDivElement>(null);
+  const calcButtonRef = useRef<HTMLButtonElement>(null);
+  const q = questions[index];
+
+  useEffect(() => {
+    if (!timed) return;
+    const id = window.setInterval(() => setSeconds((s) => Math.max(0, s - 1)), 1000);
+    return () => window.clearInterval(id);
+  }, [timed]);
+
+  useEffect(() => {
+    if (index === 0) return;
+    window.scrollTo(0, 0);
+    promptRef.current?.focus({ preventScroll: true });
+  }, [index]);
+
+  // Instant on purpose: Chrome drops a smooth scroll when the panel is closed and reopened quickly,
+  // which leaves the hint hidden under the action bar.
+  useEffect(() => {
+    if (hintOpen) hintRef.current?.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  }, [hintOpen]);
+
+  useEffect(() => {
+    if (!revealed) return;
+    verdictRef.current?.focus({ preventScroll: true });
+    verdictRef.current?.scrollIntoView({ block: 'nearest', behavior: scrollBehavior() });
+  }, [revealed]);
+
+  const closeCalc = () => {
+    setCalcOpen(false);
+    calcButtonRef.current?.focus();
+  };
+
+  useEffect(() => {
+    if (!calcOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') closeCalc();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [calcOpen]);
+
+  const total = Object.keys(results).length;
+  const correctCount = Object.values(results).filter(Boolean).length;
+
+  if (!q) {
+    return (
+      <div className="sheet notice">
+        <h1>No questions in this set</h1>
+        <p className="muted">Choose another exam track or a different study mode.</p>
+        <button className="btn primary" onClick={onExit}>Back to dashboard</button>
+      </div>
+    );
+  }
+
+  if (timed && seconds === 0) {
+    return (
+      <div className="sheet notice">
+        <h1>Time is up</h1>
+        <p className="muted">You scored <strong className="num">{correctCount} / {total}</strong> on the questions you answered.</p>
+        <button className="btn primary" onClick={onExit}>Finish</button>
+      </div>
+    );
+  }
+
+  const isLookup = mode === 'lookup';
+  const isFlagged = flagged.includes(q.id);
+  const answered = isLookup ? Boolean(lookupPick) : q.type === 'fill' ? Boolean(fill.trim()) : selected.length > 0;
+  const last = index + 1 === questions.length;
+
+  const submit = () => {
+    if (!answered || revealed) return;
+    const ok = isLookup ? gradeLookup(q, lookupPick) : gradeQuestion(q, selected, fill);
+    const exam = (examId === 'all' ? q.examIds[0] : examId) as ExamId;
+    recordAnswer({ question: q, examId: exam, isCorrect: ok, confidence });
+    setResults((r) => ({ ...r, [q.id]: ok }));
+    setHintOpen(false);
+    setRevealed(true);
+  };
+
+  const next = () => {
+    if (last) {
+      onExit();
+      return;
+    }
+    setIndex(index + 1);
+    setSelected([]);
+    setFill('');
+    setStruck([]);
+    setRevealed(false);
+    setStepsOpen(0);
+    setHintOpen(false);
+    setLookupPick('');
+  };
+
+  const toggle = (list: string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
+  const strike = (id: string) => setStruck((s) => toggle(s, id));
+  const clock = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+
+  return (
+    <div className="quiz-shell">
+      <div className="quiz-top">
+        <button className="btn ghost" onClick={onExit}><X aria-hidden="true" /> Exit</button>
+        <div className="quiz-count">
+          <span className="num">{index + 1} / {questions.length}</span>
+          <span className={`num ${timed && seconds <= LOW_TIME_SECONDS ? 'low' : ''}`} role={timed ? 'timer' : undefined}>
+            <Timer aria-hidden="true" /> {timed ? clock : 'Untimed'}
+          </span>
+        </div>
+        <button className={`btn ghost ${isFlagged ? 'flag-on' : ''}`} onClick={() => setFlagged((f) => toggle(f, q.id))}>
+          <Flag aria-hidden="true" /> {isFlagged ? 'Flagged' : 'Flag'}
+        </button>
+      </div>
+      <ScaleBar questions={questions} index={index} results={results} flagged={flagged} />
+
+      <article className="sheet question">
+        <div className="question-meta">
+          <span>{topicName(q.topicId)}</span>
+          <Difficulty level={q.difficulty} />
+        </div>
+        <h1 className="prompt" ref={promptRef} tabIndex={-1}>{q.prompt}</h1>
+
+        {mode === 'guided' && (
+          <GuidedSteps steps={q.walkthrough.steps} open={stepsOpen} onUnlock={() => setStepsOpen(stepsOpen + 1)} />
+        )}
+
+        {isLookup ? (
+          <div className="answers" role="group" aria-label="Authorities">
+            <p className="answers-note">Which authority should you open first?</p>
+            {lookupOptions(q, examId).map((a, i) => (
+              <AnswerRow
+                key={a.id}
+                letter={String.fromCharCode(65 + i)}
+                selected={lookupPick === a.id}
+                struck={struck.includes(a.id)}
+                revealed={revealed}
+                correct={gradeLookup(q, a.id)}
+                onSelect={() => setLookupPick(a.id)}
+                onStrike={() => strike(a.id)}
+              >
+                {a.label} <span className="cite">{a.citation}</span>
+              </AnswerRow>
+            ))}
+          </div>
+        ) : q.type === 'fill' ? (
+          <form className="fill" onSubmit={(e) => { e.preventDefault(); submit(); }}>
+            <label className="field">
+              Answer
+              <input value={fill} readOnly={revealed} autoComplete="off" onChange={(e) => setFill(e.target.value)} />
+            </label>
+          </form>
+        ) : (
+          <div className="answers" role="group" aria-label="Answers">
+            {q.type === 'multi' && <p className="answers-note">Select every answer that applies.</p>}
+            {q.choices.map((choice) => (
+              <AnswerRow
+                key={choice.id}
+                letter={choice.choiceKey}
+                selected={selected.includes(choice.id)}
+                struck={struck.includes(choice.id)}
+                revealed={revealed}
+                correct={choice.isCorrect}
+                onSelect={() => setSelected((s) => (q.type === 'multi' ? toggle(s, choice.id) : [choice.id]))}
+                onStrike={() => strike(choice.id)}
+              >
+                {choice.text}
+              </AnswerRow>
+            ))}
+          </div>
+        )}
+
+        {revealed && (
+          <Review
+            question={q}
+            calculator={calculator}
+            correct={results[q.id]}
+            confidence={confidence}
+            onConfidence={setConfidence}
+            verdictRef={verdictRef}
+          />
+        )}
+
+        {hintOpen && !revealed && (
+          <div className="hint-panel" id="hint-panel" data-testid="hint-panel" role="status" ref={hintRef}>
+            <Lightbulb aria-hidden="true" />
+            <div>
+              <strong>Hint</strong>
+              <p>{q.hint}</p>
+            </div>
+          </div>
+        )}
+
+        <div className="quiz-footer">
+          {!revealed && (
+            <button
+              className={`btn ${hintOpen ? 'hint-on' : ''}`}
+              aria-expanded={hintOpen}
+              aria-controls={hintOpen ? 'hint-panel' : undefined}
+              onClick={() => setHintOpen((open) => !open)}
+            >
+              <Lightbulb aria-hidden="true" /> {hintOpen ? 'Hide Hint' : 'Hint'}
+            </button>
+          )}
+          <button
+            ref={calcButtonRef}
+            className="btn calc-toggle"
+            aria-expanded={calcOpen}
+            onClick={() => setCalcOpen((v) => !v)}
+          >
+            <Calculator aria-hidden="true" /> <span>Calculator</span>
+          </button>
+          {revealed ? (
+            <button className="btn primary" onClick={next}>
+              {last ? 'Finish' : 'Next Question'} {last ? <Check aria-hidden="true" /> : <ArrowRight aria-hidden="true" />}
+            </button>
+          ) : (
+            <button className="btn primary" onClick={submit} disabled={!answered}>
+              Submit Answer <ArrowRight aria-hidden="true" />
+            </button>
+          )}
+        </div>
+      </article>
+
+      <aside className="margin-note">
+        <h2>Strategy</h2>
+        <p>{strategyTip(q, mode)}</p>
+        {total > 0 && (
+          <dl className="tally">
+            <div><dt>Answered</dt><dd>{total}</dd></div>
+            <div><dt>Correct</dt><dd>{correctCount}</dd></div>
+          </dl>
+        )}
+      </aside>
+
+      {calcOpen && (
+        <section className="calc-overlay instrument" aria-label="Calculator">
+          <div className="instrument-head">
+            <h2>Calculator</h2>
+            <button className="icon-btn" aria-label="Close calculator" onClick={closeCalc}><X aria-hidden="true" /></button>
+          </div>
+          <MiniCalc />
+        </section>
+      )}
+    </div>
+  );
+}
+
+function Difficulty({ level }: { level: number }) {
+  return (
+    <span className="difficulty">
+      Difficulty
+      <span className="difficulty-ticks" aria-hidden="true">
+        {[1, 2, 3, 4, 5].map((n) => <i key={n} className={n <= level ? 'on' : ''} />)}
+      </span>
+      <span className="num">{level}/5</span>
+    </span>
+  );
+}
+
+function GuidedSteps({ steps, open, onUnlock }: { steps: string[]; open: number; onUnlock: () => void }) {
+  const done = open >= steps.length;
+  return (
+    <section className="guided">
+      <div className="guided-head">
+        <h2>Worked steps</h2>
+        <span className="num muted">{Math.min(open, steps.length)} / {steps.length}</span>
+      </div>
+      {open > 0 && (
+        <ol className="steps" aria-live="polite">
+          {steps.slice(0, open).map((step, i) => <li key={i}>{step}</li>)}
+        </ol>
+      )}
+      {!done && <button className="btn" onClick={onUnlock}>Unlock next step</button>}
+    </section>
+  );
+}
+
+function Review({ question, calculator, correct, confidence, onConfidence, verdictRef }: {
+  question: Question;
+  calculator: CalculatorId;
+  correct: boolean;
+  confidence: number;
+  onConfidence: (n: number) => void;
+  verdictRef: RefObject<HTMLDivElement | null>;
+}) {
+  const { walkthrough } = question;
+  const accepted = question.type === 'fill' ? question.choices.filter((c) => c.isCorrect).map((c) => c.text).join(' or ') : '';
+  return (
+    <div className="review">
+      <div className={`verdict ${correct ? 'right' : 'wrong'}`} ref={verdictRef} tabIndex={-1}>
+        {correct ? <Check aria-hidden="true" /> : <X aria-hidden="true" />}
+        <div>
+          <h2>{correct ? 'Correct.' : 'Not quite.'}</h2>
+          {accepted && !correct && <p>Accepted answer: <strong className="num">{accepted}</strong></p>}
+          <p>{question.explanation}</p>
+          {question.citation && <p className="cite">{question.citation}</p>}
+        </div>
+      </div>
+      <section>
+        <h2>Governing rule</h2>
+        <p>{walkthrough.problemType}</p>
+        <p className="muted">{walkthrough.authority}</p>
+      </section>
+      <section>
+        <h2>Step-by-step</h2>
+        <ol className="steps">{walkthrough.steps.map((step, i) => <li key={i}>{step}</li>)}</ol>
+      </section>
+      {question.calcKind && (
+        <section>
+          <h2>Calculator keystrokes</h2>
+          <p className="muted">{CALCULATORS.find((c) => c.id === calculator)?.short}</p>
+          <ol className="keystrokes">
+            {solutionKeys(calculator, question.calcKind, question.prompt).map((line, i) => <li key={i}>{line}</li>)}
+          </ol>
+        </section>
+      )}
+      <section>
+        <h2>Common exam trap</h2>
+        <p>{walkthrough.trap}</p>
+      </section>
+      <section className="confidence">
+        <h2>Confidence</h2>
+        <Segmented
+          label="Confidence, 1 low to 5 high"
+          value={confidence}
+          options={[1, 2, 3, 4, 5].map((n) => ({ id: n, label: String(n) }))}
+          onChange={onConfidence}
+        />
+      </section>
+    </div>
+  );
+}
