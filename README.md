@@ -1,20 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# BoundaryLab
 
-# Run and deploy your AI Studio app
+Land surveying licensure learning center for the NCEES FS, NCEES PS, and Oregon OSBEELS state-specific PLS exams.
 
-This contains everything you need to run your app locally.
+Built for working surveyors who want problem-solving practice, lookup speed, and calculator fluency — not rote flashcards.
 
-View your app in AI Studio: https://ai.studio/apps/drive/11U036A5b5UEdXPs6DW5wd1qVhkX1NPLe
+## Run locally
 
-## Run Locally
+```bash
+npm install
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Open the URL Vite prints (usually `http://localhost:5173`). Progress is stored in the browser with `localStorage`. No account or API key is required.
 
+## Scripts
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- `npm run dev` — start the app
+- `npm test` — math, spaced-repetition, and question-bank checks
+- `npm run typecheck` — TypeScript
+- `npm run build` — production build
+
+## Exam packs
+
+- **FS** — NCEES Fundamentals of Surveying
+- **PS** — NCEES Principles and Practice of Surveying
+- **Oregon PLS** — OSBEELS state-specific exam (5 syllabus items, 20% each)
+
+Progress is stored per exam pack so additional state modules can be added later without rewriting the core app.

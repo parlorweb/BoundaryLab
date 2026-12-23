@@ -1,0 +1,18 @@
+import type { Authority } from '../types';
+
+export const AUTHORITIES: Authority[] = [
+  { id: 'blm-lost', examIds: ['or', 'fs', 'ps'], label: 'BLM Manual — lost vs obliterated', citation: 'BLM Manual 2009 Ch. VII', where: 'BLM Manual tab, corner restoration chapter', keywords: ['lost', 'obliterated', 'corner'], summary: 'Obliterated corners are restored from evidence. Lost corners are restored by the survey.' },
+  { id: 'blm-single', examIds: ['or'], label: 'BLM Manual — single proportion', citation: 'BLM Manual 2009', where: 'BLM Manual, proportionate measurement', keywords: ['single', 'quarter'], summary: 'Single proportion restores a lost corner on a line between two controlling corners.' },
+  { id: 'blm-double', examIds: ['or'], label: 'BLM Manual — double proportion', citation: 'BLM Manual 2009', where: 'BLM Manual, proportionate measurement', keywords: ['double', 'interior'], summary: 'Double proportion restores a lost interior section corner.' },
+  { id: 'ors-92', examIds: ['or'], label: 'ORS 92 Subdivisions and Partitions', citation: 'ORS 92', where: 'ORS 92 tab, definitions at 92.010', keywords: ['partition', 'subdivision', 'plat'], summary: 'Partition ≤ 3 parcels; subdivision ≥ 4 lots in a calendar year.' },
+  { id: 'ors-93', examIds: ['or'], label: 'ORS 93 Conveyancing', citation: 'ORS 93', where: 'ORS 93 tab', keywords: ['deed', 'description'], summary: 'Recording and construction of conveyances and descriptions.' },
+  { id: 'ors-209', examIds: ['or'], label: 'ORS 209 County Surveyors', citation: 'ORS 209.250', where: 'ORS 209 tab, filing section', keywords: ['45 days', 'map', 'county surveyor'], summary: 'File a survey map within 45 days of setting or resetting a boundary monument.' },
+  { id: 'ors-368', examIds: ['or'], label: 'ORS 368 County Roads', citation: 'ORS 368', where: 'ORS 368 tab', keywords: ['county road', 'vacation'], summary: 'County road establishment, legalization, and vacation.' },
+  { id: 'ors-672', examIds: ['or'], label: 'ORS 672 Licensure', citation: 'ORS 672', where: 'ORS 672 tab', keywords: ['license', 'OSBEELS'], summary: 'Who must be licensed and Board authority.' },
+  { id: 'oar-820', examIds: ['or'], label: 'OAR 820 OSBEELS rules', citation: 'OAR 820', where: 'OAR 820 tab, filing and practice rules', keywords: ['OAR', 'seal', 'filing'], summary: 'Board rules for practice, seals, and survey filing.' },
+  { id: 'ors-105', examIds: ['or'], label: 'ORS 105.620 Adverse possession', citation: 'ORS 105.620', where: 'ORS 105 tab', keywords: ['adverse', '10 years', 'honest belief'], summary: '10 years, exclusivity, honest belief, clear and convincing evidence.' },
+  { id: 'ors-12', examIds: ['or'], label: 'ORS 12 Limitations', citation: 'ORS 12', where: 'ORS 12 tab', keywords: ['prescription', 'limitations'], summary: 'Limitation periods used with easement and possession claims.' },
+  { id: 'wattles', examIds: ['or'], label: 'Wattles — legal descriptions', citation: 'Wattles', where: 'Wattles binder, hierarchy of calls', keywords: ['calls', 'description'], summary: 'Writing and interpreting descriptions; hierarchy of controlling calls.' },
+  { id: 'ocrs', examIds: ['or'], label: 'OCRS Handbook', citation: 'OCRS Handbook', where: 'OCRS / geodesy tab', keywords: ['OCRS', 'LDP', 'scale'], summary: 'Low-distortion Oregon projections referenced to NAD 83.' },
+  { id: 'fs-handbook', examIds: ['fs', 'ps'], label: 'NCEES FS/PS Handbook', citation: 'NCEES Handbook', where: 'On-screen handbook search', keywords: ['formula', 'curve', 'traverse'], summary: 'Closed-book exam reference for formulas and definitions.' },
+];

@@ -1,0 +1,13945 @@
+/* Auto-converted from the previous BoundaryLab bank, with citation fixes. */
+import type { Question, Resource } from '../types';
+
+export const LEGACY_QUESTIONS: Question[] = [
+  {
+    "id": "q1",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "In a triangle with sides a=10, b=12, and angle A=45°, find angle B using the Law of Sines.",
+    "explanation": "Using a/sinA = b/sinB => sinB = 12 × sin(45) / 10 = 0.8485. B ≈ 58.1°.",
+    "hint": "Apply a/sinA = b/sinB.",
+    "source": "Core",
+    "choices": [
+      {
+        "id": "q1c1",
+        "choiceKey": "A",
+        "text": "58.1°",
+        "isCorrect": true
+      },
+      {
+        "id": "q1c2",
+        "choiceKey": "B",
+        "text": "45.0°",
+        "isCorrect": false
+      },
+      {
+        "id": "q1c3",
+        "choiceKey": "C",
+        "text": "32.4°",
+        "isCorrect": false
+      },
+      {
+        "id": "q1c4",
+        "choiceKey": "D",
+        "text": "65.2°",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c1"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Core",
+      "steps": [
+        "Apply a/sinA = b/sinB.",
+        "Using a/sinA = b/sinB => sinB = 12 × sin(45) / 10 = 0.8485. B ≈ 58.1°.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Apply a/sinA = b/sinB."
+    },
+    "trapNote": "Apply a/sinA = b/sinB."
+  },
+  {
+    "id": "q4",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "fill",
+    "prompt": "Convert an azimuth of 135° to a bearing format (e.g., S 45 E).",
+    "explanation": "In the SE quadrant (90-180), Bearing = S (180 - Az) E. 180 - 135 = 45. Result: S 45 E.",
+    "hint": "135° is in the SE quadrant.",
+    "source": "Core",
+    "choices": [
+      {
+        "id": "q4c1",
+        "choiceKey": "Ans",
+        "text": "S 45 E",
+        "isCorrect": true
+      }
+    ],
+    "conceptIds": [
+      "c2"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Core",
+      "steps": [
+        "135° is in the SE quadrant.",
+        "In the SE quadrant (90-180), Bearing = S (180 - Az) E. 180 - 135 = 45. Result: S 45 E.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 135° is in the SE quadrant."
+    },
+    "trapNote": "135° is in the SE quadrant."
+  },
+  {
+    "id": "MA01",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Area of triangle with base 8 ft and height 5 ft?",
+    "explanation": "Area = 1/2 bh = 1/2 × 8 × 5 = 20 sq ft.",
+    "hint": "Use 1/2 bh.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "ma01a",
+        "choiceKey": "A",
+        "text": "20 sq ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ma01b",
+        "choiceKey": "B",
+        "text": "40 sq ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ma01c",
+        "choiceKey": "C",
+        "text": "13 sq ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ma01d",
+        "choiceKey": "D",
+        "text": "16 sq ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c16"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "Use 1/2 bh.",
+        "Area = 1/2 bh = 1/2 × 8 × 5 = 20 sq ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Use 1/2 bh."
+    },
+    "trapNote": "Use 1/2 bh."
+  },
+  {
+    "id": "MA02",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Convert 90° to radians.",
+    "explanation": "Radians = degrees × π/180 = 90 × π/180 = π/2.",
+    "hint": "Multiply by π/180.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "ma02a",
+        "choiceKey": "A",
+        "text": "π",
+        "isCorrect": false
+      },
+      {
+        "id": "ma02b",
+        "choiceKey": "B",
+        "text": "π/2",
+        "isCorrect": true
+      },
+      {
+        "id": "ma02c",
+        "choiceKey": "C",
+        "text": "π/4",
+        "isCorrect": false
+      },
+      {
+        "id": "ma02d",
+        "choiceKey": "D",
+        "text": "2π",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "Multiply by π/180.",
+        "Radians = degrees × π/180 = 90 × π/180 = π/2.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Multiply by π/180."
+    },
+    "trapNote": "Multiply by π/180."
+  },
+  {
+    "id": "MA03",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Using Law of Cosines, find c if a=3, b=4, C=90°.",
+    "explanation": "c² = 9+16 = 25 → c = 5.",
+    "hint": "cos90° = 0.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "ma03a",
+        "choiceKey": "A",
+        "text": "5",
+        "isCorrect": true
+      },
+      {
+        "id": "ma03b",
+        "choiceKey": "B",
+        "text": "6",
+        "isCorrect": false
+      },
+      {
+        "id": "ma03c",
+        "choiceKey": "C",
+        "text": "4",
+        "isCorrect": false
+      },
+      {
+        "id": "ma03d",
+        "choiceKey": "D",
+        "text": "7",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c8"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "cos90° = 0.",
+        "c² = 9+16 = 25 → c = 5.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: cos90° = 0."
+    },
+    "trapNote": "cos90° = 0."
+  },
+  {
+    "id": "TA01",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Azimuth 135° is in which quadrant?",
+    "explanation": "135° lies between 90°–180° → SE quadrant.",
+    "hint": "Check 90–180 range.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "ta01a",
+        "choiceKey": "A",
+        "text": "NE",
+        "isCorrect": false
+      },
+      {
+        "id": "ta01b",
+        "choiceKey": "B",
+        "text": "SE",
+        "isCorrect": true
+      },
+      {
+        "id": "ta01c",
+        "choiceKey": "C",
+        "text": "SW",
+        "isCorrect": false
+      },
+      {
+        "id": "ta01d",
+        "choiceKey": "D",
+        "text": "NW",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c19"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "Check 90–180 range.",
+        "135° lies between 90°–180° → SE quadrant.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Check 90–180 range."
+    },
+    "trapNote": "Check 90–180 range."
+  },
+  {
+    "id": "TA02",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ΔN=6 ft, ΔE=8 ft. Linear closure distance?",
+    "explanation": "√(6²+8²) = √100 = 10 ft.",
+    "hint": "Pythagorean theorem.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "ta02a",
+        "choiceKey": "A",
+        "text": "10 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ta02b",
+        "choiceKey": "B",
+        "text": "14 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ta02c",
+        "choiceKey": "C",
+        "text": "2 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ta02d",
+        "choiceKey": "D",
+        "text": "8 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c10"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "Pythagorean theorem.",
+        "√(6²+8²) = √100 = 10 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Pythagorean theorem."
+    },
+    "trapNote": "Pythagorean theorem."
+  },
+  {
+    "id": "TA03",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Total length 2000 ft, misclosure 0.5 ft. Relative error?",
+    "explanation": "2000/0.5 = 4000 → 1:4000.",
+    "hint": "Divide length by misclosure.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "ta03a",
+        "choiceKey": "A",
+        "text": "1:4000",
+        "isCorrect": true
+      },
+      {
+        "id": "ta03b",
+        "choiceKey": "B",
+        "text": "1:2000",
+        "isCorrect": false
+      },
+      {
+        "id": "ta03c",
+        "choiceKey": "C",
+        "text": "1:1000",
+        "isCorrect": false
+      },
+      {
+        "id": "ta03d",
+        "choiceKey": "D",
+        "text": "1:500",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c18"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "Divide length by misclosure.",
+        "2000/0.5 = 4000 → 1:4000.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide length by misclosure."
+    },
+    "trapNote": "Divide length by misclosure."
+  },
+  {
+    "id": "EA01",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A consistent +0.01 ft bias is what type of error?",
+    "explanation": "Predictable bias = systematic error.",
+    "hint": "Repeatable bias.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "ea01a",
+        "choiceKey": "A",
+        "text": "Random",
+        "isCorrect": false
+      },
+      {
+        "id": "ea01b",
+        "choiceKey": "B",
+        "text": "Systematic",
+        "isCorrect": true
+      },
+      {
+        "id": "ea01c",
+        "choiceKey": "C",
+        "text": "Blunder",
+        "isCorrect": false
+      },
+      {
+        "id": "ea01d",
+        "choiceKey": "D",
+        "text": "Gross",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "Repeatable bias.",
+        "Predictable bias = systematic error.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Repeatable bias."
+    },
+    "trapNote": "Repeatable bias."
+  },
+  {
+    "id": "LA03",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "multi",
+    "prompt": "Which are required for Adverse Possession (OCEAN)? Select two.",
+    "explanation": "OCEAN: Open, Continuous, Exclusive, Adverse, Notorious.",
+    "hint": "Think of the acronym.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "la03a",
+        "choiceKey": "A",
+        "text": "Open & Notorious",
+        "isCorrect": true
+      },
+      {
+        "id": "la03b",
+        "choiceKey": "B",
+        "text": "Occasional",
+        "isCorrect": false
+      },
+      {
+        "id": "la03c",
+        "choiceKey": "C",
+        "text": "Continuous",
+        "isCorrect": true
+      },
+      {
+        "id": "la03d",
+        "choiceKey": "D",
+        "text": "Hidden",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c4"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "Think of the acronym.",
+        "OCEAN: Open, Continuous, Exclusive, Adverse, Notorious.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think of the acronym."
+    },
+    "trapNote": "Think of the acronym."
+  },
+  {
+    "id": "PA05",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Which section is in the Northwest corner of a township?",
+    "explanation": "Numbering: 1-6 (E to W), then 7-12 (W to E). Section 6 is NW.",
+    "hint": "Starts NE at 1, goes West.",
+    "source": "Set A",
+    "choices": [
+      {
+        "id": "pa05a",
+        "choiceKey": "A",
+        "text": "Section 6",
+        "isCorrect": true
+      },
+      {
+        "id": "pa05b",
+        "choiceKey": "B",
+        "text": "Section 1",
+        "isCorrect": false
+      },
+      {
+        "id": "pa05c",
+        "choiceKey": "C",
+        "text": "Section 31",
+        "isCorrect": false
+      },
+      {
+        "id": "pa05d",
+        "choiceKey": "D",
+        "text": "Section 36",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c7"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Set A",
+      "steps": [
+        "Starts NE at 1, goes West.",
+        "Numbering: 1-6 (E to W), then 7-12 (W to E). Section 6 is NW.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Starts NE at 1, goes West."
+    },
+    "trapNote": "Starts NE at 1, goes West."
+  },
+  {
+    "id": "M001",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "What is the area of a triangle with base 10 ft and height 6 ft?",
+    "explanation": "A = 1/2 × 10 × 6 = 30 sq ft.",
+    "hint": "Use 1/2 bh.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "m01a",
+        "choiceKey": "A",
+        "text": "30 sq ft",
+        "isCorrect": true
+      },
+      {
+        "id": "m01b",
+        "choiceKey": "B",
+        "text": "60 sq ft",
+        "isCorrect": false
+      },
+      {
+        "id": "m01c",
+        "choiceKey": "C",
+        "text": "16 sq ft",
+        "isCorrect": false
+      },
+      {
+        "id": "m01d",
+        "choiceKey": "D",
+        "text": "40 sq ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c16"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Use 1/2 bh.",
+        "A = 1/2 × 10 × 6 = 30 sq ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Use 1/2 bh."
+    },
+    "trapNote": "Use 1/2 bh."
+  },
+  {
+    "id": "M002",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Convert 120 degrees to radians.",
+    "explanation": "120 × π/180 = 2π/3.",
+    "hint": "Multiply by π/180.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "m02a",
+        "choiceKey": "A",
+        "text": "2π/3",
+        "isCorrect": true
+      },
+      {
+        "id": "m02b",
+        "choiceKey": "B",
+        "text": "π/3",
+        "isCorrect": false
+      },
+      {
+        "id": "m02c",
+        "choiceKey": "C",
+        "text": "3π/2",
+        "isCorrect": false
+      },
+      {
+        "id": "m02d",
+        "choiceKey": "D",
+        "text": "π/2",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Multiply by π/180.",
+        "120 × π/180 = 2π/3.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Multiply by π/180."
+    },
+    "trapNote": "Multiply by π/180."
+  },
+  {
+    "id": "M003",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Using Law of Sines, if A = 30° and a = 50 ft, what is a/sin(A)?",
+    "explanation": "50/sin30° = 50/0.5 = 100.",
+    "hint": "sin30° = 0.5.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "m03a",
+        "choiceKey": "A",
+        "text": "100",
+        "isCorrect": true
+      },
+      {
+        "id": "m03b",
+        "choiceKey": "B",
+        "text": "25",
+        "isCorrect": false
+      },
+      {
+        "id": "m03c",
+        "choiceKey": "C",
+        "text": "75",
+        "isCorrect": false
+      },
+      {
+        "id": "m03d",
+        "choiceKey": "D",
+        "text": "50",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c1"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "sin30° = 0.5.",
+        "50/sin30° = 50/0.5 = 100.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: sin30° = 0.5."
+    },
+    "trapNote": "sin30° = 0.5."
+  },
+  {
+    "id": "M004",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Using Law of Cosines, find c if a=9, b=12, angle=90°.",
+    "explanation": "c² = 81+144 = 225 → c = 15 ft.",
+    "hint": "cos90° = 0.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "m04a",
+        "choiceKey": "A",
+        "text": "15 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "m04b",
+        "choiceKey": "B",
+        "text": "21 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "m04c",
+        "choiceKey": "C",
+        "text": "10 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "m04d",
+        "choiceKey": "D",
+        "text": "18 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c8"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "cos90° = 0.",
+        "c² = 81+144 = 225 → c = 15 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: cos90° = 0."
+    },
+    "trapNote": "cos90° = 0."
+  },
+  {
+    "id": "M005",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Convert 3 miles to feet.",
+    "explanation": "3 × 5,280 = 15,840 ft.",
+    "hint": "1 mile = 5,280 ft.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "m05a",
+        "choiceKey": "A",
+        "text": "15,840 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "m05b",
+        "choiceKey": "B",
+        "text": "5,280 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "m05c",
+        "choiceKey": "C",
+        "text": "1,760 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "m05d",
+        "choiceKey": "D",
+        "text": "52,800 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "1 mile = 5,280 ft.",
+        "3 × 5,280 = 15,840 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 1 mile = 5,280 ft."
+    },
+    "trapNote": "1 mile = 5,280 ft."
+  },
+  {
+    "id": "M006",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What is the value of sin(60°)?",
+    "explanation": "sin(60°) = √3/2 ≈ 0.866.",
+    "hint": "Special angle.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "m06a",
+        "choiceKey": "A",
+        "text": "0.500",
+        "isCorrect": false
+      },
+      {
+        "id": "m06b",
+        "choiceKey": "B",
+        "text": "0.866",
+        "isCorrect": true
+      },
+      {
+        "id": "m06c",
+        "choiceKey": "C",
+        "text": "1.000",
+        "isCorrect": false
+      },
+      {
+        "id": "m06d",
+        "choiceKey": "D",
+        "text": "0.707",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Special angle.",
+        "sin(60°) = √3/2 ≈ 0.866.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Special angle."
+    },
+    "trapNote": "Special angle."
+  },
+  {
+    "id": "T001",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "An azimuth of 210° lies in which quadrant?",
+    "explanation": "180°–270° = SW quadrant.",
+    "hint": "Locate 180–270 range.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "t01a",
+        "choiceKey": "A",
+        "text": "NE",
+        "isCorrect": false
+      },
+      {
+        "id": "t01b",
+        "choiceKey": "B",
+        "text": "SE",
+        "isCorrect": false
+      },
+      {
+        "id": "t01c",
+        "choiceKey": "C",
+        "text": "SW",
+        "isCorrect": true
+      },
+      {
+        "id": "t01d",
+        "choiceKey": "D",
+        "text": "NW",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c19"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Locate 180–270 range.",
+        "180°–270° = SW quadrant.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Locate 180–270 range."
+    },
+    "trapNote": "Locate 180–270 range."
+  },
+  {
+    "id": "T002",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ΔN = 3 ft, ΔE = 4 ft. Linear closure?",
+    "explanation": "√(9+16) = 5 ft.",
+    "hint": "Pythagorean theorem.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "t02a",
+        "choiceKey": "A",
+        "text": "5 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "t02b",
+        "choiceKey": "B",
+        "text": "7 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t02c",
+        "choiceKey": "C",
+        "text": "1 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t02d",
+        "choiceKey": "D",
+        "text": "4 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c10"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Pythagorean theorem.",
+        "√(9+16) = 5 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Pythagorean theorem."
+    },
+    "trapNote": "Pythagorean theorem."
+  },
+  {
+    "id": "T003",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Total traverse 2500 ft, misclosure 0.5 ft. Relative error?",
+    "explanation": "2500/0.5 = 5000 → 1:5000.",
+    "hint": "Divide total by misclosure.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "t03a",
+        "choiceKey": "A",
+        "text": "1:500",
+        "isCorrect": false
+      },
+      {
+        "id": "t03b",
+        "choiceKey": "B",
+        "text": "1:2500",
+        "isCorrect": false
+      },
+      {
+        "id": "t03c",
+        "choiceKey": "C",
+        "text": "1:5000",
+        "isCorrect": true
+      },
+      {
+        "id": "t03d",
+        "choiceKey": "D",
+        "text": "1:1250",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c18"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Divide total by misclosure.",
+        "2500/0.5 = 5000 → 1:5000.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide total by misclosure."
+    },
+    "trapNote": "Divide total by misclosure."
+  },
+  {
+    "id": "T004",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Line bearing N30E, length 100 ft. Latitude component?",
+    "explanation": "Lat = 100 × cos30° ≈ 86.6 ft.",
+    "hint": "Use D × cos(θ).",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "t04a",
+        "choiceKey": "A",
+        "text": "86.6 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "t04b",
+        "choiceKey": "B",
+        "text": "50 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t04c",
+        "choiceKey": "C",
+        "text": "100 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t04d",
+        "choiceKey": "D",
+        "text": "70 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Use D × cos(θ).",
+        "Lat = 100 × cos30° ≈ 86.6 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Use D × cos(θ)."
+    },
+    "trapNote": "Use D × cos(θ)."
+  },
+  {
+    "id": "T005",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Line bearing N30E, length 100 ft. Departure component?",
+    "explanation": "Dep = 100 × sin30° = 50 ft.",
+    "hint": "Use D × sin(θ).",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "t05a",
+        "choiceKey": "A",
+        "text": "50 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "t05b",
+        "choiceKey": "B",
+        "text": "86.6 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t05c",
+        "choiceKey": "C",
+        "text": "70 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t05d",
+        "choiceKey": "D",
+        "text": "30 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Use D × sin(θ).",
+        "Dep = 100 × sin30° = 50 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Use D × sin(θ)."
+    },
+    "trapNote": "Use D × sin(θ)."
+  },
+  {
+    "id": "T006",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Compass Rule adjusts what proportionally?",
+    "explanation": "Distributes closure in both lat and dep proportional to line length.",
+    "hint": "Proportional to line length.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "t06a",
+        "choiceKey": "A",
+        "text": "Only latitudes",
+        "isCorrect": false
+      },
+      {
+        "id": "t06b",
+        "choiceKey": "B",
+        "text": "Only departures",
+        "isCorrect": false
+      },
+      {
+        "id": "t06c",
+        "choiceKey": "C",
+        "text": "Lat & Dep based on line length",
+        "isCorrect": true
+      },
+      {
+        "id": "t06d",
+        "choiceKey": "D",
+        "text": "Interior angles only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c3"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Proportional to line length.",
+        "Distributes closure in both lat and dep proportional to line length.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Proportional to line length."
+    },
+    "trapNote": "Proportional to line length."
+  },
+  {
+    "id": "T007",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Convert bearing S45W to azimuth.",
+    "explanation": "SW quadrant: 180° + 45° = 225°.",
+    "hint": "Add 180° for SW.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "t07a",
+        "choiceKey": "A",
+        "text": "225°",
+        "isCorrect": true
+      },
+      {
+        "id": "t07b",
+        "choiceKey": "B",
+        "text": "135°",
+        "isCorrect": false
+      },
+      {
+        "id": "t07c",
+        "choiceKey": "C",
+        "text": "315°",
+        "isCorrect": false
+      },
+      {
+        "id": "t07d",
+        "choiceKey": "D",
+        "text": "45°",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c2"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Add 180° for SW.",
+        "SW quadrant: 180° + 45° = 225°.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Add 180° for SW."
+    },
+    "trapNote": "Add 180° for SW."
+  },
+  {
+    "id": "T008",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Lat +50 ft, Dep −50 ft. Which quadrant?",
+    "explanation": "Positive lat = north, negative dep = west → NW.",
+    "hint": "Check sign of each component.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "t08a",
+        "choiceKey": "A",
+        "text": "NE",
+        "isCorrect": false
+      },
+      {
+        "id": "t08b",
+        "choiceKey": "B",
+        "text": "NW",
+        "isCorrect": true
+      },
+      {
+        "id": "t08c",
+        "choiceKey": "C",
+        "text": "SE",
+        "isCorrect": false
+      },
+      {
+        "id": "t08d",
+        "choiceKey": "D",
+        "text": "SW",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c2"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Check sign of each component.",
+        "Positive lat = north, negative dep = west → NW.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Check sign of each component."
+    },
+    "trapNote": "Check sign of each component."
+  },
+  {
+    "id": "E001",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Which error type results from instrument miscalibration?",
+    "explanation": "Systematic errors follow predictable patterns.",
+    "hint": "Think predictable bias.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "e01a",
+        "choiceKey": "A",
+        "text": "Random",
+        "isCorrect": false
+      },
+      {
+        "id": "e01b",
+        "choiceKey": "B",
+        "text": "Systematic",
+        "isCorrect": true
+      },
+      {
+        "id": "e01c",
+        "choiceKey": "C",
+        "text": "Blunder",
+        "isCorrect": false
+      },
+      {
+        "id": "e01d",
+        "choiceKey": "D",
+        "text": "Personal",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Think predictable bias.",
+        "Systematic errors follow predictable patterns.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think predictable bias."
+    },
+    "trapNote": "Think predictable bias."
+  },
+  {
+    "id": "E002",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Level loop 1 mile, allowable misclosure (0.02√miles)?",
+    "explanation": "Tolerance ≈ 0.02√1 = 0.02 ft.",
+    "hint": "Apply 0.02 × √distance.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "e02a",
+        "choiceKey": "A",
+        "text": "0.02 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "e02b",
+        "choiceKey": "B",
+        "text": "0.20 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "e02c",
+        "choiceKey": "C",
+        "text": "0.002 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "e02d",
+        "choiceKey": "D",
+        "text": "2 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c13"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Apply 0.02 × √distance.",
+        "Tolerance ≈ 0.02√1 = 0.02 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Apply 0.02 × √distance."
+    },
+    "trapNote": "Apply 0.02 × √distance."
+  },
+  {
+    "id": "E003",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Rounding 12.347 to three significant figures?",
+    "explanation": "Three sig figs: 12.3. Next digit (4) < 5, no round up.",
+    "hint": "Count significant digits.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "e03a",
+        "choiceKey": "A",
+        "text": "12.3",
+        "isCorrect": true
+      },
+      {
+        "id": "e03b",
+        "choiceKey": "B",
+        "text": "12.35",
+        "isCorrect": false
+      },
+      {
+        "id": "e03c",
+        "choiceKey": "C",
+        "text": "12.34",
+        "isCorrect": false
+      },
+      {
+        "id": "e03d",
+        "choiceKey": "D",
+        "text": "12.300",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c22"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Count significant digits.",
+        "Three sig figs: 12.3. Next digit (4) < 5, no round up.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Count significant digits."
+    },
+    "trapNote": "Count significant digits."
+  },
+  {
+    "id": "E004",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "EDM shows +0.02 ft bias repeatedly over 100 ft. This indicates:",
+    "explanation": "Consistent bias = systematic error.",
+    "hint": "Repeated consistent bias.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "e04a",
+        "choiceKey": "A",
+        "text": "Random error",
+        "isCorrect": false
+      },
+      {
+        "id": "e04b",
+        "choiceKey": "B",
+        "text": "Systematic error",
+        "isCorrect": true
+      },
+      {
+        "id": "e04c",
+        "choiceKey": "C",
+        "text": "Blunder",
+        "isCorrect": false
+      },
+      {
+        "id": "e04d",
+        "choiceKey": "D",
+        "text": "Personal error",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Repeated consistent bias.",
+        "Consistent bias = systematic error.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Repeated consistent bias."
+    },
+    "trapNote": "Repeated consistent bias."
+  },
+  {
+    "id": "L001",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "If monuments conflict with record distances, which controls?",
+    "explanation": "Original monuments have higher priority than measurements.",
+    "hint": "Physical evidence controls.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "l01a",
+        "choiceKey": "A",
+        "text": "Area",
+        "isCorrect": false
+      },
+      {
+        "id": "l01b",
+        "choiceKey": "B",
+        "text": "Monuments",
+        "isCorrect": true
+      },
+      {
+        "id": "l01c",
+        "choiceKey": "C",
+        "text": "Bearings",
+        "isCorrect": false
+      },
+      {
+        "id": "l01d",
+        "choiceKey": "D",
+        "text": "Distances",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c23"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Physical evidence controls.",
+        "Original monuments have higher priority than measurements.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Physical evidence controls."
+    },
+    "trapNote": "Physical evidence controls."
+  },
+  {
+    "id": "L002",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "In sequential conveyances, who has senior rights?",
+    "explanation": "First in time is senior.",
+    "hint": "Chronological priority.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "l02a",
+        "choiceKey": "A",
+        "text": "Most recent grantee",
+        "isCorrect": false
+      },
+      {
+        "id": "l02b",
+        "choiceKey": "B",
+        "text": "Original grantor",
+        "isCorrect": false
+      },
+      {
+        "id": "l02c",
+        "choiceKey": "C",
+        "text": "First grantee in time",
+        "isCorrect": true
+      },
+      {
+        "id": "l02d",
+        "choiceKey": "D",
+        "text": "All equally",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Chronological priority.",
+        "First in time is senior.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Chronological priority."
+    },
+    "trapNote": "Chronological priority."
+  },
+  {
+    "id": "L003",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Long-term occupation conflicting with record description relates to:",
+    "explanation": "Occupation evidence may clarify or conflict with record description.",
+    "hint": "Physical use vs written record.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "l03a",
+        "choiceKey": "A",
+        "text": "Parol evidence",
+        "isCorrect": false
+      },
+      {
+        "id": "l03b",
+        "choiceKey": "B",
+        "text": "Record vs occupation",
+        "isCorrect": true
+      },
+      {
+        "id": "l03c",
+        "choiceKey": "C",
+        "text": "Junior rights",
+        "isCorrect": false
+      },
+      {
+        "id": "l03d",
+        "choiceKey": "D",
+        "text": "Aliquot parts",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c23"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Physical use vs written record.",
+        "Occupation evidence may clarify or conflict with record description.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Physical use vs written record."
+    },
+    "trapNote": "Physical use vs written record."
+  },
+  {
+    "id": "P001",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "How many acres in a quarter section?",
+    "explanation": "640 / 4 = 160 acres.",
+    "hint": "Divide 640 by 4.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "p01a",
+        "choiceKey": "A",
+        "text": "160",
+        "isCorrect": true
+      },
+      {
+        "id": "p01b",
+        "choiceKey": "B",
+        "text": "80",
+        "isCorrect": false
+      },
+      {
+        "id": "p01c",
+        "choiceKey": "C",
+        "text": "320",
+        "isCorrect": false
+      },
+      {
+        "id": "p01d",
+        "choiceKey": "D",
+        "text": "640",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c24"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Divide 640 by 4.",
+        "640 / 4 = 160 acres.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide 640 by 4."
+    },
+    "trapNote": "Divide 640 by 4."
+  },
+  {
+    "id": "P002",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A quarter-quarter section has how many acres?",
+    "explanation": "640 / 16 = 40 acres.",
+    "hint": "Divide 640 by 16.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "p02a",
+        "choiceKey": "A",
+        "text": "40 acres",
+        "isCorrect": true
+      },
+      {
+        "id": "p02b",
+        "choiceKey": "B",
+        "text": "80 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "p02c",
+        "choiceKey": "C",
+        "text": "160 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "p02d",
+        "choiceKey": "D",
+        "text": "20 acres",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c24"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Divide 640 by 16.",
+        "640 / 16 = 40 acres.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide 640 by 16."
+    },
+    "trapNote": "Divide 640 by 16."
+  },
+  {
+    "id": "P003",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Restoring a lost interior section corner typically uses:",
+    "explanation": "Interior corners use double proportionate measurement.",
+    "hint": "Interior vs exterior rule.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "p03a",
+        "choiceKey": "A",
+        "text": "Single proportionate",
+        "isCorrect": false
+      },
+      {
+        "id": "p03b",
+        "choiceKey": "B",
+        "text": "Double proportionate",
+        "isCorrect": true
+      },
+      {
+        "id": "p03c",
+        "choiceKey": "C",
+        "text": "Bearing intersection",
+        "isCorrect": false
+      },
+      {
+        "id": "p03d",
+        "choiceKey": "D",
+        "text": "Record distance only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c15"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Interior vs exterior rule.",
+        "Interior corners use double proportionate measurement.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Interior vs exterior rule."
+    },
+    "trapNote": "Interior vs exterior rule."
+  },
+  {
+    "id": "P004",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 4,
+    "type": "multi",
+    "prompt": "Which about township lines are true? Select all.",
+    "explanation": "Township lines run east-west, spaced 6 miles apart.",
+    "hint": "Township vs range orientation.",
+    "source": "Batch",
+    "choices": [
+      {
+        "id": "p04a",
+        "choiceKey": "A",
+        "text": "Run east-west",
+        "isCorrect": true
+      },
+      {
+        "id": "p04b",
+        "choiceKey": "B",
+        "text": "Run north-south",
+        "isCorrect": false
+      },
+      {
+        "id": "p04c",
+        "choiceKey": "C",
+        "text": "Spaced 6 miles apart",
+        "isCorrect": true
+      },
+      {
+        "id": "p04d",
+        "choiceKey": "D",
+        "text": "Define range lines",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c25"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Batch",
+      "steps": [
+        "Township vs range orientation.",
+        "Township lines run east-west, spaced 6 miles apart.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Township vs range orientation."
+    },
+    "trapNote": "Township vs range orientation."
+  },
+  {
+    "id": "DS1-01",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A parcel strip is a trapezoid with parallel sides 240 ft and 180 ft, and perpendicular distance 120 ft. What is the area?",
+    "explanation": "A = (240+180)/2 × 120 = 210 × 120 = 25,200 ft².",
+    "hint": "Trapezoid: A = (b₁+b₂)/2 × h.",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds101a",
+        "choiceKey": "A",
+        "text": "24,000 ft²",
+        "isCorrect": false
+      },
+      {
+        "id": "ds101b",
+        "choiceKey": "B",
+        "text": "25,200 ft²",
+        "isCorrect": true
+      },
+      {
+        "id": "ds101c",
+        "choiceKey": "C",
+        "text": "26,400 ft²",
+        "isCorrect": false
+      },
+      {
+        "id": "ds101d",
+        "choiceKey": "D",
+        "text": "28,800 ft²",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c16"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "Trapezoid: A = (b₁+b₂)/2 × h.",
+        "A = (240+180)/2 × 120 = 210 × 120 = 25,200 ft².",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Trapezoid: A = (b₁+b₂)/2 × h."
+    },
+    "trapNote": "Trapezoid: A = (b₁+b₂)/2 × h."
+  },
+  {
+    "id": "DS1-02",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Find the area of triangle with vertices A(1000,1000), B(1120,1040), C(1080,1180).",
+    "explanation": "½|1000(1040−1180)+1120(1180−1000)+1080(1000−1040)| = ½|−140000+201600−43200| = 9,200 ft².",
+    "hint": "Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|.",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds102a",
+        "choiceKey": "A",
+        "text": "7,600 ft²",
+        "isCorrect": false
+      },
+      {
+        "id": "ds102b",
+        "choiceKey": "B",
+        "text": "8,400 ft²",
+        "isCorrect": false
+      },
+      {
+        "id": "ds102c",
+        "choiceKey": "C",
+        "text": "9,200 ft²",
+        "isCorrect": true
+      },
+      {
+        "id": "ds102d",
+        "choiceKey": "D",
+        "text": "10,800 ft²",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c16"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|.",
+        "½|1000(1040−1180)+1120(1180−1000)+1080(1000−1040)| = ½|−140000+201600−43200| = 9,200 ft².",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|."
+    },
+    "trapNote": "Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|."
+  },
+  {
+    "id": "DS1-03",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Convert S 35°20' E to azimuth.",
+    "explanation": "SE quadrant: Az = 180° − 35°20' = 144°40'.",
+    "hint": "For S_E bearings: Az = 180° − θ.",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds103a",
+        "choiceKey": "A",
+        "text": "35°20'",
+        "isCorrect": false
+      },
+      {
+        "id": "ds103b",
+        "choiceKey": "B",
+        "text": "144°40'",
+        "isCorrect": true
+      },
+      {
+        "id": "ds103c",
+        "choiceKey": "C",
+        "text": "215°20'",
+        "isCorrect": false
+      },
+      {
+        "id": "ds103d",
+        "choiceKey": "D",
+        "text": "324°40'",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c2"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "For S_E bearings: Az = 180° − θ.",
+        "SE quadrant: Az = 180° − 35°20' = 144°40'.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: For S_E bearings: Az = 180° − θ."
+    },
+    "trapNote": "For S_E bearings: Az = 180° − θ."
+  },
+  {
+    "id": "DS1-04",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Convert azimuth 287°15' to quadrant bearing.",
+    "explanation": "NW quadrant: θ = 360° − 287°15' = 72°45'. Bearing = N 72°45' W.",
+    "hint": "Azimuth 270−360 is NW: θ = 360 − Az.",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds104a",
+        "choiceKey": "A",
+        "text": "N 72°45' E",
+        "isCorrect": false
+      },
+      {
+        "id": "ds104b",
+        "choiceKey": "B",
+        "text": "N 72°45' W",
+        "isCorrect": true
+      },
+      {
+        "id": "ds104c",
+        "choiceKey": "C",
+        "text": "S 72°45' W",
+        "isCorrect": false
+      },
+      {
+        "id": "ds104d",
+        "choiceKey": "D",
+        "text": "N 17°15' W",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c2"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "Azimuth 270−360 is NW: θ = 360 − Az.",
+        "NW quadrant: θ = 360° − 287°15' = 72°45'. Bearing = N 72°45' W.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Azimuth 270−360 is NW: θ = 360 − Az."
+    },
+    "trapNote": "Azimuth 270−360 is NW: θ = 360 − Az."
+  },
+  {
+    "id": "DS1-05",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A line is N 28°00' E, distance = 356.20 ft. What are ΔN and ΔE?",
+    "explanation": "ΔN = 356.2 × cos28° ≈ 314.5 ft. ΔE = 356.2 × sin28° ≈ 167.2 ft.",
+    "hint": "Lat = D×cos(θ), Dep = D×sin(θ).",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds105a",
+        "choiceKey": "A",
+        "text": "ΔN = +314.5, ΔE = +167.2",
+        "isCorrect": true
+      },
+      {
+        "id": "ds105b",
+        "choiceKey": "B",
+        "text": "ΔN = +167.2, ΔE = +314.5",
+        "isCorrect": false
+      },
+      {
+        "id": "ds105c",
+        "choiceKey": "C",
+        "text": "ΔN = −314.5, ΔE = +167.2",
+        "isCorrect": false
+      },
+      {
+        "id": "ds105d",
+        "choiceKey": "D",
+        "text": "ΔN = +314.5, ΔE = −167.2",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "Lat = D×cos(θ), Dep = D×sin(θ).",
+        "ΔN = 356.2 × cos28° ≈ 314.5 ft. ΔE = 356.2 × sin28° ≈ 167.2 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Lat = D×cos(θ), Dep = D×sin(θ)."
+    },
+    "trapNote": "Lat = D×cos(θ), Dep = D×sin(θ)."
+  },
+  {
+    "id": "DS1-06",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "From P(5000,10000) to Q(5340,9780), find distance and bearing.",
+    "explanation": "ΔE=+340, ΔN=−220. Dist = √(340²+220²) = 404.97 ft. SE quadrant, θ = atan(340/220) ≈ 57°06'. Bearing = S 57°06' E.",
+    "hint": "Compute ΔE and ΔN, then distance by Pythagorean and angle by atan.",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds106a",
+        "choiceKey": "A",
+        "text": "404.97 ft, S 57°06' E",
+        "isCorrect": true
+      },
+      {
+        "id": "ds106b",
+        "choiceKey": "B",
+        "text": "404.97 ft, N 57°06' E",
+        "isCorrect": false
+      },
+      {
+        "id": "ds106c",
+        "choiceKey": "C",
+        "text": "276.59 ft, S 32°54' E",
+        "isCorrect": false
+      },
+      {
+        "id": "ds106d",
+        "choiceKey": "D",
+        "text": "404.97 ft, S 32°54' E",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11",
+      "c2"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "Compute ΔE and ΔN, then distance by Pythagorean and angle by atan.",
+        "ΔE=+340, ΔN=−220. Dist = √(340²+220²) = 404.97 ft. SE quadrant, θ = atan(340/220) ≈ 57°06'. Bearing = S 57°06' E.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Compute ΔE and ΔN, then distance by Pythagorean and angle by atan."
+    },
+    "trapNote": "Compute ΔE and ΔN, then distance by Pythagorean and angle by atan."
+  },
+  {
+    "id": "DS1-07",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A lot is 2.30 chains by 165 ft. What is area in acres? (1 chain = 66 ft, 1 acre = 43,560 ft²)",
+    "explanation": "2.30 × 66 = 151.8 ft. Area = 151.8 × 165 = 25,047 ft² ÷ 43,560 ≈ 0.58 ac.",
+    "hint": "Convert chains to feet first, then divide ft² by 43,560.",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds107a",
+        "choiceKey": "A",
+        "text": "0.46 ac",
+        "isCorrect": false
+      },
+      {
+        "id": "ds107b",
+        "choiceKey": "B",
+        "text": "0.58 ac",
+        "isCorrect": true
+      },
+      {
+        "id": "ds107c",
+        "choiceKey": "C",
+        "text": "0.66 ac",
+        "isCorrect": false
+      },
+      {
+        "id": "ds107d",
+        "choiceKey": "D",
+        "text": "0.87 ac",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "Convert chains to feet first, then divide ft² by 43,560.",
+        "2.30 × 66 = 151.8 ft. Area = 151.8 × 165 = 25,047 ft² ÷ 43,560 ≈ 0.58 ac.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Convert chains to feet first, then divide ft² by 43,560."
+    },
+    "trapNote": "Convert chains to feet first, then divide ft² by 43,560."
+  },
+  {
+    "id": "DS1-08",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Traverse sums: ΣLat = +0.84 ft and ΣDep = −1.12 ft. What is linear misclosure?",
+    "explanation": "LEC = √(0.84² + 1.12²) = √1.96 = 1.40 ft.",
+    "hint": "LEC = √(ΣLat² + ΣDep²).",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds108a",
+        "choiceKey": "A",
+        "text": "0.28 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds108b",
+        "choiceKey": "B",
+        "text": "1.40 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ds108c",
+        "choiceKey": "C",
+        "text": "1.96 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds108d",
+        "choiceKey": "D",
+        "text": "2.08 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c10"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "LEC = √(ΣLat² + ΣDep²).",
+        "LEC = √(0.84² + 1.12²) = √1.96 = 1.40 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: LEC = √(ΣLat² + ΣDep²)."
+    },
+    "trapNote": "LEC = √(ΣLat² + ΣDep²)."
+  },
+  {
+    "id": "DS1-09",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Coordinate polygon: (100,100), (300,100), (350,220), (180,300), (100,220). What is the area?",
+    "explanation": "Shoelace: Σ(xi·yi+1)=230,600; Σ(yi·xi+1)=156,600. A = ½|74,000| = 37,000 ft².",
+    "hint": "Apply the shoelace (coordinate) method.",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds109a",
+        "choiceKey": "A",
+        "text": "34,600 ft²",
+        "isCorrect": false
+      },
+      {
+        "id": "ds109b",
+        "choiceKey": "B",
+        "text": "35,700 ft²",
+        "isCorrect": false
+      },
+      {
+        "id": "ds109c",
+        "choiceKey": "C",
+        "text": "37,000 ft²",
+        "isCorrect": true
+      },
+      {
+        "id": "ds109d",
+        "choiceKey": "D",
+        "text": "38,200 ft²",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c16"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "Apply the shoelace (coordinate) method.",
+        "Shoelace: Σ(xi·yi+1)=230,600; Σ(yi·xi+1)=156,600. A = ½|74,000| = 37,000 ft².",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Apply the shoelace (coordinate) method."
+    },
+    "trapNote": "Apply the shoelace (coordinate) method."
+  },
+  {
+    "id": "DS1-10",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Line AB goes A(1000,1000) to B(1400,1000). Point C lies 75 ft left of AB at station 250 ft from A. Coordinates of C?",
+    "explanation": "AB is due east. Station 250 → (1250,1000). Left of east = north (+y). C = (1250, 1075).",
+    "hint": "Left/right is relative to direction of travel.",
+    "source": "DrillSet1",
+    "choices": [
+      {
+        "id": "ds110a",
+        "choiceKey": "A",
+        "text": "(1250, 1075)",
+        "isCorrect": true
+      },
+      {
+        "id": "ds110b",
+        "choiceKey": "B",
+        "text": "(1250, 925)",
+        "isCorrect": false
+      },
+      {
+        "id": "ds110c",
+        "choiceKey": "C",
+        "text": "(1075, 1250)",
+        "isCorrect": false
+      },
+      {
+        "id": "ds110d",
+        "choiceKey": "D",
+        "text": "(925, 1250)",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet1",
+      "steps": [
+        "Left/right is relative to direction of travel.",
+        "AB is due east. Station 250 → (1250,1000). Left of east = north (+y). C = (1250, 1075).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Left/right is relative to direction of travel."
+    },
+    "trapNote": "Left/right is relative to direction of travel."
+  },
+  {
+    "id": "DS2-01",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A 6-sided closed traverse has interior angles summing to 719°58'40\". What is the angular misclosure?",
+    "explanation": "Theoretical = (6−2)×180° = 720°. Misclosure = 719°58'40\" − 720° = −1'20\".",
+    "hint": "Interior angle sum = (n−2)×180°.",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds201a",
+        "choiceKey": "A",
+        "text": "+1'20\"",
+        "isCorrect": false
+      },
+      {
+        "id": "ds201b",
+        "choiceKey": "B",
+        "text": "−1'20\"",
+        "isCorrect": true
+      },
+      {
+        "id": "ds201c",
+        "choiceKey": "C",
+        "text": "+0'40\"",
+        "isCorrect": false
+      },
+      {
+        "id": "ds201d",
+        "choiceKey": "D",
+        "text": "−0'40\"",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c10"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "Interior angle sum = (n−2)×180°.",
+        "Theoretical = (6−2)×180° = 720°. Misclosure = 719°58'40\" − 720° = −1'20\".",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Interior angle sum = (n−2)×180°."
+    },
+    "trapNote": "Interior angle sum = (n−2)×180°."
+  },
+  {
+    "id": "DS2-02",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "From the previous question (−1'20\" misclosure, 6 angles), what equal correction applies per angle?",
+    "explanation": "Correction = +80\"/6 = +13.3\" per angle.",
+    "hint": "Divide total correction equally among angles.",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds202a",
+        "choiceKey": "A",
+        "text": "+0'13.3\" per angle",
+        "isCorrect": true
+      },
+      {
+        "id": "ds202b",
+        "choiceKey": "B",
+        "text": "−0'13.3\" per angle",
+        "isCorrect": false
+      },
+      {
+        "id": "ds202c",
+        "choiceKey": "C",
+        "text": "+0'40\" per angle",
+        "isCorrect": false
+      },
+      {
+        "id": "ds202d",
+        "choiceKey": "D",
+        "text": "−0'40\" per angle",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c10"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "Divide total correction equally among angles.",
+        "Correction = +80\"/6 = +13.3\" per angle.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide total correction equally among angles."
+    },
+    "trapNote": "Divide total correction equally among angles."
+  },
+  {
+    "id": "DS2-03",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Line: N 30° E, distance = 500 ft. Compute latitude and departure.",
+    "explanation": "Lat = 500×cos30° = 433.01, Dep = 500×sin30° = 250.00.",
+    "hint": "Lat = D×cos(θ), Dep = D×sin(θ).",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds203a",
+        "choiceKey": "A",
+        "text": "Lat = +433.01, Dep = +250.00",
+        "isCorrect": true
+      },
+      {
+        "id": "ds203b",
+        "choiceKey": "B",
+        "text": "Lat = +250.00, Dep = +433.01",
+        "isCorrect": false
+      },
+      {
+        "id": "ds203c",
+        "choiceKey": "C",
+        "text": "Lat = −433.01, Dep = +250.00",
+        "isCorrect": false
+      },
+      {
+        "id": "ds203d",
+        "choiceKey": "D",
+        "text": "Lat = +433.01, Dep = −250.00",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "Lat = D×cos(θ), Dep = D×sin(θ).",
+        "Lat = 500×cos30° = 433.01, Dep = 500×sin30° = 250.00.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Lat = D×cos(θ), Dep = D×sin(θ)."
+    },
+    "trapNote": "Lat = D×cos(θ), Dep = D×sin(θ)."
+  },
+  {
+    "id": "DS2-04",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Closed traverse sums: ΣLat = +0.45 ft, ΣDep = −0.30 ft. Closure components back to start?",
+    "explanation": "Closure = negative of sums: ΔN = −0.45, ΔE = +0.30.",
+    "hint": "Closure vector is the negative of the sum of errors.",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds204a",
+        "choiceKey": "A",
+        "text": "ΔN = +0.45, ΔE = −0.30",
+        "isCorrect": false
+      },
+      {
+        "id": "ds204b",
+        "choiceKey": "B",
+        "text": "ΔN = −0.45, ΔE = +0.30",
+        "isCorrect": true
+      },
+      {
+        "id": "ds204c",
+        "choiceKey": "C",
+        "text": "ΔN = +0.30, ΔE = −0.45",
+        "isCorrect": false
+      },
+      {
+        "id": "ds204d",
+        "choiceKey": "D",
+        "text": "ΔN = −0.30, ΔE = +0.45",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c10"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "Closure vector is the negative of the sum of errors.",
+        "Closure = negative of sums: ΔN = −0.45, ΔE = +0.30.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Closure vector is the negative of the sum of errors."
+    },
+    "trapNote": "Closure vector is the negative of the sum of errors."
+  },
+  {
+    "id": "DS2-05",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ΣLat = +0.45 ft, ΣDep = −0.30 ft. What is the linear error of closure (LEC)?",
+    "explanation": "LEC = √(0.45² + 0.30²) = √0.2925 ≈ 0.54 ft.",
+    "hint": "LEC = √(ΣLat² + ΣDep²).",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds205a",
+        "choiceKey": "A",
+        "text": "0.54 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ds205b",
+        "choiceKey": "B",
+        "text": "0.75 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds205c",
+        "choiceKey": "C",
+        "text": "0.30 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds205d",
+        "choiceKey": "D",
+        "text": "0.45 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c10"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "LEC = √(ΣLat² + ΣDep²).",
+        "LEC = √(0.45² + 0.30²) = √0.2925 ≈ 0.54 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: LEC = √(ΣLat² + ΣDep²)."
+    },
+    "trapNote": "LEC = √(ΣLat² + ΣDep²)."
+  },
+  {
+    "id": "DS2-06",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Traverse total length 2,750 ft, LEC = 0.55 ft. Approximate precision ratio?",
+    "explanation": "2750/0.55 = 5000 → 1:5,000.",
+    "hint": "Precision = 1:(perimeter/LEC).",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds206a",
+        "choiceKey": "A",
+        "text": "1:500",
+        "isCorrect": false
+      },
+      {
+        "id": "ds206b",
+        "choiceKey": "B",
+        "text": "1:1,200",
+        "isCorrect": false
+      },
+      {
+        "id": "ds206c",
+        "choiceKey": "C",
+        "text": "1:5,000",
+        "isCorrect": true
+      },
+      {
+        "id": "ds206d",
+        "choiceKey": "D",
+        "text": "1:27,500",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c18"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "Precision = 1:(perimeter/LEC).",
+        "2750/0.55 = 5000 → 1:5,000.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Precision = 1:(perimeter/LEC)."
+    },
+    "trapNote": "Precision = 1:(perimeter/LEC)."
+  },
+  {
+    "id": "DS2-07",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Bowditch: course = 420 ft, total traverse = 2,100 ft, total ΣLat misclosure = +0.50 ft. Correction to this course's latitude?",
+    "explanation": "C = −(+0.50) × (420/2100) = −0.10 ft.",
+    "hint": "Bowditch lat correction = −(ΣLat error) × (course length / total length).",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds207a",
+        "choiceKey": "A",
+        "text": "+0.10 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds207b",
+        "choiceKey": "B",
+        "text": "−0.10 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ds207c",
+        "choiceKey": "C",
+        "text": "+0.25 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds207d",
+        "choiceKey": "D",
+        "text": "−0.25 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c3"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "Bowditch lat correction = −(ΣLat error) × (course length / total length).",
+        "C = −(+0.50) × (420/2100) = −0.10 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Bowditch lat correction = −(ΣLat error) × (course length / total length)."
+    },
+    "trapNote": "Bowditch lat correction = −(ΣLat error) × (course length / total length)."
+  },
+  {
+    "id": "DS2-08",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Same course (420 ft of 2,100 ft total). If ΣDep misclosure = −0.30 ft, Bowditch correction to departure?",
+    "explanation": "C = −(−0.30) × (420/2100) = +0.06 ft.",
+    "hint": "Same formula, applied to departure.",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds208a",
+        "choiceKey": "A",
+        "text": "+0.06 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ds208b",
+        "choiceKey": "B",
+        "text": "−0.06 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds208c",
+        "choiceKey": "C",
+        "text": "+0.30 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds208d",
+        "choiceKey": "D",
+        "text": "−0.30 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c3"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "Same formula, applied to departure.",
+        "C = −(−0.30) × (420/2100) = +0.06 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Same formula, applied to departure."
+    },
+    "trapNote": "Same formula, applied to departure."
+  },
+  {
+    "id": "DS2-09",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "If ΣLat = −0.80 ft and ΣDep = +0.60 ft, the closing line from computed endpoint to the true start lies in which quadrant?",
+    "explanation": "Endpoint is SE of start. Closing line reverses: +0.80(N), −0.60(W) = NW.",
+    "hint": "The closing line is the reverse of the error vector.",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds209a",
+        "choiceKey": "A",
+        "text": "NE",
+        "isCorrect": false
+      },
+      {
+        "id": "ds209b",
+        "choiceKey": "B",
+        "text": "SE",
+        "isCorrect": false
+      },
+      {
+        "id": "ds209c",
+        "choiceKey": "C",
+        "text": "SW",
+        "isCorrect": false
+      },
+      {
+        "id": "ds209d",
+        "choiceKey": "D",
+        "text": "NW",
+        "isCorrect": true
+      }
+    ],
+    "conceptIds": [
+      "c2",
+      "c10"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "The closing line is the reverse of the error vector.",
+        "Endpoint is SE of start. Closing line reverses: +0.80(N), −0.60(W) = NW.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The closing line is the reverse of the error vector."
+    },
+    "trapNote": "The closing line is the reverse of the error vector."
+  },
+  {
+    "id": "DS2-10",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Which statement about traverse adjustment is most correct?",
+    "explanation": "Bowditch distributes lat & dep corrections proportional to course length; used when angles and distances are of comparable quality.",
+    "hint": "Compass Rule = Bowditch.",
+    "source": "DrillSet2",
+    "choices": [
+      {
+        "id": "ds210a",
+        "choiceKey": "A",
+        "text": "Bowditch is preferred when angles dominate and distances are rough",
+        "isCorrect": false
+      },
+      {
+        "id": "ds210b",
+        "choiceKey": "B",
+        "text": "Transit rule distributes corrections proportional to line length",
+        "isCorrect": false
+      },
+      {
+        "id": "ds210c",
+        "choiceKey": "C",
+        "text": "Bowditch distributes lat & dep corrections by line length; used when angles and distances are comparable quality",
+        "isCorrect": true
+      },
+      {
+        "id": "ds210d",
+        "choiceKey": "D",
+        "text": "Neither method conserves total correction to zero",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c3"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet2",
+      "steps": [
+        "Compass Rule = Bowditch.",
+        "Bowditch distributes lat & dep corrections proportional to course length; used when angles and distances are of comparable quality.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Compass Rule = Bowditch."
+    },
+    "trapNote": "Compass Rule = Bowditch."
+  },
+  {
+    "id": "DS3-01",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Road rises from Elev. 412.30 ft at Sta. 10+00 to 430.80 ft at Sta. 15+50. Grade (%)?",
+    "explanation": "Rise = 18.50 ft, Run = 550 ft. Grade = 18.50/550 × 100 = 3.36%.",
+    "hint": "Grade = (rise/run) × 100.",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds301a",
+        "choiceKey": "A",
+        "text": "2.36%",
+        "isCorrect": false
+      },
+      {
+        "id": "ds301b",
+        "choiceKey": "B",
+        "text": "3.36%",
+        "isCorrect": true
+      },
+      {
+        "id": "ds301c",
+        "choiceKey": "C",
+        "text": "4.12%",
+        "isCorrect": false
+      },
+      {
+        "id": "ds301d",
+        "choiceKey": "D",
+        "text": "5.50%",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "Grade = (rise/run) × 100.",
+        "Rise = 18.50 ft, Run = 550 ft. Grade = 18.50/550 × 100 = 3.36%.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Grade = (rise/run) × 100."
+    },
+    "trapNote": "Grade = (rise/run) × 100."
+  },
+  {
+    "id": "DS3-02",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A tangent has +1.80% grade. Elev. at Sta. 22+00 is 255.40 ft. Elev. at Sta. 25+50?",
+    "explanation": "Distance = 350 ft. Rise = 0.018 × 350 = 6.30 ft. Elev = 255.40 + 6.30 = 261.70 ft.",
+    "hint": "Multiply grade (as decimal) by distance.",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds302a",
+        "choiceKey": "A",
+        "text": "249.10 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds302b",
+        "choiceKey": "B",
+        "text": "253.50 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds302c",
+        "choiceKey": "C",
+        "text": "261.70 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ds302d",
+        "choiceKey": "D",
+        "text": "267.00 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "Multiply grade (as decimal) by distance.",
+        "Distance = 350 ft. Rise = 0.018 × 350 = 6.30 ft. Elev = 255.40 + 6.30 = 261.70 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Multiply grade (as decimal) by distance."
+    },
+    "trapNote": "Multiply grade (as decimal) by distance."
+  },
+  {
+    "id": "DS3-03",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Parabolic vertical curve: +3.0% to −1.5%, L = 600 ft. What are A and K?",
+    "explanation": "A = g₂ − g₁ = −1.5 − 3.0 = −4.5%. |A| = 4.5. K = 600/4.5 = 133.3.",
+    "hint": "A = g₂ − g₁; K = L/|A|.",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds303a",
+        "choiceKey": "A",
+        "text": "A=1.5, K=400",
+        "isCorrect": false
+      },
+      {
+        "id": "ds303b",
+        "choiceKey": "B",
+        "text": "A=4.5, K=133.3",
+        "isCorrect": true
+      },
+      {
+        "id": "ds303c",
+        "choiceKey": "C",
+        "text": "A=−4.5, K=600",
+        "isCorrect": false
+      },
+      {
+        "id": "ds303d",
+        "choiceKey": "D",
+        "text": "A=3.0, K=200",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "A = g₂ − g₁; K = L/|A|.",
+        "A = g₂ − g₁ = −1.5 − 3.0 = −4.5%. |A| = 4.5. K = 600/4.5 = 133.3.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: A = g₂ − g₁; K = L/|A|."
+    },
+    "trapNote": "A = g₂ − g₁; K = L/|A|."
+  },
+  {
+    "id": "DS3-04",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Vertical curve: PVI at Sta. 48+20, L = 500 ft. What are PVC and PVT stations?",
+    "explanation": "PVC = 48+20 − 2+50 = 45+70. PVT = 48+20 + 2+50 = 50+70.",
+    "hint": "PVC = PVI − L/2; PVT = PVI + L/2.",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds304a",
+        "choiceKey": "A",
+        "text": "PVC 45+70, PVT 50+70",
+        "isCorrect": true
+      },
+      {
+        "id": "ds304b",
+        "choiceKey": "B",
+        "text": "PVC 46+20, PVT 50+20",
+        "isCorrect": false
+      },
+      {
+        "id": "ds304c",
+        "choiceKey": "C",
+        "text": "PVC 45+20, PVT 51+20",
+        "isCorrect": false
+      },
+      {
+        "id": "ds304d",
+        "choiceKey": "D",
+        "text": "PVC 43+20, PVT 53+20",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "PVC = PVI − L/2; PVT = PVI + L/2.",
+        "PVC = 48+20 − 2+50 = 45+70. PVT = 48+20 + 2+50 = 50+70.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: PVC = PVI − L/2; PVT = PVI + L/2."
+    },
+    "trapNote": "PVC = PVI − L/2; PVT = PVI + L/2."
+  },
+  {
+    "id": "DS3-05",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "g₁=+2.4%, g₂=−1.6%, L=400 ft, PVI at Sta. 60+00, Elev. PVI = 512.00 ft. Find Elev. at PVC.",
+    "explanation": "PVC is 200 ft before PVI on g₁ tangent. E_PVC = 512.00 − 0.024×200 = 507.20 ft.",
+    "hint": "PVC elevation = PVI elev − g₁ × (L/2).",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds305a",
+        "choiceKey": "A",
+        "text": "507.20 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ds305b",
+        "choiceKey": "B",
+        "text": "516.80 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds305c",
+        "choiceKey": "C",
+        "text": "512.00 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds305d",
+        "choiceKey": "D",
+        "text": "509.60 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "PVC elevation = PVI elev − g₁ × (L/2).",
+        "PVC is 200 ft before PVI on g₁ tangent. E_PVC = 512.00 − 0.024×200 = 507.20 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: PVC elevation = PVI elev − g₁ × (L/2)."
+    },
+    "trapNote": "PVC elevation = PVI elev − g₁ × (L/2)."
+  },
+  {
+    "id": "DS3-06",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 5,
+    "type": "single",
+    "prompt": "Same curve as above. What is Elev. at Sta. 61+00? Use E(x) = E_PVC + g₁x + Ax²/(2L).",
+    "explanation": "PVC at 58+00, x=300. A=−0.040. E = 507.20 + 0.024(300) + (−0.040)(90000)/800 = 507.20 + 7.20 − 4.50 = 509.90 ft.",
+    "hint": "x is distance from PVC; A = g₂ − g₁ in decimal.",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds306a",
+        "choiceKey": "A",
+        "text": "509.90 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ds306b",
+        "choiceKey": "B",
+        "text": "510.70 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds306c",
+        "choiceKey": "C",
+        "text": "511.70 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds306d",
+        "choiceKey": "D",
+        "text": "512.70 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "x is distance from PVC; A = g₂ − g₁ in decimal.",
+        "PVC at 58+00, x=300. A=−0.040. E = 507.20 + 0.024(300) + (−0.040)(90000)/800 = 507.20 + 7.20 − 4.50 = 509.90 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: x is distance from PVC; A = g₂ − g₁ in decimal."
+    },
+    "trapNote": "x is distance from PVC; A = g₂ − g₁ in decimal."
+  },
+  {
+    "id": "DS3-07",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Pavement has 2.0% cross slope over a 12-ft lane. What is the drop from crown to edge?",
+    "explanation": "Drop = 0.02 × 12 = 0.24 ft.",
+    "hint": "Drop = slope × width.",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds307a",
+        "choiceKey": "A",
+        "text": "0.12 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds307b",
+        "choiceKey": "B",
+        "text": "0.24 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ds307c",
+        "choiceKey": "C",
+        "text": "0.48 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ds307d",
+        "choiceKey": "D",
+        "text": "1.20 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "Drop = slope × width.",
+        "Drop = 0.02 × 12 = 0.24 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Drop = slope × width."
+    },
+    "trapNote": "Drop = slope × width."
+  },
+  {
+    "id": "DS3-08",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Two stations 100 ft apart. Fill areas: 220 sf and 340 sf. Estimate fill volume (average end area).",
+    "explanation": "Avg = (220+340)/2 = 280 sf. Volume = 280 × 100 = 28,000 cf ÷ 27 ≈ 1,037 cy.",
+    "hint": "V = (A₁+A₂)/2 × L; divide by 27 for cubic yards.",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds308a",
+        "choiceKey": "A",
+        "text": "1,037 cy",
+        "isCorrect": true
+      },
+      {
+        "id": "ds308b",
+        "choiceKey": "B",
+        "text": "1,037 cf",
+        "isCorrect": false
+      },
+      {
+        "id": "ds308c",
+        "choiceKey": "C",
+        "text": "2,074 cy",
+        "isCorrect": false
+      },
+      {
+        "id": "ds308d",
+        "choiceKey": "D",
+        "text": "560 cy",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "V = (A₁+A₂)/2 × L; divide by 27 for cubic yards.",
+        "Avg = (220+340)/2 = 280 sf. Volume = 280 × 100 = 28,000 cf ÷ 27 ≈ 1,037 cy.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: V = (A₁+A₂)/2 × L; divide by 27 for cubic yards."
+    },
+    "trapNote": "V = (A₁+A₂)/2 × L; divide by 27 for cubic yards."
+  },
+  {
+    "id": "DS3-09",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Fill side slopes 2H:1V, centerline fill depth 6 ft, roadbed top width 32 ft. Cross-sectional fill area (level ground)?",
+    "explanation": "Side run = 2×6 = 12 ft each. Bottom = 32+12+12 = 56 ft. Trap area = (32+56)/2 × 6 = 264 sf.",
+    "hint": "Bottom width = top + 2×(slope ratio × depth).",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds309a",
+        "choiceKey": "A",
+        "text": "192 sf",
+        "isCorrect": false
+      },
+      {
+        "id": "ds309b",
+        "choiceKey": "B",
+        "text": "264 sf",
+        "isCorrect": true
+      },
+      {
+        "id": "ds309c",
+        "choiceKey": "C",
+        "text": "336 sf",
+        "isCorrect": false
+      },
+      {
+        "id": "ds309d",
+        "choiceKey": "D",
+        "text": "408 sf",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c16"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "Bottom width = top + 2×(slope ratio × depth).",
+        "Side run = 2×6 = 12 ft each. Bottom = 32+12+12 = 56 ft. Trap area = (32+56)/2 × 6 = 264 sf.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Bottom width = top + 2×(slope ratio × depth)."
+    },
+    "trapNote": "Bottom width = top + 2×(slope ratio × depth)."
+  },
+  {
+    "id": "DS3-10",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Project needs 9,000 compacted cy. Borrow shrink = 10%. How many borrow cy needed?",
+    "explanation": "Compacted = 90% of borrow. 9,000/0.90 = 10,000 bcy.",
+    "hint": "V_borrow = V_compacted / (1 − shrink).",
+    "source": "DrillSet3",
+    "choices": [
+      {
+        "id": "ds310a",
+        "choiceKey": "A",
+        "text": "8,100 bcy",
+        "isCorrect": false
+      },
+      {
+        "id": "ds310b",
+        "choiceKey": "B",
+        "text": "9,900 bcy",
+        "isCorrect": false
+      },
+      {
+        "id": "ds310c",
+        "choiceKey": "C",
+        "text": "10,000 bcy",
+        "isCorrect": true
+      },
+      {
+        "id": "ds310d",
+        "choiceKey": "D",
+        "text": "11,100 bcy",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "DrillSet3",
+      "steps": [
+        "V_borrow = V_compacted / (1 − shrink).",
+        "Compacted = 90% of borrow. 9,000/0.90 = 10,000 bcy.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: V_borrow = V_compacted / (1 − shrink)."
+    },
+    "trapNote": "V_borrow = V_compacted / (1 − shrink)."
+  },
+  {
+    "id": "OR-01",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 1,
+    "type": "single",
+    "prompt": "Which two primary sources are authoritative for Oregon licensure and surveying practice?",
+    "explanation": "ORS (Oregon Revised Statutes) and OAR (Oregon Administrative Rules) are the two authoritative sources.",
+    "hint": "Think statutes and rules.",
+    "source": "ORS-OAR-Kit1",
+    "citation": "ORS 672; OAR 820",
+    "choices": [
+      {
+        "id": "or01a",
+        "choiceKey": "A",
+        "text": "OSHA regulations and county surveyor preferences",
+        "isCorrect": false
+      },
+      {
+        "id": "or01b",
+        "choiceKey": "B",
+        "text": "ORS (statutes) and OAR (administrative rules)",
+        "isCorrect": true
+      },
+      {
+        "id": "or01c",
+        "choiceKey": "C",
+        "text": "USGS quad maps and FEMA flood maps",
+        "isCorrect": false
+      },
+      {
+        "id": "or01d",
+        "choiceKey": "D",
+        "text": "AIA contract documents and the IBC",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 672; OAR 820",
+      "steps": [
+        "Think statutes and rules.",
+        "ORS (Oregon Revised Statutes) and OAR (Oregon Administrative Rules) are the two authoritative sources.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think statutes and rules."
+    },
+    "trapNote": "Think statutes and rules.",
+    "lookupAuthorityId": "ORS 672"
+  },
+  {
+    "id": "OR-02",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "What OAR chapter number governs the practice of land surveying in Oregon?",
+    "explanation": "OAR Chapter 820 contains the rules governing engineering and land surveying practice, administered by OSBEELS.",
+    "hint": "Think OSBEELS rules chapter.",
+    "source": "ORS-OAR-Kit1",
+    "citation": "OAR 820",
+    "choices": [
+      {
+        "id": "or02a",
+        "choiceKey": "A",
+        "text": "OAR 820",
+        "isCorrect": true
+      },
+      {
+        "id": "or02b",
+        "choiceKey": "B",
+        "text": "OAR 672",
+        "isCorrect": false
+      },
+      {
+        "id": "or02c",
+        "choiceKey": "C",
+        "text": "OAR 209",
+        "isCorrect": false
+      },
+      {
+        "id": "or02d",
+        "choiceKey": "D",
+        "text": "OAR 390",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "OAR 820",
+      "steps": [
+        "Think OSBEELS rules chapter.",
+        "OAR Chapter 820 contains the rules governing engineering and land surveying practice, administered by OSBEELS.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think OSBEELS rules chapter."
+    },
+    "trapNote": "Think OSBEELS rules chapter.",
+    "lookupAuthorityId": "OAR 820"
+  },
+  {
+    "id": "OR-03",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "On an open-book Oregon exam, what is the best way to use your ORS/OAR printouts?",
+    "explanation": "Use them to confirm wording and citations for answers you already roughly know — retrieval speed is key.",
+    "hint": "Retrieval speed is what matters on exam day.",
+    "source": "ORS-OAR-Kit1",
+    "citation": "OSBEELS Exam Syllabus",
+    "choices": [
+      {
+        "id": "or03a",
+        "choiceKey": "A",
+        "text": "Read them for the first time during the exam",
+        "isCorrect": false
+      },
+      {
+        "id": "or03b",
+        "choiceKey": "B",
+        "text": "Only rely on memory",
+        "isCorrect": false
+      },
+      {
+        "id": "or03c",
+        "choiceKey": "C",
+        "text": "Confirm wording and citations when you already know where to look",
+        "isCorrect": true
+      },
+      {
+        "id": "or03d",
+        "choiceKey": "D",
+        "text": "Write full-page explanations for every answer",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2d"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "OSBEELS Exam Syllabus",
+      "steps": [
+        "Retrieval speed is what matters on exam day.",
+        "Use them to confirm wording and citations for answers you already roughly know — retrieval speed is key.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Retrieval speed is what matters on exam day."
+    },
+    "trapNote": "Retrieval speed is what matters on exam day.",
+    "lookupAuthorityId": "OSBEELS Exam Syllabus"
+  },
+  {
+    "id": "OR-04",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Which is the correct Oregon source for official OAR text?",
+    "explanation": "The Oregon Secretary of State website (secure.sos.state.or.us) hosts the official OAR database.",
+    "hint": "Official government source.",
+    "source": "ORS-OAR-Kit1",
+    "citation": "secure.sos.state.or.us/oard",
+    "choices": [
+      {
+        "id": "or04a",
+        "choiceKey": "A",
+        "text": "Wikipedia",
+        "isCorrect": false
+      },
+      {
+        "id": "or04b",
+        "choiceKey": "B",
+        "text": "secure.sos.state.or.us (OR Secretary of State)",
+        "isCorrect": true
+      },
+      {
+        "id": "or04c",
+        "choiceKey": "C",
+        "text": "Random PDF on a forum",
+        "isCorrect": false
+      },
+      {
+        "id": "or04d",
+        "choiceKey": "D",
+        "text": "A screenshot someone texted you",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2d"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "secure.sos.state.or.us/oard",
+      "steps": [
+        "Official government source.",
+        "The Oregon Secretary of State website (secure.sos.state.or.us) hosts the official OAR database.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Official government source."
+    },
+    "trapNote": "Official government source.",
+    "lookupAuthorityId": "secure.sos.state.or.us/oard"
+  },
+  {
+    "id": "OR-05",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Why do ORS/OAR questions feel unfair to many Oregon exam takers?",
+    "explanation": "They require exact statutory wording and there is limited time to find the right section.",
+    "hint": "It is about retrieval speed under pressure.",
+    "source": "ORS-OAR-Kit1",
+    "citation": "OSBEELS Exam Syllabus",
+    "choices": [
+      {
+        "id": "or05a",
+        "choiceKey": "A",
+        "text": "They are trick questions with no correct answers",
+        "isCorrect": false
+      },
+      {
+        "id": "or05b",
+        "choiceKey": "B",
+        "text": "They require exact wording with limited lookup time",
+        "isCorrect": true
+      },
+      {
+        "id": "or05c",
+        "choiceKey": "C",
+        "text": "They are all math problems",
+        "isCorrect": false
+      },
+      {
+        "id": "or05d",
+        "choiceKey": "D",
+        "text": "They are all federal PLSS questions",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2d"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "OSBEELS Exam Syllabus",
+      "steps": [
+        "It is about retrieval speed under pressure.",
+        "They require exact statutory wording and there is limited time to find the right section.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: It is about retrieval speed under pressure."
+    },
+    "trapNote": "It is about retrieval speed under pressure.",
+    "lookupAuthorityId": "OSBEELS Exam Syllabus"
+  },
+  {
+    "id": "OR-06",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "PLSO recommends bringing printed statutes/rules matching the exam syllabus. What is the most important attached instruction?",
+    "explanation": "Statutes and rules change — always bring the CURRENT edition.",
+    "hint": "Laws change. Outdated printouts can cost you points.",
+    "source": "ORS-OAR-Kit1",
+    "citation": "plso.org/PLS-Exam-Study",
+    "choices": [
+      {
+        "id": "or06a",
+        "choiceKey": "A",
+        "text": "Make sure the version is CURRENT",
+        "isCorrect": true
+      },
+      {
+        "id": "or06b",
+        "choiceKey": "B",
+        "text": "Highlight everything",
+        "isCorrect": false
+      },
+      {
+        "id": "or06c",
+        "choiceKey": "C",
+        "text": "Bind in leather",
+        "isCorrect": false
+      },
+      {
+        "id": "or06d",
+        "choiceKey": "D",
+        "text": "Remove tables of contents",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2d"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "plso.org/PLS-Exam-Study",
+      "steps": [
+        "Laws change. Outdated printouts can cost you points.",
+        "Statutes and rules change — always bring the CURRENT edition.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Laws change. Outdated printouts can cost you points."
+    },
+    "trapNote": "Laws change. Outdated printouts can cost you points.",
+    "lookupAuthorityId": "plso.org/PLS-Exam-Study"
+  },
+  {
+    "id": "OR-07",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "You see a question asking for a specific ORS/OAR reference but don't remember the number. Fastest move?",
+    "explanation": "Use the OAR 820 table of contents as your search engine — scan headings for the relevant topic.",
+    "hint": "Use the table of contents as your search engine.",
+    "source": "ORS-OAR-Kit1",
+    "citation": "OAR 820 TOC",
+    "choices": [
+      {
+        "id": "or07a",
+        "choiceKey": "A",
+        "text": "Panic",
+        "isCorrect": false
+      },
+      {
+        "id": "or07b",
+        "choiceKey": "B",
+        "text": "Jump to OAR 820 chapter index/TOC and scan headings",
+        "isCorrect": true
+      },
+      {
+        "id": "or07c",
+        "choiceKey": "C",
+        "text": "Search Google on the exam computer",
+        "isCorrect": false
+      },
+      {
+        "id": "or07d",
+        "choiceKey": "D",
+        "text": "Skip the question permanently",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2d"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "OAR 820 TOC",
+      "steps": [
+        "Use the table of contents as your search engine.",
+        "Use the OAR 820 table of contents as your search engine — scan headings for the relevant topic.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Use the table of contents as your search engine."
+    },
+    "trapNote": "Use the table of contents as your search engine.",
+    "lookupAuthorityId": "OAR 820 TOC"
+  },
+  {
+    "id": "OR-08",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Where does OSBEELS host the official Oregon-Specific Land Surveying exam syllabus?",
+    "explanation": "The syllabus PDF is available on the Oregon.gov OSBEELS licensing exam information page.",
+    "hint": "Official .gov source.",
+    "source": "ORS-OAR-Kit1",
+    "citation": "oregon.gov/osbeels/obtaining/pages/licensing-exam-information",
+    "choices": [
+      {
+        "id": "or08a",
+        "choiceKey": "A",
+        "text": "The Oregon.gov OSBEELS site",
+        "isCorrect": true
+      },
+      {
+        "id": "or08b",
+        "choiceKey": "B",
+        "text": "Reddit",
+        "isCorrect": false
+      },
+      {
+        "id": "or08c",
+        "choiceKey": "C",
+        "text": "A private Discord",
+        "isCorrect": false
+      },
+      {
+        "id": "or08d",
+        "choiceKey": "D",
+        "text": "Your county intranet",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2d"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "oregon.gov/osbeels/obtaining/pages/licensing-exam-information",
+      "steps": [
+        "Official .gov source.",
+        "The syllabus PDF is available on the Oregon.gov OSBEELS licensing exam information page.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Official .gov source."
+    },
+    "trapNote": "Official .gov source.",
+    "lookupAuthorityId": "oregon.gov/osbeels/obtaining/pages/licensing-exam-information"
+  },
+  {
+    "id": "OR-09",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 92, what is a \"lawfully established unit of land\"?",
+    "explanation": "A lot or parcel created pursuant to ORS 92.010–92.192, or created in compliance with applicable planning/zoning/subdivision ordinances, or by deed if no such ordinances existed.",
+    "hint": "Check the definitions section of ORS 92.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.010(3)(a)",
+    "choices": [
+      {
+        "id": "or09a",
+        "choiceKey": "A",
+        "text": "Any piece of land with a tax account number",
+        "isCorrect": false
+      },
+      {
+        "id": "or09b",
+        "choiceKey": "B",
+        "text": "A lot/parcel created under ORS 92.010–92.192 or in compliance with applicable ordinances",
+        "isCorrect": true
+      },
+      {
+        "id": "or09c",
+        "choiceKey": "C",
+        "text": "Any land described in a deed regardless of ordinances",
+        "isCorrect": false
+      },
+      {
+        "id": "or09d",
+        "choiceKey": "D",
+        "text": "Land that has been surveyed by a PLS within the last 10 years",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.010(3)(a)",
+      "steps": [
+        "Check the definitions section of ORS 92.",
+        "A lot or parcel created pursuant to ORS 92.010–92.192, or created in compliance with applicable planning/zoning/subdivision ordinances, or by deed if no such ordinances existed.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Check the definitions section of ORS 92."
+    },
+    "trapNote": "Check the definitions section of ORS 92.",
+    "lookupAuthorityId": "ORS 92.010(3)(a)"
+  },
+  {
+    "id": "OR-10",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Which ORS section requires city or county approval before creating a street or road for subdividing land?",
+    "explanation": "ORS 92.014 prohibits creating a street/road for subdivision/partition without city or county approval.",
+    "hint": "Early in ORS 92 — before the plat requirements.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.014",
+    "choices": [
+      {
+        "id": "or10a",
+        "choiceKey": "A",
+        "text": "ORS 92.050",
+        "isCorrect": false
+      },
+      {
+        "id": "or10b",
+        "choiceKey": "B",
+        "text": "ORS 92.014",
+        "isCorrect": true
+      },
+      {
+        "id": "or10c",
+        "choiceKey": "C",
+        "text": "ORS 92.100",
+        "isCorrect": false
+      },
+      {
+        "id": "or10d",
+        "choiceKey": "D",
+        "text": "ORS 209.250",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.014",
+      "steps": [
+        "Early in ORS 92 — before the plat requirements.",
+        "ORS 92.014 prohibits creating a street/road for subdivision/partition without city or county approval.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Early in ORS 92 — before the plat requirements."
+    },
+    "trapNote": "Early in ORS 92 — before the plat requirements.",
+    "lookupAuthorityId": "ORS 92.014"
+  },
+  {
+    "id": "OR-11",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Before a tentative plan is approved, what does ORS 92.016 restrict?",
+    "explanation": "ORS 92.016 prohibits the sale of or negotiation to sell any lot or parcel in the subdivision/partition before the tentative plan is approved.",
+    "hint": "Think about what a developer cannot do before approval.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.016",
+    "choices": [
+      {
+        "id": "or11a",
+        "choiceKey": "A",
+        "text": "Filing the survey with the county",
+        "isCorrect": false
+      },
+      {
+        "id": "or11b",
+        "choiceKey": "B",
+        "text": "Sale of or negotiation to sell lots/parcels",
+        "isCorrect": true
+      },
+      {
+        "id": "or11c",
+        "choiceKey": "C",
+        "text": "Placing monuments on the ground",
+        "isCorrect": false
+      },
+      {
+        "id": "or11d",
+        "choiceKey": "D",
+        "text": "Hiring a registered surveyor",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.016",
+      "steps": [
+        "Think about what a developer cannot do before approval.",
+        "ORS 92.016 prohibits the sale of or negotiation to sell any lot or parcel in the subdivision/partition before the tentative plan is approved.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about what a developer cannot do before approval."
+    },
+    "trapNote": "Think about what a developer cannot do before approval.",
+    "lookupAuthorityId": "ORS 92.016"
+  },
+  {
+    "id": "OR-12",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ORS 92.025 prohibits what activity prior to the recording of a plat?",
+    "explanation": "No person may sell any lot or parcel in a subdivision or partition until the plat has been recorded.",
+    "hint": "Similar to 92.016 but the trigger is recording, not just approval.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.025",
+    "choices": [
+      {
+        "id": "or12a",
+        "choiceKey": "A",
+        "text": "Surveying the property",
+        "isCorrect": false
+      },
+      {
+        "id": "or12b",
+        "choiceKey": "B",
+        "text": "Sale of a lot or parcel before the plat is recorded",
+        "isCorrect": true
+      },
+      {
+        "id": "or12c",
+        "choiceKey": "C",
+        "text": "Grading the road",
+        "isCorrect": false
+      },
+      {
+        "id": "or12d",
+        "choiceKey": "D",
+        "text": "Applying for a building permit",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.025",
+      "steps": [
+        "Similar to 92.016 but the trigger is recording, not just approval.",
+        "No person may sell any lot or parcel in a subdivision or partition until the plat has been recorded.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Similar to 92.016 but the trigger is recording, not just approval."
+    },
+    "trapNote": "Similar to 92.016 but the trigger is recording, not just approval.",
+    "lookupAuthorityId": "ORS 92.025"
+  },
+  {
+    "id": "OR-13",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Which ORS section covers the application and tentative plan process for subdivisions and partitions?",
+    "explanation": "ORS 92.040 governs the application for approval of a subdivision or partition.",
+    "hint": "After the prohibition sections, look for the application process.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.040",
+    "choices": [
+      {
+        "id": "or13a",
+        "choiceKey": "A",
+        "text": "ORS 92.040",
+        "isCorrect": true
+      },
+      {
+        "id": "or13b",
+        "choiceKey": "B",
+        "text": "ORS 92.070",
+        "isCorrect": false
+      },
+      {
+        "id": "or13c",
+        "choiceKey": "C",
+        "text": "ORS 92.120",
+        "isCorrect": false
+      },
+      {
+        "id": "or13d",
+        "choiceKey": "D",
+        "text": "ORS 92.025",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.040",
+      "steps": [
+        "After the prohibition sections, look for the application process.",
+        "ORS 92.040 governs the application for approval of a subdivision or partition.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: After the prohibition sections, look for the application process."
+    },
+    "trapNote": "After the prohibition sections, look for the application process.",
+    "lookupAuthorityId": "ORS 92.040"
+  },
+  {
+    "id": "OR-14",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 92.050, what accuracy standard must a subdivision/partition survey achieve?",
+    "explanation": "Measurements must be accurate to within 1/10 of a foot or 1/10,000 of the distance shown, whichever is greater.",
+    "hint": "Two-part tolerance: absolute and relative.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.050(2)",
+    "choices": [
+      {
+        "id": "or14a",
+        "choiceKey": "A",
+        "text": "1/100 ft or 1/1,000 of distance",
+        "isCorrect": false
+      },
+      {
+        "id": "or14b",
+        "choiceKey": "B",
+        "text": "1/10 ft or 1/10,000 of distance, whichever is greater",
+        "isCorrect": true
+      },
+      {
+        "id": "or14c",
+        "choiceKey": "C",
+        "text": "1/100 ft or 1/100,000 of distance",
+        "isCorrect": false
+      },
+      {
+        "id": "or14d",
+        "choiceKey": "D",
+        "text": "There is no statutory accuracy standard",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.050(2)",
+      "steps": [
+        "Two-part tolerance: absolute and relative.",
+        "Measurements must be accurate to within 1/10 of a foot or 1/10,000 of the distance shown, whichever is greater.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Two-part tolerance: absolute and relative."
+    },
+    "trapNote": "Two-part tolerance: absolute and relative.",
+    "lookupAuthorityId": "ORS 92.050(2)"
+  },
+  {
+    "id": "OR-15",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 92.060, what must mark the initial point (point of beginning) of a plat?",
+    "explanation": "The initial point must be on the exterior boundary and marked with galvanized iron pipe (≥¾\" ID, 30\" long) or iron/steel rod (≥⅝\" least dimension, 30\" long).",
+    "hint": "Think about monument materials and minimum dimensions.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.060(1)",
+    "choices": [
+      {
+        "id": "or15a",
+        "choiceKey": "A",
+        "text": "A wooden stake with flagging",
+        "isCorrect": false
+      },
+      {
+        "id": "or15b",
+        "choiceKey": "B",
+        "text": "Galvanized iron pipe (≥¾\" ID, 30\" long) or iron/steel rod (≥⅝\", 30\" long)",
+        "isCorrect": true
+      },
+      {
+        "id": "or15c",
+        "choiceKey": "C",
+        "text": "Any durable monument the surveyor chooses",
+        "isCorrect": false
+      },
+      {
+        "id": "or15d",
+        "choiceKey": "D",
+        "text": "A brass disk set in concrete",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.060(1)",
+      "steps": [
+        "Think about monument materials and minimum dimensions.",
+        "The initial point must be on the exterior boundary and marked with galvanized iron pipe (≥¾\" ID, 30\" long) or iron/steel rod (≥⅝\" least dimension, 30\" long).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about monument materials and minimum dimensions."
+    },
+    "trapNote": "Think about monument materials and minimum dimensions.",
+    "lookupAuthorityId": "ORS 92.060(1)"
+  },
+  {
+    "id": "OR-16",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What must the surveyor's certificate on a plat certify per ORS 92.070?",
+    "explanation": "That the surveyor has correctly surveyed and marked with proper monuments the land as represented, placed the initial point monument per ORS 92.060, and accurately described the tract by metes and bounds.",
+    "hint": "Three things: surveyed correctly, monuments set, tract described.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.070(1)",
+    "choices": [
+      {
+        "id": "or16a",
+        "choiceKey": "A",
+        "text": "Only that the plat is drawn to scale",
+        "isCorrect": false
+      },
+      {
+        "id": "or16b",
+        "choiceKey": "B",
+        "text": "That the land was correctly surveyed, properly monumented, and the tract accurately described",
+        "isCorrect": true
+      },
+      {
+        "id": "or16c",
+        "choiceKey": "C",
+        "text": "That all property owners have been notified",
+        "isCorrect": false
+      },
+      {
+        "id": "or16d",
+        "choiceKey": "D",
+        "text": "That environmental review has been completed",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.070(1)",
+      "steps": [
+        "Three things: surveyed correctly, monuments set, tract described.",
+        "That the surveyor has correctly surveyed and marked with proper monuments the land as represented, placed the initial point monument per ORS 92.060, and accurately described the tract by metes and bounds.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Three things: surveyed correctly, monuments set, tract described."
+    },
+    "trapNote": "Three things: surveyed correctly, monuments set, tract described.",
+    "lookupAuthorityId": "ORS 92.070(1)"
+  },
+  {
+    "id": "OR-17",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 92.075, what instrument is required to subdivide or partition property?",
+    "explanation": "A \"declaration\" — the instrument by which the subdivision or partition plat is created — must be filed.",
+    "hint": "The \"declaration\" is defined in ORS 92.010(2).",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.075",
+    "choices": [
+      {
+        "id": "or17a",
+        "choiceKey": "A",
+        "text": "A warranty deed",
+        "isCorrect": false
+      },
+      {
+        "id": "or17b",
+        "choiceKey": "B",
+        "text": "A declaration",
+        "isCorrect": true
+      },
+      {
+        "id": "or17c",
+        "choiceKey": "C",
+        "text": "A title insurance policy",
+        "isCorrect": false
+      },
+      {
+        "id": "or17d",
+        "choiceKey": "D",
+        "text": "A quit-claim deed",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.075",
+      "steps": [
+        "The \"declaration\" is defined in ORS 92.010(2).",
+        "A \"declaration\" — the instrument by which the subdivision or partition plat is created — must be filed.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The \"declaration\" is defined in ORS 92.010(2)."
+    },
+    "trapNote": "The \"declaration\" is defined in ORS 92.010(2).",
+    "lookupAuthorityId": "ORS 92.075"
+  },
+  {
+    "id": "OR-18",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Which ORS section governs preparation of the plat itself?",
+    "explanation": "ORS 92.080 covers plat preparation requirements.",
+    "hint": "Follows the declaration (ORS 92.075) section.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.080",
+    "choices": [
+      {
+        "id": "or18a",
+        "choiceKey": "A",
+        "text": "ORS 92.080",
+        "isCorrect": true
+      },
+      {
+        "id": "or18b",
+        "choiceKey": "B",
+        "text": "ORS 92.050",
+        "isCorrect": false
+      },
+      {
+        "id": "or18c",
+        "choiceKey": "C",
+        "text": "ORS 92.120",
+        "isCorrect": false
+      },
+      {
+        "id": "or18d",
+        "choiceKey": "D",
+        "text": "ORS 209.250",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.080",
+      "steps": [
+        "Follows the declaration (ORS 92.075) section.",
+        "ORS 92.080 covers plat preparation requirements.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Follows the declaration (ORS 92.075) section."
+    },
+    "trapNote": "Follows the declaration (ORS 92.075) section.",
+    "lookupAuthorityId": "ORS 92.080"
+  },
+  {
+    "id": "OR-19",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 92.100, who must approve a subdivision or partition plat before it can be recorded?",
+    "explanation": "The city or county surveyor must approve the plat, then the county assessor and governing body.",
+    "hint": "Multiple approvals required — surveyor first.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.100",
+    "choices": [
+      {
+        "id": "or19a",
+        "choiceKey": "A",
+        "text": "Only the property owner",
+        "isCorrect": false
+      },
+      {
+        "id": "or19b",
+        "choiceKey": "B",
+        "text": "City/county surveyor, county assessor, and governing body",
+        "isCorrect": true
+      },
+      {
+        "id": "or19c",
+        "choiceKey": "C",
+        "text": "Only OSBEELS",
+        "isCorrect": false
+      },
+      {
+        "id": "or19d",
+        "choiceKey": "D",
+        "text": "The state land board",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.100",
+      "steps": [
+        "Multiple approvals required — surveyor first.",
+        "The city or county surveyor must approve the plat, then the county assessor and governing body.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Multiple approvals required — surveyor first."
+    },
+    "trapNote": "Multiple approvals required — surveyor first.",
+    "lookupAuthorityId": "ORS 92.100"
+  },
+  {
+    "id": "OR-20",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Which ORS section addresses the recording of plats with the county clerk?",
+    "explanation": "ORS 92.120 governs recording requirements for plats.",
+    "hint": "The last step in the plat process — recording.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.120",
+    "choices": [
+      {
+        "id": "or20a",
+        "choiceKey": "A",
+        "text": "ORS 92.120",
+        "isCorrect": true
+      },
+      {
+        "id": "or20b",
+        "choiceKey": "B",
+        "text": "ORS 92.080",
+        "isCorrect": false
+      },
+      {
+        "id": "or20c",
+        "choiceKey": "C",
+        "text": "ORS 92.060",
+        "isCorrect": false
+      },
+      {
+        "id": "or20d",
+        "choiceKey": "D",
+        "text": "ORS 92.014",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.120",
+      "steps": [
+        "The last step in the plat process — recording.",
+        "ORS 92.120 governs recording requirements for plats.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The last step in the plat process — recording."
+    },
+    "trapNote": "The last step in the plat process — recording.",
+    "lookupAuthorityId": "ORS 92.120"
+  },
+  {
+    "id": "OR-21",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 209.250, within how many days must a surveyor file a survey map with the county surveyor after establishing a boundary monument?",
+    "explanation": "A surveyor must submit a permanent map to the county surveyor within 45 days of establishing or reestablishing a boundary monument.",
+    "hint": "Less than two months.",
+    "source": "ORS-209",
+    "citation": "ORS 209.250(1)",
+    "choices": [
+      {
+        "id": "or21a",
+        "choiceKey": "A",
+        "text": "30 days",
+        "isCorrect": false
+      },
+      {
+        "id": "or21b",
+        "choiceKey": "B",
+        "text": "45 days",
+        "isCorrect": true
+      },
+      {
+        "id": "or21c",
+        "choiceKey": "C",
+        "text": "60 days",
+        "isCorrect": false
+      },
+      {
+        "id": "or21d",
+        "choiceKey": "D",
+        "text": "90 days",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.250(1)",
+      "steps": [
+        "Less than two months.",
+        "A surveyor must submit a permanent map to the county surveyor within 45 days of establishing or reestablishing a boundary monument.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Less than two months."
+    },
+    "trapNote": "Less than two months.",
+    "lookupAuthorityId": "ORS 209.250(1)"
+  },
+  {
+    "id": "OR-22",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Per ORS 92.060(6), must partition monuments be set before or after the plat is recorded?",
+    "explanation": "All monuments on the exterior boundary and all parcel corner monuments of partitions must be set BEFORE the partition plat is offered for recording.",
+    "hint": "Partitions are stricter than subdivisions on this point.",
+    "source": "ORS-92-Seeds",
+    "citation": "ORS 92.060(6)",
+    "choices": [
+      {
+        "id": "or22a",
+        "choiceKey": "A",
+        "text": "Before — all exterior and parcel corners must be set before recording",
+        "isCorrect": true
+      },
+      {
+        "id": "or22b",
+        "choiceKey": "B",
+        "text": "After — they can be set within 1 year of recording",
+        "isCorrect": false
+      },
+      {
+        "id": "or22c",
+        "choiceKey": "C",
+        "text": "Only exterior corners must be set; interior can be deferred",
+        "isCorrect": false
+      },
+      {
+        "id": "or22d",
+        "choiceKey": "D",
+        "text": "No monuments are required for partitions",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.060(6)",
+      "steps": [
+        "Partitions are stricter than subdivisions on this point.",
+        "All monuments on the exterior boundary and all parcel corner monuments of partitions must be set BEFORE the partition plat is offered for recording.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Partitions are stricter than subdivisions on this point."
+    },
+    "trapNote": "Partitions are stricter than subdivisions on this point.",
+    "lookupAuthorityId": "ORS 92.060(6)"
+  },
+  {
+    "id": "PLSS-01",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What legal effect does monumentation of an original survey corner have, even if technical errors later surface?",
+    "explanation": "Original monuments remain fixed in law; courts prioritize evidence of original positions over later-discovered technical errors.",
+    "hint": "Think about the finality of original surveys.",
+    "source": "PLSS-Manual2009",
+    "choices": [
+      {
+        "id": "plss01a",
+        "choiceKey": "A",
+        "text": "The corner must be resurveyed and corrected",
+        "isCorrect": false
+      },
+      {
+        "id": "plss01b",
+        "choiceKey": "B",
+        "text": "The corner remains fixed in law regardless of technical errors",
+        "isCorrect": true
+      },
+      {
+        "id": "plss01c",
+        "choiceKey": "C",
+        "text": "The corner is void and must be abandoned",
+        "isCorrect": false
+      },
+      {
+        "id": "plss01d",
+        "choiceKey": "D",
+        "text": "Only GPS coordinates determine the correct position",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor1a",
+      "c15"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "PLSS-Manual2009",
+      "steps": [
+        "Think about the finality of original surveys.",
+        "Original monuments remain fixed in law; courts prioritize evidence of original positions over later-discovered technical errors.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about the finality of original surveys."
+    },
+    "trapNote": "Think about the finality of original surveys."
+  },
+  {
+    "id": "PLSS-02",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A lost corner lacks sufficient evidence to fix its original position. How must it be reestablished?",
+    "explanation": "Lost corners must be reestablished via proportionate measurement tied to known controlling corners.",
+    "hint": "BLM Manual Chapter 7.",
+    "source": "PLSS-Manual2009",
+    "choices": [
+      {
+        "id": "plss02a",
+        "choiceKey": "A",
+        "text": "By GPS observation at the record coordinates",
+        "isCorrect": false
+      },
+      {
+        "id": "plss02b",
+        "choiceKey": "B",
+        "text": "By proportionate measurement from known controlling corners",
+        "isCorrect": true
+      },
+      {
+        "id": "plss02c",
+        "choiceKey": "C",
+        "text": "By the nearest property owner's testimony",
+        "isCorrect": false
+      },
+      {
+        "id": "plss02d",
+        "choiceKey": "D",
+        "text": "By placing a new monument at any convenient location",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c15"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "PLSS-Manual2009",
+      "steps": [
+        "BLM Manual Chapter 7.",
+        "Lost corners must be reestablished via proportionate measurement tied to known controlling corners.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: BLM Manual Chapter 7."
+    },
+    "trapNote": "BLM Manual Chapter 7."
+  },
+  {
+    "id": "PLSS-03",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Why are water boundaries called \"ambulatory\"?",
+    "explanation": "Ownership follows dynamic OHWM or mean high tide, which shifts as the water body changes.",
+    "hint": "Think about what happens when a river moves.",
+    "source": "PLSS-Manual2009",
+    "choices": [
+      {
+        "id": "plss03a",
+        "choiceKey": "A",
+        "text": "Because they are always fixed by meander lines",
+        "isCorrect": false
+      },
+      {
+        "id": "plss03b",
+        "choiceKey": "B",
+        "text": "Because ownership follows the moving ordinary high water mark",
+        "isCorrect": true
+      },
+      {
+        "id": "plss03c",
+        "choiceKey": "C",
+        "text": "Because they are always straight lines",
+        "isCorrect": false
+      },
+      {
+        "id": "plss03d",
+        "choiceKey": "D",
+        "text": "Because only federal agencies can survey them",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c24"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "PLSS-Manual2009",
+      "steps": [
+        "Think about what happens when a river moves.",
+        "Ownership follows dynamic OHWM or mean high tide, which shifts as the water body changes.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about what happens when a river moves."
+    },
+    "trapNote": "Think about what happens when a river moves."
+  },
+  {
+    "id": "PLSS-04",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Why can a protraction diagram NOT stand in for an official survey?",
+    "explanation": "Protraction diagrams are paper plans extending the rectangular scheme without field monumentation — they depict intended layout only with no on-the-ground evidence.",
+    "hint": "No monuments = no official survey.",
+    "source": "PLSS-Manual2009",
+    "choices": [
+      {
+        "id": "plss04a",
+        "choiceKey": "A",
+        "text": "They are not drawn to scale",
+        "isCorrect": false
+      },
+      {
+        "id": "plss04b",
+        "choiceKey": "B",
+        "text": "They lack field monumentation and represent intended layout only",
+        "isCorrect": true
+      },
+      {
+        "id": "plss04c",
+        "choiceKey": "C",
+        "text": "They are only used in Alaska",
+        "isCorrect": false
+      },
+      {
+        "id": "plss04d",
+        "choiceKey": "D",
+        "text": "They always contain errors",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor1c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "PLSS-Manual2009",
+      "steps": [
+        "No monuments = no official survey.",
+        "Protraction diagrams are paper plans extending the rectangular scheme without field monumentation — they depict intended layout only with no on-the-ground evidence.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: No monuments = no official survey."
+    },
+    "trapNote": "No monuments = no official survey."
+  },
+  {
+    "id": "PD-01",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A proper Oregon legal description begins with what element before any courses and distances?",
+    "explanation": "A legal description must start with a caption — a statement identifying the parcel by its relationship to a section, township, range, and county.",
+    "hint": "Pro Tip: Don't forget the caption.",
+    "source": "PropertyDesc",
+    "citation": "Oregon Deed Drafting Standards",
+    "choices": [
+      {
+        "id": "pd01a",
+        "choiceKey": "A",
+        "text": "The area in acres",
+        "isCorrect": false
+      },
+      {
+        "id": "pd01b",
+        "choiceKey": "B",
+        "text": "A caption identifying the section, township, range, and county",
+        "isCorrect": true
+      },
+      {
+        "id": "pd01c",
+        "choiceKey": "C",
+        "text": "The surveyor's license number",
+        "isCorrect": false
+      },
+      {
+        "id": "pd01d",
+        "choiceKey": "D",
+        "text": "The bearing to true north",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Oregon Deed Drafting Standards",
+      "steps": [
+        "Pro Tip: Don't forget the caption.",
+        "A legal description must start with a caption — a statement identifying the parcel by its relationship to a section, township, range, and county.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Pro Tip: Don't forget the caption."
+    },
+    "trapNote": "Pro Tip: Don't forget the caption.",
+    "lookupAuthorityId": "Oregon Deed Drafting Standards"
+  },
+  {
+    "id": "PD-02",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "What is the standard closing clause at the end of a metes-and-bounds legal description?",
+    "explanation": "After the courses return to the POB, the description ends with \"Containing ___ acres, more or less\" (or similar area statement).",
+    "hint": "Think about what comes after you return to the POB.",
+    "source": "PropertyDesc",
+    "citation": "Oregon Deed Drafting Standards",
+    "choices": [
+      {
+        "id": "pd02a",
+        "choiceKey": "A",
+        "text": "\"Signed and sealed this date\"",
+        "isCorrect": false
+      },
+      {
+        "id": "pd02b",
+        "choiceKey": "B",
+        "text": "\"Containing ___ acres, more or less\"",
+        "isCorrect": true
+      },
+      {
+        "id": "pd02c",
+        "choiceKey": "C",
+        "text": "\"Subject to all existing easements\"",
+        "isCorrect": false
+      },
+      {
+        "id": "pd02d",
+        "choiceKey": "D",
+        "text": "\"End of description\"",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Oregon Deed Drafting Standards",
+      "steps": [
+        "Think about what comes after you return to the POB.",
+        "After the courses return to the POB, the description ends with \"Containing ___ acres, more or less\" (or similar area statement).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about what comes after you return to the POB."
+    },
+    "trapNote": "Think about what comes after you return to the POB.",
+    "lookupAuthorityId": "Oregon Deed Drafting Standards"
+  },
+  {
+    "id": "PD-03",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Convert the bearing N 42°35' W to an azimuth.",
+    "explanation": "NW quadrant: Azimuth = 360° − 42°35' = 317°25'.",
+    "hint": "NW bearings: Az = 360° minus the bearing angle.",
+    "source": "PropertyDesc",
+    "citation": "Metes & Bounds conventions",
+    "choices": [
+      {
+        "id": "pd03a",
+        "choiceKey": "A",
+        "text": "42°35'",
+        "isCorrect": false
+      },
+      {
+        "id": "pd03b",
+        "choiceKey": "B",
+        "text": "222°35'",
+        "isCorrect": false
+      },
+      {
+        "id": "pd03c",
+        "choiceKey": "C",
+        "text": "317°25'",
+        "isCorrect": true
+      },
+      {
+        "id": "pd03d",
+        "choiceKey": "D",
+        "text": "137°25'",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Metes & Bounds conventions",
+      "steps": [
+        "NW bearings: Az = 360° minus the bearing angle.",
+        "NW quadrant: Azimuth = 360° − 42°35' = 317°25'.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: NW bearings: Az = 360° minus the bearing angle."
+    },
+    "trapNote": "NW bearings: Az = 360° minus the bearing angle.",
+    "lookupAuthorityId": "Metes & Bounds conventions"
+  },
+  {
+    "id": "PD-04",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "When a legal description has conflicting calls, courts generally prioritize which type of evidence highest?",
+    "explanation": "The standard hierarchy is: (1) natural monuments, (2) artificial monuments, (3) adjoiners/boundaries of record, (4) courses and distances, (5) area.",
+    "hint": "Think physical evidence on the ground.",
+    "source": "PropertyDesc",
+    "citation": "Oregon boundary law hierarchy",
+    "choices": [
+      {
+        "id": "pd04a",
+        "choiceKey": "A",
+        "text": "Area (acreage)",
+        "isCorrect": false
+      },
+      {
+        "id": "pd04b",
+        "choiceKey": "B",
+        "text": "Courses and distances",
+        "isCorrect": false
+      },
+      {
+        "id": "pd04c",
+        "choiceKey": "C",
+        "text": "Natural monuments",
+        "isCorrect": true
+      },
+      {
+        "id": "pd04d",
+        "choiceKey": "D",
+        "text": "The tax assessor's map",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Oregon boundary law hierarchy",
+      "steps": [
+        "Think physical evidence on the ground.",
+        "The standard hierarchy is: (1) natural monuments, (2) artificial monuments, (3) adjoiners/boundaries of record, (4) courses and distances, (5) area.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think physical evidence on the ground."
+    },
+    "trapNote": "Think physical evidence on the ground.",
+    "lookupAuthorityId": "Oregon boundary law hierarchy"
+  },
+  {
+    "id": "PD-05",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A 19th-century deed calls for \"150 rods to the large oak.\" How many feet is 150 rods?",
+    "explanation": "1 rod = 16.5 ft. 150 × 16.5 = 2,475 ft. (Also: 150 rods ÷ 4 = 37.5 chains.)",
+    "hint": "1 rod = 16.5 feet.",
+    "source": "PropertyDesc",
+    "citation": "Historic measurement units",
+    "choices": [
+      {
+        "id": "pd05a",
+        "choiceKey": "A",
+        "text": "1,500 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "pd05b",
+        "choiceKey": "B",
+        "text": "2,475 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "pd05c",
+        "choiceKey": "C",
+        "text": "2,250 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "pd05d",
+        "choiceKey": "D",
+        "text": "990 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Historic measurement units",
+      "steps": [
+        "1 rod = 16.5 feet.",
+        "1 rod = 16.5 ft. 150 × 16.5 = 2,475 ft. (Also: 150 rods ÷ 4 = 37.5 chains.)",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 1 rod = 16.5 feet."
+    },
+    "trapNote": "1 rod = 16.5 feet.",
+    "lookupAuthorityId": "Historic measurement units"
+  },
+  {
+    "id": "PD-06",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Oregon and Washington differ on curve labeling in legal descriptions. Which curve element does Oregon typically require that is not always required elsewhere?",
+    "explanation": "Oregon requires delta (central angle), radius, arc length, chord bearing, and chord distance. The full set ensures the curve is fully defined on the plat.",
+    "hint": "Think about the minimum curve data per ORS 92.050(8).",
+    "source": "PropertyDesc",
+    "citation": "ORS 92.050(8)",
+    "choices": [
+      {
+        "id": "pd06a",
+        "choiceKey": "A",
+        "text": "Only the radius and arc length",
+        "isCorrect": false
+      },
+      {
+        "id": "pd06b",
+        "choiceKey": "B",
+        "text": "Delta, radius, arc length, chord bearing, and chord distance",
+        "isCorrect": true
+      },
+      {
+        "id": "pd06c",
+        "choiceKey": "C",
+        "text": "Only the tangent length",
+        "isCorrect": false
+      },
+      {
+        "id": "pd06d",
+        "choiceKey": "D",
+        "text": "Curve data is never required in Oregon",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.050(8)",
+      "steps": [
+        "Think about the minimum curve data per ORS 92.050(8).",
+        "Oregon requires delta (central angle), radius, arc length, chord bearing, and chord distance. The full set ensures the curve is fully defined on the plat.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about the minimum curve data per ORS 92.050(8)."
+    },
+    "trapNote": "Think about the minimum curve data per ORS 92.050(8).",
+    "lookupAuthorityId": "ORS 92.050(8)"
+  },
+  {
+    "id": "UT-01",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 105.620, what standard of belief must an adverse possession claimant satisfy for the entire 10-year period?",
+    "explanation": "ORS 105.620 requires an \"honest belief\" of ownership with an objective basis throughout the 10-year statutory period.",
+    "hint": "Oregon added this requirement in 2009.",
+    "source": "UnwrittenTransfers",
+    "citation": "ORS 105.620(1)(b)",
+    "choices": [
+      {
+        "id": "ut01a",
+        "choiceKey": "A",
+        "text": "Mere occupation without any belief",
+        "isCorrect": false
+      },
+      {
+        "id": "ut01b",
+        "choiceKey": "B",
+        "text": "Honest belief of ownership with an objective basis",
+        "isCorrect": true
+      },
+      {
+        "id": "ut01c",
+        "choiceKey": "C",
+        "text": "Knowledge that the land belongs to someone else",
+        "isCorrect": false
+      },
+      {
+        "id": "ut01d",
+        "choiceKey": "D",
+        "text": "Good faith purchase from a title company",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620(1)(b)",
+      "steps": [
+        "Oregon added this requirement in 2009.",
+        "ORS 105.620 requires an \"honest belief\" of ownership with an objective basis throughout the 10-year statutory period.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Oregon added this requirement in 2009."
+    },
+    "trapNote": "Oregon added this requirement in 2009.",
+    "lookupAuthorityId": "ORS 105.620(1)(b)"
+  },
+  {
+    "id": "UT-02",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What is the statutory period for adverse possession in Oregon?",
+    "explanation": "ORS 105.620 requires continuous possession for 10 years under the required conditions.",
+    "hint": "A round number, less than 20.",
+    "source": "UnwrittenTransfers",
+    "citation": "ORS 105.620(1)(a)",
+    "choices": [
+      {
+        "id": "ut02a",
+        "choiceKey": "A",
+        "text": "5 years",
+        "isCorrect": false
+      },
+      {
+        "id": "ut02b",
+        "choiceKey": "B",
+        "text": "7 years",
+        "isCorrect": false
+      },
+      {
+        "id": "ut02c",
+        "choiceKey": "C",
+        "text": "10 years",
+        "isCorrect": true
+      },
+      {
+        "id": "ut02d",
+        "choiceKey": "D",
+        "text": "20 years",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620(1)(a)",
+      "steps": [
+        "A round number, less than 20.",
+        "ORS 105.620 requires continuous possession for 10 years under the required conditions.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: A round number, less than 20."
+    },
+    "trapNote": "A round number, less than 20.",
+    "lookupAuthorityId": "ORS 105.620(1)(a)"
+  },
+  {
+    "id": "UT-03",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 105.620(2)(a), what is the difference between \"color of title\" and \"claim of right\"?",
+    "explanation": "Color of title means a written instrument (deed) that appears to convey title but is defective. Claim of right is possession under belief of ownership without any written instrument.",
+    "hint": "One has a (flawed) document; the other does not.",
+    "source": "UnwrittenTransfers",
+    "citation": "ORS 105.620(2)(a)",
+    "choices": [
+      {
+        "id": "ut03a",
+        "choiceKey": "A",
+        "text": "They are identical legal concepts",
+        "isCorrect": false
+      },
+      {
+        "id": "ut03b",
+        "choiceKey": "B",
+        "text": "Color of title requires a defective written instrument; claim of right does not require any document",
+        "isCorrect": true
+      },
+      {
+        "id": "ut03c",
+        "choiceKey": "C",
+        "text": "Color of title applies only to government land",
+        "isCorrect": false
+      },
+      {
+        "id": "ut03d",
+        "choiceKey": "D",
+        "text": "Claim of right requires a survey; color of title does not",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620(2)(a)",
+      "steps": [
+        "One has a (flawed) document; the other does not.",
+        "Color of title means a written instrument (deed) that appears to convey title but is defective. Claim of right is possession under belief of ownership without any written instrument.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: One has a (flawed) document; the other does not."
+    },
+    "trapNote": "One has a (flawed) document; the other does not.",
+    "lookupAuthorityId": "ORS 105.620(2)(a)"
+  },
+  {
+    "id": "UT-04",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "When accretion gradually adds land to a riparian parcel, who typically owns the new land?",
+    "explanation": "Gradual accretion belongs to the upland (riparian) owner. The boundary follows the moving ordinary high water mark.",
+    "hint": "Gradual vs. sudden — different rules apply.",
+    "source": "UnwrittenTransfers",
+    "citation": "ORS 274.025; common law accretion",
+    "choices": [
+      {
+        "id": "ut04a",
+        "choiceKey": "A",
+        "text": "The state retains ownership of all new land",
+        "isCorrect": false
+      },
+      {
+        "id": "ut04b",
+        "choiceKey": "B",
+        "text": "The upland (riparian) owner",
+        "isCorrect": true
+      },
+      {
+        "id": "ut04c",
+        "choiceKey": "C",
+        "text": "The county surveyor",
+        "isCorrect": false
+      },
+      {
+        "id": "ut04d",
+        "choiceKey": "D",
+        "text": "Whoever files a claim first",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 274.025; common law accretion",
+      "steps": [
+        "Gradual vs. sudden — different rules apply.",
+        "Gradual accretion belongs to the upland (riparian) owner. The boundary follows the moving ordinary high water mark.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Gradual vs. sudden — different rules apply."
+    },
+    "trapNote": "Gradual vs. sudden — different rules apply.",
+    "lookupAuthorityId": "ORS 274.025"
+  },
+  {
+    "id": "UT-05",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "How does avulsion differ from accretion in its effect on property boundaries?",
+    "explanation": "Avulsion is a sudden change (flood, earthquake). Unlike accretion, boundaries do NOT follow the sudden change — the boundary remains at the pre-event location.",
+    "hint": "Sudden vs. gradual — which one moves the boundary?",
+    "source": "UnwrittenTransfers",
+    "citation": "Common law avulsion doctrine",
+    "choices": [
+      {
+        "id": "ut05a",
+        "choiceKey": "A",
+        "text": "Boundaries immediately follow the new water line",
+        "isCorrect": false
+      },
+      {
+        "id": "ut05b",
+        "choiceKey": "B",
+        "text": "Boundaries remain at the pre-event location after a sudden change",
+        "isCorrect": true
+      },
+      {
+        "id": "ut05c",
+        "choiceKey": "C",
+        "text": "Avulsion and accretion have identical boundary effects",
+        "isCorrect": false
+      },
+      {
+        "id": "ut05d",
+        "choiceKey": "D",
+        "text": "Avulsion only applies to ocean coastlines",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Common law avulsion doctrine",
+      "steps": [
+        "Sudden vs. gradual — which one moves the boundary?",
+        "Avulsion is a sudden change (flood, earthquake). Unlike accretion, boundaries do NOT follow the sudden change — the boundary remains at the pre-event location.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Sudden vs. gradual — which one moves the boundary?"
+    },
+    "trapNote": "Sudden vs. gradual — which one moves the boundary?",
+    "lookupAuthorityId": "Common law avulsion doctrine"
+  },
+  {
+    "id": "UT-06",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "On the Oregon PLS exam, if a case law question appears, where will you typically find the court's decision?",
+    "explanation": "Case law questions present a 1–2 page court decision. The holding (answer) is almost always in the LAST paragraph.",
+    "hint": "Read the last paragraph first.",
+    "source": "UnwrittenTransfers",
+    "citation": "Exam strategy — Item 4",
+    "choices": [
+      {
+        "id": "ut06a",
+        "choiceKey": "A",
+        "text": "The first sentence of the document",
+        "isCorrect": false
+      },
+      {
+        "id": "ut06b",
+        "choiceKey": "B",
+        "text": "The last paragraph of the court decision",
+        "isCorrect": true
+      },
+      {
+        "id": "ut06c",
+        "choiceKey": "C",
+        "text": "A footnote at the bottom",
+        "isCorrect": false
+      },
+      {
+        "id": "ut06d",
+        "choiceKey": "D",
+        "text": "It will be highlighted in bold",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4d"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Exam strategy — Item 4",
+      "steps": [
+        "Read the last paragraph first.",
+        "Case law questions present a 1–2 page court decision. The holding (answer) is almost always in the LAST paragraph.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Read the last paragraph first."
+    },
+    "trapNote": "Read the last paragraph first.",
+    "lookupAuthorityId": "Exam strategy — Item 4"
+  },
+  {
+    "id": "DG-01",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "What is the primary advantage of Oregon's low-distortion OCRS projections over legacy State Plane?",
+    "explanation": "OCRS zones are scaled to regional terrain heights so grid distances closely match ground distances, minimizing the grid-to-ground correction.",
+    "hint": "Think about what causes grid vs. ground differences.",
+    "source": "DatumsGPS",
+    "citation": "ODOT OCRS page; SB 877 (2011)",
+    "choices": [
+      {
+        "id": "dg01a",
+        "choiceKey": "A",
+        "text": "OCRS uses a different ellipsoid than NAD 83",
+        "isCorrect": false
+      },
+      {
+        "id": "dg01b",
+        "choiceKey": "B",
+        "text": "Grid distances closely match ground distances at regional elevations",
+        "isCorrect": true
+      },
+      {
+        "id": "dg01c",
+        "choiceKey": "C",
+        "text": "OCRS eliminates the need for GPS",
+        "isCorrect": false
+      },
+      {
+        "id": "dg01d",
+        "choiceKey": "D",
+        "text": "OCRS only works at sea level",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ODOT OCRS page; SB 877 (2011)",
+      "steps": [
+        "Think about what causes grid vs. ground differences.",
+        "OCRS zones are scaled to regional terrain heights so grid distances closely match ground distances, minimizing the grid-to-ground correction.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about what causes grid vs. ground differences."
+    },
+    "trapNote": "Think about what causes grid vs. ground differences.",
+    "lookupAuthorityId": "ODOT OCRS page"
+  },
+  {
+    "id": "DG-02",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Senate Bill 877 (2011) authorized what change regarding coordinate systems in Oregon?",
+    "explanation": "SB 877 allows OCRS to be used wherever State Plane coordinates were previously required by law, giving OCRS legal equivalence.",
+    "hint": "A legislative authorization, not a technical change.",
+    "source": "DatumsGPS",
+    "citation": "SB 877 (2011); OAR 660-060",
+    "choices": [
+      {
+        "id": "dg02a",
+        "choiceKey": "A",
+        "text": "Abolished the use of all coordinate systems",
+        "isCorrect": false
+      },
+      {
+        "id": "dg02b",
+        "choiceKey": "B",
+        "text": "Authorized OCRS wherever State Plane was previously required",
+        "isCorrect": true
+      },
+      {
+        "id": "dg02c",
+        "choiceKey": "C",
+        "text": "Required all surveys to use WGS 84",
+        "isCorrect": false
+      },
+      {
+        "id": "dg02d",
+        "choiceKey": "D",
+        "text": "Eliminated the need for survey monuments",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "SB 877 (2011); OAR 660-060",
+      "steps": [
+        "A legislative authorization, not a technical change.",
+        "SB 877 allows OCRS to be used wherever State Plane coordinates were previously required by law, giving OCRS legal equivalence.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: A legislative authorization, not a technical change."
+    },
+    "trapNote": "A legislative authorization, not a technical change.",
+    "lookupAuthorityId": "SB 877 (2011)"
+  },
+  {
+    "id": "DG-03",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "NAD 83 is a _______ datum; NAVD 88 is a _______ datum.",
+    "explanation": "NAD 83 defines horizontal positions (latitude/longitude). NAVD 88 defines vertical positions (elevations/orthometric heights).",
+    "hint": "One is for plan position, the other for height.",
+    "source": "DatumsGPS",
+    "citation": "NGS datum definitions",
+    "choices": [
+      {
+        "id": "dg03a",
+        "choiceKey": "A",
+        "text": "vertical; horizontal",
+        "isCorrect": false
+      },
+      {
+        "id": "dg03b",
+        "choiceKey": "B",
+        "text": "horizontal; vertical",
+        "isCorrect": true
+      },
+      {
+        "id": "dg03c",
+        "choiceKey": "C",
+        "text": "tidal; geodetic",
+        "isCorrect": false
+      },
+      {
+        "id": "dg03d",
+        "choiceKey": "D",
+        "text": "local; global",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NGS datum definitions",
+      "steps": [
+        "One is for plan position, the other for height.",
+        "NAD 83 defines horizontal positions (latitude/longitude). NAVD 88 defines vertical positions (elevations/orthometric heights).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: One is for plan position, the other for height."
+    },
+    "trapNote": "One is for plan position, the other for height.",
+    "lookupAuthorityId": "NGS datum definitions"
+  },
+  {
+    "id": "DG-04",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What is the role of a geoid model (e.g., GEOID18) in GPS surveying?",
+    "explanation": "GPS gives ellipsoidal heights. A geoid model converts ellipsoidal heights to orthometric (mean sea level) heights by providing the geoid-ellipsoid separation (N value).",
+    "hint": "GPS measures height above the ellipsoid, not sea level.",
+    "source": "DatumsGPS",
+    "citation": "NGS GEOID18; BLM Manual Ch. 4",
+    "choices": [
+      {
+        "id": "dg04a",
+        "choiceKey": "A",
+        "text": "It converts horizontal coordinates between datums",
+        "isCorrect": false
+      },
+      {
+        "id": "dg04b",
+        "choiceKey": "B",
+        "text": "It converts ellipsoidal heights to orthometric heights",
+        "isCorrect": true
+      },
+      {
+        "id": "dg04c",
+        "choiceKey": "C",
+        "text": "It eliminates multipath error",
+        "isCorrect": false
+      },
+      {
+        "id": "dg04d",
+        "choiceKey": "D",
+        "text": "It determines the magnetic declination",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NGS GEOID18; BLM Manual Ch. 4",
+      "steps": [
+        "GPS measures height above the ellipsoid, not sea level.",
+        "GPS gives ellipsoidal heights. A geoid model converts ellipsoidal heights to orthometric (mean sea level) heights by providing the geoid-ellipsoid separation (N value).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: GPS measures height above the ellipsoid, not sea level."
+    },
+    "trapNote": "GPS measures height above the ellipsoid, not sea level.",
+    "lookupAuthorityId": "NGS GEOID18"
+  },
+  {
+    "id": "DG-05",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The Oregon Real-time GPS Network (ORGN) provides what service to surveyors?",
+    "explanation": "ORGN is a network of permanent GNSS base stations across Oregon that provides real-time corrections for RTK surveying, eliminating the need for a surveyor's own base station.",
+    "hint": "Think about what eliminates the need for your own base.",
+    "source": "DatumsGPS",
+    "citation": "ODOT ORGN; OCRS Toolkit",
+    "choices": [
+      {
+        "id": "dg05a",
+        "choiceKey": "A",
+        "text": "Post-processed static positions only",
+        "isCorrect": false
+      },
+      {
+        "id": "dg05b",
+        "choiceKey": "B",
+        "text": "Real-time GNSS corrections from permanent base stations",
+        "isCorrect": true
+      },
+      {
+        "id": "dg05c",
+        "choiceKey": "C",
+        "text": "Automatic legal description generation",
+        "isCorrect": false
+      },
+      {
+        "id": "dg05d",
+        "choiceKey": "D",
+        "text": "Boundary adjudication services",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ODOT ORGN; OCRS Toolkit",
+      "steps": [
+        "Think about what eliminates the need for your own base.",
+        "ORGN is a network of permanent GNSS base stations across Oregon that provides real-time corrections for RTK surveying, eliminating the need for a surveyor's own base station.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about what eliminates the need for your own base."
+    },
+    "trapNote": "Think about what eliminates the need for your own base.",
+    "lookupAuthorityId": "ODOT ORGN"
+  },
+  {
+    "id": "DG-06",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "When field-checking OCRS residual scale factors, what two measurement methods would you compare?",
+    "explanation": "Compare a GNSS baseline distance (grid) against a total station ground measurement. The difference reveals the grid-to-ground scale factor for that location.",
+    "hint": "One gives grid distance; the other gives ground distance.",
+    "source": "DatumsGPS",
+    "citation": "ODOT OCRS grid-to-ground guidance",
+    "choices": [
+      {
+        "id": "dg06a",
+        "choiceKey": "A",
+        "text": "Two different GPS receivers at the same point",
+        "isCorrect": false
+      },
+      {
+        "id": "dg06b",
+        "choiceKey": "B",
+        "text": "GNSS baseline (grid) vs. total station (ground)",
+        "isCorrect": true
+      },
+      {
+        "id": "dg06c",
+        "choiceKey": "C",
+        "text": "Compass bearing vs. magnetic declination",
+        "isCorrect": false
+      },
+      {
+        "id": "dg06d",
+        "choiceKey": "D",
+        "text": "Two different geoid models",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5a",
+      "cor5c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ODOT OCRS grid-to-ground guidance",
+      "steps": [
+        "One gives grid distance; the other gives ground distance.",
+        "Compare a GNSS baseline distance (grid) against a total station ground measurement. The difference reveals the grid-to-ground scale factor for that location.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: One gives grid distance; the other gives ground distance."
+    },
+    "trapNote": "One gives grid distance; the other gives ground distance.",
+    "lookupAuthorityId": "ODOT OCRS grid-to-ground guidance"
+  },
+  {
+    "id": "MATH-201",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Convert 47°15'30\" to decimal degrees.",
+    "explanation": "47 + 15/60 + 30/3600 = 47 + 0.25 + 0.00833 = 47.2583°.",
+    "hint": "Minutes ÷ 60, seconds ÷ 3600.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ma201a",
+        "choiceKey": "A",
+        "text": "47.2583°",
+        "isCorrect": true
+      },
+      {
+        "id": "ma201b",
+        "choiceKey": "B",
+        "text": "47.1530°",
+        "isCorrect": false
+      },
+      {
+        "id": "ma201c",
+        "choiceKey": "C",
+        "text": "47.3083°",
+        "isCorrect": false
+      },
+      {
+        "id": "ma201d",
+        "choiceKey": "D",
+        "text": "47.2250°",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Minutes ÷ 60, seconds ÷ 3600.",
+        "47 + 15/60 + 30/3600 = 47 + 0.25 + 0.00833 = 47.2583°.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Minutes ÷ 60, seconds ÷ 3600."
+    },
+    "trapNote": "Minutes ÷ 60, seconds ÷ 3600."
+  },
+  {
+    "id": "MATH-202",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A triangle has sides a=150, b=200, c=250. What is the area using Heron's formula?",
+    "explanation": "s=(150+200+250)/2=300. A=√(300×150×100×50)=√(225,000,000)=15,000 sq units.",
+    "hint": "First find s = half-perimeter.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ma202a",
+        "choiceKey": "A",
+        "text": "12,500 sq units",
+        "isCorrect": false
+      },
+      {
+        "id": "ma202b",
+        "choiceKey": "B",
+        "text": "15,000 sq units",
+        "isCorrect": true
+      },
+      {
+        "id": "ma202c",
+        "choiceKey": "C",
+        "text": "18,750 sq units",
+        "isCorrect": false
+      },
+      {
+        "id": "ma202d",
+        "choiceKey": "D",
+        "text": "20,000 sq units",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c9",
+      "c16"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "First find s = half-perimeter.",
+        "s=(150+200+250)/2=300. A=√(300×150×100×50)=√(225,000,000)=15,000 sq units.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: First find s = half-perimeter."
+    },
+    "trapNote": "First find s = half-perimeter."
+  },
+  {
+    "id": "MATH-203",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "What is the bearing of a line with azimuth 225°?",
+    "explanation": "225° is in the SW quadrant (180-270). Bearing = 225-180 = S 45° W.",
+    "hint": "SW quadrant: subtract 180.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ma203a",
+        "choiceKey": "A",
+        "text": "N 45° W",
+        "isCorrect": false
+      },
+      {
+        "id": "ma203b",
+        "choiceKey": "B",
+        "text": "S 45° W",
+        "isCorrect": true
+      },
+      {
+        "id": "ma203c",
+        "choiceKey": "C",
+        "text": "S 45° E",
+        "isCorrect": false
+      },
+      {
+        "id": "ma203d",
+        "choiceKey": "D",
+        "text": "N 45° E",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c2",
+      "c19"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "SW quadrant: subtract 180.",
+        "225° is in the SW quadrant (180-270). Bearing = 225-180 = S 45° W.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: SW quadrant: subtract 180."
+    },
+    "trapNote": "SW quadrant: subtract 180."
+  },
+  {
+    "id": "MATH-204",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Using the Law of Cosines, find side c if a=100, b=80, angle C=60°.",
+    "explanation": "c²=100²+80²−2(100)(80)cos60°=10000+6400−16000(0.5)=16400−8000=8400. c=√8400≈91.65.",
+    "hint": "cos(60°) = 0.5.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ma204a",
+        "choiceKey": "A",
+        "text": "91.65",
+        "isCorrect": true
+      },
+      {
+        "id": "ma204b",
+        "choiceKey": "B",
+        "text": "86.60",
+        "isCorrect": false
+      },
+      {
+        "id": "ma204c",
+        "choiceKey": "C",
+        "text": "100.00",
+        "isCorrect": false
+      },
+      {
+        "id": "ma204d",
+        "choiceKey": "D",
+        "text": "78.10",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c8"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "cos(60°) = 0.5.",
+        "c²=100²+80²−2(100)(80)cos60°=10000+6400−16000(0.5)=16400−8000=8400. c=√8400≈91.65.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: cos(60°) = 0.5."
+    },
+    "trapNote": "cos(60°) = 0.5."
+  },
+  {
+    "id": "MATH-205",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Using the Law of Sines, what is angle B if a=120, A=40°, b=150?",
+    "explanation": "sinB/150 = sin40°/120. sinB = 150×sin40°/120 = 150×0.6428/120 = 0.8035. B = arcsin(0.8035) ≈ 53.5°.",
+    "hint": "Set up sinB/b = sinA/a.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ma205a",
+        "choiceKey": "A",
+        "text": "53.5°",
+        "isCorrect": true
+      },
+      {
+        "id": "ma205b",
+        "choiceKey": "B",
+        "text": "50.0°",
+        "isCorrect": false
+      },
+      {
+        "id": "ma205c",
+        "choiceKey": "C",
+        "text": "60.2°",
+        "isCorrect": false
+      },
+      {
+        "id": "ma205d",
+        "choiceKey": "D",
+        "text": "45.8°",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c1"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Set up sinB/b = sinA/a.",
+        "sinB/150 = sin40°/120. sinB = 150×sin40°/120 = 150×0.6428/120 = 0.8035. B = arcsin(0.8035) ≈ 53.5°.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Set up sinB/b = sinA/a."
+    },
+    "trapNote": "Set up sinB/b = sinA/a."
+  },
+  {
+    "id": "MATH-206",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "What is the azimuth of a bearing N 72° E?",
+    "explanation": "NE quadrant: azimuth equals the bearing angle. Azimuth = 72°.",
+    "hint": "NE quadrant is the simplest conversion.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ma206a",
+        "choiceKey": "A",
+        "text": "72°",
+        "isCorrect": true
+      },
+      {
+        "id": "ma206b",
+        "choiceKey": "B",
+        "text": "108°",
+        "isCorrect": false
+      },
+      {
+        "id": "ma206c",
+        "choiceKey": "C",
+        "text": "288°",
+        "isCorrect": false
+      },
+      {
+        "id": "ma206d",
+        "choiceKey": "D",
+        "text": "342°",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c2",
+      "c19"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "NE quadrant is the simplest conversion.",
+        "NE quadrant: azimuth equals the bearing angle. Azimuth = 72°.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: NE quadrant is the simplest conversion."
+    },
+    "trapNote": "NE quadrant is the simplest conversion."
+  },
+  {
+    "id": "T-201",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A traverse course has a bearing S 30° E and distance 400 ft. What is the latitude (N/S component)?",
+    "explanation": "Latitude = dist × cos(bearing) = 400 × cos30° = 400 × 0.866 = 346.4 ft South (negative).",
+    "hint": "Latitude = distance × cosine of bearing angle.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "t201a",
+        "choiceKey": "A",
+        "text": "-346.4 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "t201b",
+        "choiceKey": "B",
+        "text": "+346.4 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t201c",
+        "choiceKey": "C",
+        "text": "-200.0 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t201d",
+        "choiceKey": "D",
+        "text": "+200.0 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Latitude = distance × cosine of bearing angle.",
+        "Latitude = dist × cos(bearing) = 400 × cos30° = 400 × 0.866 = 346.4 ft South (negative).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Latitude = distance × cosine of bearing angle."
+    },
+    "trapNote": "Latitude = distance × cosine of bearing angle."
+  },
+  {
+    "id": "T-202",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The closure error of a traverse is 0.15 ft over a total perimeter of 1,500 ft. What is the relative precision?",
+    "explanation": "Relative precision = closure/perimeter = 0.15/1500 = 1/10,000.",
+    "hint": "Divide closure by total distance, express as a ratio.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "t202a",
+        "choiceKey": "A",
+        "text": "1:10,000",
+        "isCorrect": true
+      },
+      {
+        "id": "t202b",
+        "choiceKey": "B",
+        "text": "1:15,000",
+        "isCorrect": false
+      },
+      {
+        "id": "t202c",
+        "choiceKey": "C",
+        "text": "1:5,000",
+        "isCorrect": false
+      },
+      {
+        "id": "t202d",
+        "choiceKey": "D",
+        "text": "1:1,500",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c18",
+      "c20"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Divide closure by total distance, express as a ratio.",
+        "Relative precision = closure/perimeter = 0.15/1500 = 1/10,000.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide closure by total distance, express as a ratio."
+    },
+    "trapNote": "Divide closure by total distance, express as a ratio."
+  },
+  {
+    "id": "T-203",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "In the Compass Rule adjustment, how is the latitude correction for a course calculated?",
+    "explanation": "Compass Rule: correction = −(closure × course length / total perimeter). Proportional to course length.",
+    "hint": "The correction is proportional to the length of each course.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "t203a",
+        "choiceKey": "A",
+        "text": "Closure × (course length / total perimeter)",
+        "isCorrect": true
+      },
+      {
+        "id": "t203b",
+        "choiceKey": "B",
+        "text": "Closure × (course latitude / total latitude)",
+        "isCorrect": false
+      },
+      {
+        "id": "t203c",
+        "choiceKey": "C",
+        "text": "Closure / number of courses",
+        "isCorrect": false
+      },
+      {
+        "id": "t203d",
+        "choiceKey": "D",
+        "text": "Closure × (course departure / total departure)",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c3"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "The correction is proportional to the length of each course.",
+        "Compass Rule: correction = −(closure × course length / total perimeter). Proportional to course length.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The correction is proportional to the length of each course."
+    },
+    "trapNote": "The correction is proportional to the length of each course."
+  },
+  {
+    "id": "T-204",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "The departure (E/W component) of a course with bearing N 45° E and distance 200 ft is:",
+    "explanation": "Departure = dist × sin(bearing) = 200 × sin45° = 200 × 0.7071 = 141.4 ft East.",
+    "hint": "Departure = distance × sine of bearing angle.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "t204a",
+        "choiceKey": "A",
+        "text": "+141.4 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "t204b",
+        "choiceKey": "B",
+        "text": "-141.4 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t204c",
+        "choiceKey": "C",
+        "text": "+100.0 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "t204d",
+        "choiceKey": "D",
+        "text": "+173.2 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Departure = distance × sine of bearing angle.",
+        "Departure = dist × sin(bearing) = 200 × sin45° = 200 × 0.7071 = 141.4 ft East.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Departure = distance × sine of bearing angle."
+    },
+    "trapNote": "Departure = distance × sine of bearing angle."
+  },
+  {
+    "id": "ERR-201",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "If the standard deviation of a single measurement is ±0.02 ft, what is the standard deviation of the mean of 16 measurements?",
+    "explanation": "σ_mean = σ/√n = 0.02/√16 = 0.02/4 = ±0.005 ft.",
+    "hint": "Divide by the square root of the number of measurements.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "er201a",
+        "choiceKey": "A",
+        "text": "±0.005 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "er201b",
+        "choiceKey": "B",
+        "text": "±0.010 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "er201c",
+        "choiceKey": "C",
+        "text": "±0.001 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "er201d",
+        "choiceKey": "D",
+        "text": "±0.020 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c6"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Divide by the square root of the number of measurements.",
+        "σ_mean = σ/√n = 0.02/√16 = 0.02/4 = ±0.005 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide by the square root of the number of measurements."
+    },
+    "trapNote": "Divide by the square root of the number of measurements."
+  },
+  {
+    "id": "ERR-202",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The combined correction for curvature and refraction (in feet) at a distance of 1 mile is approximately:",
+    "explanation": "C&R ≈ 0.574M² where M is distance in miles. 0.574×1² = 0.574 ft ≈ 0.57 ft.",
+    "hint": "The formula is 0.574M² where M is in miles.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "er202a",
+        "choiceKey": "A",
+        "text": "0.57 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "er202b",
+        "choiceKey": "B",
+        "text": "0.07 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "er202c",
+        "choiceKey": "C",
+        "text": "1.14 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "er202d",
+        "choiceKey": "D",
+        "text": "2.30 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c13"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "The formula is 0.574M² where M is in miles.",
+        "C&R ≈ 0.574M² where M is distance in miles. 0.574×1² = 0.574 ft ≈ 0.57 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The formula is 0.574M² where M is in miles."
+    },
+    "trapNote": "The formula is 0.574M² where M is in miles."
+  },
+  {
+    "id": "ERR-203",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Which type of error is eliminated by taking equal numbers of foresight and backsight readings?",
+    "explanation": "Collimation error (line-of-sight not parallel to the telescope axis) cancels when BS and FS distances are equal.",
+    "hint": "Think about balancing sight distances in leveling.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "er203a",
+        "choiceKey": "A",
+        "text": "Collimation error",
+        "isCorrect": true
+      },
+      {
+        "id": "er203b",
+        "choiceKey": "B",
+        "text": "Personal reading error",
+        "isCorrect": false
+      },
+      {
+        "id": "er203c",
+        "choiceKey": "C",
+        "text": "Settlement error",
+        "isCorrect": false
+      },
+      {
+        "id": "er203d",
+        "choiceKey": "D",
+        "text": "Temperature error",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Think about balancing sight distances in leveling.",
+        "Collimation error (line-of-sight not parallel to the telescope axis) cancels when BS and FS distances are equal.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about balancing sight distances in leveling."
+    },
+    "trapNote": "Think about balancing sight distances in leveling."
+  },
+  {
+    "id": "ERR-204",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A systematic error is one that:",
+    "explanation": "Systematic errors follow a pattern and can be corrected by applying formulas, calibration, or field procedures. They accumulate in one direction.",
+    "hint": "Think constant bias, not random scatter.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "er204a",
+        "choiceKey": "A",
+        "text": "Follows a pattern and can be corrected by a mathematical model",
+        "isCorrect": true
+      },
+      {
+        "id": "er204b",
+        "choiceKey": "B",
+        "text": "Is equally likely to be positive or negative",
+        "isCorrect": false
+      },
+      {
+        "id": "er204c",
+        "choiceKey": "C",
+        "text": "Cannot be reduced by repeated observations",
+        "isCorrect": false
+      },
+      {
+        "id": "er204d",
+        "choiceKey": "D",
+        "text": "Cancels out over many measurements",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Think constant bias, not random scatter.",
+        "Systematic errors follow a pattern and can be corrected by applying formulas, calibration, or field procedures. They accumulate in one direction.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think constant bias, not random scatter."
+    },
+    "trapNote": "Think constant bias, not random scatter."
+  },
+  {
+    "id": "ERR-205",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Two distances are measured: 500.00 ± 0.03 ft and 300.00 ± 0.02 ft. The error of the sum is:",
+    "explanation": "Propagation of random errors in addition: σ_sum = √(0.03² + 0.02²) = √(0.0009+0.0004) = √0.0013 = ±0.036 ft.",
+    "hint": "Square root of sum of squares for independent errors.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "er205a",
+        "choiceKey": "A",
+        "text": "±0.036 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "er205b",
+        "choiceKey": "B",
+        "text": "±0.050 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "er205c",
+        "choiceKey": "C",
+        "text": "±0.025 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "er205d",
+        "choiceKey": "D",
+        "text": "±0.005 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c12"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Square root of sum of squares for independent errors.",
+        "Propagation of random errors in addition: σ_sum = √(0.03² + 0.02²) = √(0.0009+0.0004) = √0.0013 = ±0.036 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Square root of sum of squares for independent errors."
+    },
+    "trapNote": "Square root of sum of squares for independent errors."
+  },
+  {
+    "id": "BL-201",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "In a conflict between a monument and a measured distance, which controls?",
+    "explanation": "The hierarchy of calls places natural monuments first, then artificial monuments, then adjoiners, then courses and distances, then area. Monuments control over distances.",
+    "hint": "Think about the hierarchy of calls in boundary law.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "bl201a",
+        "choiceKey": "A",
+        "text": "The monument",
+        "isCorrect": true
+      },
+      {
+        "id": "bl201b",
+        "choiceKey": "B",
+        "text": "The measured distance",
+        "isCorrect": false
+      },
+      {
+        "id": "bl201c",
+        "choiceKey": "C",
+        "text": "Whichever was recorded first",
+        "isCorrect": false
+      },
+      {
+        "id": "bl201d",
+        "choiceKey": "D",
+        "text": "The surveyor decides",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c23"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Think about the hierarchy of calls in boundary law.",
+        "The hierarchy of calls places natural monuments first, then artificial monuments, then adjoiners, then courses and distances, then area. Monuments control over distances.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about the hierarchy of calls in boundary law."
+    },
+    "trapNote": "Think about the hierarchy of calls in boundary law."
+  },
+  {
+    "id": "BL-202",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What does \"senior rights\" mean in boundary law?",
+    "explanation": "The first (older) conveyance is the \"senior\" deed. Senior rights take priority over junior (later) conveyances when there is a conflict or overlap.",
+    "hint": "First in time is first in right.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "bl202a",
+        "choiceKey": "A",
+        "text": "The earlier conveyance takes priority over later ones",
+        "isCorrect": true
+      },
+      {
+        "id": "bl202b",
+        "choiceKey": "B",
+        "text": "The larger parcel always takes priority",
+        "isCorrect": false
+      },
+      {
+        "id": "bl202c",
+        "choiceKey": "C",
+        "text": "The conveyance with the most monuments takes priority",
+        "isCorrect": false
+      },
+      {
+        "id": "bl202d",
+        "choiceKey": "D",
+        "text": "The most recent survey controls",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "First in time is first in right.",
+        "The first (older) conveyance is the \"senior\" deed. Senior rights take priority over junior (later) conveyances when there is a conflict or overlap.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: First in time is first in right."
+    },
+    "trapNote": "First in time is first in right."
+  },
+  {
+    "id": "BL-203",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Which are elements of the OCEAN acronym for adverse possession? Select all.",
+    "explanation": "OCEAN: Open, Continuous, Exclusive, Adverse/hostile, Notorious. All five must be met for the statutory period.",
+    "hint": "Five letters, five requirements.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "bl203a",
+        "choiceKey": "A",
+        "text": "Open and Notorious",
+        "isCorrect": true
+      },
+      {
+        "id": "bl203b",
+        "choiceKey": "B",
+        "text": "Continuous",
+        "isCorrect": true
+      },
+      {
+        "id": "bl203c",
+        "choiceKey": "C",
+        "text": "Consensual",
+        "isCorrect": false
+      },
+      {
+        "id": "bl203d",
+        "choiceKey": "D",
+        "text": "Exclusive",
+        "isCorrect": true
+      }
+    ],
+    "conceptIds": [
+      "c4"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Five letters, five requirements.",
+        "OCEAN: Open, Continuous, Exclusive, Adverse/hostile, Notorious. All five must be met for the statutory period.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Five letters, five requirements."
+    },
+    "trapNote": "Five letters, five requirements."
+  },
+  {
+    "id": "BL-204",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "In the hierarchy of calls, which has the LOWEST priority?",
+    "explanation": "Hierarchy: natural monuments > artificial monuments > adjoiners > course & distance > area. Area (quantity) has the lowest priority.",
+    "hint": "What is usually the most unreliable element of a description?",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "bl204a",
+        "choiceKey": "A",
+        "text": "Area (quantity of land)",
+        "isCorrect": true
+      },
+      {
+        "id": "bl204b",
+        "choiceKey": "B",
+        "text": "Natural monuments",
+        "isCorrect": false
+      },
+      {
+        "id": "bl204c",
+        "choiceKey": "C",
+        "text": "Bearings and distances",
+        "isCorrect": false
+      },
+      {
+        "id": "bl204d",
+        "choiceKey": "D",
+        "text": "Adjoiners (calls for adjoining owners)",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c23"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "What is usually the most unreliable element of a description?",
+        "Hierarchy: natural monuments > artificial monuments > adjoiners > course & distance > area. Area (quantity) has the lowest priority.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: What is usually the most unreliable element of a description?"
+    },
+    "trapNote": "What is usually the most unreliable element of a description?"
+  },
+  {
+    "id": "PLSS-201",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "In the PLSS, sections are numbered starting in which corner of a township?",
+    "explanation": "Section 1 is in the NE corner, numbering goes west to 6, drops south, snakes east to 12, etc.",
+    "hint": "Start northeast, snake westward.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "pl201a",
+        "choiceKey": "A",
+        "text": "Northeast",
+        "isCorrect": true
+      },
+      {
+        "id": "pl201b",
+        "choiceKey": "B",
+        "text": "Northwest",
+        "isCorrect": false
+      },
+      {
+        "id": "pl201c",
+        "choiceKey": "C",
+        "text": "Southeast",
+        "isCorrect": false
+      },
+      {
+        "id": "pl201d",
+        "choiceKey": "D",
+        "text": "Southwest",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c7"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Start northeast, snake westward.",
+        "Section 1 is in the NE corner, numbering goes west to 6, drops south, snakes east to 12, etc.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Start northeast, snake westward."
+    },
+    "trapNote": "Start northeast, snake westward."
+  },
+  {
+    "id": "PLSS-202",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A meander line establishes:",
+    "explanation": "Meander lines are NOT boundaries. They are survey lines run to approximate the sinuosities of a bank or shoreline. The actual boundary is the water body itself (OHWM).",
+    "hint": "The boundary follows water, not the surveyed line.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "pl202a",
+        "choiceKey": "A",
+        "text": "The approximate location of a water boundary for area computation",
+        "isCorrect": true
+      },
+      {
+        "id": "pl202b",
+        "choiceKey": "B",
+        "text": "A fixed legal boundary along a waterway",
+        "isCorrect": false
+      },
+      {
+        "id": "pl202c",
+        "choiceKey": "C",
+        "text": "The high-water mark permanently",
+        "isCorrect": false
+      },
+      {
+        "id": "pl202d",
+        "choiceKey": "D",
+        "text": "A riparian rights boundary",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c5"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "The boundary follows water, not the surveyed line.",
+        "Meander lines are NOT boundaries. They are survey lines run to approximate the sinuosities of a bank or shoreline. The actual boundary is the water body itself (OHWM).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The boundary follows water, not the surveyed line."
+    },
+    "trapNote": "The boundary follows water, not the surveyed line."
+  },
+  {
+    "id": "PLSS-203",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Single proportionate measure is used to restore a corner on a line between two existing corners. Double proportion is used when:",
+    "explanation": "Double proportion is used at the intersection of two lines (e.g., section corners at interior positions) where control exists in four directions.",
+    "hint": "Think about corners at the intersection of two survey lines.",
+    "source": "Gen-FS-PS",
+    "citation": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "pl203a",
+        "choiceKey": "A",
+        "text": "The corner is at the intersection of two lines with control in four directions",
+        "isCorrect": true
+      },
+      {
+        "id": "pl203b",
+        "choiceKey": "B",
+        "text": "Two corners on the same line are missing",
+        "isCorrect": false
+      },
+      {
+        "id": "pl203c",
+        "choiceKey": "C",
+        "text": "The corner is a meander corner",
+        "isCorrect": false
+      },
+      {
+        "id": "pl203d",
+        "choiceKey": "D",
+        "text": "Only one original corner remains in the township",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c15"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Think about corners at the intersection of two survey lines.",
+        "Double proportion is used at the intersection of two lines (e.g., section corners at interior positions) where control exists in four directions.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about corners at the intersection of two survey lines."
+    },
+    "trapNote": "Think about corners at the intersection of two survey lines.",
+    "lookupAuthorityId": "BLM Manual 2009"
+  },
+  {
+    "id": "PLSS-204",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "How many acres are in a standard section?",
+    "explanation": "A standard section is 1 mile × 1 mile = 640 acres.",
+    "hint": "One square mile.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "pl204a",
+        "choiceKey": "A",
+        "text": "640",
+        "isCorrect": true
+      },
+      {
+        "id": "pl204b",
+        "choiceKey": "B",
+        "text": "320",
+        "isCorrect": false
+      },
+      {
+        "id": "pl204c",
+        "choiceKey": "C",
+        "text": "160",
+        "isCorrect": false
+      },
+      {
+        "id": "pl204d",
+        "choiceKey": "D",
+        "text": "1,280",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c24"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "One square mile.",
+        "A standard section is 1 mile × 1 mile = 640 acres.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: One square mile."
+    },
+    "trapNote": "One square mile."
+  },
+  {
+    "id": "PLSS-205",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The NE¼ of the SW¼ of Section 12 contains how many acres?",
+    "explanation": "¼ of a section = 160 acres. ¼ of ¼ = 40 acres.",
+    "hint": "Each quarter division cuts the acreage by 4.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "pl205a",
+        "choiceKey": "A",
+        "text": "40 acres",
+        "isCorrect": true
+      },
+      {
+        "id": "pl205b",
+        "choiceKey": "B",
+        "text": "80 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "pl205c",
+        "choiceKey": "C",
+        "text": "160 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "pl205d",
+        "choiceKey": "D",
+        "text": "20 acres",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c24"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Each quarter division cuts the acreage by 4.",
+        "¼ of a section = 160 acres. ¼ of ¼ = 40 acres.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Each quarter division cuts the acreage by 4."
+    },
+    "trapNote": "Each quarter division cuts the acreage by 4."
+  },
+  {
+    "id": "GEO-201",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-geo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "NAD83 is a:",
+    "explanation": "NAD83 (North American Datum of 1983) is a horizontal geodetic datum based on the GRS-80 ellipsoid. It defines latitude and longitude for North America.",
+    "hint": "It defines horizontal positions, not elevations.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ge201a",
+        "choiceKey": "A",
+        "text": "Horizontal geodetic datum",
+        "isCorrect": true
+      },
+      {
+        "id": "ge201b",
+        "choiceKey": "B",
+        "text": "Vertical geodetic datum",
+        "isCorrect": false
+      },
+      {
+        "id": "ge201c",
+        "choiceKey": "C",
+        "text": "Tidal datum",
+        "isCorrect": false
+      },
+      {
+        "id": "ge201d",
+        "choiceKey": "D",
+        "text": "Magnetic datum",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c29"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "It defines horizontal positions, not elevations.",
+        "NAD83 (North American Datum of 1983) is a horizontal geodetic datum based on the GRS-80 ellipsoid. It defines latitude and longitude for North America.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: It defines horizontal positions, not elevations."
+    },
+    "trapNote": "It defines horizontal positions, not elevations."
+  },
+  {
+    "id": "GEO-202",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-geo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "NAVD88 elevations are referenced to:",
+    "explanation": "NAVD88 (North American Vertical Datum of 1988) is based on a single tidal benchmark at Father Point/Rimouski, Quebec, Canada.",
+    "hint": "Single tidal benchmark in Canada.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ge202a",
+        "choiceKey": "A",
+        "text": "A single tidal benchmark at Father Point, Quebec",
+        "isCorrect": true
+      },
+      {
+        "id": "ge202b",
+        "choiceKey": "B",
+        "text": "Mean sea level averaged across 26 tide gauges",
+        "isCorrect": false
+      },
+      {
+        "id": "ge202c",
+        "choiceKey": "C",
+        "text": "The GRS-80 ellipsoid",
+        "isCorrect": false
+      },
+      {
+        "id": "ge202d",
+        "choiceKey": "D",
+        "text": "The WGS84 geoid",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c29"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "Single tidal benchmark in Canada.",
+        "NAVD88 (North American Vertical Datum of 1988) is based on a single tidal benchmark at Father Point/Rimouski, Quebec, Canada.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Single tidal benchmark in Canada."
+    },
+    "trapNote": "Single tidal benchmark in Canada."
+  },
+  {
+    "id": "GEO-203",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-geo",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "State Plane Coordinate Systems use which two map projections?",
+    "explanation": "SPCS uses Transverse Mercator (for states elongated N-S) and Lambert Conformal Conic (for states elongated E-W).",
+    "hint": "One for north-south states, one for east-west states.",
+    "source": "Gen-FS-PS",
+    "choices": [
+      {
+        "id": "ge203a",
+        "choiceKey": "A",
+        "text": "Transverse Mercator and Lambert Conformal Conic",
+        "isCorrect": true
+      },
+      {
+        "id": "ge203b",
+        "choiceKey": "B",
+        "text": "Mercator and Polar Stereographic",
+        "isCorrect": false
+      },
+      {
+        "id": "ge203c",
+        "choiceKey": "C",
+        "text": "UTM and Albers Equal Area",
+        "isCorrect": false
+      },
+      {
+        "id": "ge203d",
+        "choiceKey": "D",
+        "text": "Oblique Mercator and Sinusoidal",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c30",
+      "c31"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS-PS",
+      "steps": [
+        "One for north-south states, one for east-west states.",
+        "SPCS uses Transverse Mercator (for states elongated N-S) and Lambert Conformal Conic (for states elongated E-W).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: One for north-south states, one for east-west states."
+    },
+    "trapNote": "One for north-south states, one for east-west states."
+  },
+  {
+    "id": "FS-201",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A total station measures:",
+    "explanation": "A total station combines an electronic theodolite (angles) with an EDM (distances) to measure both horizontal/vertical angles and slope distances.",
+    "hint": "It combines two instruments into one.",
+    "source": "Gen-FS",
+    "choices": [
+      {
+        "id": "fs201a",
+        "choiceKey": "A",
+        "text": "Both angles and distances electronically",
+        "isCorrect": true
+      },
+      {
+        "id": "fs201b",
+        "choiceKey": "B",
+        "text": "Only horizontal angles",
+        "isCorrect": false
+      },
+      {
+        "id": "fs201c",
+        "choiceKey": "C",
+        "text": "Only distances",
+        "isCorrect": false
+      },
+      {
+        "id": "fs201d",
+        "choiceKey": "D",
+        "text": "Only elevations",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c27"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS",
+      "steps": [
+        "It combines two instruments into one.",
+        "A total station combines an electronic theodolite (angles) with an EDM (distances) to measure both horizontal/vertical angles and slope distances.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: It combines two instruments into one."
+    },
+    "trapNote": "It combines two instruments into one."
+  },
+  {
+    "id": "FS-202",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "PDOP in GPS surveying stands for:",
+    "explanation": "PDOP = Position Dilution of Precision. It describes the geometric strength of satellite configuration. Lower PDOP = better geometry = better positions.",
+    "hint": "It measures satellite geometry quality.",
+    "source": "Gen-FS",
+    "choices": [
+      {
+        "id": "fs202a",
+        "choiceKey": "A",
+        "text": "Position Dilution of Precision",
+        "isCorrect": true
+      },
+      {
+        "id": "fs202b",
+        "choiceKey": "B",
+        "text": "Positional Data Output Protocol",
+        "isCorrect": false
+      },
+      {
+        "id": "fs202c",
+        "choiceKey": "C",
+        "text": "Point Distribution of Parameters",
+        "isCorrect": false
+      },
+      {
+        "id": "fs202d",
+        "choiceKey": "D",
+        "text": "Precision Determination of Position",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c26"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS",
+      "steps": [
+        "It measures satellite geometry quality.",
+        "PDOP = Position Dilution of Precision. It describes the geometric strength of satellite configuration. Lower PDOP = better geometry = better positions.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: It measures satellite geometry quality."
+    },
+    "trapNote": "It measures satellite geometry quality."
+  },
+  {
+    "id": "FS-203",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "In differential leveling, the elevation of a turning point is calculated as:",
+    "explanation": "HI = known elev + BS. TP elev = HI − FS. So TP = (known elev + BS) − FS.",
+    "hint": "Add backsight to get HI, subtract foresight for new elevation.",
+    "source": "Gen-FS",
+    "choices": [
+      {
+        "id": "fs203a",
+        "choiceKey": "A",
+        "text": "HI minus foresight reading",
+        "isCorrect": true
+      },
+      {
+        "id": "fs203b",
+        "choiceKey": "B",
+        "text": "HI plus foresight reading",
+        "isCorrect": false
+      },
+      {
+        "id": "fs203c",
+        "choiceKey": "C",
+        "text": "Backsight minus foresight",
+        "isCorrect": false
+      },
+      {
+        "id": "fs203d",
+        "choiceKey": "D",
+        "text": "Foresight minus backsight",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c28"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS",
+      "steps": [
+        "Add backsight to get HI, subtract foresight for new elevation.",
+        "HI = known elev + BS. TP elev = HI − FS. So TP = (known elev + BS) − FS.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Add backsight to get HI, subtract foresight for new elevation."
+    },
+    "trapNote": "Add backsight to get HI, subtract foresight for new elevation."
+  },
+  {
+    "id": "FS-204",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "The minimum number of satellites needed for a 3D GPS position fix is:",
+    "explanation": "Four satellites are needed: three to determine X, Y, Z coordinates and a fourth to solve for the receiver clock error.",
+    "hint": "Three for position, one more for the clock.",
+    "source": "Gen-FS",
+    "choices": [
+      {
+        "id": "fs204a",
+        "choiceKey": "A",
+        "text": "4",
+        "isCorrect": true
+      },
+      {
+        "id": "fs204b",
+        "choiceKey": "B",
+        "text": "3",
+        "isCorrect": false
+      },
+      {
+        "id": "fs204c",
+        "choiceKey": "C",
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "id": "fs204d",
+        "choiceKey": "D",
+        "text": "6",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c26"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS",
+      "steps": [
+        "Three for position, one more for the clock.",
+        "Four satellites are needed: three to determine X, Y, Z coordinates and a fourth to solve for the receiver clock error.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Three for position, one more for the clock."
+    },
+    "trapNote": "Three for position, one more for the clock."
+  },
+  {
+    "id": "FS-205",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "The \"face left\" and \"face right\" procedure with a total station eliminates:",
+    "explanation": "Observing on both faces averages out systematic instrument errors including collimation, trunnion axis tilt, and vertical index error.",
+    "hint": "Two faces cancel instrument misalignment.",
+    "source": "Gen-FS",
+    "choices": [
+      {
+        "id": "fs205a",
+        "choiceKey": "A",
+        "text": "Systematic instrument errors (collimation, trunnion axis)",
+        "isCorrect": true
+      },
+      {
+        "id": "fs205b",
+        "choiceKey": "B",
+        "text": "Atmospheric refraction",
+        "isCorrect": false
+      },
+      {
+        "id": "fs205c",
+        "choiceKey": "C",
+        "text": "Centering errors",
+        "isCorrect": false
+      },
+      {
+        "id": "fs205d",
+        "choiceKey": "D",
+        "text": "Target height mistakes",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c27",
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-FS",
+      "steps": [
+        "Two faces cancel instrument misalignment.",
+        "Observing on both faces averages out systematic instrument errors including collimation, trunnion axis tilt, and vertical index error.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Two faces cancel instrument misalignment."
+    },
+    "trapNote": "Two faces cancel instrument misalignment."
+  },
+  {
+    "id": "PS-201",
+    "examIds": [
+      "ps"
+    ],
+    "topicId": "ps-prac",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What is the minimum positional tolerance for an ALTA/NSPS Land Title Survey?",
+    "explanation": "The 2021 ALTA/NSPS Standards require a relative positional precision of 2 cm (0.07 ft) at the 95% confidence level.",
+    "hint": "Think centimeters, not tenths of a foot.",
+    "source": "Gen-PS",
+    "citation": "ALTA/NSPS 2021 Standards",
+    "choices": [
+      {
+        "id": "ps201a",
+        "choiceKey": "A",
+        "text": "2 cm (0.07 ft) at 95% confidence",
+        "isCorrect": true
+      },
+      {
+        "id": "ps201b",
+        "choiceKey": "B",
+        "text": "1 cm (0.03 ft) at 95% confidence",
+        "isCorrect": false
+      },
+      {
+        "id": "ps201c",
+        "choiceKey": "C",
+        "text": "5 cm (0.16 ft) at 90% confidence",
+        "isCorrect": false
+      },
+      {
+        "id": "ps201d",
+        "choiceKey": "D",
+        "text": "0.1 ft at 68% confidence",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c32"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "ALTA/NSPS 2021 Standards",
+      "steps": [
+        "Think centimeters, not tenths of a foot.",
+        "The 2021 ALTA/NSPS Standards require a relative positional precision of 2 cm (0.07 ft) at the 95% confidence level.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think centimeters, not tenths of a foot."
+    },
+    "trapNote": "Think centimeters, not tenths of a foot.",
+    "lookupAuthorityId": "ALTA/NSPS 2021 Standards"
+  },
+  {
+    "id": "PS-202",
+    "examIds": [
+      "ps"
+    ],
+    "topicId": "ps-prac",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Table A items in an ALTA survey are:",
+    "explanation": "Table A contains optional items that the client can request, such as flood zone determination, setback lines, or utility locations. They are NOT automatic.",
+    "hint": "The client checks the ones they want.",
+    "source": "Gen-PS",
+    "citation": "ALTA/NSPS 2021 Standards",
+    "choices": [
+      {
+        "id": "ps202a",
+        "choiceKey": "A",
+        "text": "Optional items selected by the client",
+        "isCorrect": true
+      },
+      {
+        "id": "ps202b",
+        "choiceKey": "B",
+        "text": "Mandatory requirements for all ALTA surveys",
+        "isCorrect": false
+      },
+      {
+        "id": "ps202c",
+        "choiceKey": "C",
+        "text": "Items the surveyor must decline",
+        "isCorrect": false
+      },
+      {
+        "id": "ps202d",
+        "choiceKey": "D",
+        "text": "Title company requirements only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c32"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "ALTA/NSPS 2021 Standards",
+      "steps": [
+        "The client checks the ones they want.",
+        "Table A contains optional items that the client can request, such as flood zone determination, setback lines, or utility locations. They are NOT automatic.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The client checks the ones they want."
+    },
+    "trapNote": "The client checks the ones they want.",
+    "lookupAuthorityId": "ALTA/NSPS 2021 Standards"
+  },
+  {
+    "id": "PS-203",
+    "examIds": [
+      "ps"
+    ],
+    "topicId": "ps-prac",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "When staking a building on a construction site, \"cut\" means:",
+    "explanation": "Cut means the existing ground is above the planned grade — material must be removed. Fill means ground is below grade — material must be added.",
+    "hint": "Removing material to reach grade.",
+    "source": "Gen-PS",
+    "choices": [
+      {
+        "id": "ps203a",
+        "choiceKey": "A",
+        "text": "Existing ground is above grade; material must be removed",
+        "isCorrect": true
+      },
+      {
+        "id": "ps203b",
+        "choiceKey": "B",
+        "text": "Existing ground is below grade; material must be added",
+        "isCorrect": false
+      },
+      {
+        "id": "ps203c",
+        "choiceKey": "C",
+        "text": "The distance from the stake to the building corner",
+        "isCorrect": false
+      },
+      {
+        "id": "ps203d",
+        "choiceKey": "D",
+        "text": "An error in the computed elevation",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c33"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Gen-PS",
+      "steps": [
+        "Removing material to reach grade.",
+        "Cut means the existing ground is above the planned grade — material must be removed. Fill means ground is below grade — material must be added.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Removing material to reach grade."
+    },
+    "trapNote": "Removing material to reach grade."
+  },
+  {
+    "id": "OR-201",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The Oregon Donation Land Claim Act of 1850 granted how many acres to a married couple?",
+    "explanation": "A married couple could claim 640 acres (one square mile) — 320 to the husband and 320 in the wife's name. Single men could claim 320 acres.",
+    "hint": "Double the single man's allotment.",
+    "source": "Gen-OR",
+    "citation": "Donation Land Claim Act of 1850",
+    "choices": [
+      {
+        "id": "or201a",
+        "choiceKey": "A",
+        "text": "640 acres",
+        "isCorrect": true
+      },
+      {
+        "id": "or201b",
+        "choiceKey": "B",
+        "text": "320 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "or201c",
+        "choiceKey": "C",
+        "text": "160 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "or201d",
+        "choiceKey": "D",
+        "text": "1,280 acres",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor1b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Donation Land Claim Act of 1850",
+      "steps": [
+        "Double the single man's allotment.",
+        "A married couple could claim 640 acres (one square mile) — 320 to the husband and 320 in the wife's name. Single men could claim 320 acres.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Double the single man's allotment."
+    },
+    "trapNote": "Double the single man's allotment.",
+    "lookupAuthorityId": "Donation Land Claim Act of 1850"
+  },
+  {
+    "id": "OR-202",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "DLC boundaries in Oregon often conflict with PLSS lines because:",
+    "explanation": "DLCs were claimed and settled BEFORE the PLSS survey was extended into Oregon. Settlers established their claims using natural features and custom descriptions, which rarely aligned with the later rectangular survey.",
+    "hint": "Which came first — the claims or the grid?",
+    "source": "Gen-OR",
+    "citation": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or202a",
+        "choiceKey": "A",
+        "text": "DLCs were established before the PLSS survey reached Oregon",
+        "isCorrect": true
+      },
+      {
+        "id": "or202b",
+        "choiceKey": "B",
+        "text": "The PLSS was intentionally designed to avoid DLCs",
+        "isCorrect": false
+      },
+      {
+        "id": "or202c",
+        "choiceKey": "C",
+        "text": "DLCs used metric measurements",
+        "isCorrect": false
+      },
+      {
+        "id": "or202d",
+        "choiceKey": "D",
+        "text": "Congress required DLCs to follow section lines",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor1b",
+      "cor1c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Which came first — the claims or the grid?",
+        "DLCs were claimed and settled BEFORE the PLSS survey was extended into Oregon. Settlers established their claims using natural features and custom descriptions, which rarely aligned with the later rectangular survey.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Which came first — the claims or the grid?"
+    },
+    "trapNote": "Which came first — the claims or the grid?",
+    "lookupAuthorityId": "BLM Manual 2009"
+  },
+  {
+    "id": "OR-203",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Under ORS 209.250, a survey must be filed with the county surveyor within how many days of setting a boundary monument?",
+    "explanation": "ORS 209.250(1) requires filing within 45 days of establishing or reestablishing any boundary monument.",
+    "hint": "Just over 6 weeks.",
+    "source": "Gen-OR",
+    "citation": "ORS 209.250(1)",
+    "choices": [
+      {
+        "id": "or203a",
+        "choiceKey": "A",
+        "text": "45 days",
+        "isCorrect": true
+      },
+      {
+        "id": "or203b",
+        "choiceKey": "B",
+        "text": "30 days",
+        "isCorrect": false
+      },
+      {
+        "id": "or203c",
+        "choiceKey": "C",
+        "text": "90 days",
+        "isCorrect": false
+      },
+      {
+        "id": "or203d",
+        "choiceKey": "D",
+        "text": "60 days",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.250(1)",
+      "steps": [
+        "Just over 6 weeks.",
+        "ORS 209.250(1) requires filing within 45 days of establishing or reestablishing any boundary monument.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Just over 6 weeks."
+    },
+    "trapNote": "Just over 6 weeks.",
+    "lookupAuthorityId": "ORS 209.250(1)"
+  },
+  {
+    "id": "OR-204",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 92.060(1), the minimum initial point monument for a subdivision is:",
+    "explanation": "ORS 92.060(1) specifies galvanized iron pipe at least ¾\" ID, 30\" long, OR iron rod at least ⅝\" diameter, 30\" long, with cap showing surveyor info.",
+    "hint": "30 inches long, with a cap.",
+    "source": "Gen-OR",
+    "citation": "ORS 92.060(1)",
+    "choices": [
+      {
+        "id": "or204a",
+        "choiceKey": "A",
+        "text": "Iron pipe ≥¾\" ID × 30\" or iron rod ≥⅝\" × 30\", with cap",
+        "isCorrect": true
+      },
+      {
+        "id": "or204b",
+        "choiceKey": "B",
+        "text": "Any iron pin at least 24\" long",
+        "isCorrect": false
+      },
+      {
+        "id": "or204c",
+        "choiceKey": "C",
+        "text": "Concrete monument 4\" × 4\" × 24\"",
+        "isCorrect": false
+      },
+      {
+        "id": "or204d",
+        "choiceKey": "D",
+        "text": "Rebar ½\" × 18\" with plastic cap",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.060(1)",
+      "steps": [
+        "30 inches long, with a cap.",
+        "ORS 92.060(1) specifies galvanized iron pipe at least ¾\" ID, 30\" long, OR iron rod at least ⅝\" diameter, 30\" long, with cap showing surveyor info.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 30 inches long, with a cap."
+    },
+    "trapNote": "30 inches long, with a cap.",
+    "lookupAuthorityId": "ORS 92.060(1)"
+  },
+  {
+    "id": "OR-205",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under Oregon law (ORS 105.620), adverse possession requires possession for at least:",
+    "explanation": "Oregon requires 10 years continuous possession with an honest belief, held on an objectively reasonable basis, that the claimant is the owner.",
+    "hint": "A decade of honest belief.",
+    "source": "Gen-OR",
+    "citation": "ORS 105.620",
+    "choices": [
+      {
+        "id": "or205a",
+        "choiceKey": "A",
+        "text": "10 years with honest belief",
+        "isCorrect": true
+      },
+      {
+        "id": "or205b",
+        "choiceKey": "B",
+        "text": "7 years with color of title",
+        "isCorrect": false
+      },
+      {
+        "id": "or205c",
+        "choiceKey": "C",
+        "text": "20 years with hostile intent",
+        "isCorrect": false
+      },
+      {
+        "id": "or205d",
+        "choiceKey": "D",
+        "text": "5 years with recorded deed",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620",
+      "steps": [
+        "A decade of honest belief.",
+        "Oregon requires 10 years continuous possession with an honest belief, held on an objectively reasonable basis, that the claimant is the owner.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: A decade of honest belief."
+    },
+    "trapNote": "A decade of honest belief.",
+    "lookupAuthorityId": "ORS 105.620"
+  },
+  {
+    "id": "OR-206",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "What distinguishes Oregon's adverse possession law from most other states?",
+    "explanation": "Oregon is one of very few states requiring \"honest belief\" — the claimant must genuinely believe they own the land, with an objectively reasonable basis for that belief. Most states allow hostile/intentional adverse possession.",
+    "hint": "Oregon added a subjective requirement in 1989.",
+    "source": "Gen-OR",
+    "citation": "ORS 105.620(1)(d)",
+    "choices": [
+      {
+        "id": "or206a",
+        "choiceKey": "A",
+        "text": "The \"honest belief\" requirement — claimant must genuinely believe they own the land",
+        "isCorrect": true
+      },
+      {
+        "id": "or206b",
+        "choiceKey": "B",
+        "text": "A shorter statutory period than other states",
+        "isCorrect": false
+      },
+      {
+        "id": "or206c",
+        "choiceKey": "C",
+        "text": "No requirement for continuous possession",
+        "isCorrect": false
+      },
+      {
+        "id": "or206d",
+        "choiceKey": "D",
+        "text": "Payment of property taxes is required",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4a",
+      "cor4b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620(1)(d)",
+      "steps": [
+        "Oregon added a subjective requirement in 1989.",
+        "Oregon is one of very few states requiring \"honest belief\" — the claimant must genuinely believe they own the land, with an objectively reasonable basis for that belief. Most states allow hostile/intentional adverse possession.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Oregon added a subjective requirement in 1989."
+    },
+    "trapNote": "Oregon added a subjective requirement in 1989.",
+    "lookupAuthorityId": "ORS 105.620(1)(d)"
+  },
+  {
+    "id": "OR-207",
+    "examIds": [
+      "ps",
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Boundary by acquiescence in Oregon requires:",
+    "explanation": "Boundary by acquiescence requires neighboring owners to accept and treat a line as the boundary for the statutory period (10 years in Oregon). Unlike adverse possession, no hostile intent or honest belief is required — just mutual acceptance.",
+    "hint": "Both neighbors agree (or at least don't dispute) the line.",
+    "source": "Gen-OR",
+    "citation": "Oregon case law",
+    "choices": [
+      {
+        "id": "or207a",
+        "choiceKey": "A",
+        "text": "Mutual acceptance of a boundary line for the statutory period",
+        "isCorrect": true
+      },
+      {
+        "id": "or207b",
+        "choiceKey": "B",
+        "text": "A written agreement between neighbors",
+        "isCorrect": false
+      },
+      {
+        "id": "or207c",
+        "choiceKey": "C",
+        "text": "Court-ordered boundary determination",
+        "isCorrect": false
+      },
+      {
+        "id": "or207d",
+        "choiceKey": "D",
+        "text": "Hostile occupation by one party",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Oregon case law",
+      "steps": [
+        "Both neighbors agree (or at least don't dispute) the line.",
+        "Boundary by acquiescence requires neighboring owners to accept and treat a line as the boundary for the statutory period (10 years in Oregon). Unlike adverse possession, no hostile intent or honest belief is required — just mutual acceptance.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Both neighbors agree (or at least don't dispute) the line."
+    },
+    "trapNote": "Both neighbors agree (or at least don't dispute) the line.",
+    "lookupAuthorityId": "Oregon case law"
+  },
+  {
+    "id": "OR-208",
+    "examIds": [
+      "ps",
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The proper order of elements in a metes and bounds description is:",
+    "explanation": "A proper legal description includes: caption (name/location), point of beginning (POB), courses and distances around the parcel, returning to POB, then the containing clause (area).",
+    "hint": "Start with where, describe the path, end with how much.",
+    "source": "Gen-OR",
+    "choices": [
+      {
+        "id": "or208a",
+        "choiceKey": "A",
+        "text": "Caption → POB → Courses & Distances → Containing clause",
+        "isCorrect": true
+      },
+      {
+        "id": "or208b",
+        "choiceKey": "B",
+        "text": "Containing clause → POB → Courses & Distances → Caption",
+        "isCorrect": false
+      },
+      {
+        "id": "or208c",
+        "choiceKey": "C",
+        "text": "POB → Caption → Containing clause → Courses",
+        "isCorrect": false
+      },
+      {
+        "id": "or208d",
+        "choiceKey": "D",
+        "text": "Courses → POB → Caption → Area",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Gen-OR",
+      "steps": [
+        "Start with where, describe the path, end with how much.",
+        "A proper legal description includes: caption (name/location), point of beginning (POB), courses and distances around the parcel, returning to POB, then the containing clause (area).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Start with where, describe the path, end with how much."
+    },
+    "trapNote": "Start with where, describe the path, end with how much."
+  },
+  {
+    "id": "OR-209",
+    "examIds": [
+      "ps",
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "When writing curve data in a legal description, which elements are typically required?",
+    "explanation": "Complete curve data includes: radius, arc length, central (delta) angle, chord bearing, and chord distance. Tangent length may also be included but is redundant with the other elements.",
+    "hint": "Five elements fully define a curve.",
+    "source": "Gen-OR",
+    "choices": [
+      {
+        "id": "or209a",
+        "choiceKey": "A",
+        "text": "Radius, arc length, delta angle, chord bearing, and chord distance",
+        "isCorrect": true
+      },
+      {
+        "id": "or209b",
+        "choiceKey": "B",
+        "text": "Radius and chord bearing only",
+        "isCorrect": false
+      },
+      {
+        "id": "or209c",
+        "choiceKey": "C",
+        "text": "Arc length and tangent length only",
+        "isCorrect": false
+      },
+      {
+        "id": "or209d",
+        "choiceKey": "D",
+        "text": "Central angle and degree of curvature only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3b"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Gen-OR",
+      "steps": [
+        "Five elements fully define a curve.",
+        "Complete curve data includes: radius, arc length, central (delta) angle, chord bearing, and chord distance. Tangent length may also be included but is redundant with the other elements.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Five elements fully define a curve."
+    },
+    "trapNote": "Five elements fully define a curve."
+  },
+  {
+    "id": "OR-210",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The Oregon Coordinate Reference System (OCRS) was established by which legislation?",
+    "explanation": "OCRS was created by Senate Bill 877 (2009) which authorized ODOT to establish and maintain low-distortion map projections for Oregon.",
+    "hint": "Senate Bill from 2009.",
+    "source": "Gen-OR",
+    "citation": "SB 877 (2009)",
+    "choices": [
+      {
+        "id": "or210a",
+        "choiceKey": "A",
+        "text": "Senate Bill 877 (2009)",
+        "isCorrect": true
+      },
+      {
+        "id": "or210b",
+        "choiceKey": "B",
+        "text": "ORS 209.150",
+        "isCorrect": false
+      },
+      {
+        "id": "or210c",
+        "choiceKey": "C",
+        "text": "Executive Order 99-01",
+        "isCorrect": false
+      },
+      {
+        "id": "or210d",
+        "choiceKey": "D",
+        "text": "House Bill 2152 (2015)",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5a"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "SB 877 (2009)",
+      "steps": [
+        "Senate Bill from 2009.",
+        "OCRS was created by Senate Bill 877 (2009) which authorized ODOT to establish and maintain low-distortion map projections for Oregon.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Senate Bill from 2009."
+    },
+    "trapNote": "Senate Bill from 2009.",
+    "lookupAuthorityId": "SB 877 (2009)"
+  },
+  {
+    "id": "OR-211",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "What is the primary advantage of OCRS zones over standard State Plane zones?",
+    "explanation": "OCRS zones are designed with much smaller areas so the scale factor stays very close to 1.0 (low distortion). Standard State Plane zones cover larger areas and can have scale factors of 1:10,000 or worse, requiring grid-to-ground corrections.",
+    "hint": "Scale factor close to 1.0 — no conversion needed.",
+    "source": "Gen-OR",
+    "citation": "ODOT OCRS Handbook",
+    "choices": [
+      {
+        "id": "or211a",
+        "choiceKey": "A",
+        "text": "Much lower grid-to-ground distortion (scale factor near 1.0)",
+        "isCorrect": true
+      },
+      {
+        "id": "or211b",
+        "choiceKey": "B",
+        "text": "They use a different ellipsoid",
+        "isCorrect": false
+      },
+      {
+        "id": "or211c",
+        "choiceKey": "C",
+        "text": "They eliminate the need for GPS",
+        "isCorrect": false
+      },
+      {
+        "id": "or211d",
+        "choiceKey": "D",
+        "text": "They cover all of Oregon in a single zone",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5a",
+      "c30"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ODOT OCRS Handbook",
+      "steps": [
+        "Scale factor close to 1.0 — no conversion needed.",
+        "OCRS zones are designed with much smaller areas so the scale factor stays very close to 1.0 (low distortion). Standard State Plane zones cover larger areas and can have scale factors of 1:10,000 or worse, requiring grid-to-ground corrections.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Scale factor close to 1.0 — no conversion needed."
+    },
+    "trapNote": "Scale factor close to 1.0 — no conversion needed.",
+    "lookupAuthorityId": "ODOT OCRS Handbook"
+  },
+  {
+    "id": "OR-212",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 672.005, the practice of land surveying includes:",
+    "explanation": "ORS 672 defines land surveying as determining positions of points on the earth's surface, establishing property boundaries, platting, and preparing maps and descriptions for boundary determination.",
+    "hint": "It's about positions, boundaries, and legal descriptions.",
+    "source": "Gen-OR",
+    "citation": "ORS 672.005",
+    "choices": [
+      {
+        "id": "or212a",
+        "choiceKey": "A",
+        "text": "Establishing property boundaries and preparing maps/descriptions",
+        "isCorrect": true
+      },
+      {
+        "id": "or212b",
+        "choiceKey": "B",
+        "text": "Only construction layout and staking",
+        "isCorrect": false
+      },
+      {
+        "id": "or212c",
+        "choiceKey": "C",
+        "text": "Only topographic mapping",
+        "isCorrect": false
+      },
+      {
+        "id": "or212d",
+        "choiceKey": "D",
+        "text": "Real estate appraisal and title search",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 672.005",
+      "steps": [
+        "It's about positions, boundaries, and legal descriptions.",
+        "ORS 672 defines land surveying as determining positions of points on the earth's surface, establishing property boundaries, platting, and preparing maps and descriptions for boundary determination.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: It's about positions, boundaries, and legal descriptions."
+    },
+    "trapNote": "It's about positions, boundaries, and legal descriptions.",
+    "lookupAuthorityId": "ORS 672.005"
+  },
+  {
+    "id": "OR-213",
+    "examIds": [
+      "ps",
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Accretion differs from avulsion in that accretion is:",
+    "explanation": "Accretion is the gradual and imperceptible addition of land by natural water action. The boundary moves with the water. Avulsion is sudden (flood, earthquake) and the boundary does NOT move.",
+    "hint": "Slow and imperceptible vs. sudden and dramatic.",
+    "source": "Gen-OR",
+    "choices": [
+      {
+        "id": "or213a",
+        "choiceKey": "A",
+        "text": "A gradual, imperceptible change where the boundary follows the water",
+        "isCorrect": true
+      },
+      {
+        "id": "or213b",
+        "choiceKey": "B",
+        "text": "A sudden change caused by flood or earthquake",
+        "isCorrect": false
+      },
+      {
+        "id": "or213c",
+        "choiceKey": "C",
+        "text": "An intentional change made by the landowner",
+        "isCorrect": false
+      },
+      {
+        "id": "or213d",
+        "choiceKey": "D",
+        "text": "A court-ordered boundary relocation",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4c"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Gen-OR",
+      "steps": [
+        "Slow and imperceptible vs. sudden and dramatic.",
+        "Accretion is the gradual and imperceptible addition of land by natural water action. The boundary moves with the water. Avulsion is sudden (flood, earthquake) and the boundary does NOT move.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Slow and imperceptible vs. sudden and dramatic."
+    },
+    "trapNote": "Slow and imperceptible vs. sudden and dramatic."
+  },
+  {
+    "id": "OR-301",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under Oregon subdivision law, which statement best describes when a partition plat is required?",
+    "explanation": "A partition plat is required when land is partitioned as defined by ORS 92.010 and must be surveyed and platted under ORS 92.050-.060 before recordation. Deeds alone do not replace statutory plat requirements. Tax lot map updates are administrative, not statutory substitutes. Lot count drives subdivision vs partition classification, but qualifying partition actions still require compliance.",
+    "hint": "Start with definitions, then move to the platting sections.",
+    "source": "ORS-92",
+    "citation": "ORS 92.010; ORS 92.050; ORS 92.060",
+    "choices": [
+      {
+        "id": "or301a",
+        "choiceKey": "A",
+        "text": "A partition plat is optional if all parties consent in writing",
+        "isCorrect": false
+      },
+      {
+        "id": "or301b",
+        "choiceKey": "B",
+        "text": "A partition plat is required for partition actions governed by ORS 92 before recording resulting parcels",
+        "isCorrect": true
+      },
+      {
+        "id": "or301c",
+        "choiceKey": "C",
+        "text": "A partition plat is only required when a new public road is dedicated",
+        "isCorrect": false
+      },
+      {
+        "id": "or301d",
+        "choiceKey": "D",
+        "text": "A partition plat is never required when county GIS can depict the parcels",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2a",
+      "cor2d",
+      "c23"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.010; ORS 92.050; ORS 92.060",
+      "steps": [
+        "Start with definitions, then move to the platting sections.",
+        "A partition plat is required when land is partitioned as defined by ORS 92.010 and must be surveyed and platted under ORS 92.050-.060 before recordation. Deeds alone do not replace statutory plat requirements. Tax lot map updates are administrative, not statutory substitutes. Lot count drives subdivision vs partition classification, but qualifying partition actions still require compliance.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Start with definitions, then move to the platting sections."
+    },
+    "trapNote": "Start with definitions, then move to the platting sections.",
+    "lookupAuthorityId": "ORS 92.010"
+  },
+  {
+    "id": "OR-302",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Which office is statutorily central to Oregon survey record maintenance and filing oversight at the county level?",
+    "explanation": "County surveyor duties under ORS chapter 209 include maintaining survey records and related county surveying functions. Tax assessment mapping is different from survey record duties. OSBEELS licenses practitioners but does not maintain county archives. Circuit courts adjudicate disputes but do not perform routine filing.",
+    "hint": "Think ORS 209 duties, not licensing or taxation.",
+    "source": "ORS-209",
+    "citation": "ORS 209.070; ORS 209.250",
+    "choices": [
+      {
+        "id": "or302a",
+        "choiceKey": "A",
+        "text": "County surveyor",
+        "isCorrect": true
+      },
+      {
+        "id": "or302b",
+        "choiceKey": "B",
+        "text": "County assessor only",
+        "isCorrect": false
+      },
+      {
+        "id": "or302c",
+        "choiceKey": "C",
+        "text": "OSBEELS directly",
+        "isCorrect": false
+      },
+      {
+        "id": "or302d",
+        "choiceKey": "D",
+        "text": "Circuit court clerk",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor2b",
+      "cor2d",
+      "c23"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.070; ORS 209.250",
+      "steps": [
+        "Think ORS 209 duties, not licensing or taxation.",
+        "County surveyor duties under ORS chapter 209 include maintaining survey records and related county surveying functions. Tax assessment mapping is different from survey record duties. OSBEELS licenses practitioners but does not maintain county archives. Circuit courts adjudicate disputes but do not perform routine filing.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think ORS 209 duties, not licensing or taxation."
+    },
+    "trapNote": "Think ORS 209 duties, not licensing or taxation.",
+    "lookupAuthorityId": "ORS 209.070"
+  },
+  {
+    "id": "OR-303",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "For an Oregon adverse possession claim under modern statute, which element is explicitly required?",
+    "explanation": "ORS 105.620 requires open/notorious, exclusive, hostile, continuous possession for 10 years, plus honest belief of actual ownership at inception. 7 years is not the statutory period. Occasional permissive use fails hostility/continuity. Written color of title is not universally required.",
+    "hint": "The Oregon statute is specific on duration and state of mind.",
+    "source": "ORS-105",
+    "citation": "ORS 105.620",
+    "choices": [
+      {
+        "id": "or303a",
+        "choiceKey": "A",
+        "text": "Continuous possession for at least 7 years",
+        "isCorrect": false
+      },
+      {
+        "id": "or303b",
+        "choiceKey": "B",
+        "text": "Continuous possession for at least 10 years with honest belief of actual ownership when possession began",
+        "isCorrect": true
+      },
+      {
+        "id": "or303c",
+        "choiceKey": "C",
+        "text": "Any intermittent use if neighbors do not object",
+        "isCorrect": false
+      },
+      {
+        "id": "or303d",
+        "choiceKey": "D",
+        "text": "Proof that claimant paid rent to record owner",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4a",
+      "c4",
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620",
+      "steps": [
+        "The Oregon statute is specific on duration and state of mind.",
+        "ORS 105.620 requires open/notorious, exclusive, hostile, continuous possession for 10 years, plus honest belief of actual ownership at inception. 7 years is not the statutory period. Occasional permissive use fails hostility/continuity. Written color of title is not universally required.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The Oregon statute is specific on duration and state of mind."
+    },
+    "trapNote": "The Oregon statute is specific on duration and state of mind.",
+    "lookupAuthorityId": "ORS 105.620"
+  },
+  {
+    "id": "DG-304",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A survey report lists Oregon State Plane coordinates but does not identify datum/epoch. What is the best professional response?",
+    "explanation": "Coordinate values are datum-dependent. A professional report should identify the governing datum/realization and epoch. Projection alone is insufficient. County location does not guarantee datum consistency. Instrument class does not remove datum disclosure requirements.",
+    "hint": "State Plane numbers are meaningless without their reference frame.",
+    "source": "OCRS-Study",
+    "citation": "ORS 209.250",
+    "choices": [
+      {
+        "id": "dg304a",
+        "choiceKey": "A",
+        "text": "Accept it; State Plane implies a single universal datum",
+        "isCorrect": false
+      },
+      {
+        "id": "dg304b",
+        "choiceKey": "B",
+        "text": "Require identification of datum/realization and epoch before relying on the coordinates",
+        "isCorrect": true
+      },
+      {
+        "id": "dg304c",
+        "choiceKey": "C",
+        "text": "Use county tax map coordinates as the legal datum substitute",
+        "isCorrect": false
+      },
+      {
+        "id": "dg304d",
+        "choiceKey": "D",
+        "text": "Ignore datum if GNSS equipment was survey-grade",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5a",
+      "cor5b",
+      "c29",
+      "c30"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.250",
+      "steps": [
+        "State Plane numbers are meaningless without their reference frame.",
+        "Coordinate values are datum-dependent. A professional report should identify the governing datum/realization and epoch. Projection alone is insufficient. County location does not guarantee datum consistency. Instrument class does not remove datum disclosure requirements.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: State Plane numbers are meaningless without their reference frame."
+    },
+    "trapNote": "State Plane numbers are meaningless without their reference frame.",
+    "lookupAuthorityId": "ORS 209.250"
+  },
+  {
+    "id": "PLSS-305",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "When original PLSS corner evidence is found and credible, what is the proper restoration priority?",
+    "explanation": "Under BLM principles, original monumented evidence controls over proportionate calculations. Measurements are subordinate to original controlling evidence. GNSS precision does not supersede legal priority of original evidence. Record bearings alone do not outrank existent original corner evidence.",
+    "hint": "Monuments first, math second.",
+    "source": "BLM-2009",
+    "citation": "BLM Manual 2009, §6-4; §6-5",
+    "choices": [
+      {
+        "id": "plss305a",
+        "choiceKey": "A",
+        "text": "Accept original corner evidence as controlling if authenticated",
+        "isCorrect": true
+      },
+      {
+        "id": "plss305b",
+        "choiceKey": "B",
+        "text": "Always apply double proportion before evaluating found evidence",
+        "isCorrect": false
+      },
+      {
+        "id": "plss305c",
+        "choiceKey": "C",
+        "text": "Replace all historic corners with GNSS-derived positions",
+        "isCorrect": false
+      },
+      {
+        "id": "plss305d",
+        "choiceKey": "D",
+        "text": "Use deed distance averages as first priority",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor1a",
+      "cor1c",
+      "c23",
+      "c25",
+      "c7"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009, §6-4; §6-5",
+      "steps": [
+        "Monuments first, math second.",
+        "Under BLM principles, original monumented evidence controls over proportionate calculations. Measurements are subordinate to original controlling evidence. GNSS precision does not supersede legal priority of original evidence. Record bearings alone do not outrank existent original corner evidence.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Monuments first, math second."
+    },
+    "trapNote": "Monuments first, math second.",
+    "lookupAuthorityId": "BLM Manual 2009, §6-4"
+  },
+  {
+    "id": "DLC-306",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "A deed calls to a Donation Land Claim line and also gives a conflicting measured distance. Which boundary principle controls?",
+    "explanation": "Calls to controlling monuments/recognized lines (including established claim boundaries) prevail over conflicting distance calls. Distance is lower dignity. Tax maps are not controlling legal instruments. Private intent cannot override legal interpretation of deed calls absent reformation.",
+    "hint": "Apply dignity of calls.",
+    "source": "DLC-Study",
+    "citation": "BLM Manual 2009, §5-20; ORS 93.310",
+    "choices": [
+      {
+        "id": "dlc306a",
+        "choiceKey": "A",
+        "text": "Measured distance controls because it is numeric and objective",
+        "isCorrect": false
+      },
+      {
+        "id": "dlc306b",
+        "choiceKey": "B",
+        "text": "Tax lot map depiction controls if recently updated",
+        "isCorrect": false
+      },
+      {
+        "id": "dlc306c",
+        "choiceKey": "C",
+        "text": "The called-for claim line/monument controls before conflicting distance",
+        "isCorrect": true
+      },
+      {
+        "id": "dlc306d",
+        "choiceKey": "D",
+        "text": "Use whichever interpretation yields larger acreage",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor1b",
+      "cor3c",
+      "c23",
+      "c14",
+      "c24"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009, §5-20; ORS 93.310",
+      "steps": [
+        "Apply dignity of calls.",
+        "Calls to controlling monuments/recognized lines (including established claim boundaries) prevail over conflicting distance calls. Distance is lower dignity. Tax maps are not controlling legal instruments. Private intent cannot override legal interpretation of deed calls absent reformation.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Apply dignity of calls."
+    },
+    "trapNote": "Apply dignity of calls.",
+    "lookupAuthorityId": "BLM Manual 2009, §5-20"
+  },
+  {
+    "id": "PD-307",
+    "examIds": [
+      "ps",
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Which curve description is minimally complete for a boundary that follows a circular arc?",
+    "explanation": "A legally defensible curve call identifies direction and sufficient geometric elements (radius, arc length, often with central angle/chord data) to locate it unambiguously. \"To a point\" gives no geometry. Bearing-only lacks curvature definition. Area statement alone cannot fix boundary geometry.",
+    "hint": "A curve needs geometry, not just a destination.",
+    "source": "PD-Guide",
+    "citation": "ORS 93.310",
+    "choices": [
+      {
+        "id": "pd307a",
+        "choiceKey": "A",
+        "text": "Thence along a curve to a point",
+        "isCorrect": false
+      },
+      {
+        "id": "pd307b",
+        "choiceKey": "B",
+        "text": "Thence along a 300.00-foot radius curve left, arc length 120.00 feet",
+        "isCorrect": true
+      },
+      {
+        "id": "pd307c",
+        "choiceKey": "C",
+        "text": "Thence northerly by curve",
+        "isCorrect": false
+      },
+      {
+        "id": "pd307d",
+        "choiceKey": "D",
+        "text": "Thence with roadway, containing 0.25 acres",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3a",
+      "cor3b",
+      "c23",
+      "c24"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 93.310",
+      "steps": [
+        "A curve needs geometry, not just a destination.",
+        "A legally defensible curve call identifies direction and sufficient geometric elements (radius, arc length, often with central angle/chord data) to locate it unambiguously. \"To a point\" gives no geometry. Bearing-only lacks curvature definition. Area statement alone cannot fix boundary geometry.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: A curve needs geometry, not just a destination."
+    },
+    "trapNote": "A curve needs geometry, not just a destination.",
+    "lookupAuthorityId": "ORS 93.310"
+  },
+  {
+    "id": "PD-308",
+    "examIds": [
+      "ps",
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "In a metes-and-bounds legal description, which component most directly establishes where the parcel begins?",
+    "explanation": "The Point of Beginning (POB) establishes the starting location for the boundary traverse. Area is descriptive but not a controlling start location. Tax account identifiers are administrative. Owner name is not a geometric control element.",
+    "hint": "Where does the traverse start?",
+    "source": "PD-Guide",
+    "citation": "ORS 93.310",
+    "choices": [
+      {
+        "id": "pd308a",
+        "choiceKey": "A",
+        "text": "Point of Beginning call tied to identifiable evidence",
+        "isCorrect": true
+      },
+      {
+        "id": "pd308b",
+        "choiceKey": "B",
+        "text": "Statement of gross acreage only",
+        "isCorrect": false
+      },
+      {
+        "id": "pd308c",
+        "choiceKey": "C",
+        "text": "County tax lot number",
+        "isCorrect": false
+      },
+      {
+        "id": "pd308d",
+        "choiceKey": "D",
+        "text": "Current grantor mailing address",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor3a",
+      "c23",
+      "c24"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 93.310",
+      "steps": [
+        "Where does the traverse start?",
+        "The Point of Beginning (POB) establishes the starting location for the boundary traverse. Area is descriptive but not a controlling start location. Tax account identifiers are administrative. Owner name is not a geometric control element.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Where does the traverse start?"
+    },
+    "trapNote": "Where does the traverse start?",
+    "lookupAuthorityId": "ORS 93.310"
+  },
+  {
+    "id": "UT-309",
+    "examIds": [
+      "ps",
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 4,
+    "type": "multi",
+    "prompt": "Select all that are generally associated with proving a prescriptive easement claim in Oregon.",
+    "explanation": "Prescriptive easement requires open/notorious use, adverse/hostile use under claim of right, and continuity for the prescriptive period. Permission defeats adversity. A recorded deed grant is express easement creation, not unwritten transfer.",
+    "hint": "Think adverse use elements, not permission or express grant.",
+    "source": "Case-Law",
+    "citation": "Thompson v. Scott, 270 Or 542 (1974)",
+    "choices": [
+      {
+        "id": "ut309a",
+        "choiceKey": "A",
+        "text": "Open and notorious use",
+        "isCorrect": true
+      },
+      {
+        "id": "ut309b",
+        "choiceKey": "B",
+        "text": "Use by express permission from owner",
+        "isCorrect": false
+      },
+      {
+        "id": "ut309c",
+        "choiceKey": "C",
+        "text": "Continuous adverse use for the statutory period",
+        "isCorrect": true
+      },
+      {
+        "id": "ut309d",
+        "choiceKey": "D",
+        "text": "Recorded easement deed from owner",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor4b",
+      "cor4d",
+      "c4",
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Thompson v. Scott, 270 Or 542 (1974)",
+      "steps": [
+        "Think adverse use elements, not permission or express grant.",
+        "Prescriptive easement requires open/notorious use, adverse/hostile use under claim of right, and continuity for the prescriptive period. Permission defeats adversity. A recorded deed grant is express easement creation, not unwritten transfer.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think adverse use elements, not permission or express grant."
+    },
+    "trapNote": "Think adverse use elements, not permission or express grant.",
+    "lookupAuthorityId": "Thompson v. Scott, 270 Or 542 (1974)"
+  },
+  {
+    "id": "DG-310",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A project combines elevations from two surveys. One references NAVD88 and the other leaves vertical datum unstated. What is the best professional action?",
+    "explanation": "Vertical data should not be merged when datum control is unknown. The unstated dataset must be resolved to a known vertical datum before integration. Unit matching alone does not resolve datum mismatch. County location does not guarantee shared vertical reference. Averaging incompatible elevations creates systematic error.",
+    "hint": "Unstated vertical datum is a red flag.",
+    "source": "OCRS-Study",
+    "citation": "ORS 209.250",
+    "choices": [
+      {
+        "id": "dg310a",
+        "choiceKey": "A",
+        "text": "Combine directly if both are in feet",
+        "isCorrect": false
+      },
+      {
+        "id": "dg310b",
+        "choiceKey": "B",
+        "text": "Treat unstated vertical datum as NAVD88 by default",
+        "isCorrect": false
+      },
+      {
+        "id": "dg310c",
+        "choiceKey": "C",
+        "text": "Pause integration and resolve the unstated vertical datum before use",
+        "isCorrect": true
+      },
+      {
+        "id": "dg310d",
+        "choiceKey": "D",
+        "text": "Average both elevation sets to neutralize datum error",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "cor5b",
+      "cor5c",
+      "c29",
+      "c30",
+      "c23"
+    ],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.250",
+      "steps": [
+        "Unstated vertical datum is a red flag.",
+        "Vertical data should not be merged when datum control is unknown. The unstated dataset must be resolved to a known vertical datum before integration. Unit matching alone does not resolve datum mismatch. County location does not guarantee shared vertical reference. Averaging incompatible elevations creates systematic error.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Unstated vertical datum is a red flag."
+    },
+    "trapNote": "Unstated vertical datum is a red flag.",
+    "lookupAuthorityId": "ORS 209.250"
+  },
+  {
+    "id": "MATH-301",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A 60 ft × 120 ft rectangular lot has one corner replaced by a curve with radius 20 ft and central angle 90°. The lot area (sq ft) is most nearly:",
+    "explanation": "Full rectangle = 60×120 = 7,200. Remove the 20×20 square corner = 7,200−400 = 6,800. Add back the quarter-circle = π(20²)/4 = 314.16. Total = 6,800 + 314 ≈ 7,114.",
+    "hint": "Subtract the square corner, add back the quarter circle.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "ma301a",
+        "choiceKey": "A",
+        "text": "6,886",
+        "isCorrect": false
+      },
+      {
+        "id": "ma301b",
+        "choiceKey": "B",
+        "text": "7,200",
+        "isCorrect": false
+      },
+      {
+        "id": "ma301c",
+        "choiceKey": "C",
+        "text": "7,114",
+        "isCorrect": true
+      },
+      {
+        "id": "ma301d",
+        "choiceKey": "D",
+        "text": "6,872",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c16",
+      "c9"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Subtract the square corner, add back the quarter circle.",
+        "Full rectangle = 60×120 = 7,200. Remove the 20×20 square corner = 7,200−400 = 6,800. Add back the quarter-circle = π(20²)/4 = 314.16. Total = 6,800 + 314 ≈ 7,114.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Subtract the square corner, add back the quarter circle."
+    },
+    "trapNote": "Subtract the square corner, add back the quarter circle."
+  },
+  {
+    "id": "MATH-302",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "A triangular parcel has angles 50°, 55°, and 75°. Side c (opposite 75°) must create a 1-acre parcel. Using Area = c²·sin(A)·sin(B) / (2·sin(C)), what is c (ft)?",
+    "explanation": "43,560 = c²·sin50·sin55 / (2·sin75). c² = 2·43,560·sin75 / (sin50·sin55) = 2·43,560·0.9659 / (0.7660·0.8192) = 84,164.7 / 0.6276 = 134,104. c = √134,104 ≈ 366.2 ft.",
+    "hint": "Rearrange the triangle area formula solving for c.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "ma302a",
+        "choiceKey": "A",
+        "text": "299.96 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ma302b",
+        "choiceKey": "B",
+        "text": "352.84 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ma302c",
+        "choiceKey": "C",
+        "text": "358.73 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "ma302d",
+        "choiceKey": "D",
+        "text": "366.20 ft",
+        "isCorrect": true
+      }
+    ],
+    "conceptIds": [
+      "c1",
+      "c16"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Rearrange the triangle area formula solving for c.",
+        "43,560 = c²·sin50·sin55 / (2·sin75). c² = 2·43,560·sin75 / (sin50·sin55) = 2·43,560·0.9659 / (0.7660·0.8192) = 84,164.7 / 0.6276 = 134,104. c = √134,104 ≈ 366.2 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Rearrange the triangle area formula solving for c."
+    },
+    "trapNote": "Rearrange the triangle area formula solving for c."
+  },
+  {
+    "id": "MATH-303",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The equation of a circle centered at (5, −2) with radius 4 is:",
+    "explanation": "(x−h)² + (y−k)² = r². With h=5, k=−2, r=4: (x−5)² + (y+2)² = 16, or (x−5)² + (y+2)² − 16 = 0.",
+    "hint": "Remember (y−(−2)) = (y+2), and r² = 16 not 4.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "ma303a",
+        "choiceKey": "A",
+        "text": "(x−5)² + (y−2)² − 4 = 0",
+        "isCorrect": false
+      },
+      {
+        "id": "ma303b",
+        "choiceKey": "B",
+        "text": "(x+5)² + (y+2)² − 4 = 0",
+        "isCorrect": false
+      },
+      {
+        "id": "ma303c",
+        "choiceKey": "C",
+        "text": "(x−5)² + (y+2)² − 16 = 0",
+        "isCorrect": true
+      },
+      {
+        "id": "ma303d",
+        "choiceKey": "D",
+        "text": "(x−5)² + (y+2)² + 16 = 0",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Remember (y−(−2)) = (y+2), and r² = 16 not 4.",
+        "(x−h)² + (y−k)² = r². With h=5, k=−2, r=4: (x−5)² + (y+2)² = 16, or (x−5)² + (y+2)² − 16 = 0.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Remember (y−(−2)) = (y+2), and r² = 16 not 4."
+    },
+    "trapNote": "Remember (y−(−2)) = (y+2), and r² = 16 not 4."
+  },
+  {
+    "id": "ERR-301",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A rectangular lot measures 120.00 ± 0.04 ft by 144.00 ± 0.05 ft. The area error is most nearly:",
+    "explanation": "Error propagation for products: σ_A = √((144×0.04)² + (120×0.05)²) = √(5.76² + 6.0²) = √(33.18 + 36.0) = √69.18 ≈ 8.3 sq ft.",
+    "hint": "For multiplication: multiply each side by the OTHER side's error, then RSS.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "er301a",
+        "choiceKey": "A",
+        "text": "±4.7 sq ft",
+        "isCorrect": false
+      },
+      {
+        "id": "er301b",
+        "choiceKey": "B",
+        "text": "±8.3 sq ft",
+        "isCorrect": true
+      },
+      {
+        "id": "er301c",
+        "choiceKey": "C",
+        "text": "±49.7 sq ft",
+        "isCorrect": false
+      },
+      {
+        "id": "er301d",
+        "choiceKey": "D",
+        "text": "±87 sq ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c12",
+      "c6"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "For multiplication: multiply each side by the OTHER side's error, then RSS.",
+        "Error propagation for products: σ_A = √((144×0.04)² + (120×0.05)²) = √(5.76² + 6.0²) = √(33.18 + 36.0) = √69.18 ≈ 8.3 sq ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: For multiplication: multiply each side by the OTHER side's error, then RSS."
+    },
+    "trapNote": "For multiplication: multiply each side by the OTHER side's error, then RSS."
+  },
+  {
+    "id": "ERR-302",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "An angle is measured 12 times. The standard deviation of a single observation is ±3.05\". The standard deviation of the mean is most nearly:",
+    "explanation": "σ_mean = σ/√n = 3.05/√12 = 3.05/3.464 = ±0.88\". Round to ±0.9\".",
+    "hint": "Divide σ by the square root of n.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "er302a",
+        "choiceKey": "A",
+        "text": "±0.9\"",
+        "isCorrect": true
+      },
+      {
+        "id": "er302b",
+        "choiceKey": "B",
+        "text": "±1.5\"",
+        "isCorrect": false
+      },
+      {
+        "id": "er302c",
+        "choiceKey": "C",
+        "text": "±2.8\"",
+        "isCorrect": false
+      },
+      {
+        "id": "er302d",
+        "choiceKey": "D",
+        "text": "±3.3\"",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c6"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Divide σ by the square root of n.",
+        "σ_mean = σ/√n = 3.05/√12 = 3.05/3.464 = ±0.88\". Round to ±0.9\".",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide σ by the square root of n."
+    },
+    "trapNote": "Divide σ by the square root of n."
+  },
+  {
+    "id": "FS-301",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "BM A elevation is 644.00 ft. BS = 8.76, FS = 3.21. If the rod at the FS point is tilted 10° from vertical, the correct elevation of BM B is:",
+    "explanation": "HI = 644.00 + 8.76 = 652.76. True FS reading = 3.21 × cos10° = 3.21 × 0.9848 = 3.16. BM B = 652.76 − 3.16 = 649.60 ft.",
+    "hint": "A tilted rod reads too high. Multiply FS by cosine of tilt angle.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "fs301a",
+        "choiceKey": "A",
+        "text": "638.40 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs301b",
+        "choiceKey": "B",
+        "text": "649.50 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs301c",
+        "choiceKey": "C",
+        "text": "649.55 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs301d",
+        "choiceKey": "D",
+        "text": "649.60 ft",
+        "isCorrect": true
+      }
+    ],
+    "conceptIds": [
+      "c28",
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "A tilted rod reads too high. Multiply FS by cosine of tilt angle.",
+        "HI = 644.00 + 8.76 = 652.76. True FS reading = 3.21 × cos10° = 3.21 × 0.9848 = 3.16. BM B = 652.76 − 3.16 = 649.60 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: A tilted rod reads too high. Multiply FS by cosine of tilt angle."
+    },
+    "trapNote": "A tilted rod reads too high. Multiply FS by cosine of tilt angle."
+  },
+  {
+    "id": "FS-302",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Two brass monuments have a known separation of 99.96 ft. A tape reads 99.99 ft between them. What is the true tape length between the 0 and 100 marks?",
+    "explanation": "By proportion: 99.96/99.99 = x/100.00. x = 100.00 × 99.96/99.99 = 99.97 ft. The tape is slightly long.",
+    "hint": "Set up a proportion: known/measured = x/nominal.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "fs302a",
+        "choiceKey": "A",
+        "text": "99.95 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs302b",
+        "choiceKey": "B",
+        "text": "99.97 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "fs302c",
+        "choiceKey": "C",
+        "text": "100.03 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs302d",
+        "choiceKey": "D",
+        "text": "Cannot be determined",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c27",
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Set up a proportion: known/measured = x/nominal.",
+        "By proportion: 99.96/99.99 = x/100.00. x = 100.00 × 99.96/99.99 = 99.97 ft. The tape is slightly long.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Set up a proportion: known/measured = x/nominal."
+    },
+    "trapNote": "Set up a proportion: known/measured = x/nominal."
+  },
+  {
+    "id": "FS-303",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Direct and reverse zenith angles read D=36°12'18\" and R=323°47'36\". The index error is:",
+    "explanation": "D+R should = 360°. Sum = 36°12'18\" + 323°47'36\" = 359°59'54\". Short by 6\". Index error = 6\"/2 = 3\" per reading. Adjusted D = 36°12'21\".",
+    "hint": "D+R should equal exactly 360°. The difference split equally is the index error.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "fs303a",
+        "choiceKey": "A",
+        "text": "3\" (readings are 6\" short of 360°)",
+        "isCorrect": true
+      },
+      {
+        "id": "fs303b",
+        "choiceKey": "B",
+        "text": "6\" (full discrepancy)",
+        "isCorrect": false
+      },
+      {
+        "id": "fs303c",
+        "choiceKey": "C",
+        "text": "0\" (no error)",
+        "isCorrect": false
+      },
+      {
+        "id": "fs303d",
+        "choiceKey": "D",
+        "text": "12\" (doubled discrepancy)",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c27",
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "D+R should equal exactly 360°. The difference split equally is the index error.",
+        "D+R should = 360°. Sum = 36°12'18\" + 323°47'36\" = 359°59'54\". Short by 6\". Index error = 6\"/2 = 3\" per reading. Adjusted D = 36°12'21\".",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: D+R should equal exactly 360°. The difference split equally is the index error."
+    },
+    "trapNote": "D+R should equal exactly 360°. The difference split equally is the index error."
+  },
+  {
+    "id": "FS-304",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "Leveling uphill with BS=200 ft and FS=150 ft, line of sight is inclined upward 0.012 ft per 100 ft. Over 20 setups, the measured ΔElev is +50.035 ft. The corrected ΔElev is:",
+    "explanation": "Per setup: BS error = 200×0.012/100 = 0.024. FS error = 150×0.012/100 = 0.018. Net per setup = 0.024−0.018 = 0.006 too much. Total = 20×0.006 = 0.12. Corrected = 50.035−0.12 = 49.915.",
+    "hint": "Upward-inclined sight adds too much to both BS and FS, but unequally.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "fs304a",
+        "choiceKey": "A",
+        "text": "49.915 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "fs304b",
+        "choiceKey": "B",
+        "text": "50.023 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs304c",
+        "choiceKey": "C",
+        "text": "50.029 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs304d",
+        "choiceKey": "D",
+        "text": "50.155 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c28",
+      "c13",
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Upward-inclined sight adds too much to both BS and FS, but unequally.",
+        "Per setup: BS error = 200×0.012/100 = 0.024. FS error = 150×0.012/100 = 0.018. Net per setup = 0.024−0.018 = 0.006 too much. Total = 20×0.006 = 0.12. Corrected = 50.035−0.12 = 49.915.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Upward-inclined sight adds too much to both BS and FS, but unequally."
+    },
+    "trapNote": "Upward-inclined sight adds too much to both BS and FS, but unequally."
+  },
+  {
+    "id": "FS-305",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "An EDM measures 1 mile at an elevation of 1 mile (5,280 ft). Earth's radius R = 20,906,000 ft. The sea-level distance is most nearly:",
+    "explanation": "Sea level factor = R/(R+H) = 20,906,000/20,911,280 = 0.999747. SLD = 5,280 × 0.999747 = 5,278.67 ft.",
+    "hint": "Multiply measured distance by R/(R+H).",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "fs305a",
+        "choiceKey": "A",
+        "text": "5,270.02 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs305b",
+        "choiceKey": "B",
+        "text": "5,278.67 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "fs305c",
+        "choiceKey": "C",
+        "text": "5,280.00 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs305d",
+        "choiceKey": "D",
+        "text": "5,281.33 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c27",
+      "c13"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Multiply measured distance by R/(R+H).",
+        "Sea level factor = R/(R+H) = 20,906,000/20,911,280 = 0.999747. SLD = 5,280 × 0.999747 = 5,278.67 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Multiply measured distance by R/(R+H)."
+    },
+    "trapNote": "Multiply measured distance by R/(R+H)."
+  },
+  {
+    "id": "MATH-304",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Which object subtends the greatest angle at your eye?",
+    "explanation": "Compare size/distance ratios: Tree 18ft/300ft=0.060. House 12ft/180ft=0.067. Coin 0.5in/10in=0.050. Moon 2170mi/240000mi=0.009. The house has the greatest ratio.",
+    "hint": "Divide each object's size by its distance. Largest ratio = largest angle.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "ma304a",
+        "choiceKey": "A",
+        "text": "A tree 18 ft tall at 100 yards",
+        "isCorrect": false
+      },
+      {
+        "id": "ma304b",
+        "choiceKey": "B",
+        "text": "A house 12 ft tall at 180 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "ma304c",
+        "choiceKey": "C",
+        "text": "A ½-inch coin at 10 inches",
+        "isCorrect": false
+      },
+      {
+        "id": "ma304d",
+        "choiceKey": "D",
+        "text": "The 2,170-mile moon at 240,000 miles",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Divide each object's size by its distance. Largest ratio = largest angle.",
+        "Compare size/distance ratios: Tree 18ft/300ft=0.060. House 12ft/180ft=0.067. Coin 0.5in/10in=0.050. Moon 2170mi/240000mi=0.009. The house has the greatest ratio.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divide each object's size by its distance. Largest ratio = largest angle."
+    },
+    "trapNote": "Divide each object's size by its distance. Largest ratio = largest angle."
+  },
+  {
+    "id": "MATH-305",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "The sum of the exterior angles of an 8-sided polygon is:",
+    "explanation": "Sum of exterior angles = (n+2)×180 = (8+2)×180 = 1,800°. Alternatively, exterior angle = 360° for convex + interior sum.",
+    "hint": "Formula: (n+2) × 180°.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "ma305a",
+        "choiceKey": "A",
+        "text": "1,800°",
+        "isCorrect": true
+      },
+      {
+        "id": "ma305b",
+        "choiceKey": "B",
+        "text": "1,440°",
+        "isCorrect": false
+      },
+      {
+        "id": "ma305c",
+        "choiceKey": "C",
+        "text": "1,080°",
+        "isCorrect": false
+      },
+      {
+        "id": "ma305d",
+        "choiceKey": "D",
+        "text": "360°",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Formula: (n+2) × 180°.",
+        "Sum of exterior angles = (n+2)×180 = (8+2)×180 = 1,800°. Alternatively, exterior angle = 360° for convex + interior sum.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Formula: (n+2) × 180°."
+    },
+    "trapNote": "Formula: (n+2) × 180°."
+  },
+  {
+    "id": "MATH-306",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "If A = B*C + D/C^2, where B=2, C=0.5, D=127, what is A?",
+    "explanation": "Following order of operations: B*C = 2×0.5 = 1. C^2 = 0.25. D/C^2 = 127/0.25 = 508. A = 1 + 508 = 509.",
+    "hint": "Exponent first, then multiply and divide left to right, then add.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "ma306a",
+        "choiceKey": "A",
+        "text": "509",
+        "isCorrect": true
+      },
+      {
+        "id": "ma306b",
+        "choiceKey": "B",
+        "text": "512",
+        "isCorrect": false
+      },
+      {
+        "id": "ma306c",
+        "choiceKey": "C",
+        "text": "130,050",
+        "isCorrect": false
+      },
+      {
+        "id": "ma306d",
+        "choiceKey": "D",
+        "text": "299,081",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Exponent first, then multiply and divide left to right, then add.",
+        "Following order of operations: B*C = 2×0.5 = 1. C^2 = 0.25. D/C^2 = 127/0.25 = 508. A = 1 + 508 = 509.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Exponent first, then multiply and divide left to right, then add."
+    },
+    "trapNote": "Exponent first, then multiply and divide left to right, then add."
+  },
+  {
+    "id": "T-301",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-cogo",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "From Point A (100.00N, 100.00E) to Point E (−11.92N, 609.50E), the distance and bearing are most nearly:",
+    "explanation": "ΔN = −11.92−100 = −111.92. ΔE = 609.50−100 = 509.50. Dist = √(111.92²+509.50²) = √(12526+259550) = √272076 ≈ 521.6 ft. Bearing angle = atan(509.50/111.92) = atan(4.553) = 77°37'. Direction: S (negative N) and E (positive E) = S 77°37' E.",
+    "hint": "Compute ΔN and ΔE, then use inverse tangent.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "t301a",
+        "choiceKey": "A",
+        "text": "517.06 ft, S 80°06' E",
+        "isCorrect": false
+      },
+      {
+        "id": "t301b",
+        "choiceKey": "B",
+        "text": "521.65 ft, S 12°23' E",
+        "isCorrect": false
+      },
+      {
+        "id": "t301c",
+        "choiceKey": "C",
+        "text": "521.65 ft, S 77°37' E",
+        "isCorrect": true
+      },
+      {
+        "id": "t301d",
+        "choiceKey": "D",
+        "text": "517.06 ft, S 09°54' E",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c11",
+      "c2",
+      "c19"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Compute ΔN and ΔE, then use inverse tangent.",
+        "ΔN = −11.92−100 = −111.92. ΔE = 609.50−100 = 509.50. Dist = √(111.92²+509.50²) = √(12526+259550) = √272076 ≈ 521.6 ft. Bearing angle = atan(509.50/111.92) = atan(4.553) = 77°37'. Direction: S (negative N) and E (positive E) = S 77°37' E.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Compute ΔN and ΔE, then use inverse tangent."
+    },
+    "trapNote": "Compute ΔN and ΔE, then use inverse tangent."
+  },
+  {
+    "id": "FS-306",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-level",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A sewer invert at MH1 is found at 1228.69 instead of design 1228.47. MH2 invert = 1229.27 at Sta 2+47.55. Grade stake elevation at Sta 1+25 is 1235.06. The cut to flowline is most nearly:",
+    "explanation": "Rise = 1229.27−1228.69 = 0.58 over 247.55 ft. Grade = 0.58/247.55 = 0.002343 ft/ft. At Sta 1+25 (125 ft from MH1): invert = 1228.69 + 125×0.002343 = 1228.69 + 0.29 = 1228.98. Cut = 1235.06 − 1228.98 = 6.08 ft.",
+    "hint": "Interpolate the revised grade at the stake station.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "fs306a",
+        "choiceKey": "A",
+        "text": "5.98 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs306b",
+        "choiceKey": "B",
+        "text": "6.08 ft",
+        "isCorrect": true
+      },
+      {
+        "id": "fs306c",
+        "choiceKey": "C",
+        "text": "6.18 ft",
+        "isCorrect": false
+      },
+      {
+        "id": "fs306d",
+        "choiceKey": "D",
+        "text": "6.25 ft",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c28",
+      "c33"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "Interpolate the revised grade at the stake station.",
+        "Rise = 1229.27−1228.69 = 0.58 over 247.55 ft. Grade = 0.58/247.55 = 0.002343 ft/ft. At Sta 1+25 (125 ft from MH1): invert = 1228.69 + 125×0.002343 = 1228.69 + 0.29 = 1228.98. Cut = 1235.06 − 1228.98 = 6.08 ft.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Interpolate the revised grade at the stake station."
+    },
+    "trapNote": "Interpolate the revised grade at the stake station."
+  },
+  {
+    "id": "MATH-307",
+    "examIds": [
+      "fs"
+    ],
+    "topicId": "fs-math",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A thermometer reads 3°F too high and shows 46°F. The correct temperature in °C is most nearly:",
+    "explanation": "Correct F = 46−3 = 43°F. C = 5/9 × (43−32) = 5/9 × 11 = 55/9 ≈ 6.1°C.",
+    "hint": "First correct the reading, then convert.",
+    "source": "NCEES-Style",
+    "choices": [
+      {
+        "id": "ma307a",
+        "choiceKey": "A",
+        "text": "6.1°C",
+        "isCorrect": true
+      },
+      {
+        "id": "ma307b",
+        "choiceKey": "B",
+        "text": "7.8°C",
+        "isCorrect": false
+      },
+      {
+        "id": "ma307c",
+        "choiceKey": "C",
+        "text": "9.4°C",
+        "isCorrect": false
+      },
+      {
+        "id": "ma307d",
+        "choiceKey": "D",
+        "text": "25.2°C",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c17",
+      "c21"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "NCEES-Style",
+      "steps": [
+        "First correct the reading, then convert.",
+        "Correct F = 46−3 = 43°F. C = 5/9 × (43−32) = 5/9 × 11 = 55/9 ≈ 6.1°C.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: First correct the reading, then convert."
+    },
+    "trapNote": "First correct the reading, then convert."
+  },
+  {
+    "id": "BL-301",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "According to boundary law principles, \"what boundaries are\" vs \"where boundaries are\" is a distinction between:",
+    "explanation": "What boundaries ARE is a question of law (legal interpretation of deeds, statutes, rights). Where boundaries ARE is a question of fact (physical location determined by survey evidence).",
+    "hint": "One is decided by judges, the other by surveyors.",
+    "source": "Browns-BCC",
+    "choices": [
+      {
+        "id": "bl301a",
+        "choiceKey": "A",
+        "text": "Law (what) vs. fact (where)",
+        "isCorrect": true
+      },
+      {
+        "id": "bl301b",
+        "choiceKey": "B",
+        "text": "Federal law vs. state law",
+        "isCorrect": false
+      },
+      {
+        "id": "bl301c",
+        "choiceKey": "C",
+        "text": "Original survey vs. retracement",
+        "isCorrect": false
+      },
+      {
+        "id": "bl301d",
+        "choiceKey": "D",
+        "text": "Written description vs. oral testimony",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c23",
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Browns-BCC",
+      "steps": [
+        "One is decided by judges, the other by surveyors.",
+        "What boundaries ARE is a question of law (legal interpretation of deeds, statutes, rights). Where boundaries ARE is a question of fact (physical location determined by survey evidence).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: One is decided by judges, the other by surveyors."
+    },
+    "trapNote": "One is decided by judges, the other by surveyors."
+  },
+  {
+    "id": "BL-302",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "In real property law, \"fee simple absolute\" means:",
+    "explanation": "Fee simple absolute is the highest form of ownership. \"Fee\" = inheritable, \"simple\" = no restrictions on heirs, \"absolute\" = no conditions or time limits. It can continue forever.",
+    "hint": "The most complete form of property ownership.",
+    "source": "Browns-BCC",
+    "choices": [
+      {
+        "id": "bl302a",
+        "choiceKey": "A",
+        "text": "The highest and most complete form of property ownership, with no conditions or time limits",
+        "isCorrect": true
+      },
+      {
+        "id": "bl302b",
+        "choiceKey": "B",
+        "text": "An ownership that expires after a fixed term",
+        "isCorrect": false
+      },
+      {
+        "id": "bl302c",
+        "choiceKey": "C",
+        "text": "An easement that runs with the land",
+        "isCorrect": false
+      },
+      {
+        "id": "bl302d",
+        "choiceKey": "D",
+        "text": "A leasehold interest that can be inherited",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Browns-BCC",
+      "steps": [
+        "The most complete form of property ownership.",
+        "Fee simple absolute is the highest form of ownership. \"Fee\" = inheritable, \"simple\" = no restrictions on heirs, \"absolute\" = no conditions or time limits. It can continue forever.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The most complete form of property ownership."
+    },
+    "trapNote": "The most complete form of property ownership."
+  },
+  {
+    "id": "BL-303",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "An easement that permits one person to do something on another's land is called:",
+    "explanation": "An affirmative (positive) easement permits the holder to perform acts on another's land (e.g., cross it, run utilities). The land benefiting is the dominant estate; the burdened land is the servient estate.",
+    "hint": "Think \"permission to do\" vs \"prohibition from doing.\"",
+    "source": "Browns-BCC",
+    "choices": [
+      {
+        "id": "bl303a",
+        "choiceKey": "A",
+        "text": "An affirmative (positive) easement",
+        "isCorrect": true
+      },
+      {
+        "id": "bl303b",
+        "choiceKey": "B",
+        "text": "A negative easement",
+        "isCorrect": false
+      },
+      {
+        "id": "bl303c",
+        "choiceKey": "C",
+        "text": "A license",
+        "isCorrect": false
+      },
+      {
+        "id": "bl303d",
+        "choiceKey": "D",
+        "text": "A covenant",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c4",
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Browns-BCC",
+      "steps": [
+        "Think \"permission to do\" vs \"prohibition from doing.\"",
+        "An affirmative (positive) easement permits the holder to perform acts on another's land (e.g., cross it, run utilities). The land benefiting is the dominant estate; the burdened land is the servient estate.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think \"permission to do\" vs \"prohibition from doing.\""
+    },
+    "trapNote": "Think \"permission to do\" vs \"prohibition from doing.\""
+  },
+  {
+    "id": "BL-304",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "How many original boundary surveys can exist for a single parcel?",
+    "explanation": "Law provides for only ONE original survey and description of a parcel. All subsequent surveys are retracements that follow the footsteps of the original surveyor. The original survey controls.",
+    "hint": "Think about the principle of retracement.",
+    "source": "Browns-BCC",
+    "choices": [
+      {
+        "id": "bl304a",
+        "choiceKey": "A",
+        "text": "Only one — all subsequent surveys are retracements",
+        "isCorrect": true
+      },
+      {
+        "id": "bl304b",
+        "choiceKey": "B",
+        "text": "As many as there are recorded deeds",
+        "isCorrect": false
+      },
+      {
+        "id": "bl304c",
+        "choiceKey": "C",
+        "text": "Two — one by the original surveyor and one by the county",
+        "isCorrect": false
+      },
+      {
+        "id": "bl304d",
+        "choiceKey": "D",
+        "text": "There is no limit",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c23",
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Browns-BCC",
+      "steps": [
+        "Think about the principle of retracement.",
+        "Law provides for only ONE original survey and description of a parcel. All subsequent surveys are retracements that follow the footsteps of the original surveyor. The original survey controls.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think about the principle of retracement."
+    },
+    "trapNote": "Think about the principle of retracement."
+  },
+  {
+    "id": "BL-305",
+    "examIds": [
+      "fs",
+      "ps"
+    ],
+    "topicId": "fs-bound",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Title is best defined as:",
+    "explanation": "Title is the means or vehicle (usually documents like deeds) by which a person acquires an estate or interest in real property. It is not the property itself, nor is it synonymous with a boundary.",
+    "hint": "It's the document/vehicle, not the land itself.",
+    "source": "Browns-BCC",
+    "choices": [
+      {
+        "id": "bl305a",
+        "choiceKey": "A",
+        "text": "The means or documents by which one acquires an estate in land",
+        "isCorrect": true
+      },
+      {
+        "id": "bl305b",
+        "choiceKey": "B",
+        "text": "The physical boundary of a parcel",
+        "isCorrect": false
+      },
+      {
+        "id": "bl305c",
+        "choiceKey": "C",
+        "text": "A survey monument set at a corner",
+        "isCorrect": false
+      },
+      {
+        "id": "bl305d",
+        "choiceKey": "D",
+        "text": "The appraised value of real property",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [
+      "c14"
+    ],
+    "walkthrough": {
+      "problemType": "FS/PS fundamentals",
+      "authority": "Browns-BCC",
+      "steps": [
+        "It's the document/vehicle, not the land itself.",
+        "Title is the means or vehicle (usually documents like deeds) by which a person acquires an estate or interest in real property. It is not the property itself, nor is it synonymous with a boundary.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: It's the document/vehicle, not the land itself."
+    },
+    "trapNote": "It's the document/vehicle, not the land itself."
+  },
+  {
+    "id": "OR1-009",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "In PLSS, townships are numbered in relation to a baseline. Which direction does township numbering increase?",
+    "explanation": "Townships are numbered North and South from the baseline. Township 1 North is immediately north of the baseline.",
+    "hint": "Think of the baseline as 0.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-009-a",
+        "choiceKey": "A",
+        "text": "North and South from the baseline",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-009-b",
+        "choiceKey": "B",
+        "text": "East and West from the principal meridian",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-009-c",
+        "choiceKey": "C",
+        "text": "Only northward from the baseline",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-009-d",
+        "choiceKey": "D",
+        "text": "From the nearest state capital",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Think of the baseline as 0.",
+        "Townships are numbered North and South from the baseline. Township 1 North is immediately north of the baseline.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Think of the baseline as 0."
+    },
+    "trapNote": "Think of the baseline as 0."
+  },
+  {
+    "id": "OR1-010",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Ranges in PLSS are numbered East and West from which reference line?",
+    "explanation": "Ranges are numbered East and West from the principal meridian. Range 1 East is the first column east of the principal meridian.",
+    "hint": "The meridian is the N-S reference line.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-010-a",
+        "choiceKey": "A",
+        "text": "The principal meridian",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-010-b",
+        "choiceKey": "B",
+        "text": "The baseline",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-010-c",
+        "choiceKey": "C",
+        "text": "The nearest correction line",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-010-d",
+        "choiceKey": "D",
+        "text": "The state boundary",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "The meridian is the N-S reference line.",
+        "Ranges are numbered East and West from the principal meridian. Range 1 East is the first column east of the principal meridian.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The meridian is the N-S reference line."
+    },
+    "trapNote": "The meridian is the N-S reference line."
+  },
+  {
+    "id": "OR1-011",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A standard township in PLSS contains how many sections?",
+    "explanation": "A standard township contains 36 sections, each nominally 1 mile square (640 acres).",
+    "hint": "Township = 6 miles × 6 miles = 36 sections.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-011-a",
+        "choiceKey": "A",
+        "text": "36",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-011-b",
+        "choiceKey": "B",
+        "text": "24",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-011-c",
+        "choiceKey": "C",
+        "text": "16",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-011-d",
+        "choiceKey": "D",
+        "text": "48",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Township = 6 miles × 6 miles = 36 sections.",
+        "A standard township contains 36 sections, each nominally 1 mile square (640 acres).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Township = 6 miles × 6 miles = 36 sections."
+    },
+    "trapNote": "Township = 6 miles × 6 miles = 36 sections."
+  },
+  {
+    "id": "OR1-012",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Section 6 in a standard PLSS township is located in which corner of the township?",
+    "explanation": "PLSS section numbering begins at Section 1 in the NE corner, proceeds west to Section 6 in the NW corner, then drops south and east in a boustrophedon (snake) pattern.",
+    "hint": "Numbering starts NE, goes west.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-012-a",
+        "choiceKey": "A",
+        "text": "Northwest",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-012-b",
+        "choiceKey": "B",
+        "text": "Northeast",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-012-c",
+        "choiceKey": "C",
+        "text": "Southwest",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-012-d",
+        "choiceKey": "D",
+        "text": "Southeast",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Numbering starts NE, goes west.",
+        "PLSS section numbering begins at Section 1 in the NE corner, proceeds west to Section 6 in the NW corner, then drops south and east in a boustrophedon (snake) pattern.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Numbering starts NE, goes west."
+    },
+    "trapNote": "Numbering starts NE, goes west."
+  },
+  {
+    "id": "OR1-013",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "In PLSS, where do deficiency sections (fractional sections) typically appear?",
+    "explanation": "Deficiency sections appear along the north and west boundaries of a township, where the full 640-acre section cannot fit due to convergence or boundary irregularities.",
+    "hint": "Shortages accumulate at the north and west edges.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-013-a",
+        "choiceKey": "A",
+        "text": "North and west boundaries of the township",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-013-b",
+        "choiceKey": "B",
+        "text": "South and east boundaries",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-013-c",
+        "choiceKey": "C",
+        "text": "All four boundaries equally",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-013-d",
+        "choiceKey": "D",
+        "text": "Interior sections only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Shortages accumulate at the north and west edges.",
+        "Deficiency sections appear along the north and west boundaries of a township, where the full 640-acre section cannot fit due to convergence or boundary irregularities.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Shortages accumulate at the north and west edges."
+    },
+    "trapNote": "Shortages accumulate at the north and west edges."
+  },
+  {
+    "id": "OR1-014",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "The Willamette Meridian governs PLSS surveys in Oregon. Where is its initial point located?",
+    "explanation": "The Willamette Meridian initial point is located on the summit of Willamette Stone, near Portland, Oregon. It controls all PLSS surveys in Oregon and Washington.",
+    "hint": "Near Portland.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-014-a",
+        "choiceKey": "A",
+        "text": "Near Portland, Oregon (Willamette Stone)",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-014-b",
+        "choiceKey": "B",
+        "text": "Salem, Oregon",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-014-c",
+        "choiceKey": "C",
+        "text": "Near Eugene, Oregon",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-014-d",
+        "choiceKey": "D",
+        "text": "The Oregon-Washington border",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Near Portland.",
+        "The Willamette Meridian initial point is located on the summit of Willamette Stone, near Portland, Oregon. It controls all PLSS surveys in Oregon and Washington.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Near Portland."
+    },
+    "trapNote": "Near Portland."
+  },
+  {
+    "id": "OR1-015",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What are Oregon Donation Land Claims (DLCs)?",
+    "explanation": "Oregon DLCs are land grants issued under the Donation Land Act of 1850, allowing settlers to claim up to 320 acres (640 acres for married couples) in Oregon Territory. They predate the PLSS survey in many areas and are surveyed independently.",
+    "hint": "Federal land grants, 1850s.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-015-a",
+        "choiceKey": "A",
+        "text": "Federal land grants issued under the Donation Land Act of 1850",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-015-b",
+        "choiceKey": "B",
+        "text": "Tax-exempt parcels under Oregon law",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-015-c",
+        "choiceKey": "C",
+        "text": "State trust lands granted to counties",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-015-d",
+        "choiceKey": "D",
+        "text": "Homestead claims filed after 1900",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Federal land grants, 1850s.",
+        "Oregon DLCs are land grants issued under the Donation Land Act of 1850, allowing settlers to claim up to 320 acres (640 acres for married couples) in Oregon Territory. They predate the PLSS survey in many areas and are surveyed independently.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Federal land grants, 1850s."
+    },
+    "trapNote": "Federal land grants, 1850s."
+  },
+  {
+    "id": "OR1-016",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 4,
+    "type": "single",
+    "prompt": "In the BLM Manual 2009, what is the order of calls for restoring a lost GLO corner?",
+    "explanation": "The order is: (1) original monuments (found or proven), (2) collateral evidence including field notes and plats, (3) testimony of credible witnesses, (4) proportionate measurement. Original evidence always prevails.",
+    "hint": "Original monuments > field notes > testimony > proportion.",
+    "source": "BLM Manual 2009 §5-1",
+    "choices": [
+      {
+        "id": "or1-016-a",
+        "choiceKey": "A",
+        "text": "Original monuments, collateral evidence, testimony, proportionate measurement",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-016-b",
+        "choiceKey": "B",
+        "text": "Proportionate measurement, field notes, monuments, testimony",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-016-c",
+        "choiceKey": "C",
+        "text": "Testimony, field notes, monuments, proportionate measurement",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-016-d",
+        "choiceKey": "D",
+        "text": "Field notes, testimony, monuments, proportionate measurement",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009 §5-1",
+      "steps": [
+        "Original monuments > field notes > testimony > proportion.",
+        "The order is: (1) original monuments (found or proven), (2) collateral evidence including field notes and plats, (3) testimony of credible witnesses, (4) proportionate measurement. Original evidence always prevails.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Original monuments > field notes > testimony > proportion."
+    },
+    "trapNote": "Original monuments > field notes > testimony > proportion."
+  },
+  {
+    "id": "OR1-017",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A \"lost corner\" under BLM Manual 2009 is one that cannot be identified by:",
+    "explanation": "A lost corner has no remaining physical evidence of its original position and cannot be identified by any means short of rerunning the lines. If any acceptable evidence remains, the corner is \"obliterated,\" not \"lost.\"",
+    "hint": "No physical evidence whatsoever.",
+    "source": "BLM Manual 2009 §5-14",
+    "choices": [
+      {
+        "id": "or1-017-a",
+        "choiceKey": "A",
+        "text": "Any physical evidence of its original position",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-017-b",
+        "choiceKey": "B",
+        "text": "Witness trees alone",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-017-c",
+        "choiceKey": "C",
+        "text": "The original field notes",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-017-d",
+        "choiceKey": "D",
+        "text": "Adjacent property owners",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009 §5-14",
+      "steps": [
+        "No physical evidence whatsoever.",
+        "A lost corner has no remaining physical evidence of its original position and cannot be identified by any means short of rerunning the lines. If any acceptable evidence remains, the corner is \"obliterated,\" not \"lost.\"",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: No physical evidence whatsoever."
+    },
+    "trapNote": "No physical evidence whatsoever."
+  },
+  {
+    "id": "OR1-018",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Single proportionate measurement is used to restore which type of lost corner?",
+    "explanation": "Single proportionate measurement is used for corners on a line between two fixed points, such as quarter-section corners or closing corners on a range or township line.",
+    "hint": "A corner on a single line between two known endpoints.",
+    "source": "BLM Manual 2009 §5-23",
+    "choices": [
+      {
+        "id": "or1-018-a",
+        "choiceKey": "A",
+        "text": "Corners on a line between two fixed points (e.g., quarter-section corners)",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-018-b",
+        "choiceKey": "B",
+        "text": "Interior section corners controlled by four corners",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-018-c",
+        "choiceKey": "C",
+        "text": "Township corners at the intersection of multiple lines",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-018-d",
+        "choiceKey": "D",
+        "text": "All corners when original evidence is absent",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009 §5-23",
+      "steps": [
+        "A corner on a single line between two known endpoints.",
+        "Single proportionate measurement is used for corners on a line between two fixed points, such as quarter-section corners or closing corners on a range or township line.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: A corner on a single line between two known endpoints."
+    },
+    "trapNote": "A corner on a single line between two known endpoints."
+  },
+  {
+    "id": "OR1-019",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Double proportionate measurement is used to restore which type of corner?",
+    "explanation": "Double proportionate measurement is used for interior section corners that are on lines running in both N-S and E-W directions. It requires controlling corners in all four cardinal directions.",
+    "hint": "Corners at the intersection of two lines.",
+    "source": "BLM Manual 2009 §5-24",
+    "choices": [
+      {
+        "id": "or1-019-a",
+        "choiceKey": "A",
+        "text": "Interior corners controlled by corners in all four directions",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-019-b",
+        "choiceKey": "B",
+        "text": "Corner between two fixed points on a single line",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-019-c",
+        "choiceKey": "C",
+        "text": "Any lost corner near water",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-019-d",
+        "choiceKey": "D",
+        "text": "Township corners at state boundaries",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009 §5-24",
+      "steps": [
+        "Corners at the intersection of two lines.",
+        "Double proportionate measurement is used for interior section corners that are on lines running in both N-S and E-W directions. It requires controlling corners in all four cardinal directions.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Corners at the intersection of two lines."
+    },
+    "trapNote": "Corners at the intersection of two lines."
+  },
+  {
+    "id": "OR1-020",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "The aliquot part description \"NE¼ of Section 14\" contains approximately how many acres?",
+    "explanation": "A standard section is 640 acres. The NE¼ is 1/4 of that = 160 acres.",
+    "hint": "640 ÷ 4 = ?",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-020-a",
+        "choiceKey": "A",
+        "text": "160 acres",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-020-b",
+        "choiceKey": "B",
+        "text": "80 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-020-c",
+        "choiceKey": "C",
+        "text": "320 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-020-d",
+        "choiceKey": "D",
+        "text": "640 acres",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "640 ÷ 4 = ?",
+        "A standard section is 640 acres. The NE¼ is 1/4 of that = 160 acres.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 640 ÷ 4 = ?"
+    },
+    "trapNote": "640 ÷ 4 = ?"
+  },
+  {
+    "id": "OR1-021",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "A half-section corner lies on which line?",
+    "explanation": "A half-section corner (also called a quarter-section corner or \"QQ\" corner) lies on the line running between opposite quarter-section corners, dividing the section into north and south halves (or east and west halves).",
+    "hint": "Divides the section in half.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-021-a",
+        "choiceKey": "A",
+        "text": "The midline dividing the section into halves",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-021-b",
+        "choiceKey": "B",
+        "text": "The township exterior boundary",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-021-c",
+        "choiceKey": "C",
+        "text": "The range line",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-021-d",
+        "choiceKey": "D",
+        "text": "A correction line",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Divides the section in half.",
+        "A half-section corner (also called a quarter-section corner or \"QQ\" corner) lies on the line running between opposite quarter-section corners, dividing the section into north and south halves (or east and west halves).",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Divides the section in half."
+    },
+    "trapNote": "Divides the section in half."
+  },
+  {
+    "id": "OR1-022",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or1",
+    "syllabusItem": "or1",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Oregon Donation Land Claims were often surveyed with which numbering system?",
+    "explanation": "DLCs were assigned notification numbers (e.g., \"DLC No. 41\") and were surveyed with arbitrary reference points separate from the PLSS township-range system. They are referenced by claimant name, county, and notification number.",
+    "hint": "Separate numbering from PLSS.",
+    "source": "BLM Manual 2009",
+    "choices": [
+      {
+        "id": "or1-022-a",
+        "choiceKey": "A",
+        "text": "Notification numbers (e.g., DLC No. 41, claimant name, county)",
+        "isCorrect": true
+      },
+      {
+        "id": "or1-022-b",
+        "choiceKey": "B",
+        "text": "Section-township-range designations only",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-022-c",
+        "choiceKey": "C",
+        "text": "Sequential parcel numbers by county",
+        "isCorrect": false
+      },
+      {
+        "id": "or1-022-d",
+        "choiceKey": "D",
+        "text": "State lot numbers",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BLM Manual 2009",
+      "steps": [
+        "Separate numbering from PLSS.",
+        "DLCs were assigned notification numbers (e.g., \"DLC No. 41\") and were surveyed with arbitrary reference points separate from the PLSS township-range system. They are referenced by claimant name, county, and notification number.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Separate numbering from PLSS."
+    },
+    "trapNote": "Separate numbering from PLSS."
+  },
+  {
+    "id": "OR2-028",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 672.010, who is required to be a licensed Professional Land Surveyor in Oregon?",
+    "explanation": "ORS 672.010 requires a licensed PLS for any person who practices land surveying — determining boundaries, describing parcels of land, or performing surveys for public records — for compensation or public use.",
+    "hint": "Compensation or public use.",
+    "source": "ORS 672.010",
+    "choices": [
+      {
+        "id": "or2-028-a",
+        "choiceKey": "A",
+        "text": "Anyone who practices land surveying for compensation or public use",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-028-b",
+        "choiceKey": "B",
+        "text": "Only county surveyors",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-028-c",
+        "choiceKey": "C",
+        "text": "Only those who prepare plats",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-028-d",
+        "choiceKey": "D",
+        "text": "Engineers who perform incidental surveys",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 672.010",
+      "steps": [
+        "Compensation or public use.",
+        "ORS 672.010 requires a licensed PLS for any person who practices land surveying — determining boundaries, describing parcels of land, or performing surveys for public records — for compensation or public use.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Compensation or public use."
+    },
+    "trapNote": "Compensation or public use."
+  },
+  {
+    "id": "OR2-029",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ORS 209.250 requires a professional land surveyor to file a survey map when the surveyor:",
+    "explanation": "ORS 209.250 requires a PLS who establishes or reestablishes a boundary monument to submit a permanent map of the survey to the county surveyor. Public land survey corner work must also comply with ORS 209.070, 209.130, and 209.200.",
+    "hint": "Setting or restoring public land corners.",
+    "source": "ORS 209.155",
+    "citation": "ORS 209.250(1)",
+    "choices": [
+      {
+        "id": "or2-029-a",
+        "choiceKey": "A",
+        "text": "Establishes or reestablishes a boundary monument",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-029-b",
+        "choiceKey": "B",
+        "text": "Prepares any plat for recording",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-029-c",
+        "choiceKey": "C",
+        "text": "Performs construction staking only",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-029-d",
+        "choiceKey": "D",
+        "text": "Completes a topographic survey with no monuments",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.250(1)",
+      "steps": [
+        "Setting or restoring public land corners.",
+        "ORS 209.250 requires a PLS who establishes or reestablishes a boundary monument to submit a permanent map of the survey to the county surveyor. Public land survey corner work must also comply with ORS 209.070, 209.130, and 209.200.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Setting or restoring public land corners."
+    },
+    "trapNote": "Setting or restoring public land corners.",
+    "lookupAuthorityId": "ORS 209.250(1)"
+  },
+  {
+    "id": "OR2-030",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 209.250, how many days after establishing or reestablishing a boundary monument must the surveyor submit the permanent map?",
+    "explanation": "ORS 209.250(1) requires the permanent map to be submitted within 45 days. OAR 820-030-0060 starts that clock when the first monument is set.",
+    "hint": "Less than two months.",
+    "source": "ORS 209.155",
+    "citation": "ORS 209.250(1)",
+    "choices": [
+      {
+        "id": "or2-030-a",
+        "choiceKey": "A",
+        "text": "45 days",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-030-b",
+        "choiceKey": "B",
+        "text": "30 days",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-030-c",
+        "choiceKey": "C",
+        "text": "60 days",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-030-d",
+        "choiceKey": "D",
+        "text": "90 days",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.250(1)",
+      "steps": [
+        "Less than two months.",
+        "ORS 209.250(1) requires the permanent map to be submitted within 45 days. OAR 820-030-0060 starts that clock when the first monument is set.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Less than two months."
+    },
+    "trapNote": "Less than two months.",
+    "lookupAuthorityId": "ORS 209.250(1)"
+  },
+  {
+    "id": "OR2-031",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Under ORS 92.010, partitioning land means dividing land to create:",
+    "explanation": "ORS 92.010 defines partitioning land as dividing land to create not more than three parcels within a calendar year. Subdividing land creates four or more lots within a calendar year.",
+    "hint": "Two to three parcels.",
+    "source": "ORS 92.012",
+    "citation": "ORS 92.010(9)",
+    "choices": [
+      {
+        "id": "or2-031-a",
+        "choiceKey": "A",
+        "text": "Not more than three parcels within a calendar year",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-031-b",
+        "choiceKey": "B",
+        "text": "Four or more parcels",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-031-c",
+        "choiceKey": "C",
+        "text": "Any number of parcels over 5 acres each",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-031-d",
+        "choiceKey": "D",
+        "text": "Five or fewer parcels along a public road",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.010(9)",
+      "steps": [
+        "Two to three parcels.",
+        "ORS 92.010 defines partitioning land as dividing land to create not more than three parcels within a calendar year. Subdividing land creates four or more lots within a calendar year.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Two to three parcels."
+    },
+    "trapNote": "Two to three parcels.",
+    "lookupAuthorityId": "ORS 92.010(9)"
+  },
+  {
+    "id": "OR2-032",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Under ORS 92.044, a subdivision plat in Oregon must be submitted to which party before recording?",
+    "explanation": "Under ORS 92, a subdivision plat must be approved by the governing body (city or county planning authority) and filed with the county clerk/assessor after the surveyor certifies it.",
+    "hint": "City or county governing body first.",
+    "source": "ORS 92.044",
+    "choices": [
+      {
+        "id": "or2-032-a",
+        "choiceKey": "A",
+        "text": "The city or county governing body for approval",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-032-b",
+        "choiceKey": "B",
+        "text": "The Oregon State Board of Examiners directly",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-032-c",
+        "choiceKey": "C",
+        "text": "The Oregon Department of Transportation",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-032-d",
+        "choiceKey": "D",
+        "text": "The BLM district office",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.044",
+      "steps": [
+        "City or county governing body first.",
+        "Under ORS 92, a subdivision plat must be approved by the governing body (city or county planning authority) and filed with the county clerk/assessor after the surveyor certifies it.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: City or county governing body first."
+    },
+    "trapNote": "City or county governing body first."
+  },
+  {
+    "id": "OR2-033",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "OAR 820-005-0015 requires that a Professional Land Surveyor sign and seal:",
+    "explanation": "OAR 820-005-0015 requires a PLS to sign, date, and seal all documents (plats, survey maps, reports) that they are responsible for and that are intended for filing or public use.",
+    "hint": "Sign, date, and seal all documents for public use.",
+    "source": "OAR 820-005-0015",
+    "choices": [
+      {
+        "id": "or2-033-a",
+        "choiceKey": "A",
+        "text": "All documents prepared under their responsible charge that are for public use",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-033-b",
+        "choiceKey": "B",
+        "text": "Only final plats submitted for recording",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-033-c",
+        "choiceKey": "C",
+        "text": "Only corner records",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-033-d",
+        "choiceKey": "D",
+        "text": "Documents over 5 pages only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "OAR 820-005-0015",
+      "steps": [
+        "Sign, date, and seal all documents for public use.",
+        "OAR 820-005-0015 requires a PLS to sign, date, and seal all documents (plats, survey maps, reports) that they are responsible for and that are intended for filing or public use.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Sign, date, and seal all documents for public use."
+    },
+    "trapNote": "Sign, date, and seal all documents for public use."
+  },
+  {
+    "id": "OR2-034",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 672.060, the Oregon State Board of Examiners for Engineering and Land Surveying (OSBEELS) can revoke a surveyor's license for:",
+    "explanation": "OSBEELS can discipline or revoke a license for gross negligence, incompetence, dishonesty, fraud, violation of ORS Chapter 672, or conduct that endangers public safety.",
+    "hint": "Negligence, fraud, or public safety endangerment.",
+    "source": "ORS 672.060",
+    "choices": [
+      {
+        "id": "or2-034-a",
+        "choiceKey": "A",
+        "text": "Gross negligence, incompetence, fraud, or conduct endangering public safety",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-034-b",
+        "choiceKey": "B",
+        "text": "Late CE credit submission only",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-034-c",
+        "choiceKey": "C",
+        "text": "Any minor surveying error",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-034-d",
+        "choiceKey": "D",
+        "text": "Working in a county where not pre-approved",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 672.060",
+      "steps": [
+        "Negligence, fraud, or public safety endangerment.",
+        "OSBEELS can discipline or revoke a license for gross negligence, incompetence, dishonesty, fraud, violation of ORS Chapter 672, or conduct that endangers public safety.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Negligence, fraud, or public safety endangerment."
+    },
+    "trapNote": "Negligence, fraud, or public safety endangerment."
+  },
+  {
+    "id": "OR2-035",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "ORS 209.250 establishes the primary duty of the County Surveyor as:",
+    "explanation": "ORS 209.250 establishes that the County Surveyor must perpetuate public land survey corners, maintain survey records, and provide technical assistance within the county.",
+    "hint": "Perpetuate corners and maintain records.",
+    "source": "ORS 209.250",
+    "choices": [
+      {
+        "id": "or2-035-a",
+        "choiceKey": "A",
+        "text": "Perpetuate public land survey corners and maintain county survey records",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-035-b",
+        "choiceKey": "B",
+        "text": "Approve all private surveys before filing",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-035-c",
+        "choiceKey": "C",
+        "text": "Issue building permits for new construction",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-035-d",
+        "choiceKey": "D",
+        "text": "License all surveyors working in the county",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.250",
+      "steps": [
+        "Perpetuate corners and maintain records.",
+        "ORS 209.250 establishes that the County Surveyor must perpetuate public land survey corners, maintain survey records, and provide technical assistance within the county.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Perpetuate corners and maintain records."
+    },
+    "trapNote": "Perpetuate corners and maintain records."
+  },
+  {
+    "id": "OR2-036",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 105.162, which type of boundary is established by acquiescence between neighbors?",
+    "explanation": "Boundary by acquiescence is recognized in Oregon case law when adjoining owners mutually treat a line as the boundary over time. It is distinct from statutory adverse possession under ORS 105.620.",
+    "hint": "Mutual recognition without formal agreement.",
+    "source": "ORS 105.162",
+    "citation": "Oregon common law; ORS 105",
+    "choices": [
+      {
+        "id": "or2-036-a",
+        "choiceKey": "A",
+        "text": "A boundary established by mutual recognition and treatment over time",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-036-b",
+        "choiceKey": "B",
+        "text": "A boundary fixed only by court order",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-036-c",
+        "choiceKey": "C",
+        "text": "A boundary determined by GPS alone",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-036-d",
+        "choiceKey": "D",
+        "text": "A boundary set by county assessor records",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "Oregon common law; ORS 105",
+      "steps": [
+        "Mutual recognition without formal agreement.",
+        "Boundary by acquiescence is recognized in Oregon case law when adjoining owners mutually treat a line as the boundary over time. It is distinct from statutory adverse possession under ORS 105.620.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Mutual recognition without formal agreement."
+    },
+    "trapNote": "Mutual recognition without formal agreement.",
+    "lookupAuthorityId": "Oregon common law"
+  },
+  {
+    "id": "OR2-037",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ORS 672.002 defines \"land surveying\" to include all of the following EXCEPT:",
+    "explanation": "ORS 672.002 defines land surveying as determining the location of boundaries, preparing plats, and locating or describing real property. It does NOT include routine construction staking or engineering design.",
+    "hint": "Engineering design is excluded from the land surveying definition.",
+    "source": "ORS 672.002",
+    "choices": [
+      {
+        "id": "or2-037-a",
+        "choiceKey": "A",
+        "text": "Engineering design of structures on surveyed land",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-037-b",
+        "choiceKey": "B",
+        "text": "Determining boundaries of real property",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-037-c",
+        "choiceKey": "C",
+        "text": "Preparing plats for recording",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-037-d",
+        "choiceKey": "D",
+        "text": "Describing parcels of land",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 672.002",
+      "steps": [
+        "Engineering design is excluded from the land surveying definition.",
+        "ORS 672.002 defines land surveying as determining the location of boundaries, preparing plats, and locating or describing real property. It does NOT include routine construction staking or engineering design.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Engineering design is excluded from the land surveying definition."
+    },
+    "trapNote": "Engineering design is excluded from the land surveying definition."
+  },
+  {
+    "id": "OR2-038",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Under OAR 820, how many continuing education hours must an Oregon PLS complete per renewal cycle?",
+    "explanation": "Oregon PLSs must complete 30 PDH (Professional Development Hours) per two-year renewal cycle under OAR 820.",
+    "hint": "30 hours every two years.",
+    "source": "OAR 820",
+    "choices": [
+      {
+        "id": "or2-038-a",
+        "choiceKey": "A",
+        "text": "30 PDH per two-year renewal cycle",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-038-b",
+        "choiceKey": "B",
+        "text": "15 PDH per year",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-038-c",
+        "choiceKey": "C",
+        "text": "20 PDH per two-year cycle",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-038-d",
+        "choiceKey": "D",
+        "text": "40 PDH per two-year cycle",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "OAR 820",
+      "steps": [
+        "30 hours every two years.",
+        "Oregon PLSs must complete 30 PDH (Professional Development Hours) per two-year renewal cycle under OAR 820.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 30 hours every two years."
+    },
+    "trapNote": "30 hours every two years."
+  },
+  {
+    "id": "OR2-039",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ORS 92.060 requires that a subdivision plat include which minimum items?",
+    "explanation": "ORS 92.060 requires that a recorded subdivision plat include: the surveyor's certificate, dedication of public rights-of-way, bearing and distance of all boundaries, and approval signatures from the governing body.",
+    "hint": "Surveyor cert + dedication + boundaries + approvals.",
+    "source": "ORS 92.060",
+    "choices": [
+      {
+        "id": "or2-039-a",
+        "choiceKey": "A",
+        "text": "Surveyor's certificate, dedications, boundary bearings/distances, and governing body signatures",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-039-b",
+        "choiceKey": "B",
+        "text": "Only the surveyor seal and parcel areas",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-039-c",
+        "choiceKey": "C",
+        "text": "Topographic contours and building footprints",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-039-d",
+        "choiceKey": "D",
+        "text": "Flood zone designations only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.060",
+      "steps": [
+        "Surveyor cert + dedication + boundaries + approvals.",
+        "ORS 92.060 requires that a recorded subdivision plat include: the surveyor's certificate, dedication of public rights-of-way, bearing and distance of all boundaries, and approval signatures from the governing body.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Surveyor cert + dedication + boundaries + approvals."
+    },
+    "trapNote": "Surveyor cert + dedication + boundaries + approvals."
+  },
+  {
+    "id": "OR2-040",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under Oregon law, who has authority to resolve disputed boundaries between adjacent landowners when no court order exists?",
+    "explanation": "In Oregon, only a court of competent jurisdiction (circuit court) can legally resolve a disputed boundary. Surveyors establish the best evidence of the boundary but cannot adjudicate title disputes.",
+    "hint": "Courts resolve disputes; surveyors provide evidence.",
+    "source": "ORS 105",
+    "choices": [
+      {
+        "id": "or2-040-a",
+        "choiceKey": "A",
+        "text": "A court of competent jurisdiction",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-040-b",
+        "choiceKey": "B",
+        "text": "The County Surveyor",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-040-c",
+        "choiceKey": "C",
+        "text": "The Oregon Board of Examiners",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-040-d",
+        "choiceKey": "D",
+        "text": "Any licensed PLS by written agreement",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105",
+      "steps": [
+        "Courts resolve disputes; surveyors provide evidence.",
+        "In Oregon, only a court of competent jurisdiction (circuit court) can legally resolve a disputed boundary. Surveyors establish the best evidence of the boundary but cannot adjudicate title disputes.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Courts resolve disputes; surveyors provide evidence."
+    },
+    "trapNote": "Courts resolve disputes; surveyors provide evidence."
+  },
+  {
+    "id": "OR2-041",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "ORS 105.620 sets the minimum period of continuous, open, notorious, and hostile possession required for adverse possession in Oregon at:",
+    "explanation": "ORS 105.620 requires 10 years of continuous, open, notorious, exclusive, and hostile possession to establish a claim of adverse possession in Oregon.",
+    "hint": "10 years is Oregon's adverse possession period.",
+    "source": "ORS 105.620",
+    "choices": [
+      {
+        "id": "or2-041-a",
+        "choiceKey": "A",
+        "text": "10 years",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-041-b",
+        "choiceKey": "B",
+        "text": "5 years",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-041-c",
+        "choiceKey": "C",
+        "text": "20 years",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-041-d",
+        "choiceKey": "D",
+        "text": "7 years",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620",
+      "steps": [
+        "10 years is Oregon's adverse possession period.",
+        "ORS 105.620 requires 10 years of continuous, open, notorious, exclusive, and hostile possession to establish a claim of adverse possession in Oregon.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 10 years is Oregon's adverse possession period."
+    },
+    "trapNote": "10 years is Oregon's adverse possession period."
+  },
+  {
+    "id": "OR2-042",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ORS 92.090 establishes that streets and roads shown on a recorded subdivision plat are:",
+    "explanation": "Under ORS 92.090, dedication of streets shown on a recorded plat constitutes an offer of dedication to the public. Acceptance by the governing body is required to complete the dedication.",
+    "hint": "Offer of dedication; acceptance is still required.",
+    "source": "ORS 92.090",
+    "choices": [
+      {
+        "id": "or2-042-a",
+        "choiceKey": "A",
+        "text": "An offer of dedication to the public, requiring governing body acceptance",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-042-b",
+        "choiceKey": "B",
+        "text": "Automatically public right-of-way upon recording",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-042-c",
+        "choiceKey": "C",
+        "text": "Private roads unless separately deeded",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-042-d",
+        "choiceKey": "D",
+        "text": "County maintenance easements only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 92.090",
+      "steps": [
+        "Offer of dedication; acceptance is still required.",
+        "Under ORS 92.090, dedication of streets shown on a recorded plat constitutes an offer of dedication to the public. Acceptance by the governing body is required to complete the dedication.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Offer of dedication; acceptance is still required."
+    },
+    "trapNote": "Offer of dedication; acceptance is still required."
+  },
+  {
+    "id": "OR2-043",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Under ORS 672.025, an applicant for an Oregon PLS license must have at least how many years of surveying experience under a licensed PLS?",
+    "explanation": "ORS 672.025 requires a minimum of 4 years of progressive surveying experience under a licensed PLS before examination for licensure.",
+    "hint": "4 years under a PLS.",
+    "source": "ORS 672.025",
+    "choices": [
+      {
+        "id": "or2-043-a",
+        "choiceKey": "A",
+        "text": "4 years",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-043-b",
+        "choiceKey": "B",
+        "text": "2 years",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-043-c",
+        "choiceKey": "C",
+        "text": "6 years",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-043-d",
+        "choiceKey": "D",
+        "text": "8 years",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 672.025",
+      "steps": [
+        "4 years under a PLS.",
+        "ORS 672.025 requires a minimum of 4 years of progressive surveying experience under a licensed PLS before examination for licensure.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 4 years under a PLS."
+    },
+    "trapNote": "4 years under a PLS."
+  },
+  {
+    "id": "OR2-044",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Which ORS chapter governs the duties and powers of the Oregon State Board of Examiners for Engineering and Land Surveying?",
+    "explanation": "ORS Chapter 672 governs the licensure of engineers and land surveyors in Oregon, including the powers and duties of OSBEELS.",
+    "hint": "Chapter 672.",
+    "source": "ORS 672",
+    "choices": [
+      {
+        "id": "or2-044-a",
+        "choiceKey": "A",
+        "text": "ORS Chapter 672",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-044-b",
+        "choiceKey": "B",
+        "text": "ORS Chapter 92",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-044-c",
+        "choiceKey": "C",
+        "text": "ORS Chapter 209",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-044-d",
+        "choiceKey": "D",
+        "text": "ORS Chapter 105",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 672",
+      "steps": [
+        "Chapter 672.",
+        "ORS Chapter 672 governs the licensure of engineers and land surveyors in Oregon, including the powers and duties of OSBEELS.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Chapter 672."
+    },
+    "trapNote": "Chapter 672."
+  },
+  {
+    "id": "OR2-045",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or2",
+    "syllabusItem": "or2",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "ORS 209.076 requires that corner records filed with the County Surveyor contain:",
+    "explanation": "ORS 209.076 requires a corner record to include: the description of the monument found or set, ties to witness monuments, the method used to establish the position, and the PLS signature and seal.",
+    "hint": "Monument description, ties, method, PLS seal.",
+    "source": "ORS 209.076",
+    "choices": [
+      {
+        "id": "or2-045-a",
+        "choiceKey": "A",
+        "text": "Monument description, witness ties, method of establishment, and PLS seal",
+        "isCorrect": true
+      },
+      {
+        "id": "or2-045-b",
+        "choiceKey": "B",
+        "text": "Only the GPS coordinates and date",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-045-c",
+        "choiceKey": "C",
+        "text": "A full boundary survey plat",
+        "isCorrect": false
+      },
+      {
+        "id": "or2-045-d",
+        "choiceKey": "D",
+        "text": "Permission from the County Assessor",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 209.076",
+      "steps": [
+        "Monument description, ties, method, PLS seal.",
+        "ORS 209.076 requires a corner record to include: the description of the monument found or set, ties to witness monuments, the method used to establish the position, and the PLS signature and seal.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Monument description, ties, method, PLS seal."
+    },
+    "trapNote": "Monument description, ties, method, PLS seal."
+  },
+  {
+    "id": "OR3-011",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "In a metes and bounds legal description, \"metes\" refers to:",
+    "explanation": "In metes and bounds, \"metes\" refers to the measurements (bearing and distance) of each line. \"Bounds\" refers to the boundaries or monuments.",
+    "hint": "Measurements vs. monuments.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-011-a",
+        "choiceKey": "A",
+        "text": "Measurements — the bearing and distance of each line",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-011-b",
+        "choiceKey": "B",
+        "text": "The monuments marking boundaries",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-011-c",
+        "choiceKey": "C",
+        "text": "Area calculations",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-011-d",
+        "choiceKey": "D",
+        "text": "The legal reference to the recorded plat",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Measurements vs. monuments.",
+        "In metes and bounds, \"metes\" refers to the measurements (bearing and distance) of each line. \"Bounds\" refers to the boundaries or monuments.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Measurements vs. monuments."
+    },
+    "trapNote": "Measurements vs. monuments."
+  },
+  {
+    "id": "OR3-012",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A legal description that begins \"commencing at the NW corner of Section 14\" and then states \"thence N 88°30'E, 330 feet to the True Point of Beginning\" uses what type of language?",
+    "explanation": "This uses a Point of Commencement (POC) to locate the True Point of Beginning (TPOB). The POC is a known reference point; the description then defines the course to the TPOB where the actual parcel boundary begins.",
+    "hint": "POC is a starting reference; TPOB is where the boundary begins.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-012-a",
+        "choiceKey": "A",
+        "text": "A Point of Commencement leading to the True Point of Beginning",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-012-b",
+        "choiceKey": "B",
+        "text": "A bearing and distance description starting from a GLO corner",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-012-c",
+        "choiceKey": "C",
+        "text": "An aliquot part description",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-012-d",
+        "choiceKey": "D",
+        "text": "A DLC reference description",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "POC is a starting reference; TPOB is where the boundary begins.",
+        "This uses a Point of Commencement (POC) to locate the True Point of Beginning (TPOB). The POC is a known reference point; the description then defines the course to the TPOB where the actual parcel boundary begins.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: POC is a starting reference; TPOB is where the boundary begins."
+    },
+    "trapNote": "POC is a starting reference; TPOB is where the boundary begins."
+  },
+  {
+    "id": "OR3-013",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "fill",
+    "prompt": "A parcel description with 4 courses must return to the Point of Beginning to be considered ___________. This is verified by computing the departure and latitude sums.",
+    "explanation": "A closed legal description must have a mathematical closure — the sum of departures (E-W components) and latitudes (N-S components) must equal zero. This confirms the description closes on itself.",
+    "hint": "The description must close back to its starting point.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-013-a",
+        "choiceKey": "Ans",
+        "text": "closed",
+        "isCorrect": true
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "The description must close back to its starting point.",
+        "A closed legal description must have a mathematical closure — the sum of departures (E-W components) and latitudes (N-S components) must equal zero. This confirms the description closes on itself.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The description must close back to its starting point."
+    },
+    "trapNote": "The description must close back to its starting point."
+  },
+  {
+    "id": "OR3-014",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "In an aliquot part description \"S½ of the NE¼ of Section 22, T.4S., R.3W., Willamette Meridian,\" how many acres does this describe?",
+    "explanation": "NE¼ of a section = 160 acres. S½ of that = 80 acres.",
+    "hint": "160 ÷ 2 = ?",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-014-a",
+        "choiceKey": "A",
+        "text": "80 acres",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-014-b",
+        "choiceKey": "B",
+        "text": "40 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-014-c",
+        "choiceKey": "C",
+        "text": "160 acres",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-014-d",
+        "choiceKey": "D",
+        "text": "320 acres",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "160 ÷ 2 = ?",
+        "NE¼ of a section = 160 acres. S½ of that = 80 acres.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 160 ÷ 2 = ?"
+    },
+    "trapNote": "160 ÷ 2 = ?"
+  },
+  {
+    "id": "OR3-015",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "When describing a circular curve in a legal description, the minimum elements typically included are:",
+    "explanation": "A circular curve requires: the radius, the delta angle (central angle), the chord bearing and length, and the arc length. Some descriptions also add the tangent length. At minimum, radius + delta + arc or chord are needed.",
+    "hint": "Radius, delta, arc length, and chord.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-015-a",
+        "choiceKey": "A",
+        "text": "Radius, central angle, arc length, and chord bearing and length",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-015-b",
+        "choiceKey": "B",
+        "text": "Only the chord bearing and distance",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-015-c",
+        "choiceKey": "C",
+        "text": "Only the arc length and radius",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-015-d",
+        "choiceKey": "D",
+        "text": "The midpoint coordinate and tangent direction only",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Radius, delta, arc length, and chord.",
+        "A circular curve requires: the radius, the delta angle (central angle), the chord bearing and length, and the arc length. Some descriptions also add the tangent length. At minimum, radius + delta + arc or chord are needed.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Radius, delta, arc length, and chord."
+    },
+    "trapNote": "Radius, delta, arc length, and chord."
+  },
+  {
+    "id": "OR3-016",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "A DLC reference legal description typically identifies a parcel by:",
+    "explanation": "DLC parcels are identified by the claimant's name, the notification number, the county, and the quarter-section of the DLC. Because DLCs predate PLSS, they are referenced independently from the township-range system.",
+    "hint": "Claimant name and notification number.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-016-a",
+        "choiceKey": "A",
+        "text": "Claimant's name, notification number, county, and position within the DLC",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-016-b",
+        "choiceKey": "B",
+        "text": "Section-township-range only",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-016-c",
+        "choiceKey": "C",
+        "text": "County assessor map number only",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-016-d",
+        "choiceKey": "D",
+        "text": "Lot and block from a recorded plat",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Claimant name and notification number.",
+        "DLC parcels are identified by the claimant's name, the notification number, the county, and the quarter-section of the DLC. Because DLCs predate PLSS, they are referenced independently from the township-range system.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Claimant name and notification number."
+    },
+    "trapNote": "Claimant name and notification number."
+  },
+  {
+    "id": "OR3-017",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Which statement best describes the \"caption\" portion of a legal description?",
+    "explanation": "The caption identifies the state, county, township, range, section, and principal meridian — it locates the parcel within the public record framework before the detailed description begins.",
+    "hint": "Identifies the geographic location in the public framework.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-017-a",
+        "choiceKey": "A",
+        "text": "Identifies state, county, T-R-S, and principal meridian — the geographic framework",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-017-b",
+        "choiceKey": "B",
+        "text": "Lists the area in acres or square feet",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-017-c",
+        "choiceKey": "C",
+        "text": "Defines the metes and bounds courses",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-017-d",
+        "choiceKey": "D",
+        "text": "States the grantor and grantee names",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Identifies the geographic location in the public framework.",
+        "The caption identifies the state, county, township, range, section, and principal meridian — it locates the parcel within the public record framework before the detailed description begins.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Identifies the geographic location in the public framework."
+    },
+    "trapNote": "Identifies the geographic location in the public framework."
+  },
+  {
+    "id": "OR3-018",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "If a legal description calls for \"more or less\" after an area figure, this language indicates:",
+    "explanation": "\"More or less\" is a qualifier indicating the area is approximate. The actual boundary is controlled by the metes and bounds or other calls — not the area stated. Courts give more weight to bearing/distance calls than to area.",
+    "hint": "Area is approximate; the boundary calls control.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-018-a",
+        "choiceKey": "A",
+        "text": "The area is approximate; boundary calls and monuments control",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-018-b",
+        "choiceKey": "B",
+        "text": "The parcel area is guaranteed by the county assessor",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-018-c",
+        "choiceKey": "C",
+        "text": "The description is legally invalid",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-018-d",
+        "choiceKey": "D",
+        "text": "The area takes priority over boundary calls",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Area is approximate; the boundary calls control.",
+        "\"More or less\" is a qualifier indicating the area is approximate. The actual boundary is controlled by the metes and bounds or other calls — not the area stated. Courts give more weight to bearing/distance calls than to area.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Area is approximate; the boundary calls control."
+    },
+    "trapNote": "Area is approximate; the boundary calls control."
+  },
+  {
+    "id": "OR3-019",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "In a legal description, a \"call for adjoiners\" means the boundary is defined by:",
+    "explanation": "A call for adjoiners defines a boundary line as coinciding with the boundary of an adjacent parcel (e.g., \"along the easterly line of the Smith Tract\"). Adjoiners outrank bearing/distance calls in the hierarchy of calls.",
+    "hint": "The adjacent parcel's boundary controls the line.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-019-a",
+        "choiceKey": "A",
+        "text": "The boundary of an adjacent parcel or ownership",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-019-b",
+        "choiceKey": "B",
+        "text": "A deed recorded in the same year",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-019-c",
+        "choiceKey": "C",
+        "text": "A calculated bearing from COGO",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-019-d",
+        "choiceKey": "D",
+        "text": "The centerline of a public road",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "The adjacent parcel's boundary controls the line.",
+        "A call for adjoiners defines a boundary line as coinciding with the boundary of an adjacent parcel (e.g., \"along the easterly line of the Smith Tract\"). Adjoiners outrank bearing/distance calls in the hierarchy of calls.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: The adjacent parcel's boundary controls the line."
+    },
+    "trapNote": "The adjacent parcel's boundary controls the line."
+  },
+  {
+    "id": "OR3-020",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or3",
+    "syllabusItem": "or3",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "The hierarchy of calls in a legal description, from highest to lowest priority, typically is:",
+    "explanation": "The standard hierarchy is: (1) Natural monuments (rivers, ridgelines), (2) Artificial monuments (iron pipes, set stones), (3) Adjoiners, (4) Bearings and distances, (5) Area or quantity. Natural monuments carry the most weight.",
+    "hint": "Natural > Artificial > Adjoiners > B&D > Area.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or3-020-a",
+        "choiceKey": "A",
+        "text": "Natural monuments, artificial monuments, adjoiners, bearings/distances, area",
+        "isCorrect": true
+      },
+      {
+        "id": "or3-020-b",
+        "choiceKey": "B",
+        "text": "Area, bearings/distances, adjoiners, monuments",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-020-c",
+        "choiceKey": "C",
+        "text": "Bearings/distances, monuments, adjoiners, area",
+        "isCorrect": false
+      },
+      {
+        "id": "or3-020-d",
+        "choiceKey": "D",
+        "text": "Adjoiners, area, monuments, bearings/distances",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Natural > Artificial > Adjoiners > B&D > Area.",
+        "The standard hierarchy is: (1) Natural monuments (rivers, ridgelines), (2) Artificial monuments (iron pipes, set stones), (3) Adjoiners, (4) Bearings and distances, (5) Area or quantity. Natural monuments carry the most weight.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Natural > Artificial > Adjoiners > B&D > Area."
+    },
+    "trapNote": "Natural > Artificial > Adjoiners > B&D > Area."
+  },
+  {
+    "id": "OR4-013",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "For prescriptive easement in Oregon, the use must be:",
+    "explanation": "A prescriptive easement in Oregon requires open, notorious, continuous, hostile (without permission), and adverse use for the statutory period (10 years). Unlike adverse possession, no exclusivity is required.",
+    "hint": "Open, notorious, continuous, hostile — no exclusivity needed.",
+    "source": "ORS 105",
+    "choices": [
+      {
+        "id": "or4-013-a",
+        "choiceKey": "A",
+        "text": "Open, notorious, continuous, hostile (without permission) for 10 years",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-013-b",
+        "choiceKey": "B",
+        "text": "Exclusive, notorious, hostile for 5 years",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-013-c",
+        "choiceKey": "C",
+        "text": "With the owner's permission for 20 years",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-013-d",
+        "choiceKey": "D",
+        "text": "Exclusively documented by a surveyor",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105",
+      "steps": [
+        "Open, notorious, continuous, hostile — no exclusivity needed.",
+        "A prescriptive easement in Oregon requires open, notorious, continuous, hostile (without permission), and adverse use for the statutory period (10 years). Unlike adverse possession, no exclusivity is required.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Open, notorious, continuous, hostile — no exclusivity needed."
+    },
+    "trapNote": "Open, notorious, continuous, hostile — no exclusivity needed."
+  },
+  {
+    "id": "OR4-014",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What is the legal effect of \"avulsion\" on a boundary line formed by a stream?",
+    "explanation": "Avulsion is the sudden and perceptible change of a watercourse. Unlike accretion (which moves the boundary), avulsion does NOT move the boundary — the original thread of the stream remains the boundary, even if the stream has moved to a new channel.",
+    "hint": "Sudden change = boundary stays.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or4-014-a",
+        "choiceKey": "A",
+        "text": "The boundary stays at the original stream location — it does NOT follow the new channel",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-014-b",
+        "choiceKey": "B",
+        "text": "The boundary moves to the new channel immediately",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-014-c",
+        "choiceKey": "C",
+        "text": "The county must reset the boundary by survey",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-014-d",
+        "choiceKey": "D",
+        "text": "The boundary is split between old and new channels",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Sudden change = boundary stays.",
+        "Avulsion is the sudden and perceptible change of a watercourse. Unlike accretion (which moves the boundary), avulsion does NOT move the boundary — the original thread of the stream remains the boundary, even if the stream has moved to a new channel.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Sudden change = boundary stays."
+    },
+    "trapNote": "Sudden change = boundary stays."
+  },
+  {
+    "id": "OR4-015",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What is the legal effect of \"accretion\" on a boundary line along a navigable river?",
+    "explanation": "Accretion is the gradual and imperceptible buildup of soil along a riverbank. For non-tidal navigable waters, the riparian owner gains title to the accreted land, and the boundary moves with the water.",
+    "hint": "Gradual buildup = boundary moves with it.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or4-015-a",
+        "choiceKey": "A",
+        "text": "The boundary moves gradually with the water — the riparian owner gains the new land",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-015-b",
+        "choiceKey": "B",
+        "text": "The boundary stays fixed regardless of deposition",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-015-c",
+        "choiceKey": "C",
+        "text": "The state takes ownership of all accreted land",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-015-d",
+        "choiceKey": "D",
+        "text": "The BLM must resurvey to account for the change",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Gradual buildup = boundary moves with it.",
+        "Accretion is the gradual and imperceptible buildup of soil along a riverbank. For non-tidal navigable waters, the riparian owner gains title to the accreted land, and the boundary moves with the water.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Gradual buildup = boundary moves with it."
+    },
+    "trapNote": "Gradual buildup = boundary moves with it."
+  },
+  {
+    "id": "OR4-016",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Under ORS 105.620, for an adverse possession claim to succeed, the claimant's possession must include which element NOT required for prescriptive easement?",
+    "explanation": "Adverse possession requires exclusivity — the claimant must possess the land to the exclusion of the true owner and the public. Prescriptive easement does NOT require exclusivity.",
+    "hint": "Exclusivity is unique to adverse possession.",
+    "source": "ORS 105.620",
+    "choices": [
+      {
+        "id": "or4-016-a",
+        "choiceKey": "A",
+        "text": "Exclusivity",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-016-b",
+        "choiceKey": "B",
+        "text": "Hostility",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-016-c",
+        "choiceKey": "C",
+        "text": "Continuity",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-016-d",
+        "choiceKey": "D",
+        "text": "Openness",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620",
+      "steps": [
+        "Exclusivity is unique to adverse possession.",
+        "Adverse possession requires exclusivity — the claimant must possess the land to the exclusion of the true owner and the public. Prescriptive easement does NOT require exclusivity.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Exclusivity is unique to adverse possession."
+    },
+    "trapNote": "Exclusivity is unique to adverse possession."
+  },
+  {
+    "id": "OR4-017",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "Boundary by agreement (agreed boundary doctrine) in Oregon requires:",
+    "explanation": "The agreed boundary doctrine applies when: (1) the true boundary is uncertain, (2) both parties agree to fix a boundary line, and (3) they recognize and treat that line as the true boundary. The agreement may be oral.",
+    "hint": "Uncertainty + mutual agreement + recognition.",
+    "source": "ORS 105",
+    "choices": [
+      {
+        "id": "or4-017-a",
+        "choiceKey": "A",
+        "text": "Uncertainty of true boundary, mutual agreement, and subsequent recognition of the line",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-017-b",
+        "choiceKey": "B",
+        "text": "A recorded deed and survey",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-017-c",
+        "choiceKey": "C",
+        "text": "Court approval and 10-year use",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-017-d",
+        "choiceKey": "D",
+        "text": "County Surveyor certification",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105",
+      "steps": [
+        "Uncertainty + mutual agreement + recognition.",
+        "The agreed boundary doctrine applies when: (1) the true boundary is uncertain, (2) both parties agree to fix a boundary line, and (3) they recognize and treat that line as the true boundary. The agreement may be oral.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Uncertainty + mutual agreement + recognition."
+    },
+    "trapNote": "Uncertainty + mutual agreement + recognition."
+  },
+  {
+    "id": "OR4-018",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "\"Reliction\" occurs when:",
+    "explanation": "Reliction (also called dereliction) occurs when water recedes permanently, exposing new dry land. The newly exposed land generally goes to the adjacent riparian owner, similar to accretion.",
+    "hint": "Water recedes, exposing new dry land.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or4-018-a",
+        "choiceKey": "A",
+        "text": "Water permanently recedes, exposing new land that accrues to the riparian owner",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-018-b",
+        "choiceKey": "B",
+        "text": "Water suddenly floods adjacent land permanently",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-018-c",
+        "choiceKey": "C",
+        "text": "A road easement lapses due to non-use",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-018-d",
+        "choiceKey": "D",
+        "text": "An adverse possession claim is abandoned",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Water recedes, exposing new dry land.",
+        "Reliction (also called dereliction) occurs when water recedes permanently, exposing new dry land. The newly exposed land generally goes to the adjacent riparian owner, similar to accretion.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Water recedes, exposing new dry land."
+    },
+    "trapNote": "Water recedes, exposing new dry land."
+  },
+  {
+    "id": "OR4-019",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The doctrine of \"estoppel\" applied to boundary law means:",
+    "explanation": "Estoppel in boundary law prevents a party from asserting a position contrary to one they previously represented to another party who relied on that representation to their detriment. A landowner who represented a boundary location cannot later dispute it.",
+    "hint": "Can't contradict what you previously represented.",
+    "source": "BoundaryLab Core",
+    "choices": [
+      {
+        "id": "or4-019-a",
+        "choiceKey": "A",
+        "text": "A party cannot deny a boundary they previously represented, if another party relied on it",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-019-b",
+        "choiceKey": "B",
+        "text": "The court can stop a survey from proceeding",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-019-c",
+        "choiceKey": "C",
+        "text": "Adverse possession cannot proceed while a survey is ongoing",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-019-d",
+        "choiceKey": "D",
+        "text": "An easement is extinguished after 10 years of non-use",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "BoundaryLab Core",
+      "steps": [
+        "Can't contradict what you previously represented.",
+        "Estoppel in boundary law prevents a party from asserting a position contrary to one they previously represented to another party who relied on that representation to their detriment. A landowner who represented a boundary location cannot later dispute it.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Can't contradict what you previously represented."
+    },
+    "trapNote": "Can't contradict what you previously represented."
+  },
+  {
+    "id": "OR4-020",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "If a fence has been maintained on a location different from the surveyed boundary for over 10 years, Oregon courts may recognize this as:",
+    "explanation": "A fence maintained in a location different from the title boundary, recognized by both parties as the boundary for 10+ years, may establish a boundary by acquiescence or practical location in Oregon courts.",
+    "hint": "Long-standing fence + mutual recognition = possible boundary by acquiescence.",
+    "source": "ORS 105.162",
+    "choices": [
+      {
+        "id": "or4-020-a",
+        "choiceKey": "A",
+        "text": "A boundary by acquiescence or practical location",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-020-b",
+        "choiceKey": "B",
+        "text": "A trespass that must be immediately corrected",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-020-c",
+        "choiceKey": "C",
+        "text": "An implied easement only, not a boundary",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-020-d",
+        "choiceKey": "D",
+        "text": "Irrelevant to the legal boundary",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.162",
+      "steps": [
+        "Long-standing fence + mutual recognition = possible boundary by acquiescence.",
+        "A fence maintained in a location different from the title boundary, recognized by both parties as the boundary for 10+ years, may establish a boundary by acquiescence or practical location in Oregon courts.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Long-standing fence + mutual recognition = possible boundary by acquiescence."
+    },
+    "trapNote": "Long-standing fence + mutual recognition = possible boundary by acquiescence."
+  },
+  {
+    "id": "OR4-021",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or4",
+    "syllabusItem": "or4",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "In Oregon, which act was a significant 2007 legislative change that altered adverse possession claims by requiring claimants to have a \"good faith belief\" they own the land?",
+    "explanation": "Oregon HB 2971 (2007), codified at ORS 105.620, added the requirement that an adverse possession claimant must have had an honest, good faith belief that they owned the property — eliminating \"intentional trespass\" adverse possession claims.",
+    "hint": "HB 2971 / 2007 — good faith belief required.",
+    "source": "ORS 105.620",
+    "choices": [
+      {
+        "id": "or4-021-a",
+        "choiceKey": "A",
+        "text": "ORS 105.620 (as amended by HB 2971, 2007) — requires good faith belief of ownership",
+        "isCorrect": true
+      },
+      {
+        "id": "or4-021-b",
+        "choiceKey": "B",
+        "text": "ORS 672 — surveyor licensing law",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-021-c",
+        "choiceKey": "C",
+        "text": "ORS 92 — subdivision plat law",
+        "isCorrect": false
+      },
+      {
+        "id": "or4-021-d",
+        "choiceKey": "D",
+        "text": "ORS 209 — county surveyor duties",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "ORS 105.620",
+      "steps": [
+        "HB 2971 / 2007 — good faith belief required.",
+        "Oregon HB 2971 (2007), codified at ORS 105.620, added the requirement that an adverse possession claimant must have had an honest, good faith belief that they owned the property — eliminating \"intentional trespass\" adverse possession claims.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: HB 2971 / 2007 — good faith belief required."
+    },
+    "trapNote": "HB 2971 / 2007 — good faith belief required."
+  },
+  {
+    "id": "OR5-011",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The Oregon Coordinate Reference System (OCRS) was designed to limit maximum scale distortion per zone to approximately:",
+    "explanation": "OCRS was designed with small zones to limit scale distortion to 1:50,000 or less (20 ppm), making it more practical for local surveys than the statewide Oregon Lambert projection.",
+    "hint": "1:50,000 (20 ppm) maximum distortion.",
+    "source": "OCRS Technical Guide",
+    "choices": [
+      {
+        "id": "or5-011-a",
+        "choiceKey": "A",
+        "text": "1:50,000 (approximately 20 ppm)",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-011-b",
+        "choiceKey": "B",
+        "text": "1:10,000 (approximately 100 ppm)",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-011-c",
+        "choiceKey": "C",
+        "text": "1:100,000 (approximately 10 ppm)",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-011-d",
+        "choiceKey": "D",
+        "text": "1:500 (2,000 ppm)",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "OCRS Technical Guide",
+      "steps": [
+        "1:50,000 (20 ppm) maximum distortion.",
+        "OCRS was designed with small zones to limit scale distortion to 1:50,000 or less (20 ppm), making it more practical for local surveys than the statewide Oregon Lambert projection.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: 1:50,000 (20 ppm) maximum distortion."
+    },
+    "trapNote": "1:50,000 (20 ppm) maximum distortion."
+  },
+  {
+    "id": "OR5-012",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "NAVD 88 is the current national vertical datum for the United States. What does it stand for?",
+    "explanation": "NAVD 88 stands for North American Vertical Datum of 1988. It replaced NGVD 29 and is referenced to a tidal benchmark in Rimouski, Quebec.",
+    "hint": "North American Vertical Datum, 1988.",
+    "source": "NOAA/NGS",
+    "choices": [
+      {
+        "id": "or5-012-a",
+        "choiceKey": "A",
+        "text": "North American Vertical Datum of 1988",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-012-b",
+        "choiceKey": "B",
+        "text": "National Average Vertical Datum 1988",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-012-c",
+        "choiceKey": "C",
+        "text": "North American Vertical Distribution 1988",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-012-d",
+        "choiceKey": "D",
+        "text": "Natural Adjustment for Vertical Differences 88",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NOAA/NGS",
+      "steps": [
+        "North American Vertical Datum, 1988.",
+        "NAVD 88 stands for North American Vertical Datum of 1988. It replaced NGVD 29 and is referenced to a tidal benchmark in Rimouski, Quebec.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: North American Vertical Datum, 1988."
+    },
+    "trapNote": "North American Vertical Datum, 1988."
+  },
+  {
+    "id": "OR5-013",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What is the difference between \"ellipsoidal height\" (h) and \"orthometric height\" (H)?",
+    "explanation": "Ellipsoidal height (h) is the geometric height above the reference ellipsoid (WGS84 or GRS80), measured along the ellipsoid normal. Orthometric height (H) is the height above the geoid (mean sea level). The relationship is: H = h − N, where N is the geoid undulation.",
+    "hint": "h = ellipsoid, H = geoid (sea level). H = h − N.",
+    "source": "NGS",
+    "choices": [
+      {
+        "id": "or5-013-a",
+        "choiceKey": "A",
+        "text": "h is above the ellipsoid; H is above the geoid (sea level). H = h − N.",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-013-b",
+        "choiceKey": "B",
+        "text": "h and H are the same unless in mountainous terrain",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-013-c",
+        "choiceKey": "C",
+        "text": "H is above the ellipsoid; h is above the geoid",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-013-d",
+        "choiceKey": "D",
+        "text": "Both are referenced to mean sea level",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NGS",
+      "steps": [
+        "h = ellipsoid, H = geoid (sea level). H = h − N.",
+        "Ellipsoidal height (h) is the geometric height above the reference ellipsoid (WGS84 or GRS80), measured along the ellipsoid normal. Orthometric height (H) is the height above the geoid (mean sea level). The relationship is: H = h − N, where N is the geoid undulation.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: h = ellipsoid, H = geoid (sea level). H = h − N."
+    },
+    "trapNote": "h = ellipsoid, H = geoid (sea level). H = h − N."
+  },
+  {
+    "id": "OR5-014",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "The Oregon Lambert Coordinate System uses which projection?",
+    "explanation": "The Oregon Lambert Coordinate System uses a Lambert Conformal Conic projection. It is a single-zone system covering all of Oregon, suitable for statewide GIS but with higher distortion than SPCS or OCRS zones.",
+    "hint": "Lambert Conformal Conic — one zone for all Oregon.",
+    "source": "OCRS",
+    "choices": [
+      {
+        "id": "or5-014-a",
+        "choiceKey": "A",
+        "text": "Lambert Conformal Conic",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-014-b",
+        "choiceKey": "B",
+        "text": "Transverse Mercator",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-014-c",
+        "choiceKey": "C",
+        "text": "Universal Transverse Mercator (UTM)",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-014-d",
+        "choiceKey": "D",
+        "text": "Oblique Mercator",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "OCRS",
+      "steps": [
+        "Lambert Conformal Conic — one zone for all Oregon.",
+        "The Oregon Lambert Coordinate System uses a Lambert Conformal Conic projection. It is a single-zone system covering all of Oregon, suitable for statewide GIS but with higher distortion than SPCS or OCRS zones.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Lambert Conformal Conic — one zone for all Oregon."
+    },
+    "trapNote": "Lambert Conformal Conic — one zone for all Oregon."
+  },
+  {
+    "id": "OR5-015",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "NAD 83 was adopted in the United States to replace NAD 27. The primary improvement of NAD 83 over NAD 27 is:",
+    "explanation": "NAD 83 uses the GRS80 ellipsoid, which is geocentric (Earth-centered), making it more accurate globally and compatible with GNSS (GPS). NAD 27 used the Clarke 1866 ellipsoid, referenced to a station in Kansas.",
+    "hint": "GRS80 ellipsoid; geocentric; GPS compatible.",
+    "source": "NGS",
+    "choices": [
+      {
+        "id": "or5-015-a",
+        "choiceKey": "A",
+        "text": "Uses the geocentric GRS80 ellipsoid, compatible with GPS/GNSS",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-015-b",
+        "choiceKey": "B",
+        "text": "Is referenced to mean sea level rather than the ellipsoid",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-015-c",
+        "choiceKey": "C",
+        "text": "Is only valid in Oregon and Washington",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-015-d",
+        "choiceKey": "D",
+        "text": "Has a smaller ellipsoid suitable for mountainous areas",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NGS",
+      "steps": [
+        "GRS80 ellipsoid; geocentric; GPS compatible.",
+        "NAD 83 uses the GRS80 ellipsoid, which is geocentric (Earth-centered), making it more accurate globally and compatible with GNSS (GPS). NAD 27 used the Clarke 1866 ellipsoid, referenced to a station in Kansas.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: GRS80 ellipsoid; geocentric; GPS compatible."
+    },
+    "trapNote": "GRS80 ellipsoid; geocentric; GPS compatible."
+  },
+  {
+    "id": "OR5-016",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "Oregon's State Plane Coordinate System has how many zones?",
+    "explanation": "Oregon has two State Plane Coordinate System zones: Oregon North and Oregon South. Both use the Lambert Conformal Conic projection.",
+    "hint": "Two zones: North and South.",
+    "source": "NGS/OCRS",
+    "choices": [
+      {
+        "id": "or5-016-a",
+        "choiceKey": "A",
+        "text": "2 (Oregon North and Oregon South)",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-016-b",
+        "choiceKey": "B",
+        "text": "1 (single statewide zone)",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-016-c",
+        "choiceKey": "C",
+        "text": "3 (North, Central, South)",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-016-d",
+        "choiceKey": "D",
+        "text": "5 (one per geographic region)",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NGS/OCRS",
+      "steps": [
+        "Two zones: North and South.",
+        "Oregon has two State Plane Coordinate System zones: Oregon North and Oregon South. Both use the Lambert Conformal Conic projection.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Two zones: North and South."
+    },
+    "trapNote": "Two zones: North and South."
+  },
+  {
+    "id": "OR5-017",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "The geoid undulation (N) in Oregon ranges roughly from:",
+    "explanation": "In Oregon, geoid undulations (N) range approximately from −22 meters to −30 meters (roughly −72 to −98 feet below the ellipsoid). This means orthometric heights are significantly greater than ellipsoidal heights in Oregon.",
+    "hint": "Negative values; about −25 meters in Oregon.",
+    "source": "GEOID18/NGS",
+    "choices": [
+      {
+        "id": "or5-017-a",
+        "choiceKey": "A",
+        "text": "−22 to −30 meters (the geoid is below the ellipsoid)",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-017-b",
+        "choiceKey": "B",
+        "text": "+10 to +20 meters",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-017-c",
+        "choiceKey": "C",
+        "text": "0 to −5 meters",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-017-d",
+        "choiceKey": "D",
+        "text": "−100 to −150 meters",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "GEOID18/NGS",
+      "steps": [
+        "Negative values; about −25 meters in Oregon.",
+        "In Oregon, geoid undulations (N) range approximately from −22 meters to −30 meters (roughly −72 to −98 feet below the ellipsoid). This means orthometric heights are significantly greater than ellipsoidal heights in Oregon.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Negative values; about −25 meters in Oregon."
+    },
+    "trapNote": "Negative values; about −25 meters in Oregon."
+  },
+  {
+    "id": "OR5-018",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 2,
+    "type": "single",
+    "prompt": "What does \"PDOP\" mean in GPS/GNSS survey context?",
+    "explanation": "PDOP stands for Position Dilution of Precision. It is a measure of satellite geometry quality — a lower PDOP (ideally <4) means better satellite geometry and more accurate positioning.",
+    "hint": "Lower is better. Satellite geometry quality.",
+    "source": "NGS/GPS",
+    "choices": [
+      {
+        "id": "or5-018-a",
+        "choiceKey": "A",
+        "text": "Position Dilution of Precision — a measure of satellite geometry quality",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-018-b",
+        "choiceKey": "B",
+        "text": "Precision Data Output Point",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-018-c",
+        "choiceKey": "C",
+        "text": "Periodic Data Output Protocol",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-018-d",
+        "choiceKey": "D",
+        "text": "Projected Distance Over Projection",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NGS/GPS",
+      "steps": [
+        "Lower is better. Satellite geometry quality.",
+        "PDOP stands for Position Dilution of Precision. It is a measure of satellite geometry quality — a lower PDOP (ideally <4) means better satellite geometry and more accurate positioning.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Lower is better. Satellite geometry quality."
+    },
+    "trapNote": "Lower is better. Satellite geometry quality."
+  },
+  {
+    "id": "OR5-019",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "In RTK GPS surveying, what does the \"base station\" provide to the rover?",
+    "explanation": "In RTK (Real-Time Kinematic) GPS, the base station sits on a known point and broadcasts real-time correction data (carrier phase corrections) to the rover. This allows the rover to achieve centimeter-level accuracy.",
+    "hint": "Corrections broadcast from a known point to the rover.",
+    "source": "NGS/GPS",
+    "choices": [
+      {
+        "id": "or5-019-a",
+        "choiceKey": "A",
+        "text": "Real-time carrier phase corrections from a known control point",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-019-b",
+        "choiceKey": "B",
+        "text": "Battery power to the rover unit",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-019-c",
+        "choiceKey": "C",
+        "text": "A list of satellite IDs for download",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-019-d",
+        "choiceKey": "D",
+        "text": "The final adjusted coordinates after post-processing",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NGS/GPS",
+      "steps": [
+        "Corrections broadcast from a known point to the rover.",
+        "In RTK (Real-Time Kinematic) GPS, the base station sits on a known point and broadcasts real-time correction data (carrier phase corrections) to the rover. This allows the rover to achieve centimeter-level accuracy.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: Corrections broadcast from a known point to the rover."
+    },
+    "trapNote": "Corrections broadcast from a known point to the rover."
+  },
+  {
+    "id": "OR5-020",
+    "examIds": [
+      "or"
+    ],
+    "topicId": "or5",
+    "syllabusItem": "or5",
+    "difficulty": 3,
+    "type": "single",
+    "prompt": "What is the primary difference between CORS and a total station setup when performing control surveys?",
+    "explanation": "CORS (Continuously Operating Reference Stations) provide GNSS control by continuous GPS observations at fixed reference stations; surveyors connect to these remotely for network corrections. A total station performs angle and distance measurements from a physically occupied point using optical/electronic methods.",
+    "hint": "CORS = GNSS satellite-based; total station = optical from occupied point.",
+    "source": "NGS",
+    "choices": [
+      {
+        "id": "or5-020-a",
+        "choiceKey": "A",
+        "text": "CORS provides GNSS-based control remotely; total stations use optical/EDM from an occupied point",
+        "isCorrect": true
+      },
+      {
+        "id": "or5-020-b",
+        "choiceKey": "B",
+        "text": "CORS is less accurate than total stations in all cases",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-020-c",
+        "choiceKey": "C",
+        "text": "Total stations can work in any weather; CORS only works in clear sky",
+        "isCorrect": false
+      },
+      {
+        "id": "or5-020-d",
+        "choiceKey": "D",
+        "text": "CORS and total stations use the same measurement method",
+        "isCorrect": false
+      }
+    ],
+    "conceptIds": [],
+    "walkthrough": {
+      "problemType": "Oregon open-book authority / retracement",
+      "authority": "NGS",
+      "steps": [
+        "CORS = GNSS satellite-based; total station = optical from occupied point.",
+        "CORS (Continuously Operating Reference Stations) provide GNSS control by continuous GPS observations at fixed reference stations; surveyors connect to these remotely for network corrections. A total station performs angle and distance measurements from a physically occupied point using optical/electronic methods.",
+        "Sanity-check units, quadrant, and whether the result is physically plausible."
+      ],
+      "trap": "Common miss: CORS = GNSS satellite-based; total station = optical from occupied point."
+    },
+    "trapNote": "CORS = GNSS satellite-based; total station = optical from occupied point."
+  }
+];
+
+export const LEGACY_RESOURCES: Resource[] = [
+  {
+    "id": "r-osbeels",
+    "title": "OSBEELS — Licensing & Exam Info",
+    "category": "Official",
+    "url": "https://www.oregon.gov/osbeels/obtaining/Pages/Licensing-Exam-Information.aspx",
+    "description": "Registration, dates, and requirements. Exam offered twice a year.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-syllabus",
+    "title": "Oregon PLS Exam Syllabus (PDF)",
+    "category": "Official",
+    "url": "https://www.oregon.gov/osbeels/Documents/Syllabus/OR%20Specific%20Land%20Surveying%20Syllabus%20EDITED%2012-01-2025.pdf",
+    "description": "Official OSBEELS exam syllabus — the blueprint for what you'll be tested on.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-breakdown",
+    "title": "Exam Breakdown (Google Drive)",
+    "category": "Official",
+    "url": "https://drive.google.com/drive/folders/1SoATwizpUMU-YvOYxSn8-GwcU_Gk5hEo",
+    "description": "PLSO-compiled exam topic breakdown and study guidance.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ncees",
+    "title": "NCEES FS Reference Handbook",
+    "category": "Official",
+    "url": "https://ncees.org",
+    "description": "The primary reference allowed during the FS exam.",
+    "examIds": [
+      "fs"
+    ]
+  },
+  {
+    "id": "r-ors",
+    "title": "Oregon Revised Statutes (ORS)",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx",
+    "description": "Full ORS — always use the CURRENT version.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-oar",
+    "title": "Oregon Administrative Rules (OAR)",
+    "category": "Statutes",
+    "url": "https://secure.sos.state.or.us/oard/processLogin.action",
+    "description": "Official OAR database hosted by the Secretary of State.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors92",
+    "title": "ORS 92 — Subdivisions & Partitions",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors092.html",
+    "description": "Plat requirements, monumentation, definitions.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors93",
+    "title": "ORS 93 — Conveyancing & Recording",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors093.html",
+    "description": "Deed and recording requirements.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors105",
+    "title": "ORS 105 — Property Rights (Adverse Possession)",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors105.html",
+    "description": "Adverse possession (105.620), honest belief test.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors209",
+    "title": "ORS 209 — County Surveyors",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors209.html",
+    "description": "Survey filing (209.250), monument protection, right of entry.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors672",
+    "title": "ORS 672 — Engineers & Land Surveyors",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors672.html",
+    "description": "Licensure, OSBEELS authority, professional practice.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-oar820",
+    "title": "OAR 820 — OSBEELS Rules",
+    "category": "Statutes",
+    "url": "https://secure.sos.state.or.us/oard/displayChapterRules.action?selectedChapter=6",
+    "description": "Administrative rules for surveying practice & discipline.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-blm",
+    "title": "BLM Manual of Surveying Instructions (2009)",
+    "category": "Books",
+    "url": "https://www.blm.gov",
+    "description": "The fundamental PLSS guide. PDF available. ISBN 9780615348308.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-blm-lost",
+    "title": "BLM Lost & Obliterated Corners",
+    "category": "Books",
+    "url": "https://drive.google.com/drive/folders/12q30XzMtfQH5438Qn34ZZWTyMBQi4N20",
+    "description": "Corner restoration reference. PDF available via PLSO Google Drive.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-harbin",
+    "title": "Surveyor Reference Manual — Harbin",
+    "category": "Books",
+    "url": "#",
+    "description": "Comprehensive exam prep. ISBN 9781591261742.",
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "r-vansickle",
+    "title": "Surveying Solved Problems — Van Sickle",
+    "category": "Books",
+    "url": "#",
+    "description": "FS & PS worked problems. ISBN 9781591264873.",
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "r-wattles",
+    "title": "Writing Legal Descriptions — Wattles",
+    "category": "Books",
+    "url": "#",
+    "description": "Legal description writing guide. ISBN 9780960696284.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-brown",
+    "title": "Brown's Boundary Control & Legal Principles",
+    "category": "Books",
+    "url": "#",
+    "description": "Boundary law reference. ISBN 9781118431436.",
+    "examIds": [
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-blacks",
+    "title": "Black's Law Dictionary — Garner",
+    "category": "Books",
+    "url": "#",
+    "description": "Legal definitions. ISBN 9780314613004.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-white",
+    "title": "Casebook of Oregon DLCs — C. Albert White",
+    "category": "Books",
+    "url": "https://store2284171.ecwid.com/A-Casebook-of-Oregon-Donation-Land-Claims-By-C-Albert-White-p24939274",
+    "description": "Oregon Donation Land Claim history & casework.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-gd-legal",
+    "title": "Legal Descriptions (PLSO Drive)",
+    "category": "PLSO Drive",
+    "url": "https://drive.google.com/drive/folders/1hqkmWgmXZJYjRNV0JAJK3eyBZ_FIfaBR",
+    "description": "Sample legal descriptions recorded in Oregon + boundary references.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-gd-blm",
+    "title": "BLM PDFs (PLSO Drive)",
+    "category": "PLSO Drive",
+    "url": "https://drive.google.com/drive/folders/12q30XzMtfQH5438Qn34ZZWTyMBQi4N20",
+    "description": "BLM Manual PDF + corner restoration reference.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-gd-geodetic",
+    "title": "Geodetic / OCRS (PLSO Drive)",
+    "category": "PLSO Drive",
+    "url": "https://drive.google.com/drive/folders/1kGroVOLx69bxvHkG_Oua3aqYAYrgcReG",
+    "description": "OCRS Handbook, GNSS info, map projection references.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-gd-water",
+    "title": "Water Boundaries (PLSO Drive)",
+    "category": "PLSO Drive",
+    "url": "https://drive.google.com/drive/folders/1HHievIu6BmUNUbsu41r3vGSmWdDp-fua",
+    "description": "Historical water boundary resources for Oregon.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ocrs",
+    "title": "OCRS Handbook (ODOT)",
+    "category": "Geodetic",
+    "url": "https://www.oregon.gov/ODOT/ETA/Pages/OCRS.aspx",
+    "description": "Oregon Coordinate Reference System — low-distortion projections, SB 877.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-plso",
+    "title": "PLSO PLS Exam Study Hub",
+    "category": "Community",
+    "url": "https://plso.org/PLS-Exam-Study",
+    "description": "PLSO & OrYSN compiled study resources for the Oregon PLS exam.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-dzign",
+    "title": "D'Zign Surveying Solutions (HP 35s)",
+    "category": "Calculator",
+    "url": "https://www.calculatorsource.com/dz-35s-survey.html",
+    "description": "Best beginner HP 35s program guide. Programs build on each other, includes sample problems. Recommended #1 by most surveyors. (~$30)",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-easycogo",
+    "title": "Easycogo HP 35s Programs",
+    "category": "Calculator",
+    "url": "https://www.easycogo.com/hp35s.htm",
+    "description": "Feature-rich: menu system, 350-point storage, traverse chaining, curve traverse. (~$50)",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-mndot",
+    "title": "MnDOT HP-35s Program Suite (FREE)",
+    "category": "Calculator",
+    "url": "https://www.dot.state.mn.us/surveying/software/hp35s-programs.pdf",
+    "description": "FREE comprehensive PDF. Inverse, intersections, traverse, curves, resections. Best free option.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-foose",
+    "title": "Jason Foose / American Surveyor HP 35s Series (FREE)",
+    "category": "Calculator",
+    "url": "https://cdn.ymaws.com/www.mnsurveyor.com/resource/resmgr/2020-annual-meeting/hp_35s_calculator_article_co.pdf",
+    "description": "FREE multi-part series teaching HP 35s programming. Traverse, curve traverse, COGO from scratch.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-wollindina",
+    "title": "Wollindina HP-35s Collection (FREE PDFs)",
+    "category": "Calculator",
+    "url": "https://www.wollindina.com/index.php/hp-calculators/hp-35s-calculator",
+    "description": "FREE: closure with area, triangles, resection, Crandall adjustment. Well-documented.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-hp33s",
+    "title": "HP 33s/35s Surveyor Programs",
+    "category": "Calculator",
+    "url": "https://www.hp33ssurveyor.com/",
+    "description": "Programs for HP 33s and 35s with video tutorials. South azimuth option. (~$40)",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-hp35-manual",
+    "title": "HP 35s Official User Manual (PDF)",
+    "category": "Calculator",
+    "url": "https://support.hp.com/us-en/product/hp-35s-scientific-calculator/3226058/manuals",
+    "description": "Official HP 35s guide — programming, flag registers, subroutines, all keystroke sequences.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-ti36x-guide",
+    "title": "TI-36X Pro Reference Guide (NCEES Approved)",
+    "category": "Calculator",
+    "url": "https://education.ti.com/en/guidebook/details/en/DC02EEDDB46140A38804E5E9FCBB51A8/ti36xpro",
+    "description": "TI-36X Pro is NCEES-approved for FS/PS. Not programmable but handles DMS, trig, stats, complex numbers.",
+    "examIds": [
+      "fs",
+      "ps"
+    ]
+  },
+  {
+    "id": "r-book-brown",
+    "title": "Brown's Boundary Control and Legal Principles",
+    "category": "Books",
+    "url": "https://www.amazon.com/dp/1118431430",
+    "description": "Standard boundary law reference. Hierarchy of calls, monuments, senior/junior rights, retracement. ISBN 9781118431436.",
+    "examIds": [
+      "fs",
+      "ps",
+      "or"
+    ]
+  },
+  {
+    "id": "r-book-blacks",
+    "title": "Black's Law Dictionary",
+    "category": "Books",
+    "url": "https://www.amazon.com/dp/031498741X",
+    "description": "Essential legal dictionary for open-book Oregon exam. Adverse possession, easement, conveyance. ISBN 9780314613004.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors12",
+    "title": "ORS 12 — Limitations of Actions",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors012.html",
+    "description": "Statute of limitations — adverse possession and prescriptive easement timing.",
+    "examIds": [
+      "or"
+    ]
+  },
+  {
+    "id": "r-ors271",
+    "title": "ORS 271 — Public Ways and Works",
+    "category": "Statutes",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors271.html",
+    "description": "Vacation of streets, ROW abandonment. Plat and boundary relevance.",
+    "examIds": [
+      "or"
+    ]
+  }
+];
