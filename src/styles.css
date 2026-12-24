@@ -561,6 +561,9 @@ a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickn
 .verdict > div { display: grid; gap: var(--s2); min-width: 0; }
 .verdict h2 { font-size: var(--text-lg); line-height: 1.4; }
 .verdict p { max-width: 68ch; overflow-wrap: anywhere; }
+.primary-source { font-size: var(--text-sm); color: var(--ink-2); }
+.primary-source-label { font-weight: 600; color: var(--ink); }
+.primary-source .cite { color: var(--ink-2); }
 .verdict.right { border-color: var(--correct); background: var(--correct-wash); }
 .verdict.right > svg, .verdict.right h2 { color: var(--correct-ink); }
 .verdict.wrong { border-color: var(--incorrect); background: var(--incorrect-wash); }

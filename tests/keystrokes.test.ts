@@ -183,14 +183,14 @@ describe('question bank calculation inputs', () => {
     if (problem.kind === 'inverse') return [problem.from.n, problem.from.e, problem.to.n, problem.to.e];
     if (problem.kind === 'proportion') return [problem.recordNear, problem.measuredTotal];
     if (problem.kind === 'vcurve') {
-      const grades = [problem.g1 * 100, Math.abs(problem.g2 * 100), problem.length];
+      const grades = [Math.abs(problem.g1 * 100), Math.abs(problem.g2 * 100), problem.length];
       return problem.solve === 'elevation' ? [...grades, problem.pvcElev, problem.x] : grades;
     }
     return Object.values(problem).filter((v): v is number => typeof v === 'number').map(Math.abs);
   }
 
   it('matches every structured input to a number in that question or drill prompt', () => {
-    expect(calcQuestions).toHaveLength(14);
+    expect(calcQuestions).toHaveLength(18);
     const items = [
       ...calcQuestions.map((q) => ({ id: q.id, prompt: q.prompt, problem: q.calcProblem! })),
       ...CALC_DRILLS,

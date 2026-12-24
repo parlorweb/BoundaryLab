@@ -15,7 +15,7 @@ export function questionsById(ids: string[]): Question[] {
 }
 
 export function citationOf(question: Question): string | undefined {
-  return question.citation ?? resolveAuthority(question)?.citation;
+  return question.citation ?? resolveAuthority(question)?.citation ?? question.walkthrough.authority;
 }
 
 // ---------- Bookmarks ----------

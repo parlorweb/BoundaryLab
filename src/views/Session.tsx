@@ -357,6 +357,7 @@ function Review({ question, calculator, correct, confidence, verdictRef }: {
   verdictRef: RefObject<HTMLDivElement | null>;
 }) {
   const { walkthrough } = question;
+  const primarySource = question.citation || walkthrough.authority;
   const accepted = question.type === 'fill' ? question.choices.filter((c) => c.isCorrect).map((c) => c.text).join(' or ') : '';
   return (
     <div className="review">
@@ -366,13 +367,18 @@ function Review({ question, calculator, correct, confidence, verdictRef }: {
           <h2>{correct ? 'Correct.' : 'Not quite.'}</h2>
           {accepted && !correct && <p>Accepted answer: <strong className="num">{accepted}</strong></p>}
           <p>{question.explanation}</p>
-          {question.citation && <p className="cite">{question.citation}</p>}
+          {primarySource && (
+            <p className="primary-source" data-testid="primary-source">
+              <span className="primary-source-label">Primary source:</span>{' '}
+              <span className="cite">{primarySource}</span>
+            </p>
+          )}
         </div>
       </div>
       <section>
         <h2>Governing rule</h2>
         <p>{walkthrough.problemType}</p>
-        <p className="muted">{walkthrough.authority}</p>
+        <p className="cite">{walkthrough.authority}</p>
       </section>
       <section>
         <h2>Step-by-step</h2>
