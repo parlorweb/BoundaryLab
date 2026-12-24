@@ -1,9 +1,10 @@
 import type { ExamId, Question } from '../types';
 import { EXTRA_QUESTIONS } from './extraQuestions';
 import { LEGACY_QUESTIONS, LEGACY_RESOURCES } from './legacy';
+import { MONUMENTATION_QUESTIONS } from './monumentationQuestions';
 import { TOPICS } from './packs';
 
-export const QUESTIONS: Question[] = [...LEGACY_QUESTIONS, ...EXTRA_QUESTIONS];
+export const QUESTIONS: Question[] = [...LEGACY_QUESTIONS, ...EXTRA_QUESTIONS, ...MONUMENTATION_QUESTIONS];
 export const RESOURCES = LEGACY_RESOURCES;
 
 export function questionsForExam(examId: ExamId | 'all'): Question[] {

@@ -1,6 +1,7 @@
 import { ArrowRight, Calculator, Check, Flag, Lightbulb, Timer, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import { AnswerRow } from '../components/AnswerRow';
+import { BrassCap } from '../components/BrassCap';
 import { MiniCalc } from '../components/Keypad';
 import { ScaleBar } from '../components/ScaleBar';
 import { Segmented, scrollBehavior } from '../components/ui';
@@ -161,6 +162,7 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
           <Difficulty level={q.difficulty} />
         </div>
         <h1 className="prompt" ref={promptRef} tabIndex={-1}>{q.prompt}</h1>
+        {q.cap && <BrassCap cap={q.cap} />}
 
         {mode === 'guided' && (
           <GuidedSteps steps={q.walkthrough.steps} open={stepsOpen} onUnlock={() => setStepsOpen(stepsOpen + 1)} />

@@ -19,6 +19,9 @@ export type AuthorityId =
   | 'blm-lost'
   | 'blm-single'
   | 'blm-double'
+  | 'blm-monument'
+  | 'blm-marking'
+  | 'blm-accessories'
   | 'ors-92'
   | 'ors-93'
   | 'ors-209'
@@ -48,6 +51,27 @@ export type CalcProblem =
   | { kind: 'closure'; sumLat: number; sumDep: number }
   | { kind: 'level'; solve: 'elevation'; benchmark: number; backsight: number; foresight: number }
   | { kind: 'level'; solve: 'misclosure'; sumBacksights: number; sumForesights: number };
+
+/**
+ * The marks on a monument cap, placed as they are stamped: read from the south side with north at the top.
+ * `north` and `south` lists run top to bottom, above and below any section numbers in the quadrants.
+ */
+export interface BrassCap {
+  north?: string[];
+  nw?: string[];
+  ne?: string[];
+  west?: string;
+  center?: string[];
+  east?: string;
+  sw?: string[];
+  se?: string[];
+  south?: string[];
+  year: string;
+  /** Lines scribed across the cap. `teeSouth` is an east-west line met from the south. */
+  lines?: 'cross' | 'eastWest' | 'teeSouth';
+  /** Azimuth clockwise from north. */
+  arrow?: { azimuth: number; label?: string };
+}
 
 export interface Choice {
   id: string;
@@ -81,6 +105,7 @@ export interface Question {
   trapNote?: string;
   calcProblem?: CalcProblem;
   lookupAuthorityId?: AuthorityId;
+  cap?: BrassCap;
   numericAnswer?: number;
   numericTolerance?: number;
 }

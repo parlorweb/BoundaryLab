@@ -46,6 +46,7 @@ Browser checks run against the built app (`npx playwright install chromium` once
 - `node tests/hint-qa.mjs` — the Hint panel in every quiz mode, desktop and phone
 - `node tests/review-fixes-qa.mjs` — track switching, lookup grading, confidence, keystroke coaching
 - `node tests/visual-qa.mjs` — every screen in both themes at three sizes: overflow, target size, WCAG AA. Writes screenshots to `qa-artifacts/`
+- `node tests/cap-qa.mjs` — every brass-cap question in both themes, desktop and phone: marks inside the cap, text size and contrast, overflow, WCAG AA
 - `node tests/auth-qa.mjs` — Guest Mode, sign-in, two-device sync, offline, and backup, in both themes. Builds and serves its own copy against a stand-in for Supabase, so it never touches the real project
 - `node tests/stage2-interactive-qa.mjs` — clicks every nav, quiz mode, calculator, and settings control on desktop and phone, in both themes
 

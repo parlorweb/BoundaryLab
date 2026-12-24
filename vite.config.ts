@@ -11,7 +11,7 @@ export default defineConfig({
         codeSplitting: {
           groups: [
             { name: 'vendor', test: /node_modules/ },
-            { name: 'question-bank', test: /src\/data\/(legacy|extraQuestions)/ },
+            { name: 'question-bank', test: /src\/data\/(legacy|extraQuestions|monumentationQuestions)/ },
           ],
         },
       },

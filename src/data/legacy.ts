@@ -13635,8 +13635,8 @@ export const LEGACY_RESOURCES: Resource[] = [
     "id": "r-blm",
     "title": "BLM Manual of Surveying Instructions (2009)",
     "category": "Books",
-    "url": "https://www.blm.gov",
-    "description": "The fundamental PLSS guide. PDF available. ISBN 9780615348308.",
+    "url": "https://www.blm.gov/sites/default/files/Manual_Of_Surveying_Instructions_2009.pdf",
+    "description": "The fundamental PLSS guide, as a free BLM PDF (38 MB). Chapter IV covers monumentation. ISBN 9780615348308.",
     "examIds": [
       "fs",
       "ps",

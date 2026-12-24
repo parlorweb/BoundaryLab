@@ -1,12 +1,13 @@
-import type { AuthorityId, CalcProblem, Choice, Difficulty, ExamId, Question, QuestionType, Walkthrough } from '../types';
+import type { AuthorityId, BrassCap, CalcProblem, Choice, Difficulty, ExamId, Question, QuestionType, Walkthrough } from '../types';
 
-export function choices(correct: string, distractors: string[], id: string): Choice[] {
-  const all = [correct, ...distractors.slice(0, 3)];
+export function choices(correct: string, distractors: string[], id: string, slot = 0): Choice[] {
+  const all = distractors.slice(0, 3);
+  all.splice(slot, 0, correct);
   return all.map((text, i) => ({
     id: `${id}-${i}`,
     choiceKey: String.fromCharCode(65 + i),
     text,
-    isCorrect: i === 0,
+    isCorrect: i === slot,
   }));
 }
 
@@ -30,6 +31,9 @@ export function makeQ(opts: {
   lookupAuthorityId?: AuthorityId;
   numericAnswer?: number;
   numericTolerance?: number;
+  cap?: BrassCap;
+  /** Bank position of the correct choice, 0 to 3. */
+  slot?: number;
 }): Question {
   const walkthrough: Walkthrough = {
     problemType: opts.problemType,
@@ -49,7 +53,7 @@ export function makeQ(opts: {
     hint: opts.hint,
     source: 'BoundaryLab exam bank',
     citation: opts.citation,
-    choices: choices(opts.correct, opts.distractors, opts.id),
+    choices: choices(opts.correct, opts.distractors, opts.id, opts.slot),
     conceptIds: [],
     walkthrough,
     trapNote: opts.trap,
@@ -57,5 +61,6 @@ export function makeQ(opts: {
     lookupAuthorityId: opts.lookupAuthorityId,
     numericAnswer: opts.numericAnswer,
     numericTolerance: opts.numericTolerance,
+    cap: opts.cap,
   };
 }
