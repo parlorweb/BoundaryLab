@@ -3,28 +3,39 @@ import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import { AnswerRow } from '../components/AnswerRow';
 import { BrassCap } from '../components/BrassCap';
 import { MiniCalc } from '../components/Keypad';
+import { QuestionTools } from '../components/QuestionTools';
 import { ScaleBar } from '../components/ScaleBar';
 import { Segmented, scrollBehavior } from '../components/ui';
 import { topicName } from '../data/catalog';
 import { gradeQuestion, recordAnswer, selectQuestions } from '../lib/engine';
+import { formatDuration } from '../lib/format';
 import { CALCULATORS, solutionKeys } from '../lib/keystrokes';
 import { gradeLookup, lookupOptions } from '../lib/lookup';
 import { strategyTip } from '../lib/strategy';
-import type { CalculatorId, DrillMode, ExamId, Question } from '../types';
+import { recordSession } from '../lib/study';
+import type { StartSession } from '../navigation';
+import type { CalculatorId, DrillMode, ExamId, Question, SessionRecord } from '../types';
+import { SessionSummary } from './SessionSummary';
 
 const LOW_TIME_SECONDS = 60;
 const DEFAULT_CONFIDENCE = 3;
 
-export function Session({ mode, examId, count, timed, topicId, calculator, onExit }: {
+export function Session({ mode, examId, count, timed, topicId, questionIds, calculator, onStart, onExit }: {
   mode: DrillMode;
   examId: ExamId | 'all';
   count: number;
   timed: boolean;
   topicId?: string;
+  questionIds?: string[];
   calculator: CalculatorId;
+  onStart: StartSession;
   onExit: () => void;
 }) {
-  const questions = useMemo(() => selectQuestions({ examId, mode, count, topicId }), [examId, mode, count, topicId]);
+  const questions = useMemo(() => selectQuestions({ examId, mode, count, topicId, questionIds }), [examId, mode, count, topicId, questionIds]);
+  const [startedAt] = useState(() => new Date());
+  /** Set once the whole set is answered or time runs out. The last answer can still be on screen. */
+  const [record, setRecord] = useState<SessionRecord | null>(null);
+  const [finished, setFinished] = useState(false);
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string[]>([]);
   const [fill, setFill] = useState('');
@@ -44,11 +55,21 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
   const calcButtonRef = useRef<HTMLButtonElement>(null);
   const q = questions[index];
 
+  const timeUp = timed && seconds === 0;
+  const complete = (graded: Record<string, boolean>) => {
+    setRecord(recordSession({ questions, results: graded, examId, mode, topicId, startedAt }));
+  };
+
   useEffect(() => {
-    if (!timed) return;
+    if (timeUp) complete(results);
+  }, [timeUp]);
+
+  const running = timed && !record;
+  useEffect(() => {
+    if (!running) return;
     const id = window.setInterval(() => setSeconds((s) => Math.max(0, s - 1)), 1000);
     return () => window.clearInterval(id);
-  }, [timed]);
+  }, [running]);
 
   useEffect(() => {
     if (index === 0) return;
@@ -95,13 +116,9 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
     );
   }
 
-  if (timed && seconds === 0) {
+  if (timeUp || finished) {
     return (
-      <div className="sheet notice">
-        <h1>Time is up</h1>
-        <p className="muted">You scored <strong className="num">{correctCount} / {total}</strong> on the questions you answered.</p>
-        <button className="btn primary" onClick={onExit}>Finish</button>
-      </div>
+      <SessionSummary timeUp={timeUp} record={record} questions={questions} results={results} onStart={onStart} onExit={onExit} />
     );
   }
 
@@ -113,16 +130,18 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
   const submit = () => {
     if (!answered || revealed) return;
     const ok = isLookup ? gradeLookup(q, lookupPick) : gradeQuestion(q, selected, fill);
-    const exam = (examId === 'all' ? q.examIds[0] : examId) as ExamId;
+    const exam = examId !== 'all' && q.examIds.includes(examId) ? examId : q.examIds[0];
+    const graded = { ...results, [q.id]: ok };
     recordAnswer({ question: q, examId: exam, isCorrect: ok, confidence });
-    setResults((r) => ({ ...r, [q.id]: ok }));
+    setResults(graded);
+    if (last) complete(graded);
     setHintOpen(false);
     setRevealed(true);
   };
 
   const next = () => {
     if (last) {
-      onExit();
+      setFinished(true);
       return;
     }
     setIndex(index + 1);
@@ -138,7 +157,6 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
 
   const toggle = (list: string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
   const strike = (id: string) => setStruck((s) => toggle(s, id));
-  const clock = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
 
   return (
     <div className="quiz-shell">
@@ -147,7 +165,7 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
         <div className="quiz-count">
           <span className="num">{index + 1} / {questions.length}</span>
           <span className={timed ? `num ${seconds <= LOW_TIME_SECONDS ? 'low' : ''}` : undefined} role={timed ? 'timer' : undefined}>
-            <Timer aria-hidden="true" /> {timed ? clock : 'Untimed'}
+            <Timer aria-hidden="true" /> {timed ? formatDuration(seconds) : 'Untimed'}
           </span>
         </div>
         <button className={`btn ghost ${isFlagged ? 'flag-on' : ''}`} onClick={() => setFlagged((f) => toggle(f, q.id))}>
@@ -160,6 +178,7 @@ export function Session({ mode, examId, count, timed, topicId, calculator, onExi
         <div className="question-meta">
           <span>{topicName(q.topicId)}</span>
           <Difficulty level={q.difficulty} />
+          <QuestionTools question={q} />
         </div>
         <h1 className="prompt" ref={promptRef} tabIndex={-1}>{q.prompt}</h1>
         {q.cap && <BrassCap cap={q.cap} />}

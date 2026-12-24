@@ -3,7 +3,7 @@ import { useRef, useState } from 'react';
 import { downloadBackup, importBackup, type ImportResult } from '../lib/backup';
 
 function summary({ found, updated }: ImportResult): string {
-  if (found === 0) return 'Imported. The backup had no answered questions; its binder and settings were merged.';
+  if (found === 0) return 'Imported. The backup had no answered questions; everything else in it was merged.';
   const records = `${found} answered ${found === 1 ? 'question' : 'questions'}`;
   if (updated === 0) return `Imported. This browser was already up to date with all ${records} in the backup.`;
   return `Imported. ${updated} of ${records} in the backup ${updated === 1 ? 'was' : 'were'} new or further along.`;

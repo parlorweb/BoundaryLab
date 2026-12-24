@@ -1,10 +1,12 @@
-import { Calculator, ChevronRight, Lightbulb, Play, Wrench } from 'lucide-react';
+import { Bookmark, Calculator, ChevronRight, Lightbulb, Play, Wrench } from 'lucide-react';
+import { SessionHistory } from '../components/SessionHistory';
 import { SectionHead } from '../components/ui';
 import { SurveySheet } from '../components/SurveySheet';
 import { QUESTIONS, questionsForExam } from '../data/catalog';
 import { TOPICS } from '../data/packs';
 import { dueCount, missedCount, trackProgress } from '../lib/engine';
 import { isDue } from '../lib/srs';
+import { savedQuestions } from '../lib/study';
 import type { Page, StartSession } from '../navigation';
 import type { ExamId } from '../types';
 
@@ -41,6 +43,7 @@ export function Dashboard({ examId, name, onStart, onNavigate }: {
   const attempts = progress.reduce((sum, p) => sum + p.attempts, 0);
   const correct = progress.reduce((sum, p) => sum + p.correct, 0);
   const mastered = progress.filter((p) => p.repetitions >= 2 && !p.missed).length;
+  const saved = savedQuestions().map((q) => q.id);
   const queue = progress.filter((p) => isDue(p.dueAt)).slice(0, 5);
 
   const figures = [
@@ -52,6 +55,11 @@ export function Dashboard({ examId, name, onStart, onNavigate }: {
   ];
 
   const tools = [
+    ...(saved.length ? [{
+      label: `Drill saved questions (${saved.length})`,
+      icon: <Bookmark />,
+      go: () => onStart('saved', saved.length, false, undefined, undefined, saved),
+    }] : []),
     { label: `Mistake Clinic (${missed})`, icon: <Wrench />, go: () => onStart('clinic', 8) },
     { label: 'Guided walkthroughs', icon: <Lightbulb />, go: () => onStart('guided', 6) },
     { label: 'Calculator lab', icon: <Calculator />, go: () => onNavigate('calculator') },
@@ -148,6 +156,8 @@ export function Dashboard({ examId, name, onStart, onNavigate }: {
           </section>
         </div>
       </div>
+
+      <SessionHistory onStart={onStart} />
     </div>
   );
 }
