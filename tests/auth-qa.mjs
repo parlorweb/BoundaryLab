@@ -222,6 +222,41 @@ for (const size of SIZES) {
   assert(Object.keys(row().progress).length === merged.size, 'the first account changed');
 }
 
+// ---- Bookmarks, session history and flags follow the account; removing a bookmark on one device removes it on the other.
+{
+  const server = fakeSupabase();
+  server.addUser('ann@example.com', PASSWORD);
+  const desk = await visit(server);
+  await signIn(desk, 'ann@example.com');
+  await waitStatus(desk, 'Synced');
+  await desk.getByRole('button', { name: 'Quick Practice' }).click();
+  await desk.getByRole('button', { name: 'Save', exact: true }).click();
+  await desk.getByRole('button', { name: 'Flag issue' }).click();
+  await dialogOf(desk).getByLabel('What is wrong?').selectOption('wording');
+  await dialogOf(desk).getByRole('button', { name: 'Flag issue' }).click();
+  for (let i = 0; i < 5; i += 1) {
+    await answerAny(desk);
+    await desk.getByRole('button', { name: 'Submit Answer' }).click();
+    await desk.getByRole('button', { name: /Next Question|Finish/ }).click();
+  }
+  await sidebar(desk).getByRole('button', { name: 'Sync now' }).click();
+  await waitStatus(desk, 'Synced');
+
+  const phone = await visit(server, SIZES[1]);
+  await signIn(phone, 'ann@example.com');
+  await waitStatus(phone, 'Synced');
+  assert((await stored(phone, 'bl2_sessions')).length === 1, 'the finished session should reach the phone');
+  assert((await stored(phone, 'bl2_reports')).length === 1, 'the flag should reach the phone');
+  await goTo(phone, 'Quiz Center');
+  await phone.getByRole('button', { name: /^Remove from saved/ }).click();
+  await phone.waitForFunction(() => document.querySelector('.account-status')?.textContent === 'Synced');
+
+  await goTo(desk, 'Quiz Center');
+  await sidebar(desk).getByRole('button', { name: 'Sync now' }).click();
+  await desk.getByText('Nothing saved yet').waitFor();
+  assert((await stored(desk, 'bl2_sessions')).length === 1, 'syncing should not duplicate a session');
+}
+
 // ---- Two devices write at once: both answers stay in the account after both report Synced.
 {
   const server = fakeSupabase();
