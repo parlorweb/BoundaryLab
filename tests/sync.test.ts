@@ -9,9 +9,9 @@ import { createBackup, importBackup, parseBackup } from '../src/lib/backup';
 import { defaultSettings, Storage } from '../src/lib/storage';
 import { supabase, supabaseConfig } from '../src/lib/supabase';
 import {
-  guestActivitySince, markSignedOut, mergeStudyState, readOwner, readStudyState, sameState, StudySync, type SyncStatus,
+  guestActivitySince, markSignedOut, mergeStudyState, readOwner, readStudyState, sameState, StudySync, toRow, type SyncStatus,
 } from '../src/lib/sync';
-import type { BinderEntry, ExamId, QuestionProgress, SessionRecord, StudyState } from '../src/types';
+import type { BinderEntry, ExamId, QuestionProgress, QuestionReport, SessionRecord, StudyState } from '../src/types';
 
 const T1 = '2026-12-01T10:00:00.000Z';
 const T2 = '2026-12-02T10:00:00.000Z';
@@ -27,10 +27,12 @@ const progress = (...records: QuestionProgress[]) =>
   Object.fromEntries(records.map((r) => [Storage.progressKey(r.examId, r.questionId), r]));
 const session = (id: string, startedAt: string, extra: Partial<SessionRecord> = {}): SessionRecord =>
   ({ id, examId: 'or', mode: 'mcq', startedAt, total: 5, correct: 3, ...extra });
+const report = (id: string, createdAt = T1, extra: Partial<QuestionReport> = {}): QuestionReport =>
+  ({ id, questionId: 'q1', reason: 'wording', note: '', createdAt, ...extra });
 const entry = (authorityId: string, binder = '', tab = '', notes = ''): BinderEntry => ({ authorityId, binder, tab, notes });
 const binder = (...entries: BinderEntry[]) => Object.fromEntries(entries.map((e) => [e.authorityId, e]));
 const state = (parts: Partial<StudyState> = {}): StudyState =>
-  ({ progress: {}, sessions: [], binder: {}, settings: { ...defaultSettings }, theme: 'system', ...parts });
+  ({ progress: {}, sessions: [], binder: {}, settings: { ...defaultSettings }, theme: 'system', savedQuestionIds: [], questionReports: [], ...parts });
 
 beforeEach(() => {
   localStorage.clear();
@@ -102,6 +104,41 @@ describe('mergeStudyState: sessions', () => {
     const done = session('a', T1, { total: 5, endedAt: T2 });
     expect(mergeStudyState(state({ sessions: [open] }), state({ sessions: [done] })).sessions).toEqual([done]);
     expect(mergeStudyState(state({ sessions: [done] }), state({ sessions: [open] })).sessions).toEqual([done]);
+  });
+});
+
+describe('mergeStudyState: saved questions', () => {
+  const merge = (local: string[], remote: string[], base?: string[]) => mergeStudyState(
+    state({ savedQuestionIds: local }), state({ savedQuestionIds: remote }), base && { ...state(), savedQuestionIds: base },
+  ).savedQuestionIds;
+
+  it('joins both sides without duplicates when there is no last synced copy', () => {
+    expect(merge(['a', 'b'], ['b', 'c'])).toEqual(['b', 'c', 'a']);
+  });
+
+  it('lets a removal on either side stand, and keeps additions from both', () => {
+    expect(merge(['b', 'mine'], ['a', 'b'], ['a', 'b'])).toEqual(['b', 'mine']);
+    expect(merge(['a', 'b'], ['b', 'theirs'], ['a', 'b'])).toEqual(['b', 'theirs']);
+  });
+
+  it('settles on the account order, so two devices do not keep rewriting it', () => {
+    const account = merge(['a', 'b'], ['b', 'c'], ['b']);
+    expect(merge(['b', 'c'], account, ['b', 'c'])).toEqual(account);
+  });
+});
+
+describe('mergeStudyState: question reports', () => {
+  const merge = (local: QuestionReport[], remote: QuestionReport[]) =>
+    mergeStudyState(state({ questionReports: local }), state({ questionReports: remote })).questionReports;
+
+  it('joins by id, newest first', () => {
+    expect(merge([report('a', T1), report('c', T3)], [report('b', T2), report('a', T1)]).map((r) => r.id)).toEqual(['c', 'b', 'a']);
+  });
+
+  it('keeps a report resolved once either side resolved it', () => {
+    const done = report('a', T1, { resolved: true });
+    expect(merge([done], [report('a')])).toEqual([done]);
+    expect(merge([report('a')], [done])).toEqual([done]);
   });
 });
 
@@ -183,10 +220,41 @@ describe('mergeStudyState: general', () => {
   });
 });
 
+describe('state saved by an older version', () => {
+  const old = { progress: progress(answered('q1', 2)), sessions: [session('a', T1)], binder: {}, settings: { ...defaultSettings }, theme: 'dark' };
+
+  it('reads as having no bookmarks or reports', () => {
+    expect(readStudyState(old)).toEqual(state({ progress: old.progress, sessions: old.sessions, theme: 'dark' }));
+    expect(parseBackup(JSON.stringify({ app: 'boundarylab', version: 1, ...old }))).toMatchObject({ savedQuestionIds: [], questionReports: [] });
+    Storage.saveProgress(old.progress);
+    expect(Storage.getStudyState()).toMatchObject({ savedQuestionIds: [], questionReports: [] });
+  });
+
+  it('keeps bookmarks and reports here when an old backup is imported', () => {
+    Storage.saveSavedQuestionIds(['q1']);
+    Storage.saveQuestionReports([report('r')]);
+    importBackup(JSON.stringify({ app: 'boundarylab', version: 1, ...old }));
+    expect(Storage.getSavedQuestionIds()).toEqual(['q1']);
+    expect(Storage.getQuestionReports()).toEqual([report('r')]);
+  });
+});
+
+describe('database row', () => {
+  it('uses only the columns the table has, and reads back the same', () => {
+    const full = state({ savedQuestionIds: ['q2', 'q1'], questionReports: [report('r', T1, { note: 'n' })], sessions: [session('a', T1)] });
+    const row = toRow(full);
+    expect(Object.keys(row).sort()).toEqual(['binder', 'progress', 'sessions', 'settings', 'theme']);
+    expect(readStudyState(JSON.parse(JSON.stringify(row)))).toEqual(full);
+  });
+});
+
 describe('backup file', () => {
   it('round-trips a full state', () => {
     const full = state({
-      progress: progress(answered('q1', 2)), sessions: [session('a', T1)], binder: binder(entry('ors-92', 'Blue', 'T', 'n')),
+      progress: progress(answered('q1', 2)), binder: binder(entry('ors-92', 'Blue', 'T', 'n')),
+      sessions: [session('a', T1, { endedAt: T2, topicId: 'or1', durationSeconds: 192, missedQuestionIds: ['q1', 'q2'] })],
+      savedQuestionIds: ['q2', 'q1'],
+      questionReports: [report('r2', T2, { reason: 'diagram', note: 'North arrow', resolved: true }), report('r1')],
       settings: { displayName: 'Tony', calculator: 'casio', selectedExam: 'all' }, theme: 'dark',
     });
     expect(parseBackup(createBackup(full))).toEqual(full);
@@ -210,13 +278,22 @@ describe('backup file', () => {
   it('drops malformed records and keeps the good ones', () => {
     const read = readStudyState({
       progress: { good: answered('q1', 2), exam: { ...answered('q2', 1), examId: 'xx' }, negative: answered('q3', -1), text: 'no' },
-      sessions: [session('a', T1), { id: 5 }, null],
+      sessions: [
+        session('a', T1, { missedQuestionIds: ['q1', 7 as never] }), { id: 5 }, null,
+        session('over', T1, { correct: 6 }), session('exam', T1, { examId: 'xx' as never }),
+        session('newer-mode', T1, { mode: 'flashcards' as never }),
+      ],
+      savedQuestionIds: ['q1', 5, 'q1', ''],
+      questionReports: [report('r'), { id: 'no-question' }, null, report('odd', T1, { reason: 'new' as never })],
       binder: { 'ors-92': { binder: 'Blue', tab: 7 }, bad: 'no' },
       settings: { displayName: 9, calculator: 'abacus', selectedExam: 'fs' },
       theme: 'neon',
     });
     expect(Object.keys(read.progress)).toEqual(['or:q1']);
-    expect(read.sessions.map((s) => s.id)).toEqual(['a']);
+    expect(read.sessions.map((s) => s.id)).toEqual(['a', 'newer-mode']);
+    expect(read.sessions[0].missedQuestionIds).toEqual(['q1']);
+    expect(read.savedQuestionIds).toEqual(['q1']);
+    expect(read.questionReports.map((r) => [r.id, r.reason])).toEqual([['r', 'wording'], ['odd', 'other']]);
     expect(read.binder).toEqual(binder(entry('ors-92', 'Blue')));
     expect(read.settings).toEqual({ selectedExam: 'fs' });
     expect(read.theme).toBe('system');
@@ -244,7 +321,8 @@ describe('backup file', () => {
   });
 });
 
-type StoredRow = Partial<StudyState> & { updated_at?: string };
+type StoredRow = Partial<Omit<StudyState, 'settings'>> & { settings?: Partial<StudyState['settings'] & StudyState>; updated_at?: string };
+const TABLE_COLUMNS = ['user_id', 'progress', 'sessions', 'binder', 'settings', 'theme'];
 
 /** Just enough of supabase-js to hold one table in memory, with `updated_at` checks on write. */
 function fakeAccounts(rows: Record<string, StoredRow> = {}) {
@@ -263,6 +341,8 @@ function fakeAccounts(rows: Record<string, StoredRow> = {}) {
       let payload: Record<string, unknown> | null = null;
       const run = async () => {
         if (server.down) return { data: null, error: { message: 'down' }, status: 500 };
+        const unknown = Object.keys(payload ?? {}).find((column) => !TABLE_COLUMNS.includes(column));
+        if (unknown) return { data: null, error: { code: 'PGRST204', message: `no column ${unknown}` }, status: 400 };
         const id = filters.user_id;
         if (action === 'select') {
           const data = structuredClone(ensure(id));
@@ -406,6 +486,84 @@ describe('StudySync', () => {
     server.down = false;
     expect(await sync.sync()).toBe(true);
     expect(server.rows.ann.progress).toEqual(progress(answered('q1', 1)));
+  });
+
+  it('carries bookmarks, sessions and reports through the account, and lets another device remove a bookmark', async () => {
+    const { server, client } = fakeAccounts();
+    Storage.saveSavedQuestionIds(['q1', 'q2']);
+    Storage.saveSessions([session('desk', T1, { missedQuestionIds: ['q1'] })]);
+    Storage.saveQuestionReports([report('r')]);
+    const { sync } = signIn(client);
+    expect(await sync.sync()).toBe(true);
+
+    const row = readStudyState(server.rows.ann);
+    expect(row).toMatchObject({ savedQuestionIds: ['q1', 'q2'], questionReports: [report('r')] });
+    server.rows.ann = {
+      ...toRow({ ...row, savedQuestionIds: ['q2', 'q3'], questionReports: [report('r', T1, { resolved: true })], sessions: [session('phone', T2), ...row.sessions] }),
+      updated_at: '2026-12-23T16:00:00.000Z',
+    };
+    const before = server.upserts;
+    expect(await sync.sync()).toBe(true);
+    expect(Storage.getSavedQuestionIds()).toEqual(['q2', 'q3']);
+    expect(Storage.getSessions().map((s) => s.id)).toEqual(['phone', 'desk']);
+    expect(Storage.getQuestionReports()[0].resolved).toBe(true);
+    expect(server.upserts).toBe(before);
+  });
+
+  it('keeps bookmarks and sessions from both devices when their writes collide', async () => {
+    const { server, client } = fakeAccounts();
+    Storage.saveSavedQuestionIds(['both', 'gone']);
+    const { sync } = signIn(client);
+    await sync.sync();
+    Storage.saveSavedQuestionIds(['both', 'desk']);
+    Storage.saveSessions([session('desk', T1)]);
+    server.onSelect = () => {
+      server.onSelect = () => undefined;
+      server.rows.ann = {
+        ...toRow({ ...readStudyState(server.rows.ann), savedQuestionIds: ['both', 'gone', 'phone'], sessions: [session('phone', T2)] }),
+        updated_at: '2026-12-23T16:00:00.000Z',
+      };
+    };
+    expect(await sync.sync()).toBe(true);
+    expect(readStudyState(server.rows.ann).savedQuestionIds).toEqual(['both', 'phone', 'desk']);
+    expect(server.rows.ann.sessions!.map((s) => s.id)).toEqual(['phone', 'desk']);
+    expect(Storage.getStudyState()).toMatchObject({ savedQuestionIds: ['both', 'phone', 'desk'] });
+  });
+
+  it('puts bookmarks and reports back after an older version of the app writes the row without them', async () => {
+    const { server, client } = fakeAccounts();
+    Storage.saveSavedQuestionIds(['q1']);
+    Storage.saveQuestionReports([report('r')]);
+    const { sync } = signIn(client);
+    await sync.sync();
+    server.rows.ann = { ...server.rows.ann, settings: { ...defaultSettings, displayName: 'Ann' }, updated_at: '2026-12-23T16:00:00.000Z' };
+    expect(await sync.sync()).toBe(true);
+    expect(Storage.getSettings().displayName).toBe('Ann');
+    expect(Storage.getSavedQuestionIds()).toEqual(['q1']);
+    expect(readStudyState(server.rows.ann)).toMatchObject({ savedQuestionIds: ['q1'], questionReports: [report('r')] });
+  });
+
+  it('gives the next person on a shared computer only the guest’s own bookmarks, sessions and reports', async () => {
+    const { server, client } = fakeAccounts();
+    Storage.saveSavedQuestionIds(['anns']);
+    Storage.saveSessions([session('anns', T1)]);
+    Storage.saveQuestionReports([report('anns')]);
+    const ann = signIn(client, 'ann');
+    await ann.sync.sync();
+    ann.sync.stop();
+    markSignedOut();
+    const later = new Date(Date.now() + 60_000).toISOString();
+    Storage.saveSavedQuestionIds(['anns', 'guest']);
+    Storage.saveSessions([session('guest', later), session('anns', T1)]);
+    Storage.saveQuestionReports([report('guest', later), report('anns', T1, { resolved: true })]);
+
+    await signIn(client, 'bob').sync.sync();
+    for (const seen of [readStudyState(server.rows.bob), Storage.getStudyState()]) {
+      expect(seen.savedQuestionIds).toEqual(['guest']);
+      expect(seen.sessions.map((s) => s.id)).toEqual(['guest']);
+      expect(seen.questionReports.map((r) => r.id)).toEqual(['guest']);
+    }
+    expect(readStudyState(server.rows.ann)).toMatchObject({ savedQuestionIds: ['anns'], questionReports: [report('anns')] });
   });
 
   it('reports Offline without sending anything', async () => {

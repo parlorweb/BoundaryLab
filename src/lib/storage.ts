@@ -3,6 +3,7 @@ import type {
   BinderEntry,
   ExamId,
   QuestionProgress,
+  QuestionReport,
   SessionRecord,
   StudyState,
   SyllabusMastery,
@@ -15,7 +16,8 @@ const KEYS = {
   syllabus: 'bl2_syllabus',
   sessions: 'bl2_sessions',
   binder: 'bl2_binder',
-  flags: 'bl2_flags',
+  saved: 'bl2_saved',
+  reports: 'bl2_reports',
   /** A bare string, not JSON: the inline script in index.html reads it before first paint. */
   theme: 'bl2_theme',
 };
@@ -92,6 +94,18 @@ export const Storage = {
   saveBinder(binder: Record<string, BinderEntry>): void {
     write(KEYS.binder, binder);
   },
+  getSavedQuestionIds(): string[] {
+    return read(KEYS.saved, []);
+  },
+  saveSavedQuestionIds(ids: string[]): void {
+    write(KEYS.saved, ids);
+  },
+  getQuestionReports(): QuestionReport[] {
+    return read(KEYS.reports, []);
+  },
+  saveQuestionReports(reports: QuestionReport[]): void {
+    write(KEYS.reports, reports);
+  },
   getTheme(): Theme | null {
     try {
       const value = localStorage.getItem(KEYS.theme);
@@ -119,6 +133,8 @@ export const Storage = {
       binder: Storage.getBinder(),
       settings: Storage.getSettings(),
       theme: Storage.getTheme() ?? 'system',
+      savedQuestionIds: Storage.getSavedQuestionIds(),
+      questionReports: Storage.getQuestionReports(),
     };
   },
   /** Writes a merged state. Throws, with the old state back in place, when the browser runs out of room. */
@@ -129,6 +145,8 @@ export const Storage = {
       [KEYS.binder, JSON.stringify(state.binder)],
       [KEYS.settings, JSON.stringify({ ...defaultSettings, ...state.settings })],
       [KEYS.theme, state.theme === 'system' ? null : state.theme],
+      [KEYS.saved, JSON.stringify(state.savedQuestionIds)],
+      [KEYS.reports, JSON.stringify(state.questionReports)],
     ];
     const before = next.map(([key]) => [key, localStorage.getItem(key)] as const);
     const set = (key: string, raw: string | null) => (raw === null ? localStorage.removeItem(key) : localStorage.setItem(key, raw));

@@ -5,7 +5,14 @@ import { MONUMENTATION_QUESTIONS } from './monumentationQuestions';
 import { TOPICS } from './packs';
 
 export const QUESTIONS: Question[] = [...LEGACY_QUESTIONS, ...EXTRA_QUESTIONS, ...MONUMENTATION_QUESTIONS];
+const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
+
 export const RESOURCES = LEGACY_RESOURCES;
+
+/** Undefined for an id saved before its question was dropped from the bank. */
+export function questionById(id: string): Question | undefined {
+  return BY_ID.get(id);
+}
 
 export function questionsForExam(examId: ExamId | 'all'): Question[] {
   if (examId === 'all') return QUESTIONS;

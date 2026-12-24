@@ -1,5 +1,5 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
-import type { AppSettings, BinderEntry, QuestionProgress, SessionRecord, StudyState } from '../types';
+import type { AppSettings, BinderEntry, QuestionProgress, QuestionReport, ReportReason, SessionRecord, StudyState } from '../types';
 import { CALCULATORS } from './keystrokes';
 import { defaultSettings, Storage } from './storage';
 import { scheduleSm2 } from './srs';
@@ -7,6 +7,7 @@ import { scheduleSm2 } from './srs';
 // ---------- Reading untrusted state: a database row or a backup file ----------
 
 const EXAMS = ['fs', 'ps', 'or'];
+const REASONS: ReportReason[] = ['wording', 'outdated', 'answer', 'diagram', 'other'];
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -37,6 +38,44 @@ function readProgress(value: unknown): QuestionProgress | null {
   };
 }
 
+const ids = (value: unknown): string[] =>
+  (Array.isArray(value) ? [...new Set(value.filter((id): id is string => typeof id === 'string' && id !== ''))] : []);
+
+/** An unknown mode is kept: dropping it would delete a newer version's sessions from the account. */
+function readSession(value: unknown): SessionRecord | null {
+  if (!isRecord(value)) return null;
+  const { id, examId, mode, topicId, startedAt, endedAt, durationSeconds, total, correct, missedQuestionIds } = value;
+  if (typeof id !== 'string' || !id || typeof mode !== 'string' || !isDate(startedAt)) return null;
+  if (examId !== 'all' && !EXAMS.includes(examId as string)) return null;
+  if (!isCount(total) || !isCount(correct) || correct > total) return null;
+  return {
+    id,
+    examId: examId as SessionRecord['examId'],
+    mode: mode as SessionRecord['mode'],
+    ...(typeof topicId === 'string' && { topicId }),
+    startedAt,
+    ...(isDate(endedAt) && { endedAt }),
+    ...(isCount(durationSeconds) && { durationSeconds }),
+    total,
+    correct,
+    ...(Array.isArray(missedQuestionIds) && { missedQuestionIds: ids(missedQuestionIds) }),
+  };
+}
+
+function readReport(value: unknown): QuestionReport | null {
+  if (!isRecord(value)) return null;
+  const { id, questionId, reason, note, createdAt, resolved } = value;
+  if (typeof id !== 'string' || !id || typeof questionId !== 'string' || !questionId || !isDate(createdAt)) return null;
+  return {
+    id,
+    questionId,
+    reason: REASONS.find((known) => known === reason) ?? 'other',
+    note: text(note),
+    createdAt,
+    ...(resolved === true && { resolved }),
+  };
+}
+
 function readSettings(value: unknown): Partial<AppSettings> {
   if (!isRecord(value)) return {};
   const settings: Partial<AppSettings> = {};
@@ -49,9 +88,14 @@ function readSettings(value: unknown): Partial<AppSettings> {
   return settings;
 }
 
-/** Keeps every well-formed record and drops the rest, so one bad entry cannot cost the others. */
+/**
+ * Keeps every well-formed record and drops the rest, so one bad entry cannot cost the others.
+ * Bookmarks and reports sit at the top level of a backup and inside `settings` in a database row; see `toRow`.
+ */
 export function readStudyState(value: unknown): StudyState {
   const source = isRecord(value) ? value : {};
+  const packed = isRecord(source.settings) ? source.settings : {};
+  const reports = source.questionReports ?? packed.questionReports;
   const progress = Object.values(isRecord(source.progress) ? source.progress : {})
     .map(readProgress)
     .filter((record) => record !== null);
@@ -59,13 +103,16 @@ export function readStudyState(value: unknown): StudyState {
     .filter((pair): pair is [string, Record<string, unknown>] => isRecord(pair[1]))
     .map(([authorityId, entry]) => ({ authorityId, binder: text(entry.binder), tab: text(entry.tab), notes: text(entry.notes) }));
   const sessions = (Array.isArray(source.sessions) ? source.sessions : [])
-    .filter((s): s is SessionRecord => isRecord(s) && typeof s.id === 'string' && isDate(s.startedAt));
+    .map(readSession)
+    .filter((record) => record !== null);
   return {
     progress: Object.fromEntries(progress.map((p) => [Storage.progressKey(p.examId, p.questionId), p])),
     sessions,
     binder: Object.fromEntries(binder.map((entry) => [entry.authorityId, entry])),
     settings: readSettings(source.settings),
     theme: source.theme === 'light' || source.theme === 'dark' ? source.theme : 'system',
+    savedQuestionIds: ids(source.savedQuestionIds ?? packed.savedQuestionIds),
+    questionReports: (Array.isArray(reports) ? reports : []).map(readReport).filter((report) => report !== null),
   };
 }
 
@@ -74,8 +121,9 @@ export function readStudyState(value: unknown): StudyState {
 /**
  * The parts of a state that carry no timestamp, as they stood when this browser last matched the account.
  * Comparing against it tells "changed here" from "changed on another device".
+ * Without `savedQuestionIds`, bookmarks are only added, never removed.
  */
-export type SyncBase = Pick<StudyState, 'binder' | 'settings' | 'theme'>;
+export type SyncBase = Pick<StudyState, 'binder' | 'settings' | 'theme'> & Partial<Pick<StudyState, 'savedQuestionIds'>>;
 
 const time = (iso: string | undefined): number => (iso ? Date.parse(iso) || 0 : 0);
 
@@ -105,6 +153,24 @@ function mergeSessions(local: SessionRecord[], remote: SessionRecord[]): Session
     byId.set(session.id, seen ? fullerSession(seen, session) : session);
   }
   return [...byId.values()].sort((a, b) => time(b.startedAt) - time(a.startedAt) || a.id.localeCompare(b.id));
+}
+
+/**
+ * A bookmark held by one side only was either added there or removed on the other; `base` tells which.
+ * The account's order comes first, so two devices settle on one order instead of trading rewrites.
+ */
+function mergeSaved(local: string[], remote: string[], base: string[] = []): string[] {
+  return [...new Set([...remote, ...local])]
+    .filter((id) => (local.includes(id) && remote.includes(id)) || !base.includes(id));
+}
+
+/** A report never changes once made, except to be resolved, and resolved on either side stays resolved. */
+function mergeReports(local: QuestionReport[], remote: QuestionReport[]): QuestionReport[] {
+  const byId = new Map(remote.map((report) => [report.id, report]));
+  for (const report of local) {
+    if (!byId.has(report.id) || report.resolved) byId.set(report.id, report);
+  }
+  return [...byId.values()].sort((a, b) => time(b.createdAt) - time(a.createdAt) || a.id.localeCompare(b.id));
 }
 
 /** Takes the side that changed since `base`. With no base, or when both changed, `settle` decides. */
@@ -150,6 +216,8 @@ export function mergeStudyState(local: StudyState, remote: StudyState, base?: Sy
     binder: mergeBinder(local.binder, remote.binder, base?.binder),
     settings: mergeSettings(local.settings, remote.settings, base?.settings),
     theme: pick(local.theme, remote.theme, base?.theme, () => (remote.theme === 'system' ? local.theme : remote.theme)),
+    savedQuestionIds: mergeSaved(local.savedQuestionIds, remote.savedQuestionIds, base?.savedQuestionIds),
+    questionReports: mergeReports(local.questionReports, remote.questionReports),
   };
 }
 
@@ -186,16 +254,16 @@ export function readOwner(): SyncOwner | null {
   try {
     const saved: unknown = JSON.parse(localStorage.getItem(OWNER_KEY) ?? 'null');
     if (!isRecord(saved) || typeof saved.userId !== 'string' || !isDate(saved.at)) return null;
-    const { binder, settings, theme } = readStudyState(saved.base);
+    const { binder, settings, theme, savedQuestionIds } = readStudyState(saved.base);
     const held = isRecord(saved.held) ? readStudyState(saved.held) : readStudyState(saved.base);
-    return { userId: saved.userId, at: saved.at, base: { binder, settings, theme }, held };
+    return { userId: saved.userId, at: saved.at, base: { binder, settings, theme, savedQuestionIds }, held };
   } catch {
     return null;
   }
 }
 
-function saveOwner(userId: string, { binder, settings, theme }: SyncBase, held: StudyState): void {
-  const owner: SyncOwner = { userId, at: new Date().toISOString(), base: { binder, settings, theme }, held };
+function saveOwner(userId: string, { binder, settings, theme, savedQuestionIds }: SyncBase, held: StudyState): void {
+  const owner: SyncOwner = { userId, at: new Date().toISOString(), base: { binder, settings, theme, savedQuestionIds }, held };
   localStorage.setItem(OWNER_KEY, JSON.stringify(owner));
 }
 
@@ -260,6 +328,7 @@ export function guestActivitySince(local: StudyState, owner: SyncOwner): StudySt
     if (guest) progress[key] = guest;
   }
   const heldSessions = new Set(held.sessions.map((session) => session.id));
+  const heldReports = new Set(held.questionReports.map((report) => report.id));
   return {
     progress,
     sessions: local.sessions.filter((session) => !heldSessions.has(session.id) && after(session.startedAt)),
@@ -270,6 +339,8 @@ export function guestActivitySince(local: StudyState, owner: SyncOwner): StudySt
       selectedExam: settings.selectedExam !== before.selectedExam ? settings.selectedExam : defaultSettings.selectedExam,
     },
     theme: local.theme !== held.theme ? local.theme : 'system',
+    savedQuestionIds: local.savedQuestionIds.filter((id) => !held.savedQuestionIds.includes(id)),
+    questionReports: local.questionReports.filter((report) => !heldReports.has(report.id) && after(report.createdAt)),
   };
 }
 
@@ -285,6 +356,23 @@ const RETRY_MS = 30_000;
 const REFRESH_MS = 15_000;
 /** A stale `updated_at` means another device wrote; re-pull and merge this many times. */
 const WRITE_ATTEMPTS = 4;
+
+/**
+ * Bookmarks and reports travel inside the `settings` jsonb. The table has no columns for them, and one
+ * unknown column in a write makes the server refuse the whole row, which would stop sync for everyone.
+ */
+export function toRow({ savedQuestionIds, questionReports, settings, ...columns }: StudyState) {
+  return { ...columns, settings: { ...settings, savedQuestionIds, questionReports } };
+}
+
+/**
+ * A tab still running an older version writes `settings` without bookmarks. That is not the user removing
+ * them, so such a row must not be compared against the last synced copy.
+ */
+function baseFor(row: unknown, base: SyncBase): SyncBase {
+  const carriesSaved = isRecord(row) && isRecord(row.settings) && Array.isArray(row.settings.savedQuestionIds);
+  return carriesSaved ? base : { ...base, savedQuestionIds: undefined };
+}
 
 /**
  * Syncs one signed-in user. The browser copy is always written first by `Storage`; this only follows it.
@@ -391,7 +479,7 @@ export class StudySync {
         const saved = Storage.getStudyState();
         const foreign = owner !== null && owner.userId !== this.userId;
         const local = foreign ? guestActivitySince(saved, owner) : saved;
-        const base = remote && owner && !foreign ? owner.base : undefined;
+        const base = remote && owner && !foreign ? baseFor(pulled.data, owner.base) : undefined;
         const merged = remote ? mergeStudyState(local, remote, base) : local;
         if (!sameState(saved, merged)) this.apply(merged);
         // Claim the guest's work before writing: once applied, a retry would subtract the last account from it again.
@@ -419,7 +507,7 @@ export class StudySync {
   private async write(merged: StudyState, remoteUpdatedAt: string | null): Promise<SyncStatus | 'ok' | 'conflict'> {
     if (remoteUpdatedAt) {
       const pushed = await this.client.from(TABLE)
-        .update({ ...merged })
+        .update(toRow(merged))
         .eq('user_id', this.userId)
         .eq('updated_at', remoteUpdatedAt)
         .select('updated_at')
@@ -428,7 +516,7 @@ export class StudySync {
       return pushed.data ? 'ok' : 'conflict';
     }
     const inserted = await this.client.from(TABLE)
-      .insert({ user_id: this.userId, ...merged })
+      .insert({ user_id: this.userId, ...toRow(merged) })
       .select('updated_at')
       .maybeSingle();
     if (inserted.error) return conflict(inserted.error, inserted.status) ? 'conflict' : failure(inserted.status);
