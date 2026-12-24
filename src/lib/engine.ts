@@ -34,8 +34,11 @@ export function selectQuestions(opts: {
   mode: DrillMode;
   count: number;
   topicId?: string;
+  /** Exactly these questions, whatever track they belong to. */
+  questionIds?: string[];
 }): Question[] {
-  let pool = questionsForExam(opts.examId);
+  const { questionIds } = opts;
+  let pool = questionIds ? QUESTIONS.filter((q) => questionIds.includes(q.id)) : questionsForExam(opts.examId);
   if (opts.topicId) pool = pool.filter((q) => q.topicId === opts.topicId);
   const progress = Storage.getProgress();
 

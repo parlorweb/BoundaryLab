@@ -66,6 +66,53 @@ for (const size of SIZES) {
       await page.getByRole('button', { name: 'Exit' }).click();
     }
 
+    // Oregon topics have the longest names, so the buttons beside them wrap first. They must not crowd the line above.
+    await page.getByRole('button', { name: 'Oregon', exact: true }).click();
+    await goTo(page, 'Dashboard');
+    await page.getByRole('button', { name: 'Quick Practice' }).click();
+    await page.getByRole('button', { name: 'Save', exact: true }).click();
+    await snap('question-long-topic');
+    const crowded = await page.locator('.question-meta').evaluate((meta) => {
+      const boxes = [...meta.children].map((el) => el.getBoundingClientRect());
+      return boxes.some((a, i) => boxes.slice(i + 1).some((b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom));
+    });
+    assert(!crowded, `question tools overlap the topic line in ${theme} ${size.name}`);
+    await page.getByRole('button', { name: 'Saved', exact: true }).click();
+    await page.getByRole('button', { name: 'Exit' }).click();
+
+    // Save two questions, flag one, finish the set, then look at every place they turn up.
+    await page.getByRole('button', { name: 'FS', exact: true }).click();
+    await goTo(page, 'Dashboard');
+    await page.getByRole('button', { name: 'Quick Practice' }).click();
+    await page.getByRole('button', { name: 'Save', exact: true }).click();
+    await page.getByRole('button', { name: 'Flag issue' }).click();
+    await snap('flag-dialog');
+    await page.getByRole('dialog').getByRole('button', { name: 'Flag issue' }).click();
+    await page.getByText('Choose what is wrong.').waitFor();
+    await snap('flag-dialog-error');
+    await page.getByLabel('What is wrong?').selectOption('outdated');
+    await page.getByLabel('Note (optional)').fill('The 2025 edition renumbered this section. Check the citation before the next exam window.');
+    await page.getByRole('dialog').getByRole('button', { name: 'Flag issue' }).click();
+    assert(await page.evaluate(() => document.activeElement.textContent.includes('Issue flagged')), 'focus should return to the flag button');
+    await snap('question-saved-flagged');
+    for (let i = 0; i < 5; i += 1) {
+      await answerAny(page);
+      await page.getByRole('button', { name: 'Submit Answer' }).click();
+      await page.getByRole('button', { name: /Next Question|Finish/ }).click();
+    }
+    await page.getByRole('heading', { name: 'Session complete' }).waitFor();
+    await page.getByRole('button', { name: /^Save: question/ }).first().click();
+    await snap('summary');
+    await page.getByRole('button', { name: 'Back to dashboard' }).click();
+    await page.getByRole('heading', { name: 'Session history' }).scrollIntoViewIfNeeded();
+    await snap('dashboard-history');
+    await goTo(page, 'Quiz Center');
+    await page.getByRole('button', { name: 'Drill Saved Questions (2)' }).scrollIntoViewIfNeeded();
+    await snap('saved-questions');
+    await goTo(page, 'Settings');
+    await page.getByRole('button', { name: 'Copy report' }).scrollIntoViewIfNeeded();
+    await snap('flagged-questions');
+
     if (size.name === 'phone') {
       await page.getByRole('button', { name: 'Menu', exact: true }).click();
       await snap('menu');

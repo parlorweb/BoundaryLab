@@ -33,7 +33,7 @@ export function Dialog({ title, onClose, children }: { title: string; onClose: (
       onClose();
     }
     if (event.key !== 'Tab') return;
-    const stops = [...event.currentTarget.querySelectorAll<HTMLElement>('button, input, select, a[href]')]
+    const stops = [...event.currentTarget.querySelectorAll<HTMLElement>('button, input, select, textarea, a[href]')]
       .filter((el) => !el.hidden && !(el as HTMLButtonElement).disabled);
     const at = stops.indexOf(document.activeElement as HTMLElement);
     const leaving = event.shiftKey ? at <= 0 : at === stops.length - 1;

@@ -14,6 +14,8 @@ export async function serveConfigured(outDir = 'qa-artifacts/configured-dist') {
   return { url: server.resolvedUrls.local[0], close: () => server.close() };
 }
 
+const COLUMNS = ['user_id', 'progress', 'sessions', 'binder', 'settings', 'theme'];
+
 const encode = (value) => Buffer.from(JSON.stringify(value)).toString('base64url');
 
 export function fakeSupabase() {
@@ -79,6 +81,8 @@ export function fakeSupabase() {
           const row = rows.get(id);
           return { json: row ? [row] : [] };
         }
+        // The real API refuses the whole write when one key has no column.
+        if (Object.keys(body).some((key) => !COLUMNS.includes(key))) return refuse(400, 'PGRST204');
         if (server.writeDelay) await new Promise((resolve) => setTimeout(resolve, server.writeDelay));
         if (request.method() === 'POST') {
           if (body.user_id !== id) return refuse(403, '42501');

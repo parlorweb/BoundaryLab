@@ -1,5 +1,6 @@
 import { AccountPanel } from '../components/AccountPanel';
 import { BackupActions } from '../components/BackupActions';
+import { FlaggedQuestions } from '../components/FlaggedQuestions';
 import { PageHeader, SectionHead, Segmented } from '../components/ui';
 import type { Account } from '../lib/account';
 import { CALCULATORS } from '../lib/keystrokes';
@@ -49,6 +50,8 @@ export function Settings({ settings, onChange, themeChoice, onTheme, account, on
         <SectionHead title="Account" />
         <div className="ruled"><AccountPanel account={account} onSignIn={onSignIn} detailed /></div>
       </section>
+
+      <FlaggedQuestions />
 
       <section>
         <SectionHead title="Backup" note="Importing adds to what is here. Newer answers are never replaced by older ones." />

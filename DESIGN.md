@@ -159,7 +159,15 @@ Every button is at least 40px tall, 44px on touch devices and in the quiz action
 
 **Account panel.** Sits at the foot of the sidebar under the calculator, and again in Settings with a line of explanation. A guest sees "Guest · local only" and one secondary button, *Sign in to sync*. Nothing ever asks a guest to sign in before studying. Signed in, it shows the email, then a status that always pairs an icon with a word: Synced (`--correct-ink`), Syncing… (`--ink-2`), Offline (`--hint-ink`), Not synced (`--incorrect-ink`).
 
-**Dialog.** `--surface`, `--line` border, 12px radius, `--shadow-lift`, over `--scrim`. 440px at most, 16px clear of a phone's edges. Its title is an `h2` and takes focus on opening. Tab stays inside; Escape, the close button, or a press outside closes it, and focus returns to what opened it. Used only for signing in.
+**Dialog.** `--surface`, `--line` border, 12px radius, `--shadow-lift`, over `--scrim`. 440px at most, 16px clear of a phone's edges. Its title is an `h2` and takes focus on opening. Tab stays inside; Escape, the close button, or a press outside closes it, and focus returns to what opened it. Used for signing in and for flagging an issue with a question.
+
+**Question tools.** Two ghost buttons, *Save* and *Flag issue*, at the end of the line above a question and beside each question in a session summary. Set, they read *Saved* (accent wash, filled bookmark) and *Issue flagged* (hint wash). They are separate from the pacing *Flag* over the scale bar, which lasts only for the session.
+
+**Record row.** A ledger row for saved questions, session history, flagged questions and the session summary. Under the title is one reference line: a tag for each exam, the topic, then the authority in mono. A figure carries its label above it. On phones the action drops below.
+
+**Tag.** Names an exam and nothing else. 13px Inter 500 in `--ink`, 1px `--line-control` border, 6px radius, no fill.
+
+**Session summary.** A sheet with score, accuracy and time, then every question in the set as record rows marked with an icon and a word: Correct, Missed or Not answered. *Drill missed* is the primary when anything was missed.
 
 **Message.** One line with a leading icon, in `--correct-ink` or `--incorrect-ink`, placed beside the control it answers. A field error sits under its field and also turns the border `--incorrect`. No toasts.
 

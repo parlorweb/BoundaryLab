@@ -74,7 +74,7 @@ export default function App() {
   const [signInOpen, setSignInOpen] = useState(redirectError !== null);
   const [page, setPage] = useState<Page>('dashboard');
   const [menuOpen, setMenuOpen] = useState(false);
-  const [session, setSession] = useState<{ mode: DrillMode; examId: ExamId | 'all'; count: number; timed: boolean; topicId?: string } | null>(null);
+  const [session, setSession] = useState<{ mode: DrillMode; examId: ExamId | 'all'; count: number; timed: boolean; topicId?: string; questionIds?: string[] } | null>(null);
   const [run, setRun] = useState(0);
   const menuButton = useRef<HTMLButtonElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
@@ -133,9 +133,9 @@ export default function App() {
 
   const pickExam = (id: ExamId | 'all') => setSettings((s) => ({ ...s, selectedExam: id }));
 
-  const start: StartSession = (mode, count, timed = false, topicId, exam) => {
+  const start: StartSession = (mode, count, timed = false, topicId, exam, questionIds) => {
     if (exam) pickExam(exam);
-    setSession({ mode, examId: exam ?? examId, count, timed, topicId });
+    setSession({ mode, examId: exam ?? examId, count, timed, topicId, questionIds });
     setRun((n) => n + 1);
     setPage('session');
   };
@@ -211,6 +211,7 @@ export default function App() {
               key={run}
               {...session}
               calculator={settings.calculator}
+              onStart={start}
               onExit={() => { setSession(null); setPage('dashboard'); }}
             />
           )}

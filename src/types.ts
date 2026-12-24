@@ -9,7 +9,10 @@ export type DrillMode =
   | 'mock'
   | 'clinic'
   | 'review'
-  | 'interleaved';
+  | 'interleaved'
+  /** Sets built from a list of question ids rather than from a track: bookmarks, and one session's misses. */
+  | 'saved'
+  | 'missed';
 
 export type QuestionType = 'single' | 'multi' | 'fill';
 export type Difficulty = 1 | 2 | 3 | 4 | 5;
@@ -174,10 +177,29 @@ export interface SessionRecord {
   id: string;
   examId: ExamId | 'all';
   mode: DrillMode;
+  /** Set when the session was limited to one topic. */
+  topicId?: string;
   startedAt: string;
   endedAt?: string;
+  durationSeconds?: number;
+  /** Questions in the set. */
   total: number;
   correct: number;
+  /** Answered wrongly, or left blank when time ran out. */
+  missedQuestionIds?: string[];
+}
+
+export type ReportReason = 'wording' | 'outdated' | 'answer' | 'diagram' | 'other';
+
+/** Something the user thinks is wrong with a question. Not the pacing flag inside a session. */
+export interface QuestionReport {
+  id: string;
+  questionId: string;
+  reason: ReportReason;
+  note: string;
+  createdAt: string;
+  /** Only ever goes from unset to true, so two devices cannot disagree about it. */
+  resolved?: boolean;
 }
 
 export interface BinderEntry {
@@ -195,7 +217,7 @@ export interface AppSettings {
 
 export type Theme = 'light' | 'dark';
 
-/** What an account and a backup file carry between devices. Same shape as a `user_study_state` row. */
+/** What an account and a backup file carry between devices. `toRow` in lib/sync maps it to a `user_study_state` row. */
 export interface StudyState {
   /** Keyed by `Storage.progressKey`, so one question keeps separate records per exam. */
   progress: Record<string, QuestionProgress>;
@@ -204,6 +226,9 @@ export interface StudyState {
   settings: Partial<AppSettings>;
   /** `system` means no choice was made and the app follows the device. */
   theme: Theme | 'system';
+  /** Bookmarks, oldest first. */
+  savedQuestionIds: string[];
+  questionReports: QuestionReport[];
 }
 
 export interface Authority {
