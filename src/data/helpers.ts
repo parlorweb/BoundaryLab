@@ -26,6 +26,7 @@ export function makeQ(opts: {
   steps: string[];
   difficulty?: Difficulty;
   citation?: string;
+  source?: string;
   type?: QuestionType;
   calcProblem?: CalcProblem;
   lookupAuthorityId?: AuthorityId;
@@ -41,6 +42,7 @@ export function makeQ(opts: {
     steps: opts.steps,
     trap: opts.trap,
   };
+  const citation = opts.citation ?? opts.authority;
   return {
     id: opts.id,
     examIds: opts.examIds,
@@ -51,8 +53,8 @@ export function makeQ(opts: {
     prompt: opts.prompt,
     explanation: opts.explanation,
     hint: opts.hint,
-    source: 'BoundaryLab exam bank',
-    citation: opts.citation,
+    source: opts.source ?? citation,
+    citation,
     choices: choices(opts.correct, opts.distractors, opts.id, opts.slot),
     conceptIds: [],
     walkthrough,

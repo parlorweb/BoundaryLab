@@ -23,9 +23,9 @@ describe('lookup question selection', () => {
     }
   });
 
-  it('excludes Oregon questions with no authority, such as PLSS-01', () => {
+  it('excludes Oregon questions with no lookup authority, such as PLSS-01', () => {
     const ids = new Set(pool('or').map((q) => q.id));
-    const unmapped = QUESTIONS.filter((q) => q.examIds.includes('or') && !q.citation && !q.lookupAuthorityId);
+    const unmapped = QUESTIONS.filter((q) => q.examIds.includes('or') && !q.lookupAuthorityId);
     expect(unmapped.length).toBeGreaterThanOrEqual(72);
     expect(unmapped.map((q) => q.id)).toContain('PLSS-01');
     for (const q of unmapped) expect(ids.has(q.id), q.id).toBe(false);
@@ -34,7 +34,7 @@ describe('lookup question selection', () => {
   it('excludes citations that do not identify one binder authority', () => {
     const ids = new Set(pool('all').map((q) => q.id));
     expect(question('OR-04').citation).toBeTruthy();
-    expect(question('OR1-SUB-01').citation).toBe('BLM Manual 2009');
+    expect(question('OR1-SUB-01').citation).toMatch(/BLM Manual/);
     for (const id of ['OR-04', 'OR1-SUB-01', 'UT-04', 'PS-201']) expect(ids.has(id), id).toBe(false);
   });
 

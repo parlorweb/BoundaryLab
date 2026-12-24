@@ -3,8 +3,14 @@ import { EXTRA_QUESTIONS } from './extraQuestions';
 import { LEGACY_QUESTIONS, LEGACY_RESOURCES } from './legacy';
 import { MONUMENTATION_QUESTIONS } from './monumentationQuestions';
 import { TOPICS } from './packs';
+import { PRIMARY_SOURCE_QUESTIONS } from './primarySourceQuestions';
 
-export const QUESTIONS: Question[] = [...LEGACY_QUESTIONS, ...EXTRA_QUESTIONS, ...MONUMENTATION_QUESTIONS];
+export const QUESTIONS: Question[] = [
+  ...LEGACY_QUESTIONS,
+  ...EXTRA_QUESTIONS,
+  ...MONUMENTATION_QUESTIONS,
+  ...PRIMARY_SOURCE_QUESTIONS,
+];
 const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
 
 export const RESOURCES = LEGACY_RESOURCES;
