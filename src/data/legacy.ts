@@ -546,7 +546,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which section is in the Northwest corner of a township?",
     "explanation": "Numbering: 1-6 (E to W), then 7-12 (W to E). Section 6 is NW.",
     "hint": "Starts NE at 1, goes West.",
-    "source": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)",
+    "source": "2009 BLM Manual § 3-3 (Numbering of Sections in a Township)",
     "choices": [
       {
         "id": "pa05a",
@@ -578,7 +578,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)",
+      "authority": "2009 BLM Manual § 3-3 (Numbering of Sections in a Township)",
       "steps": [
         "Starts NE at 1, goes West.",
         "Numbering: 1-6 (E to W), then 7-12 (W to E). Section 6 is NW.",
@@ -587,7 +587,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “Section 1” or “Section 31” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Section 1” or “Section 31” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)"
+    "citation": "2009 BLM Manual § 3-3 (Numbering of Sections in a Township)"
   },
   {
     "id": "M001",
@@ -1756,7 +1756,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "How many acres in a quarter section?",
     "explanation": "640 / 4 = 160 acres.",
     "hint": "Divide 640 by 4.",
-    "source": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)",
+    "source": "2009 BLM Manual § 3-114 (Subdivision of Sections & Aliquot Parts)",
     "choices": [
       {
         "id": "p01a",
@@ -1788,7 +1788,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)",
+      "authority": "2009 BLM Manual § 3-114 (Subdivision of Sections & Aliquot Parts)",
       "steps": [
         "Divide 640 by 4.",
         "640 / 4 = 160 acres.",
@@ -1797,7 +1797,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “80” or “320” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “80” or “320” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)"
+    "citation": "2009 BLM Manual § 3-114 (Subdivision of Sections & Aliquot Parts)"
   },
   {
     "id": "P002",
@@ -1811,7 +1811,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A quarter-quarter section has how many acres?",
     "explanation": "640 / 16 = 40 acres.",
     "hint": "Divide 640 by 16.",
-    "source": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)",
+    "source": "2009 BLM Manual § 3-114 (Subdivision of Sections & Aliquot Parts)",
     "choices": [
       {
         "id": "p02a",
@@ -1843,7 +1843,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)",
+      "authority": "2009 BLM Manual § 3-114 (Subdivision of Sections & Aliquot Parts)",
       "steps": [
         "Divide 640 by 16.",
         "640 / 16 = 40 acres.",
@@ -1852,7 +1852,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)"
+    "citation": "2009 BLM Manual § 3-114 (Subdivision of Sections & Aliquot Parts)"
   },
   {
     "id": "P003",
@@ -1921,7 +1921,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which about township lines are true? Select all.",
     "explanation": "Township lines run east-west, spaced 6 miles apart.",
     "hint": "Township vs range orientation.",
-    "source": "2009 BLM Manual § 3-11 to § 3-16 (Township & Range Lines)",
+    "source": "2009 BLM Manual § 3-3 (Township & Range Lines)",
     "choices": [
       {
         "id": "p04a",
@@ -1953,7 +1953,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 3-11 to § 3-16 (Township & Range Lines)",
+      "authority": "2009 BLM Manual § 3-3 (Township & Range Lines)",
       "steps": [
         "Township vs range orientation.",
         "Township lines run east-west, spaced 6 miles apart.",
@@ -1962,7 +1962,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
     },
     "trapNote": "The usual miss is checking a nearby idea that is not required, or leaving out one required element.",
-    "citation": "2009 BLM Manual § 3-11 to § 3-16 (Township & Range Lines)"
+    "citation": "2009 BLM Manual § 3-3 (Township & Range Lines)"
   },
   {
     "id": "DS1-01",
@@ -2307,7 +2307,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A lot is 2.30 chains by 165 ft. What is area in acres? (1 chain = 66 ft, 1 acre = 43,560 ft²)",
     "explanation": "2.30 × 66 = 151.8 ft. Area = 151.8 × 165 = 25,047 ft² ÷ 43,560 ≈ 0.58 ac.",
     "hint": "Convert chains to feet first, then divide ft² by 43,560.",
-    "source": "2009 BLM Manual § 2-2 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook",
+    "source": "2009 BLM Manual § 2-42 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds107a",
@@ -2339,7 +2339,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 2-2 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook",
+      "authority": "2009 BLM Manual § 2-42 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook",
       "steps": [
         "Convert chains to feet first, then divide ft² by 43,560.",
         "2.30 × 66 = 151.8 ft. Area = 151.8 × 165 = 25,047 ft² ÷ 43,560 ≈ 0.58 ac.",
@@ -2348,7 +2348,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “0.46 ac” or “0.66 ac” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “0.46 ac” or “0.66 ac” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 2-2 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook"
+    "citation": "2009 BLM Manual § 2-42 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-08",
@@ -4965,7 +4965,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Why are water boundaries called \"ambulatory\"?",
     "explanation": "Ownership follows dynamic OHWM or mean high tide, which shifts as the water body changes.",
     "hint": "A water boundary moves with the ordinary high-water line or tide line as the water body changes.",
-    "source": "2009 BLM Manual § 8-20, § 8-140 (Ambulatory Water Boundaries)",
+    "source": "2009 BLM Manual § 3-159, § 8-76 (Ambulatory Water Boundaries)",
     "choices": [
       {
         "id": "plss03a",
@@ -4997,7 +4997,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 8-20, § 8-140 (Ambulatory Water Boundaries)",
+      "authority": "2009 BLM Manual § 3-159, § 8-76 (Ambulatory Water Boundaries)",
       "steps": [
         "Ask what happens to ownership when the ordinary high-water line or tide line shifts.",
         "Ownership follows dynamic OHWM or mean high tide, which shifts as the water body changes.",
@@ -5006,7 +5006,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Treating a river or tide line as a fixed record monument that never moves."
     },
     "trapNote": "Treating a river or tide line as a fixed record monument that never moves.",
-    "citation": "2009 BLM Manual § 8-20, § 8-140 (Ambulatory Water Boundaries)"
+    "citation": "2009 BLM Manual § 3-159, § 8-76 (Ambulatory Water Boundaries)"
   },
   {
     "id": "PLSS-04",
@@ -5295,8 +5295,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A 19th-century deed calls for \"150 rods to the large oak.\" How many feet is 150 rods?",
     "explanation": "1 rod = 16.5 ft. 150 × 16.5 = 2,475 ft. (Also: 150 rods ÷ 4 = 37.5 chains.)",
     "hint": "1 rod = 16.5 feet.",
-    "source": "2009 BLM Manual § 2-2 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
-    "citation": "2009 BLM Manual § 2-2 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
+    "source": "2009 BLM Manual § 2-42 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
+    "citation": "2009 BLM Manual § 2-42 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
     "choices": [
       {
         "id": "pd05a",
@@ -5328,7 +5328,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 2-2 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
+      "authority": "2009 BLM Manual § 2-42 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
       "steps": [
         "1 rod = 16.5 feet.",
         "1 rod = 16.5 ft. 150 × 16.5 = 2,475 ft. (Also: 150 rods ÷ 4 = 37.5 chains.)",
@@ -5516,8 +5516,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "difficulty": 3,
     "type": "single",
     "prompt": "Under ORS 105.620(2)(a), what is the difference between \"color of title\" and \"claim of right\"?",
-    "explanation": "Color of title means a written instrument (deed) that appears to convey title but is defective. Claim of right is possession under belief of ownership without any written instrument.",
-    "hint": "One has a (flawed) document; the other does not.",
+    "explanation": "ORS 105.620(2)(a) treats possession as hostile if it is under claim of right or with color of title. Color of title means the adverse possessor claims under a written conveyance of the property, or by operation of law from one claiming under a written conveyance. The statute does not define claim of right and does not require the writing to be defective.",
+    "hint": "One path uses a written conveyance; the other does not.",
     "source": "ORS 105.620(2)(a)",
     "citation": "ORS 105.620(2)(a)",
     "choices": [
@@ -5530,7 +5530,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       {
         "id": "ut03b",
         "choiceKey": "B",
-        "text": "Color of title requires a defective written instrument; claim of right does not require any document",
+        "text": "Color of title is a claim under a written conveyance; claim of right is hostile possession without that writing",
         "isCorrect": true
       },
       {
@@ -5553,9 +5553,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       "problemType": "Oregon open-book authority / retracement",
       "authority": "ORS 105.620(2)(a)",
       "steps": [
-        "One has a (flawed) document; the other does not.",
-        "Color of title means a written instrument (deed) that appears to convey title but is defective. Claim of right is possession under belief of ownership without any written instrument.",
-        "Check: One has a (flawed) document; the other does not."
+        "One path uses a written conveyance; the other does not.",
+        "ORS 105.620(2)(a) treats possession as hostile if it is under claim of right or with color of title. Color of title means the adverse possessor claims under a written conveyance of the property, or by operation of law from one claiming under a written conveyance. The statute does not define claim of right and does not require the writing to be defective.",
+        "Check: One path uses a written conveyance; the other does not."
       ],
       "trap": "A common miss is choosing “They are identical legal concepts” or “Color of title applies only to government land” — those choices answer a nearby idea, not the question that was asked."
     },
@@ -5574,8 +5574,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When accretion gradually adds land to a riparian parcel, who typically owns the new land?",
     "explanation": "Gradual accretion belongs to the upland (riparian) owner. The boundary follows the moving ordinary high water mark.",
     "hint": "Gradual vs. sudden — different rules apply.",
-    "source": "ORS 274.025; 2009 BLM Manual § 8-140 (Accretion & Riparian Rights)",
-    "citation": "ORS 274.025; 2009 BLM Manual § 8-140 (Accretion & Riparian Rights)",
+    "source": "ORS 274.025; 2009 BLM Manual § 8-76 (Accretion & Riparian Rights)",
+    "citation": "ORS 274.025; 2009 BLM Manual § 8-76 (Accretion & Riparian Rights)",
     "choices": [
       {
         "id": "ut04a",
@@ -5607,7 +5607,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 274.025; 2009 BLM Manual § 8-140 (Accretion & Riparian Rights)",
+      "authority": "ORS 274.025; 2009 BLM Manual § 8-76 (Accretion & Riparian Rights)",
       "steps": [
         "Gradual vs. sudden — different rules apply.",
         "Gradual accretion belongs to the upland (riparian) owner. The boundary follows the moving ordinary high water mark.",
@@ -5629,8 +5629,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "How does avulsion differ from accretion in its effect on property boundaries?",
     "explanation": "Avulsion is a sudden change (flood, earthquake). Unlike accretion, boundaries do NOT follow the sudden change — the boundary remains at the pre-event location.",
     "hint": "Sudden vs. gradual — which one moves the boundary?",
-    "source": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
-    "citation": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
+    "source": "2009 BLM Manual § 8-81, § 8-90 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
+    "citation": "2009 BLM Manual § 8-81, § 8-90 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "ut05a",
@@ -5662,7 +5662,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
+      "authority": "2009 BLM Manual § 8-81, § 8-90 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Sudden vs. gradual — which one moves the boundary?",
         "Avulsion is a sudden change (flood, earthquake). Unlike accretion, boundaries do NOT follow the sudden change — the boundary remains at the pre-event location.",
@@ -7126,7 +7126,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In the PLSS, sections are numbered starting in which corner of a township?",
     "explanation": "Section 1 is in the NE corner, numbering goes west to 6, drops south, snakes east to 12, etc.",
     "hint": "Start northeast, snake westward.",
-    "source": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)",
+    "source": "2009 BLM Manual § 3-3 (Numbering of Sections in a Township)",
     "choices": [
       {
         "id": "pl201a",
@@ -7158,7 +7158,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)",
+      "authority": "2009 BLM Manual § 3-3 (Numbering of Sections in a Township)",
       "steps": [
         "Start northeast, snake westward.",
         "Section 1 is in the NE corner, numbering goes west to 6, drops south, snakes east to 12, etc.",
@@ -7167,7 +7167,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “Northwest” or “Southeast” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Northwest” or “Southeast” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)"
+    "citation": "2009 BLM Manual § 3-3 (Numbering of Sections in a Township)"
   },
   {
     "id": "PLSS-202",
@@ -7182,7 +7182,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A meander line establishes:",
     "explanation": "Meander lines are NOT boundaries. They are survey lines run to approximate the sinuosities of a bank or shoreline. The actual boundary is the water body itself (OHWM).",
     "hint": "The boundary follows water, not the surveyed line.",
-    "source": "2009 BLM Manual § 3-115, § 8-140 (Meander Lines)",
+    "source": "2009 BLM Manual § 3-159, § 3-160 (Meander Lines)",
     "choices": [
       {
         "id": "pl202a",
@@ -7214,7 +7214,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 3-115, § 8-140 (Meander Lines)",
+      "authority": "2009 BLM Manual § 3-159, § 3-160 (Meander Lines)",
       "steps": [
         "The boundary follows water, not the surveyed line.",
         "Meander lines are NOT boundaries. They are survey lines run to approximate the sinuosities of a bank or shoreline. The actual boundary is the water body itself (OHWM).",
@@ -7223,7 +7223,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “A fixed legal boundary along a waterway” or “The high-water mark permanently” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “A fixed legal boundary along a waterway” or “The high-water mark permanently” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-115, § 8-140 (Meander Lines)"
+    "citation": "2009 BLM Manual § 3-159, § 3-160 (Meander Lines)"
   },
   {
     "id": "PLSS-203",
@@ -7238,8 +7238,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Single proportionate measure is used to restore a corner on a line between two existing corners. Double proportion is used when:",
     "explanation": "Double proportion is used at the intersection of two lines (e.g., section corners at interior positions) where control exists in four directions.",
     "hint": "Double proportion restores a corner controlled by intersecting lines in both cardinal directions.",
-    "source": "2009 BLM Manual § 7-8 to § 7-15 (Single & Double Proportionate Measurement)",
-    "citation": "2009 BLM Manual § 7-8 to § 7-15 (Single & Double Proportionate Measurement)",
+    "source": "2009 BLM Manual § 7-8 to § 7-16 (Single & Double Proportionate Measurement)",
+    "citation": "2009 BLM Manual § 7-8 to § 7-16 (Single & Double Proportionate Measurement)",
     "choices": [
       {
         "id": "pl203a",
@@ -7271,7 +7271,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 7-8 to § 7-15 (Single & Double Proportionate Measurement)",
+      "authority": "2009 BLM Manual § 7-8 to § 7-16 (Single & Double Proportionate Measurement)",
       "steps": [
         "Ask whether the missing corner sits on one line or at the crossing of two lines.",
         "Double proportion is used at the intersection of two lines (e.g., section corners at interior positions) where control exists in four directions.",
@@ -7295,7 +7295,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "How many acres are in a standard section?",
     "explanation": "A standard section is 1 mile × 1 mile = 640 acres.",
     "hint": "One square mile.",
-    "source": "2009 BLM Manual § 3-54, § 3-74 (Standard Section Acreage)",
+    "source": "2009 BLM Manual § 3-32 (Standard Section Acreage)",
     "choices": [
       {
         "id": "pl204a",
@@ -7327,7 +7327,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 3-54, § 3-74 (Standard Section Acreage)",
+      "authority": "2009 BLM Manual § 3-32 (Standard Section Acreage)",
       "steps": [
         "One square mile.",
         "A standard section is 1 mile × 1 mile = 640 acres.",
@@ -7336,7 +7336,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “320” or “160” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “320” or “160” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-54, § 3-74 (Standard Section Acreage)"
+    "citation": "2009 BLM Manual § 3-32 (Standard Section Acreage)"
   },
   {
     "id": "PLSS-205",
@@ -7351,7 +7351,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The NE¼ of the SW¼ of Section 12 contains how many acres?",
     "explanation": "¼ of a section = 160 acres. ¼ of ¼ = 40 acres.",
     "hint": "Each quarter division cuts the acreage by 4.",
-    "source": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
+    "source": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)",
     "choices": [
       {
         "id": "pl205a",
@@ -7383,7 +7383,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
+      "authority": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)",
       "steps": [
         "Each quarter division cuts the acreage by 4.",
         "¼ of a section = 160 acres. ¼ of ¼ = 40 acres.",
@@ -7392,7 +7392,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)"
+    "citation": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)"
   },
   {
     "id": "GEO-201",
@@ -8060,8 +8060,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "DLC boundaries in Oregon often conflict with PLSS lines because:",
     "explanation": "DLCs were claimed and settled BEFORE the PLSS survey was extended into Oregon. Settlers established their claims using natural features and custom descriptions, which rarely aligned with the later rectangular survey.",
     "hint": "Which came first — the claims or the grid?",
-    "source": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-42",
-    "citation": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-42",
+    "source": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-54",
+    "citation": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-54",
     "choices": [
       {
         "id": "or202a",
@@ -8094,7 +8094,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-42",
+      "authority": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-54",
       "steps": [
         "Which came first — the claims or the grid?",
         "DLCs were claimed and settled BEFORE the PLSS survey was extended into Oregon. Settlers established their claims using natural features and custom descriptions, which rarely aligned with the later rectangular survey.",
@@ -8284,8 +8284,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What distinguishes Oregon's adverse possession law from most other states?",
     "explanation": "Oregon is one of very few states requiring \"honest belief\" — the claimant must genuinely believe they own the land, with an objectively reasonable basis for that belief. Most states allow hostile/intentional adverse possession.",
     "hint": "Oregon added a subjective requirement in 1989.",
-    "source": "ORS 105.620(1)(d)",
-    "citation": "ORS 105.620(1)(d)",
+    "source": "ORS 105.620(1)(b)",
+    "citation": "ORS 105.620(1)(b)",
     "choices": [
       {
         "id": "or206a",
@@ -8318,7 +8318,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 105.620(1)(d)",
+      "authority": "ORS 105.620(1)(b)",
       "steps": [
         "Oregon added a subjective requirement in 1989.",
         "Oregon is one of very few states requiring \"honest belief\" — the claimant must genuinely believe they own the land, with an objectively reasonable basis for that belief. Most states allow hostile/intentional adverse possession.",
@@ -8340,15 +8340,15 @@ export const LEGACY_QUESTIONS: Question[] = [
     "difficulty": 3,
     "type": "single",
     "prompt": "Boundary by acquiescence in Oregon requires:",
-    "explanation": "Boundary by acquiescence requires neighboring owners to accept and treat a line as the boundary for the statutory period (10 years in Oregon). Unlike adverse possession, no hostile intent or honest belief is required — just mutual acceptance.",
-    "hint": "Both neighbors agree (or at least don't dispute) the line.",
-    "source": "Oregon Common Law (Boundary by Acquiescence); Ross v. DeLorenzo, 65 Or App 586 (1983); Brown’s Boundary Control (6th ed., Ch. 3)",
-    "citation": "Oregon Common Law (Boundary by Acquiescence); Ross v. DeLorenzo, 65 Or App 586 (1983); Brown’s Boundary Control (6th ed., Ch. 3)",
+    "explanation": "Bernheim v. Talbot holds that a boundary line acquiesced in by adjoining owners for a long time may become conclusive even without a formal agreement. Ross v. DeLorenzo distinguishes that acquiescence doctrine from boundary by agreement and notes that Oregon opinions have sometimes used “acquiescence” loosely. Unlike adverse possession, the acquiescence doctrine does not require hostile intent or an honest-belief showing.",
+    "hint": "Both neighbors treat the same line as the boundary for a long time.",
+    "source": "Oregon Common Law (Boundary by Acquiescence); Bernheim v. Talbot, 54 Or 30 (1909); Ross v. DeLorenzo, 65 Or App 586 (1983)",
+    "citation": "Oregon Common Law (Boundary by Acquiescence); Bernheim v. Talbot, 54 Or 30 (1909); Ross v. DeLorenzo, 65 Or App 586 (1983)",
     "choices": [
       {
         "id": "or207a",
         "choiceKey": "A",
-        "text": "Mutual acceptance of a boundary line for the statutory period",
+        "text": "Mutual acceptance of a boundary line for a substantial period",
         "isCorrect": true
       },
       {
@@ -8375,11 +8375,11 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Oregon Common Law (Boundary by Acquiescence); Ross v. DeLorenzo, 65 Or App 586 (1983); Brown’s Boundary Control (6th ed., Ch. 3)",
+      "authority": "Oregon Common Law (Boundary by Acquiescence); Bernheim v. Talbot, 54 Or 30 (1909); Ross v. DeLorenzo, 65 Or App 586 (1983)",
       "steps": [
-        "Both neighbors agree (or at least don't dispute) the line.",
-        "Boundary by acquiescence requires neighboring owners to accept and treat a line as the boundary for the statutory period (10 years in Oregon). Unlike adverse possession, no hostile intent or honest belief is required — just mutual acceptance.",
-        "Check: Both neighbors agree (or at least don't dispute) the line."
+        "Both neighbors treat the same line as the boundary for a long time.",
+        "Bernheim v. Talbot holds that a boundary line acquiesced in by adjoining owners for a long time may become conclusive even without a formal agreement. Ross v. DeLorenzo distinguishes that acquiescence doctrine from boundary by agreement and notes that Oregon opinions have sometimes used “acquiescence” loosely. Unlike adverse possession, the acquiescence doctrine does not require hostile intent or an honest-belief showing.",
+        "Check: Both neighbors treat the same line as the boundary for a long time."
       ],
       "trap": "A common miss is choosing “A written agreement between neighbors” or “Court-ordered boundary determination” — those choices answer a nearby idea, not the question that was asked."
     },
@@ -8679,7 +8679,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Accretion differs from avulsion in that accretion is:",
     "explanation": "Accretion is the gradual and imperceptible addition of land by natural water action. The boundary moves with the water. Avulsion is sudden (flood, earthquake) and the boundary does NOT move.",
     "hint": "Slow and imperceptible vs. sudden and dramatic.",
-    "source": "2009 BLM Manual § 8-140 to § 8-158 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
+    "source": "2009 BLM Manual § 8-76, § 8-90 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "or213a",
@@ -8711,7 +8711,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 8-140 to § 8-158 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
+      "authority": "2009 BLM Manual § 8-76, § 8-90 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Slow and imperceptible vs. sudden and dramatic.",
         "Accretion is the gradual and imperceptible addition of land by natural water action. The boundary moves with the water. Avulsion is sudden (flood, earthquake) and the boundary does NOT move.",
@@ -8720,7 +8720,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “A sudden change caused by flood or earthquake” or “An intentional change made by the landowner” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “A sudden change caused by flood or earthquake” or “An intentional change made by the landowner” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 8-140 to § 8-158 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)"
+    "citation": "2009 BLM Manual § 8-76, § 8-90 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)"
   },
   {
     "id": "OR-301",
@@ -8968,8 +8968,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When original PLSS corner evidence is found and credible, what is the proper restoration priority?",
     "explanation": "Under BLM principles, original monumented evidence controls over proportionate calculations. Measurements are subordinate to original controlling evidence. GNSS precision does not supersede legal priority of original evidence. Record bearings alone do not outrank existent original corner evidence.",
     "hint": "Monuments first, math second.",
-    "source": "BLM Manual 2009, §6-4; §6-5",
-    "citation": "BLM Manual 2009, §6-4; §6-5",
+    "source": "2009 BLM Manual § 4-2, § 6-11",
+    "citation": "2009 BLM Manual § 4-2, § 6-11",
     "choices": [
       {
         "id": "plss305a",
@@ -9005,7 +9005,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009, §6-4; §6-5",
+      "authority": "2009 BLM Manual § 4-2, § 6-11",
       "steps": [
         "Monuments first, math second.",
         "Under BLM principles, original monumented evidence controls over proportionate calculations. Measurements are subordinate to original controlling evidence. GNSS precision does not supersede legal priority of original evidence. Record bearings alone do not outrank existent original corner evidence.",
@@ -9028,8 +9028,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A deed calls to a Donation Land Claim line and also gives a conflicting measured distance. Which boundary principle controls?",
     "explanation": "Calls to controlling monuments/recognized lines (including established claim boundaries) prevail over conflicting distance calls. Distance is lower dignity. Tax maps are not controlling legal instruments. Private intent cannot override legal interpretation of deed calls absent reformation.",
     "hint": "Apply dignity of calls.",
-    "source": "BLM Manual 2009, §5-20; ORS 93.310",
-    "citation": "BLM Manual 2009, §5-20; ORS 93.310",
+    "source": "BLM Manual 2009, §7-5; ORS 93.310",
+    "citation": "BLM Manual 2009, §7-5; ORS 93.310",
     "choices": [
       {
         "id": "dlc306a",
@@ -9065,7 +9065,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009, §5-20; ORS 93.310",
+      "authority": "BLM Manual 2009, §7-5; ORS 93.310",
       "steps": [
         "Apply dignity of calls.",
         "Calls to controlling monuments/recognized lines (including established claim boundaries) prevail over conflicting distance calls. Distance is lower dignity. Tax maps are not controlling legal instruments. Private intent cannot override legal interpretation of deed calls absent reformation.",
@@ -10485,7 +10485,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In PLSS, townships are numbered in relation to a baseline. Which direction does township numbering increase?",
     "explanation": "Townships are numbered North and South from the baseline. Township 1 North is immediately north of the baseline.",
     "hint": "Township numbers increase north and south from the baseline, starting at Township 1.",
-    "source": "2009 BLM Manual § 3-11 to § 3-16 (Township Numbering from Baseline)",
+    "source": "2009 BLM Manual § 3-3 (Township Numbering from Baseline)",
     "choices": [
       {
         "id": "or1-009-a",
@@ -10515,7 +10515,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-11 to § 3-16 (Township Numbering from Baseline)",
+      "authority": "2009 BLM Manual § 3-3 (Township Numbering from Baseline)",
       "steps": [
         "Place the baseline at zero, then number townships north and south from that line.",
         "Townships are numbered North and South from the baseline. Township 1 North is immediately north of the baseline.",
@@ -10524,7 +10524,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "Numbering townships from a county seat, the coast, or the Willamette Stone as if it were a range line."
     },
     "trapNote": "Numbering townships from a county seat, the coast, or the Willamette Stone as if it were a range line.",
-    "citation": "2009 BLM Manual § 3-11 to § 3-16 (Township Numbering from Baseline)"
+    "citation": "2009 BLM Manual § 3-3 (Township Numbering from Baseline)"
   },
   {
     "id": "OR1-010",
@@ -10538,7 +10538,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Ranges in PLSS are numbered East and West from which reference line?",
     "explanation": "Ranges are numbered East and West from the principal meridian. Range 1 East is the first column east of the principal meridian.",
     "hint": "The meridian is the N-S reference line.",
-    "source": "2009 BLM Manual § 3-4, § 3-11 (Range Numbering from Principal Meridian)",
+    "source": "2009 BLM Manual § 3-3 (Range Numbering from Principal Meridian)",
     "choices": [
       {
         "id": "or1-010-a",
@@ -10568,7 +10568,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-4, § 3-11 (Range Numbering from Principal Meridian)",
+      "authority": "2009 BLM Manual § 3-3 (Range Numbering from Principal Meridian)",
       "steps": [
         "The meridian is the N-S reference line.",
         "Ranges are numbered East and West from the principal meridian. Range 1 East is the first column east of the principal meridian.",
@@ -10577,7 +10577,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “The baseline” or “The nearest correction line” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “The baseline” or “The nearest correction line” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-4, § 3-11 (Range Numbering from Principal Meridian)"
+    "citation": "2009 BLM Manual § 3-3 (Range Numbering from Principal Meridian)"
   },
   {
     "id": "OR1-011",
@@ -10591,7 +10591,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A standard township in PLSS contains how many sections?",
     "explanation": "A standard township contains 36 sections, each nominally 1 mile square (640 acres).",
     "hint": "Township = 6 miles × 6 miles = 36 sections.",
-    "source": "2009 BLM Manual § 3-54 (Standard Township Layout — 36 Sections)",
+    "source": "2009 BLM Manual § 3-32 (Standard Township Layout — 36 Sections)",
     "choices": [
       {
         "id": "or1-011-a",
@@ -10621,7 +10621,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-54 (Standard Township Layout — 36 Sections)",
+      "authority": "2009 BLM Manual § 3-32 (Standard Township Layout — 36 Sections)",
       "steps": [
         "Township = 6 miles × 6 miles = 36 sections.",
         "A standard township contains 36 sections, each nominally 1 mile square (640 acres).",
@@ -10630,7 +10630,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “24” or “16” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “24” or “16” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-54 (Standard Township Layout — 36 Sections)"
+    "citation": "2009 BLM Manual § 3-32 (Standard Township Layout — 36 Sections)"
   },
   {
     "id": "OR1-012",
@@ -10644,7 +10644,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Section 6 in a standard PLSS township is located in which corner of the township?",
     "explanation": "PLSS section numbering begins at Section 1 in the NE corner, proceeds west to Section 6 in the NW corner, then drops south and east in a boustrophedon (snake) pattern.",
     "hint": "Numbering starts NE, goes west.",
-    "source": "2009 BLM Manual § 3-54 (Boustrophedon Section Numbering)",
+    "source": "2009 BLM Manual § 3-3 (Boustrophedon Section Numbering)",
     "choices": [
       {
         "id": "or1-012-a",
@@ -10674,7 +10674,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-54 (Boustrophedon Section Numbering)",
+      "authority": "2009 BLM Manual § 3-3 (Boustrophedon Section Numbering)",
       "steps": [
         "Numbering starts NE, goes west.",
         "PLSS section numbering begins at Section 1 in the NE corner, proceeds west to Section 6 in the NW corner, then drops south and east in a boustrophedon (snake) pattern.",
@@ -10683,7 +10683,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “Northeast” or “Southwest” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Northeast” or “Southwest” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-54 (Boustrophedon Section Numbering)"
+    "citation": "2009 BLM Manual § 3-3 (Boustrophedon Section Numbering)"
   },
   {
     "id": "OR1-013",
@@ -10697,7 +10697,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In PLSS, where do deficiency sections (fractional sections) typically appear?",
     "explanation": "Deficiency sections appear along the north and west boundaries of a township, where the full 640-acre section cannot fit due to convergence or boundary irregularities.",
     "hint": "Shortages accumulate at the north and west edges.",
-    "source": "2009 BLM Manual § 3-59, § 3-76 (Fractional Sections on North & West Boundaries)",
+    "source": "2009 BLM Manual § 3-32, § 3-54, § 3-57 (Fractional Sections on North & West Boundaries)",
     "choices": [
       {
         "id": "or1-013-a",
@@ -10727,7 +10727,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-59, § 3-76 (Fractional Sections on North & West Boundaries)",
+      "authority": "2009 BLM Manual § 3-32, § 3-54, § 3-57 (Fractional Sections on North & West Boundaries)",
       "steps": [
         "Shortages accumulate at the north and west edges.",
         "Deficiency sections appear along the north and west boundaries of a township, where the full 640-acre section cannot fit due to convergence or boundary irregularities.",
@@ -10736,7 +10736,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “South and east boundaries” or “All four boundaries equally” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “South and east boundaries” or “All four boundaries equally” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-59, § 3-76 (Fractional Sections on North & West Boundaries)"
+    "citation": "2009 BLM Manual § 3-32, § 3-54, § 3-57 (Fractional Sections on North & West Boundaries)"
   },
   {
     "id": "OR1-014",
@@ -10750,7 +10750,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The Willamette Meridian governs PLSS surveys in Oregon. Where is its initial point located?",
     "explanation": "The Willamette Meridian initial point is located on the summit of Willamette Stone, near Portland, Oregon. It controls all PLSS surveys in Oregon and Washington.",
     "hint": "Near Portland.",
-    "source": "2009 BLM Manual § 3-4 & Table 3-1 (Willamette Meridian Initial Point, 1851)",
+    "source": "2009 BLM Manual § 3-6 & Table 3-1 (Willamette Meridian Initial Point, 1851)",
     "choices": [
       {
         "id": "or1-014-a",
@@ -10780,7 +10780,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-4 & Table 3-1 (Willamette Meridian Initial Point, 1851)",
+      "authority": "2009 BLM Manual § 3-6 & Table 3-1 (Willamette Meridian Initial Point, 1851)",
       "steps": [
         "Near Portland.",
         "The Willamette Meridian initial point is located on the summit of Willamette Stone, near Portland, Oregon. It controls all PLSS surveys in Oregon and Washington.",
@@ -10789,7 +10789,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “Salem, Oregon” or “Near Eugene, Oregon” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Salem, Oregon” or “Near Eugene, Oregon” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-4 & Table 3-1 (Willamette Meridian Initial Point, 1851)"
+    "citation": "2009 BLM Manual § 3-6 & Table 3-1 (Willamette Meridian Initial Point, 1851)"
   },
   {
     "id": "OR1-015",
@@ -10963,7 +10963,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Single proportionate measurement is used to restore which type of lost corner?",
     "explanation": "Single proportionate measurement is used for corners on a line between two fixed points, such as quarter-section corners or closing corners on a range or township line.",
     "hint": "A corner on a single line between two known endpoints.",
-    "source": "2009 BLM Manual § 7-15 (Single Proportionate Measurement)",
+    "source": "2009 BLM Manual § 7-16 (Single Proportionate Measurement)",
     "choices": [
       {
         "id": "or1-018-a",
@@ -10993,7 +10993,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 7-15 (Single Proportionate Measurement)",
+      "authority": "2009 BLM Manual § 7-16 (Single Proportionate Measurement)",
       "steps": [
         "A corner on a single line between two known endpoints.",
         "Single proportionate measurement is used for corners on a line between two fixed points, such as quarter-section corners or closing corners on a range or township line.",
@@ -11002,7 +11002,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “Interior section corners controlled by four corners” or “Township corners at the intersection of multiple lines” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Interior section corners controlled by four corners” or “Township corners at the intersection of multiple lines” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 7-15 (Single Proportionate Measurement)",
+    "citation": "2009 BLM Manual § 7-16 (Single Proportionate Measurement)",
     "lookupAuthorityId": "blm-single"
   },
   {
@@ -11071,7 +11071,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The aliquot part description \"NE¼ of Section 14\" contains approximately how many acres?",
     "explanation": "A standard section is 640 acres. The NE¼ is 1/4 of that = 160 acres.",
     "hint": "640 ÷ 4 = ?",
-    "source": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
+    "source": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)",
     "choices": [
       {
         "id": "or1-020-a",
@@ -11101,7 +11101,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
+      "authority": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)",
       "steps": [
         "640 ÷ 4 = ?",
         "A standard section is 640 acres. The NE¼ is 1/4 of that = 160 acres.",
@@ -11110,7 +11110,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “80 acres” or “320 acres” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “80 acres” or “320 acres” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)"
+    "citation": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)"
   },
   {
     "id": "OR1-021",
@@ -11124,7 +11124,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A half-section corner lies on which line?",
     "explanation": "A half-section corner (also called a quarter-section corner or \"QQ\" corner) lies on the line running between opposite quarter-section corners, dividing the section into north and south halves (or east and west halves).",
     "hint": "Divides the section in half.",
-    "source": "2009 BLM Manual § 3-75 (Quarter-Section Corners & Section Subdivision)",
+    "source": "2009 BLM Manual § 3-114 (Quarter-Section Corners & Section Subdivision)",
     "choices": [
       {
         "id": "or1-021-a",
@@ -11154,7 +11154,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-75 (Quarter-Section Corners & Section Subdivision)",
+      "authority": "2009 BLM Manual § 3-114 (Quarter-Section Corners & Section Subdivision)",
       "steps": [
         "Divides the section in half.",
         "A half-section corner (also called a quarter-section corner or \"QQ\" corner) lies on the line running between opposite quarter-section corners, dividing the section into north and south halves (or east and west halves).",
@@ -11163,7 +11163,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “The township exterior boundary” or “The range line” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “The township exterior boundary” or “The range line” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-75 (Quarter-Section Corners & Section Subdivision)"
+    "citation": "2009 BLM Manual § 3-114 (Quarter-Section Corners & Section Subdivision)"
   },
   {
     "id": "OR1-022",
@@ -11227,15 +11227,15 @@ export const LEGACY_QUESTIONS: Question[] = [
     "syllabusItem": "or2",
     "difficulty": 3,
     "type": "single",
-    "prompt": "Under ORS 672.010, who is required to be a licensed Professional Land Surveyor in Oregon?",
-    "explanation": "ORS 672.010 requires a licensed PLS for any person who practices land surveying — determining boundaries, describing parcels of land, or performing surveys for public records — for compensation or public use.",
-    "hint": "Compensation or public use.",
-    "source": "ORS 672.010 (Land Surveying Registration Requirement)",
+    "prompt": "Under ORS 672.025, who is required to be a registered Professional Land Surveyor in Oregon?",
+    "explanation": "ORS 672.025(1) provides that no person shall practice land surveying in this state unless the person is registered and has a valid certificate to practice land surveying. ORS 672.060 lists activities that do not require registration.",
+    "hint": "Registration is required to practice land surveying unless a statutory exemption applies.",
+    "source": "ORS 672.025 (Land Surveying Registration Requirement)",
     "choices": [
       {
         "id": "or2-028-a",
         "choiceKey": "A",
-        "text": "Anyone who practices land surveying for compensation or public use",
+        "text": "Anyone who practices land surveying in Oregon, unless a statutory exemption applies",
         "isCorrect": true
       },
       {
@@ -11260,16 +11260,16 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672.010 (Land Surveying Registration Requirement)",
+      "authority": "ORS 672.025 (Land Surveying Registration Requirement)",
       "steps": [
-        "Compensation or public use.",
-        "ORS 672.010 requires a licensed PLS for any person who practices land surveying — determining boundaries, describing parcels of land, or performing surveys for public records — for compensation or public use.",
-        "Check: Compensation or public use."
+        "Registration is required to practice land surveying unless a statutory exemption applies.",
+        "ORS 672.025(1) prohibits practicing land surveying in Oregon unless the person is registered and holds a valid certificate. ORS 672.060 lists exemptions.",
+        "Check: Registration is required to practice land surveying unless a statutory exemption applies."
       ],
       "trap": "A common miss is choosing “Only county surveyors” or “Only those who prepare plats” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Only county surveyors” or “Only those who prepare plats” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "ORS 672.010 (Land Surveying Registration Requirement)",
+    "citation": "ORS 672.025 (Land Surveying Registration Requirement)",
     "lookupAuthorityId": "ors-672"
   },
   {
@@ -11497,15 +11497,15 @@ export const LEGACY_QUESTIONS: Question[] = [
     "syllabusItem": "or2",
     "difficulty": 3,
     "type": "single",
-    "prompt": "OAR 820-005-0015 requires that a Professional Land Surveyor sign and seal:",
-    "explanation": "OAR 820-005-0015 requires a PLS to sign, date, and seal all documents (plats, survey maps, reports) that they are responsible for and that are intended for filing or public use.",
-    "hint": "Sign, date, and seal all documents for public use.",
-    "source": "OAR 820-005-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
+    "prompt": "OAR 820-025-0015 requires that a Professional Land Surveyor sign and seal:",
+    "explanation": "OAR 820-025-0015 requires every final document identified in ORS 672.025(2) to bear the seal and signature of the registrant under whose supervision and control it was prepared. A document submitted to a client, customer, public entity, or any other person is a final document unless it is clearly marked as not final. OAR 820-025-0005 specifies the official seal.",
+    "hint": "The rule covers final work product, including documents delivered to a client, unless they are clearly marked otherwise.",
+    "source": "OAR 820-025-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
     "choices": [
       {
         "id": "or2-033-a",
         "choiceKey": "A",
-        "text": "All documents prepared under their responsible charge that are for public use",
+        "text": "Every final document prepared under their supervision and control",
         "isCorrect": true
       },
       {
@@ -11530,16 +11530,16 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "OAR 820-005-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
+      "authority": "OAR 820-025-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
       "steps": [
-        "Sign, date, and seal all documents for public use.",
-        "OAR 820-005-0015 requires a PLS to sign, date, and seal all documents (plats, survey maps, reports) that they are responsible for and that are intended for filing or public use.",
-        "Check: Sign, date, and seal all documents for public use."
+        "Identify which documents the rule treats as final.",
+        "OAR 820-025-0015 requires final documents to bear the seal and signature of the registrant who supervised and controlled the work. Documents delivered to a client or public entity are final unless clearly marked otherwise. OAR 820-025-0005 specifies the official seal.",
+        "Check: Every final document prepared under their supervision and control."
       ],
       "trap": "A common miss is choosing “Only final plats submitted for recording” or “Only corner records” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Only final plats submitted for recording” or “Only corner records” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "OAR 820-005-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
+    "citation": "OAR 820-025-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
     "lookupAuthorityId": "oar-820"
   },
   {
@@ -11551,15 +11551,15 @@ export const LEGACY_QUESTIONS: Question[] = [
     "syllabusItem": "or2",
     "difficulty": 3,
     "type": "single",
-    "prompt": "Under ORS 672.060, the Oregon State Board of Examiners for Engineering and Land Surveying (OSBEELS) can revoke a surveyor's license for:",
-    "explanation": "OSBEELS can discipline or revoke a license for gross negligence, incompetence, dishonesty, fraud, violation of ORS Chapter 672, or conduct that endangers public safety.",
-    "hint": "Negligence, fraud, or public safety endangerment.",
-    "source": "ORS 672.060; ORS 672.200 (OSBEELS Disciplinary Authority)",
+    "prompt": "Under ORS 672.200, the Oregon State Board of Examiners for Engineering and Land Surveying (OSBEELS) may suspend or revoke a surveyor’s certificate for:",
+    "explanation": "ORS 672.200 lets OSBEELS suspend, revoke, or refuse a certificate, or reprimand a registrant, for violating ORS 672.045, for gross negligence, negligence, or incompetence in the practice, for specified criminal convictions, for failing to comply with a final board order, or for violating a board rule of professional conduct. ORS 672.060 is the separate list of activities that do not require registration.",
+    "hint": "Open the disciplinary-grounds statute and look for negligence or incompetence in the practice.",
+    "source": "ORS 672.200 (OSBEELS Disciplinary Authority)",
     "choices": [
       {
         "id": "or2-034-a",
         "choiceKey": "A",
-        "text": "Gross negligence, incompetence, fraud, or conduct endangering public safety",
+        "text": "Gross negligence, negligence, or incompetence in the practice",
         "isCorrect": true
       },
       {
@@ -11584,16 +11584,16 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672.060; ORS 672.200 (OSBEELS Disciplinary Authority)",
+      "authority": "ORS 672.200 (OSBEELS Disciplinary Authority)",
       "steps": [
-        "Negligence, fraud, or public safety endangerment.",
-        "OSBEELS can discipline or revoke a license for gross negligence, incompetence, dishonesty, fraud, violation of ORS Chapter 672, or conduct that endangers public safety.",
-        "Check: Negligence, fraud, or public safety endangerment."
+        "Open ORS 672.200, the disciplinary-grounds statute.",
+        "ORS 672.200 lists gross negligence, negligence, or incompetence in the practice of land surveying among the grounds for suspension or revocation. ORS 672.060 lists activities that do not require registration.",
+        "Check: Gross negligence, negligence, or incompetence in the practice."
       ],
       "trap": "A common miss is choosing “Late CE credit submission only” or “Any minor surveying error” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Late CE credit submission only” or “Any minor surveying error” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "ORS 672.060; ORS 672.200 (OSBEELS Disciplinary Authority)",
+    "citation": "ORS 672.200 (OSBEELS Disciplinary Authority)",
     "lookupAuthorityId": "ors-672"
   },
   {
@@ -11605,10 +11605,10 @@ export const LEGACY_QUESTIONS: Question[] = [
     "syllabusItem": "or2",
     "difficulty": 2,
     "type": "single",
-    "prompt": "ORS 209.250 establishes the primary duty of the County Surveyor as:",
-    "explanation": "ORS 209.250 establishes that the County Surveyor must perpetuate public land survey corners, maintain survey records, and provide technical assistance within the county.",
+    "prompt": "ORS 209.070 establishes the primary duty of the County Surveyor as:",
+    "explanation": "ORS 209.070 requires the county surveyor to keep a record of surveys, including surveys received under ORS 209.250, and to establish or reestablish and maintain public land survey corners. ORS 209.250 is the separate filing duty of a registered land surveyor who establishes or reestablishes a boundary monument.",
     "hint": "Perpetuate corners and maintain records.",
-    "source": "ORS 209.070; ORS 209.250 (County Surveyor Duties)",
+    "source": "ORS 209.070",
     "choices": [
       {
         "id": "or2-035-a",
@@ -11638,16 +11638,16 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 209.070; ORS 209.250 (County Surveyor Duties)",
+      "authority": "ORS 209.070",
       "steps": [
         "Perpetuate corners and maintain records.",
-        "ORS 209.250 establishes that the County Surveyor must perpetuate public land survey corners, maintain survey records, and provide technical assistance within the county.",
+        "ORS 209.070 requires the county surveyor to keep a record of surveys, including surveys received under ORS 209.250, and to establish or reestablish and maintain public land survey corners. ORS 209.250 is the separate filing duty of a registered land surveyor who establishes or reestablishes a boundary monument.",
         "Check: Perpetuate corners and maintain records."
       ],
       "trap": "A common miss is choosing “Approve all private surveys before filing” or “Issue building permits for new construction” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Approve all private surveys before filing” or “Issue building permits for new construction” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "ORS 209.070; ORS 209.250 (County Surveyor Duties)",
+    "citation": "ORS 209.070",
     "lookupAuthorityId": "ors-209"
   },
   {
@@ -11712,10 +11712,10 @@ export const LEGACY_QUESTIONS: Question[] = [
     "syllabusItem": "or2",
     "difficulty": 3,
     "type": "single",
-    "prompt": "ORS 672.002 defines \"land surveying\" to include all of the following EXCEPT:",
-    "explanation": "ORS 672.002 defines land surveying as determining the location of boundaries, preparing plats, and locating or describing real property. It does NOT include routine construction staking or engineering design.",
+    "prompt": "ORS 672.005 defines the practice of land surveying to include all of the following EXCEPT:",
+    "explanation": "ORS 672.005(2) defines the practice of land surveying to include boundary location, plats, and locating alignments for fixed works. Engineering design of structures is the practice of engineering under ORS 672.005(1), not land surveying.",
     "hint": "Engineering design is excluded from the land surveying definition.",
-    "source": "ORS 672.002 (Definition of Practice of Land Surveying)",
+    "source": "ORS 672.005 (Definition of Practice of Land Surveying)",
     "choices": [
       {
         "id": "or2-037-a",
@@ -11745,16 +11745,16 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672.002 (Definition of Practice of Land Surveying)",
+      "authority": "ORS 672.005 (Definition of Practice of Land Surveying)",
       "steps": [
         "Engineering design is excluded from the land surveying definition.",
-        "ORS 672.002 defines land surveying as determining the location of boundaries, preparing plats, and locating or describing real property. It does NOT include routine construction staking or engineering design.",
+        "ORS 672.005(2) defines the practice of land surveying. Engineering design of structures is the practice of engineering under ORS 672.005(1), not land surveying.",
         "Check: Engineering design is excluded from the land surveying definition."
       ],
       "trap": "A common miss is choosing “Determining boundaries of real property” or “Preparing plats for recording” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Determining boundaries of real property” or “Preparing plats for recording” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "ORS 672.002 (Definition of Practice of Land Surveying)",
+    "citation": "ORS 672.005 (Definition of Practice of Land Surveying)",
     "lookupAuthorityId": "ors-672"
   },
   {
@@ -12036,15 +12036,15 @@ export const LEGACY_QUESTIONS: Question[] = [
     "syllabusItem": "or2",
     "difficulty": 2,
     "type": "single",
-    "prompt": "Under ORS 672.025, an applicant for an Oregon PLS license must have at least how many years of surveying experience under a licensed PLS?",
-    "explanation": "ORS 672.025 requires a minimum of 4 years of progressive surveying experience under a licensed PLS before examination for licensure.",
-    "hint": "4 years under a PLS.",
-    "source": "ORS 672.025; OAR 820-010-2000 (PLS Experience Requirements)",
+    "prompt": "Under OAR 820-010-2020, an applicant with an ABET-accredited bachelor’s degree in land surveying or geomatics needs how many years of qualifying experience for Oregon PLS registration?",
+    "explanation": "OAR 820-010-2020(1)(a) qualifies an applicant who has an ABET-accredited four-year baccalaureate degree in land surveying or geomatics and three years of qualifying experience. Other education paths require more experience, up to nine years with experience only. ORS 672.126 states the statutory minimums, and ORS 672.126(6) lets the Board add requirements by rule.",
+    "hint": "The Board’s education-and-experience table is shorter for an ABET surveying degree than for experience alone.",
+    "source": "OAR 820-010-2020; ORS 672.126 (PLS Experience Requirements)",
     "choices": [
       {
         "id": "or2-043-a",
         "choiceKey": "A",
-        "text": "4 years",
+        "text": "3 years",
         "isCorrect": true
       },
       {
@@ -12069,17 +12069,17 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672.025; OAR 820-010-2000 (PLS Experience Requirements)",
+      "authority": "OAR 820-010-2020; ORS 672.126 (PLS Experience Requirements)",
       "steps": [
-        "4 years under a PLS.",
-        "ORS 672.025 requires a minimum of 4 years of progressive surveying experience under a licensed PLS before examination for licensure.",
-        "Check: 4 years under a PLS."
+        "3 years with that ABET surveying degree.",
+        "OAR 820-010-2020(1)(a) requires three years of qualifying experience with an ABET-accredited bachelor’s degree in land surveying or geomatics.",
+        "Check: 3 years with that ABET surveying degree."
       ],
       "trap": "A common miss is choosing “2 years” or “6 years” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “2 years” or “6 years” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "ORS 672.025; OAR 820-010-2000 (PLS Experience Requirements)",
-    "lookupAuthorityId": "ors-672"
+    "citation": "OAR 820-010-2020; ORS 672.126 (PLS Experience Requirements)",
+    "lookupAuthorityId": "oar-820"
   },
   {
     "id": "OR2-044",
@@ -12093,7 +12093,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which ORS chapter governs the duties and powers of the Oregon State Board of Examiners for Engineering and Land Surveying?",
     "explanation": "ORS Chapter 672 governs the licensure of engineers and land surveyors in Oregon, including the powers and duties of OSBEELS.",
     "hint": "Chapter 672.",
-    "source": "ORS 672 (ORS 672.240–672.300 — OSBEELS Powers & Duties)",
+    "source": "ORS 672 (ORS 672.240, 672.255, 672.300 — OSBEELS Powers & Duties)",
     "choices": [
       {
         "id": "or2-044-a",
@@ -12123,7 +12123,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672 (ORS 672.240–672.300 — OSBEELS Powers & Duties)",
+      "authority": "ORS 672 (ORS 672.240, 672.255, 672.300 — OSBEELS Powers & Duties)",
       "steps": [
         "Chapter 672.",
         "ORS Chapter 672 governs the licensure of engineers and land surveyors in Oregon, including the powers and duties of OSBEELS.",
@@ -12132,7 +12132,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “ORS Chapter 92” or “ORS Chapter 209” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “ORS Chapter 92” or “ORS Chapter 209” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "ORS 672 (ORS 672.240–672.300 — OSBEELS Powers & Duties)",
+    "citation": "ORS 672 (ORS 672.240, 672.255, 672.300 — OSBEELS Powers & Duties)",
     "lookupAuthorityId": "ors-672"
   },
   {
@@ -12144,15 +12144,15 @@ export const LEGACY_QUESTIONS: Question[] = [
     "syllabusItem": "or2",
     "difficulty": 3,
     "type": "single",
-    "prompt": "ORS 209.076 requires that corner records filed with the County Surveyor contain:",
-    "explanation": "ORS 209.076 requires a corner record to include: the description of the monument found or set, ties to witness monuments, the method used to establish the position, and the PLS signature and seal.",
-    "hint": "Monument description, ties, method, PLS seal.",
-    "source": "ORS 209.076; ORS 209.250 (Corner Records & Filing)",
+    "prompt": "Under ORS 209.250(9), a record of changes to a public land survey corner submitted to the County Surveyor must include:",
+    "explanation": "ORS 209.250(9) requires a registered professional land surveyor who finds or makes changes in a public land survey corner or its accessories to submit a record of those changes within 45 days. The record must include the surveyor’s seal and original signature, business name and address, and be on the form required by the county surveyor. ORS 209.130 separately requires durable monuments and described references with bearings and distances.",
+    "hint": "Seal, signature, business name and address, and the county surveyor’s required form.",
+    "source": "ORS 209.250(9); ORS 209.130 (Corner Records & Filing)",
     "choices": [
       {
         "id": "or2-045-a",
         "choiceKey": "A",
-        "text": "Monument description, witness ties, method of establishment, and PLS seal",
+        "text": "The surveyor’s seal and signature, business name and address, on the county surveyor’s required form",
         "isCorrect": true
       },
       {
@@ -12177,16 +12177,16 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 209.076; ORS 209.250 (Corner Records & Filing)",
+      "authority": "ORS 209.250(9); ORS 209.130 (Corner Records & Filing)",
       "steps": [
-        "Monument description, ties, method, PLS seal.",
-        "ORS 209.076 requires a corner record to include: the description of the monument found or set, ties to witness monuments, the method used to establish the position, and the PLS signature and seal.",
-        "Check: Monument description, ties, method, PLS seal."
+        "Seal, signature, business name and address, and the county surveyor’s required form.",
+        "ORS 209.250(9) requires a record of changes found or made to a public land survey corner or its accessories, submitted within 45 days, with the surveyor’s seal and original signature, business name and address, on the form required by the county surveyor.",
+        "Check: Seal, signature, business name and address, and the county surveyor’s required form."
       ],
       "trap": "A common miss is choosing “Only the GPS coordinates and date” or “A full boundary survey plat” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Only the GPS coordinates and date” or “A full boundary survey plat” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "ORS 209.076; ORS 209.250 (Corner Records & Filing)",
+    "citation": "ORS 209.250(9); ORS 209.130 (Corner Records & Filing)",
     "lookupAuthorityId": "ors-209"
   },
   {
@@ -12342,7 +12342,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In an aliquot part description \"S½ of the NE¼ of Section 22, T.4S., R.3W., Willamette Meridian,\" how many acres does this describe?",
     "explanation": "NE¼ of a section = 160 acres. S½ of that = 80 acres.",
     "hint": "160 ÷ 2 = ?",
-    "source": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
+    "source": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)",
     "choices": [
       {
         "id": "or3-014-a",
@@ -12372,7 +12372,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
+      "authority": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)",
       "steps": [
         "160 ÷ 2 = ?",
         "NE¼ of a section = 160 acres. S½ of that = 80 acres.",
@@ -12381,7 +12381,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “40 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “40 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)"
+    "citation": "2009 BLM Manual § 3-114 (Aliquot Parts & Section Subdivision)"
   },
   {
     "id": "OR3-015",
@@ -12767,7 +12767,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the legal effect of \"avulsion\" on a boundary line formed by a stream?",
     "explanation": "Avulsion is the sudden and perceptible change of a watercourse. Unlike accretion (which moves the boundary), avulsion does NOT move the boundary — the original thread of the stream remains the boundary, even if the stream has moved to a new channel.",
     "hint": "Sudden change = boundary stays.",
-    "source": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
+    "source": "2009 BLM Manual § 8-81, § 8-90 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "or4-014-a",
@@ -12797,7 +12797,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
+      "authority": "2009 BLM Manual § 8-81, § 8-90 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Sudden change = boundary stays.",
         "Avulsion is the sudden and perceptible change of a watercourse. Unlike accretion (which moves the boundary), avulsion does NOT move the boundary — the original thread of the stream remains the boundary, even if the stream has moved to a new channel.",
@@ -12806,7 +12806,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “The boundary moves to the new channel immediately” or “The county must reset the boundary by survey” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “The boundary moves to the new channel immediately” or “The county must reset the boundary by survey” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)"
+    "citation": "2009 BLM Manual § 8-81, § 8-90 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)"
   },
   {
     "id": "OR4-015",
@@ -12820,7 +12820,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the legal effect of \"accretion\" on a boundary line along a navigable river?",
     "explanation": "Accretion is the gradual and imperceptible buildup of soil along a riverbank. For non-tidal navigable waters, the riparian owner gains title to the accreted land, and the boundary moves with the water.",
     "hint": "Gradual buildup = boundary moves with it.",
-    "source": "2009 BLM Manual § 8-140 to § 8-150 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)",
+    "source": "2009 BLM Manual § 8-76 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "or4-015-a",
@@ -12850,7 +12850,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 8-140 to § 8-150 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)",
+      "authority": "2009 BLM Manual § 8-76 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Gradual buildup = boundary moves with it.",
         "Accretion is the gradual and imperceptible buildup of soil along a riverbank. For non-tidal navigable waters, the riparian owner gains title to the accreted land, and the boundary moves with the water.",
@@ -12859,7 +12859,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “The boundary stays fixed regardless of deposition” or “The state takes ownership of all accreted land” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “The boundary stays fixed regardless of deposition” or “The state takes ownership of all accreted land” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 8-140 to § 8-150 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)"
+    "citation": "2009 BLM Manual § 8-76 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)"
   },
   {
     "id": "OR4-016",
@@ -12980,7 +12980,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "\"Reliction\" occurs when:",
     "explanation": "Reliction (also called dereliction) occurs when water recedes permanently, exposing new dry land. The newly exposed land generally goes to the adjacent riparian owner, similar to accretion.",
     "hint": "Water recedes, exposing new dry land.",
-    "source": "2009 BLM Manual § 8-140 to § 8-150 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)",
+    "source": "2009 BLM Manual § 8-76, § 8-84 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "or4-018-a",
@@ -13010,7 +13010,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "2009 BLM Manual § 8-140 to § 8-150 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)",
+      "authority": "2009 BLM Manual § 8-76, § 8-84 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Water recedes, exposing new dry land.",
         "Reliction (also called dereliction) occurs when water recedes permanently, exposing new dry land. The newly exposed land generally goes to the adjacent riparian owner, similar to accretion.",
@@ -13019,7 +13019,7 @@ export const LEGACY_QUESTIONS: Question[] = [
       "trap": "A common miss is choosing “Water suddenly floods adjacent land permanently” or “A road easement lapses due to non-use” — those choices answer a nearby idea, not the question that was asked."
     },
     "trapNote": "A common miss is choosing “Water suddenly floods adjacent land permanently” or “A road easement lapses due to non-use” — those choices answer a nearby idea, not the question that was asked.",
-    "citation": "2009 BLM Manual § 8-140 to § 8-150 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)"
+    "citation": "2009 BLM Manual § 8-76, § 8-84 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)"
   },
   {
     "id": "OR4-019",
