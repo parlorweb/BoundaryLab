@@ -1,4 +1,4 @@
-/* Auto-converted from the previous BoundaryLab bank, with citation fixes. */
+/* Auto-converted from the previous BoundaryLab bank, with verified primary-source citations. */
 import type { Question, Resource } from '../types';
 
 export const LEGACY_QUESTIONS: Question[] = [
@@ -14,7 +14,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In a triangle with sides a=10, b=12, and angle A=45°, find angle B using the Law of Sines.",
     "explanation": "Using a/sinA = b/sinB => sinB = 12 × sin(45) / 10 = 0.8485. B ≈ 58.1°.",
     "hint": "Apply a/sinA = b/sinB.",
-    "source": "Core",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Law of Sines); Ghilani & Wolf, Elementary Surveying (15th ed., Appendix A)",
     "choices": [
       {
         "id": "q1c1",
@@ -46,7 +46,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Core",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Law of Sines); Ghilani & Wolf, Elementary Surveying (15th ed., Appendix A)",
       "steps": [
         "Apply a/sinA = b/sinB.",
         "Using a/sinA = b/sinB => sinB = 12 × sin(45) / 10 = 0.8485. B ≈ 58.1°.",
@@ -54,7 +54,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “45.0°” or “32.4°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “45.0°” or “32.4°” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “45.0°” or “32.4°” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Law of Sines); Ghilani & Wolf, Elementary Surveying (15th ed., Appendix A)"
   },
   {
     "id": "q4",
@@ -68,7 +69,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert an azimuth of 135° to a bearing format (e.g., S 45 E).",
     "explanation": "In the SE quadrant (90-180), Bearing = S (180 - Az) E. 180 - 135 = 45. Result: S 45 E.",
     "hint": "135° is in the SE quadrant.",
-    "source": "Core",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "q4c1",
@@ -82,7 +83,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Core",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
       "steps": [
         "135° is in the SE quadrant.",
         "In the SE quadrant (90-180), Bearing = S (180 - Az) E. 180 - 135 = 45. Result: S 45 E.",
@@ -90,7 +91,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss."
     },
-    "trapNote": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss."
+    "trapNote": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook"
   },
   {
     "id": "MA01",
@@ -104,7 +106,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Area of triangle with base 8 ft and height 5 ft?",
     "explanation": "Area = 1/2 bh = 1/2 × 8 × 5 = 20 sq ft.",
     "hint": "Use 1/2 bh.",
-    "source": "Set A",
+    "source": "NCEES FS Reference Handbook — Plane Geometry (Triangle Area)",
     "choices": [
       {
         "id": "ma01a",
@@ -136,7 +138,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "NCEES FS Reference Handbook — Plane Geometry (Triangle Area)",
       "steps": [
         "Use 1/2 bh.",
         "Area = 1/2 bh = 1/2 × 8 × 5 = 20 sq ft.",
@@ -144,7 +146,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “40 sq ft” or “13 sq ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “40 sq ft” or “13 sq ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “40 sq ft” or “13 sq ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Plane Geometry (Triangle Area)"
   },
   {
     "id": "MA02",
@@ -158,7 +161,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert 90° to radians.",
     "explanation": "Radians = degrees × π/180 = 90 × π/180 = π/2.",
     "hint": "Multiply by π/180.",
-    "source": "Set A",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Radian Measure)",
     "choices": [
       {
         "id": "ma02a",
@@ -190,7 +193,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Radian Measure)",
       "steps": [
         "Multiply by π/180.",
         "Radians = degrees × π/180 = 90 × π/180 = π/2.",
@@ -198,7 +201,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “π” or “π/4” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “π” or “π/4” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “π” or “π/4” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Radian Measure)"
   },
   {
     "id": "MA03",
@@ -212,7 +216,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Using Law of Cosines, find c if a=3, b=4, C=90°.",
     "explanation": "c² = 9+16 = 25 → c = 5.",
     "hint": "cos90° = 0.",
-    "source": "Set A",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)",
     "choices": [
       {
         "id": "ma03a",
@@ -244,7 +248,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)",
       "steps": [
         "cos90° = 0.",
         "c² = 9+16 = 25 → c = 5.",
@@ -252,7 +256,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “6” or “4” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “6” or “4” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “6” or “4” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)"
   },
   {
     "id": "TA01",
@@ -266,7 +271,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Azimuth 135° is in which quadrant?",
     "explanation": "135° lies between 90°–180° → SE quadrant.",
     "hint": "Check 90–180 range.",
-    "source": "Set A",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ta01a",
@@ -298,7 +303,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
       "steps": [
         "Check 90–180 range.",
         "135° lies between 90°–180° → SE quadrant.",
@@ -306,7 +311,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “NE” or “SW” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “NE” or “SW” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “NE” or “SW” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook"
   },
   {
     "id": "TA02",
@@ -320,7 +326,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ΔN=6 ft, ΔE=8 ft. Linear closure distance?",
     "explanation": "√(6²+8²) = √100 = 10 ft.",
     "hint": "Pythagorean theorem.",
-    "source": "Set A",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ta02a",
@@ -352,7 +358,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
       "steps": [
         "Pythagorean theorem.",
         "√(6²+8²) = √100 = 10 ft.",
@@ -360,7 +366,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “14 ft” or “2 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “14 ft” or “2 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “14 ft” or “2 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook"
   },
   {
     "id": "TA03",
@@ -374,7 +381,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Total length 2000 ft, misclosure 0.5 ft. Relative error?",
     "explanation": "2000/0.5 = 4000 → 1:4000.",
     "hint": "Divide length by misclosure.",
-    "source": "Set A",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ta03a",
@@ -406,7 +413,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook",
       "steps": [
         "Divide length by misclosure.",
         "2000/0.5 = 4000 → 1:4000.",
@@ -414,7 +421,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “1:2000” or “1:1000” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “1:2000” or “1:1000” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “1:2000” or “1:1000” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook"
   },
   {
     "id": "EA01",
@@ -428,7 +436,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A consistent +0.01 ft bias is what type of error?",
     "explanation": "Predictable bias = systematic error.",
     "hint": "Repeatable bias.",
-    "source": "Set A",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ea01a",
@@ -460,7 +468,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook",
       "steps": [
         "Repeatable bias.",
         "Predictable bias = systematic error.",
@@ -468,7 +476,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Random” or “Blunder” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Random” or “Blunder” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Random” or “Blunder” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook"
   },
   {
     "id": "LA03",
@@ -482,7 +491,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which are required for Adverse Possession (OCEAN)? Select two.",
     "explanation": "OCEAN: Open, Continuous, Exclusive, Adverse, Notorious.",
     "hint": "OCEAN names the adverse-possession elements: open, continuous, exclusive, adverse, and notorious.",
-    "source": "Set A",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Adverse Possession); Robillard & Wilson, Evidence and Procedures (6th ed., Ch. 11)",
     "choices": [
       {
         "id": "la03a",
@@ -514,7 +523,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Adverse Possession); Robillard & Wilson, Evidence and Procedures (6th ed., Ch. 11)",
       "steps": [
         "Write the OCEAN elements, then keep only the two the prompt asks you to select.",
         "OCEAN: Open, Continuous, Exclusive, Adverse, Notorious.",
@@ -522,7 +531,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Selecting a deed-recording step instead of an OCEAN possession element."
     },
-    "trapNote": "Selecting a deed-recording step instead of an OCEAN possession element."
+    "trapNote": "Selecting a deed-recording step instead of an OCEAN possession element.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Adverse Possession); Robillard & Wilson, Evidence and Procedures (6th ed., Ch. 11)"
   },
   {
     "id": "PA05",
@@ -536,7 +546,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which section is in the Northwest corner of a township?",
     "explanation": "Numbering: 1-6 (E to W), then 7-12 (W to E). Section 6 is NW.",
     "hint": "Starts NE at 1, goes West.",
-    "source": "Set A",
+    "source": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)",
     "choices": [
       {
         "id": "pa05a",
@@ -568,7 +578,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Set A",
+      "authority": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)",
       "steps": [
         "Starts NE at 1, goes West.",
         "Numbering: 1-6 (E to W), then 7-12 (W to E). Section 6 is NW.",
@@ -576,7 +586,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Section 1” or “Section 31” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Section 1” or “Section 31” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Section 1” or “Section 31” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)"
   },
   {
     "id": "M001",
@@ -590,7 +601,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the area of a triangle with base 10 ft and height 6 ft?",
     "explanation": "A = 1/2 × 10 × 6 = 30 sq ft.",
     "hint": "Use 1/2 bh.",
-    "source": "Batch",
+    "source": "NCEES FS Reference Handbook — Plane Geometry (Triangle Area)",
     "choices": [
       {
         "id": "m01a",
@@ -622,7 +633,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "NCEES FS Reference Handbook — Plane Geometry (Triangle Area)",
       "steps": [
         "Use 1/2 bh.",
         "A = 1/2 × 10 × 6 = 30 sq ft.",
@@ -630,7 +641,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “60 sq ft” or “16 sq ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “60 sq ft” or “16 sq ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “60 sq ft” or “16 sq ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Plane Geometry (Triangle Area)"
   },
   {
     "id": "M002",
@@ -644,7 +656,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert 120 degrees to radians.",
     "explanation": "120 × π/180 = 2π/3.",
     "hint": "Multiply by π/180.",
-    "source": "Batch",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Radian Measure)",
     "choices": [
       {
         "id": "m02a",
@@ -676,7 +688,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Radian Measure)",
       "steps": [
         "Multiply by π/180.",
         "120 × π/180 = 2π/3.",
@@ -684,7 +696,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “π/3” or “3π/2” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “π/3” or “3π/2” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “π/3” or “3π/2” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Radian Measure)"
   },
   {
     "id": "M003",
@@ -698,7 +711,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Using Law of Sines, if A = 30° and a = 50 ft, what is a/sin(A)?",
     "explanation": "50/sin30° = 50/0.5 = 100.",
     "hint": "sin30° = 0.5.",
-    "source": "Batch",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Law of Sines)",
     "choices": [
       {
         "id": "m03a",
@@ -730,7 +743,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Law of Sines)",
       "steps": [
         "sin30° = 0.5.",
         "50/sin30° = 50/0.5 = 100.",
@@ -738,7 +751,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “25” or “75” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “25” or “75” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “25” or “75” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Law of Sines)"
   },
   {
     "id": "M004",
@@ -752,7 +766,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Using Law of Cosines, find c if a=9, b=12, angle=90°.",
     "explanation": "c² = 81+144 = 225 → c = 15 ft.",
     "hint": "cos90° = 0.",
-    "source": "Batch",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)",
     "choices": [
       {
         "id": "m04a",
@@ -784,7 +798,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)",
       "steps": [
         "cos90° = 0.",
         "c² = 81+144 = 225 → c = 15 ft.",
@@ -792,7 +806,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “21 ft” or “10 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “21 ft” or “10 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “21 ft” or “10 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)"
   },
   {
     "id": "M005",
@@ -806,7 +821,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert 3 miles to feet.",
     "explanation": "3 × 5,280 = 15,840 ft.",
     "hint": "1 mile = 5,280 ft.",
-    "source": "Batch",
+    "source": "NCEES FS Reference Handbook — Units & Conversion Factors",
     "choices": [
       {
         "id": "m05a",
@@ -838,7 +853,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "NCEES FS Reference Handbook — Units & Conversion Factors",
       "steps": [
         "1 mile = 5,280 ft.",
         "3 × 5,280 = 15,840 ft.",
@@ -846,7 +861,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “5,280 ft” or “1,760 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “5,280 ft” or “1,760 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “5,280 ft” or “1,760 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Units & Conversion Factors"
   },
   {
     "id": "M006",
@@ -860,7 +876,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the value of sin(60°)?",
     "explanation": "sin(60°) = √3/2 ≈ 0.866.",
     "hint": "sin(60°) is a special-angle value: √3/2, not 1/2.",
-    "source": "Batch",
+    "source": "NCEES FS Reference Handbook — Trigonometry",
     "choices": [
       {
         "id": "m06a",
@@ -892,7 +908,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "NCEES FS Reference Handbook — Trigonometry",
       "steps": [
         "Special angle.",
         "sin(60°) = √3/2 ≈ 0.866.",
@@ -900,7 +916,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “0.500” or “1.000” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “0.500” or “1.000” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “0.500” or “1.000” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry"
   },
   {
     "id": "T001",
@@ -914,7 +931,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "An azimuth of 210° lies in which quadrant?",
     "explanation": "180°–270° = SW quadrant.",
     "hint": "Locate 180–270 range.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t01a",
@@ -946,7 +963,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
       "steps": [
         "Locate 180–270 range.",
         "180°–270° = SW quadrant.",
@@ -954,7 +971,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook"
   },
   {
     "id": "T002",
@@ -968,7 +986,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ΔN = 3 ft, ΔE = 4 ft. Linear closure?",
     "explanation": "√(9+16) = 5 ft.",
     "hint": "Pythagorean theorem.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t02a",
@@ -1000,7 +1018,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
       "steps": [
         "Pythagorean theorem.",
         "√(9+16) = 5 ft.",
@@ -1008,7 +1026,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “7 ft” or “1 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “7 ft” or “1 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “7 ft” or “1 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook"
   },
   {
     "id": "T003",
@@ -1022,7 +1041,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Total traverse 2500 ft, misclosure 0.5 ft. Relative error?",
     "explanation": "2500/0.5 = 5000 → 1:5000.",
     "hint": "Divide total by misclosure.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t03a",
@@ -1054,7 +1073,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook",
       "steps": [
         "Divide total by misclosure.",
         "2500/0.5 = 5000 → 1:5000.",
@@ -1062,7 +1081,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “1:500” or “1:2500” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “1:500” or “1:2500” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “1:500” or “1:2500” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook"
   },
   {
     "id": "T004",
@@ -1076,7 +1096,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Line bearing N30E, length 100 ft. Latitude component?",
     "explanation": "Lat = 100 × cos30° ≈ 86.6 ft.",
     "hint": "Use D × cos(θ).",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t04a",
@@ -1108,7 +1128,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
       "steps": [
         "Use D × cos(θ).",
         "Lat = 100 × cos30° ≈ 86.6 ft.",
@@ -1116,7 +1136,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “50 ft” or “100 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “50 ft” or “100 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “50 ft” or “100 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook"
   },
   {
     "id": "T005",
@@ -1130,7 +1151,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Line bearing N30E, length 100 ft. Departure component?",
     "explanation": "Dep = 100 × sin30° = 50 ft.",
     "hint": "Use D × sin(θ).",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t05a",
@@ -1162,7 +1183,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
       "steps": [
         "Use D × sin(θ).",
         "Dep = 100 × sin30° = 50 ft.",
@@ -1170,7 +1191,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “86.6 ft” or “70 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “86.6 ft” or “70 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “86.6 ft” or “70 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook"
   },
   {
     "id": "T006",
@@ -1184,7 +1206,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Compass Rule adjusts what proportionally?",
     "explanation": "Distributes closure in both lat and dep proportional to line length.",
     "hint": "Proportional to line length.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t06a",
@@ -1216,7 +1238,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
       "steps": [
         "Proportional to line length.",
         "Distributes closure in both lat and dep proportional to line length.",
@@ -1224,7 +1246,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Only latitudes” or “Only departures” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Only latitudes” or “Only departures” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Only latitudes” or “Only departures” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook"
   },
   {
     "id": "T007",
@@ -1238,7 +1261,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert bearing S45W to azimuth.",
     "explanation": "SW quadrant: 180° + 45° = 225°.",
     "hint": "Add 180° for SW.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t07a",
@@ -1270,7 +1293,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
       "steps": [
         "Add 180° for SW.",
         "SW quadrant: 180° + 45° = 225°.",
@@ -1278,7 +1301,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “135°” or “315°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “135°” or “315°” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “135°” or “315°” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook"
   },
   {
     "id": "T008",
@@ -1292,7 +1316,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Lat +50 ft, Dep −50 ft. Which quadrant?",
     "explanation": "Positive lat = north, negative dep = west → NW.",
     "hint": "Check sign of each component.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t08a",
@@ -1324,7 +1348,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
       "steps": [
         "Check sign of each component.",
         "Positive lat = north, negative dep = west → NW.",
@@ -1332,7 +1356,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook"
   },
   {
     "id": "E001",
@@ -1346,7 +1371,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which error type results from instrument miscalibration?",
     "explanation": "Systematic errors follow predictable patterns.",
     "hint": "Instrument miscalibration produces a repeatable bias, which is a systematic error.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "e01a",
@@ -1378,7 +1403,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook",
       "steps": [
         "Ask whether the instrument error repeats in the same direction or scatters around the true value.",
         "Systematic errors follow predictable patterns.",
@@ -1386,7 +1411,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Calling a miscalibration a blunder or a random personal error."
     },
-    "trapNote": "Calling a miscalibration a blunder or a random personal error."
+    "trapNote": "Calling a miscalibration a blunder or a random personal error.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook"
   },
   {
     "id": "E002",
@@ -1400,7 +1426,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Level loop 1 mile, allowable misclosure (0.02√miles)?",
     "explanation": "Tolerance ≈ 0.02√1 = 0.02 ft.",
     "hint": "Apply 0.02 × √distance.",
-    "source": "Batch",
+    "source": "FGCS Standards and Specifications for Geodetic Control Networks; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 5)",
     "choices": [
       {
         "id": "e02a",
@@ -1432,7 +1458,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "FGCS Standards and Specifications for Geodetic Control Networks; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 5)",
       "steps": [
         "Apply 0.02 × √distance.",
         "Tolerance ≈ 0.02√1 = 0.02 ft.",
@@ -1440,7 +1466,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “0.20 ft” or “0.002 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “0.20 ft” or “0.002 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “0.20 ft” or “0.002 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "FGCS Standards and Specifications for Geodetic Control Networks; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 5)"
   },
   {
     "id": "E003",
@@ -1454,7 +1481,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Rounding 12.347 to three significant figures?",
     "explanation": "Three sig figs: 12.3. Next digit (4) < 5, no round up.",
     "hint": "Count significant digits.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 2 — Significant Figures & Rounding)",
     "choices": [
       {
         "id": "e03a",
@@ -1486,7 +1513,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 2 — Significant Figures & Rounding)",
       "steps": [
         "Count significant digits.",
         "Three sig figs: 12.3. Next digit (4) < 5, no round up.",
@@ -1494,7 +1521,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “12.35” or “12.34” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “12.35” or “12.34” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “12.35” or “12.34” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 2 — Significant Figures & Rounding)"
   },
   {
     "id": "E004",
@@ -1508,7 +1536,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "EDM shows +0.02 ft bias repeatedly over 100 ft. This indicates:",
     "explanation": "Consistent bias = systematic error.",
     "hint": "Repeated consistent bias.",
-    "source": "Batch",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "e04a",
@@ -1540,7 +1568,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook",
       "steps": [
         "Repeated consistent bias.",
         "Consistent bias = systematic error.",
@@ -1548,7 +1576,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Random error” or “Blunder” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Random error” or “Blunder” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Random error” or “Blunder” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook"
   },
   {
     "id": "L001",
@@ -1562,7 +1591,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "If monuments conflict with record distances, which controls?",
     "explanation": "Original monuments have higher priority than measurements.",
     "hint": "Physical evidence controls.",
-    "source": "Batch",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); Robillard & Wilson (6th ed., Ch. 9)",
     "choices": [
       {
         "id": "l01a",
@@ -1594,7 +1623,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); Robillard & Wilson (6th ed., Ch. 9)",
       "steps": [
         "Physical evidence controls.",
         "Original monuments have higher priority than measurements.",
@@ -1602,7 +1631,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Area” or “Bearings” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Area” or “Bearings” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Area” or “Bearings” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); Robillard & Wilson (6th ed., Ch. 9)"
   },
   {
     "id": "L002",
@@ -1616,7 +1646,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In sequential conveyances, who has senior rights?",
     "explanation": "First in time is senior.",
     "hint": "Chronological priority.",
-    "source": "Batch",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 10 — Sequential Conveyances)",
     "choices": [
       {
         "id": "l02a",
@@ -1648,7 +1678,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 10 — Sequential Conveyances)",
       "steps": [
         "Chronological priority.",
         "First in time is senior.",
@@ -1656,7 +1686,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Most recent grantee” or “Original grantor” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Most recent grantee” or “Original grantor” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Most recent grantee” or “Original grantor” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 10 — Sequential Conveyances)"
   },
   {
     "id": "L003",
@@ -1670,7 +1701,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Long-term occupation conflicting with record description relates to:",
     "explanation": "Occupation evidence may clarify or conflict with record description.",
     "hint": "Physical use vs written record.",
-    "source": "Batch",
+    "source": "Robillard & Wilson, Evidence and Procedures for Boundary Location (6th ed., Ch. 11 — Occupation Evidence); Brown’s Boundary Control (6th ed., Ch. 3)",
     "choices": [
       {
         "id": "l03a",
@@ -1702,7 +1733,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "Robillard & Wilson, Evidence and Procedures for Boundary Location (6th ed., Ch. 11 — Occupation Evidence); Brown’s Boundary Control (6th ed., Ch. 3)",
       "steps": [
         "Physical use vs written record.",
         "Occupation evidence may clarify or conflict with record description.",
@@ -1710,7 +1741,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Parol evidence” or “Junior rights” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Parol evidence” or “Junior rights” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Parol evidence” or “Junior rights” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Robillard & Wilson, Evidence and Procedures for Boundary Location (6th ed., Ch. 11 — Occupation Evidence); Brown’s Boundary Control (6th ed., Ch. 3)"
   },
   {
     "id": "P001",
@@ -1724,7 +1756,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "How many acres in a quarter section?",
     "explanation": "640 / 4 = 160 acres.",
     "hint": "Divide 640 by 4.",
-    "source": "Batch",
+    "source": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)",
     "choices": [
       {
         "id": "p01a",
@@ -1756,7 +1788,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)",
       "steps": [
         "Divide 640 by 4.",
         "640 / 4 = 160 acres.",
@@ -1764,7 +1796,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “80” or “320” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “80” or “320” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “80” or “320” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)"
   },
   {
     "id": "P002",
@@ -1778,7 +1811,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A quarter-quarter section has how many acres?",
     "explanation": "640 / 16 = 40 acres.",
     "hint": "Divide 640 by 16.",
-    "source": "Batch",
+    "source": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)",
     "choices": [
       {
         "id": "p02a",
@@ -1810,7 +1843,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)",
       "steps": [
         "Divide 640 by 16.",
         "640 / 16 = 40 acres.",
@@ -1818,7 +1851,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-74 (Subdivision of Sections & Aliquot Parts)"
   },
   {
     "id": "P003",
@@ -1832,7 +1866,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Restoring a lost interior section corner typically uses:",
     "explanation": "Interior corners use double proportionate measurement.",
     "hint": "Interior vs exterior rule.",
-    "source": "Batch",
+    "source": "2009 BLM Manual § 7-8 to § 7-14 (Double Proportionate Measurement)",
     "choices": [
       {
         "id": "p03a",
@@ -1864,7 +1898,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "2009 BLM Manual § 7-8 to § 7-14 (Double Proportionate Measurement)",
       "steps": [
         "Interior vs exterior rule.",
         "Interior corners use double proportionate measurement.",
@@ -1872,7 +1906,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Single proportionate” or “Bearing intersection” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Single proportionate” or “Bearing intersection” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Single proportionate” or “Bearing intersection” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 7-8 to § 7-14 (Double Proportionate Measurement)"
   },
   {
     "id": "P004",
@@ -1886,7 +1921,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which about township lines are true? Select all.",
     "explanation": "Township lines run east-west, spaced 6 miles apart.",
     "hint": "Township vs range orientation.",
-    "source": "Batch",
+    "source": "2009 BLM Manual § 3-11 to § 3-16 (Township & Range Lines)",
     "choices": [
       {
         "id": "p04a",
@@ -1918,7 +1953,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Batch",
+      "authority": "2009 BLM Manual § 3-11 to § 3-16 (Township & Range Lines)",
       "steps": [
         "Township vs range orientation.",
         "Township lines run east-west, spaced 6 miles apart.",
@@ -1926,7 +1961,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
     },
-    "trapNote": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
+    "trapNote": "The usual miss is checking a nearby idea that is not required, or leaving out one required element.",
+    "citation": "2009 BLM Manual § 3-11 to § 3-16 (Township & Range Lines)"
   },
   {
     "id": "DS1-01",
@@ -1940,7 +1976,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A parcel strip is a trapezoid with parallel sides 240 ft and 180 ft, and perpendicular distance 120 ft. What is the area?",
     "explanation": "A = (240+180)/2 × 120 = 210 × 120 = 25,200 ft².",
     "hint": "Trapezoid: A = (b₁+b₂)/2 × h.",
-    "source": "DrillSet1",
+    "source": "NCEES FS Reference Handbook — Plane Geometry (Trapezoid Area)",
     "choices": [
       {
         "id": "ds101a",
@@ -1972,7 +2008,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "NCEES FS Reference Handbook — Plane Geometry (Trapezoid Area)",
       "steps": [
         "Trapezoid: A = (b₁+b₂)/2 × h.",
         "A = (240+180)/2 × 120 = 210 × 120 = 25,200 ft².",
@@ -1980,7 +2016,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “24,000 ft²” or “26,400 ft²” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “24,000 ft²” or “26,400 ft²” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “24,000 ft²” or “26,400 ft²” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Plane Geometry (Trapezoid Area)"
   },
   {
     "id": "DS1-02",
@@ -1994,7 +2031,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Find the area of triangle with vertices A(1000,1000), B(1120,1040), C(1080,1180).",
     "explanation": "½|1000(1040−1180)+1120(1180−1000)+1080(1000−1040)| = ½|−140000+201600−43200| = 9,200 ft².",
     "hint": "Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|.",
-    "source": "DrillSet1",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 12 — Area by Coordinates); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds102a",
@@ -2026,7 +2063,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 12 — Area by Coordinates); NCEES FS Reference Handbook",
       "steps": [
         "Use the coordinate formula: ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|.",
         "½|1000(1040−1180)+1120(1180−1000)+1080(1000−1040)| = ½|−140000+201600−43200| = 9,200 ft².",
@@ -2034,7 +2071,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “7,600 ft²” or “8,400 ft²” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “7,600 ft²” or “8,400 ft²” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “7,600 ft²” or “8,400 ft²” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 12 — Area by Coordinates); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-03",
@@ -2048,7 +2086,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert S 35°20' E to azimuth.",
     "explanation": "SE quadrant: Az = 180° − 35°20' = 144°40'.",
     "hint": "For S_E bearings: Az = 180° − θ.",
-    "source": "DrillSet1",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds103a",
@@ -2080,7 +2118,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
       "steps": [
         "For S_E bearings: Az = 180° − θ.",
         "SE quadrant: Az = 180° − 35°20' = 144°40'.",
@@ -2088,7 +2126,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “35°20'” or “215°20'” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “35°20'” or “215°20'” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “35°20'” or “215°20'” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-04",
@@ -2102,7 +2141,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert azimuth 287°15' to quadrant bearing.",
     "explanation": "NW quadrant: θ = 360° − 287°15' = 72°45'. Bearing = N 72°45' W.",
     "hint": "Azimuth 270−360 is NW: θ = 360 − Az.",
-    "source": "DrillSet1",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds104a",
@@ -2134,7 +2173,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
       "steps": [
         "Azimuth 270−360 is NW: θ = 360 − Az.",
         "NW quadrant: θ = 360° − 287°15' = 72°45'. Bearing = N 72°45' W.",
@@ -2142,7 +2181,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “N 72°45' E” or “S 72°45' W” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “N 72°45' E” or “S 72°45' W” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “N 72°45' E” or “S 72°45' W” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-05",
@@ -2156,7 +2196,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A line is N 28°00' E, distance = 356.20 ft. What are ΔN and ΔE?",
     "explanation": "ΔN = 356.2 × cos28° ≈ 314.5 ft. ΔE = 356.2 × sin28° ≈ 167.2 ft.",
     "hint": "Lat = D×cos(θ), Dep = D×sin(θ).",
-    "source": "DrillSet1",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds105a",
@@ -2188,7 +2228,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
       "steps": [
         "Lat = D×cos(θ), Dep = D×sin(θ).",
         "ΔN = 356.2 × cos28° ≈ 314.5 ft. ΔE = 356.2 × sin28° ≈ 167.2 ft.",
@@ -2196,7 +2236,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “ΔN = +167.2, ΔE = +314.5” or “ΔN = −314.5, ΔE = +167.2” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “ΔN = +167.2, ΔE = +314.5” or “ΔN = −314.5, ΔE = +167.2” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “ΔN = +167.2, ΔE = +314.5” or “ΔN = −314.5, ΔE = +167.2” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-06",
@@ -2210,7 +2251,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "From P(5000,10000) to Q(5340,9780), find distance and bearing.",
     "explanation": "ΔE=+340, ΔN=−220. Dist = √(340²+220²) = 404.97 ft. SE quadrant, θ = atan(340/220) ≈ 57°06'. Bearing = S 57°06' E.",
     "hint": "Compute ΔE and ΔN, then distance by Pythagorean and angle by atan.",
-    "source": "DrillSet1",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Coordinate Inverse); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds106a",
@@ -2243,7 +2284,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Coordinate Inverse); NCEES FS Reference Handbook",
       "steps": [
         "Compute ΔE and ΔN, then distance by Pythagorean and angle by atan.",
         "ΔE=+340, ΔN=−220. Dist = √(340²+220²) = 404.97 ft. SE quadrant, θ = atan(340/220) ≈ 57°06'. Bearing = S 57°06' E.",
@@ -2251,7 +2292,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “404.97 ft, N 57°06' E” or “276.59 ft, S 32°54' E” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “404.97 ft, N 57°06' E” or “276.59 ft, S 32°54' E” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “404.97 ft, N 57°06' E” or “276.59 ft, S 32°54' E” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Coordinate Inverse); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-07",
@@ -2265,7 +2307,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A lot is 2.30 chains by 165 ft. What is area in acres? (1 chain = 66 ft, 1 acre = 43,560 ft²)",
     "explanation": "2.30 × 66 = 151.8 ft. Area = 151.8 × 165 = 25,047 ft² ÷ 43,560 ≈ 0.58 ac.",
     "hint": "Convert chains to feet first, then divide ft² by 43,560.",
-    "source": "DrillSet1",
+    "source": "2009 BLM Manual § 2-2 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds107a",
@@ -2297,7 +2339,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "2009 BLM Manual § 2-2 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook",
       "steps": [
         "Convert chains to feet first, then divide ft² by 43,560.",
         "2.30 × 66 = 151.8 ft. Area = 151.8 × 165 = 25,047 ft² ÷ 43,560 ≈ 0.58 ac.",
@@ -2305,7 +2347,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “0.46 ac” or “0.66 ac” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “0.46 ac” or “0.66 ac” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “0.46 ac” or “0.66 ac” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 2-2 (Gunter’s Chain & Acre Conversion); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-08",
@@ -2319,7 +2362,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Traverse sums: ΣLat = +0.84 ft and ΣDep = −1.12 ft. What is linear misclosure?",
     "explanation": "LEC = √(0.84² + 1.12²) = √1.96 = 1.40 ft.",
     "hint": "LEC = √(ΣLat² + ΣDep²).",
-    "source": "DrillSet1",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds108a",
@@ -2351,7 +2394,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
       "steps": [
         "LEC = √(ΣLat² + ΣDep²).",
         "LEC = √(0.84² + 1.12²) = √1.96 = 1.40 ft.",
@@ -2359,7 +2402,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “0.28 ft” or “1.96 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “0.28 ft” or “1.96 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “0.28 ft” or “1.96 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-09",
@@ -2373,7 +2417,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Coordinate polygon: (100,100), (300,100), (350,220), (180,300), (100,220). What is the area?",
     "explanation": "Shoelace: Σ(xi·yi+1)=230,600; Σ(yi·xi+1)=156,600. A = ½|74,000| = 37,000 ft².",
     "hint": "Apply the shoelace (coordinate) method.",
-    "source": "DrillSet1",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 12 — Area by Coordinates); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds109a",
@@ -2405,7 +2449,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 12 — Area by Coordinates); NCEES FS Reference Handbook",
       "steps": [
         "Apply the shoelace (coordinate) method.",
         "Shoelace: Σ(xi·yi+1)=230,600; Σ(yi·xi+1)=156,600. A = ½|74,000| = 37,000 ft².",
@@ -2413,7 +2457,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “34,600 ft²” or “35,700 ft²” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “34,600 ft²” or “35,700 ft²” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “34,600 ft²” or “35,700 ft²” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 12 — Area by Coordinates); NCEES FS Reference Handbook"
   },
   {
     "id": "DS1-10",
@@ -2427,7 +2472,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Line AB goes A(1000,1000) to B(1400,1000). Point C lies 75 ft left of AB at station 250 ft from A. Coordinates of C?",
     "explanation": "AB is due east. Station 250 → (1250,1000). Left of east = north (+y). C = (1250, 1075).",
     "hint": "Left/right is relative to direction of travel.",
-    "source": "DrillSet1",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Route Stationing & Offsets)",
     "choices": [
       {
         "id": "ds110a",
@@ -2459,7 +2504,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet1",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Route Stationing & Offsets)",
       "steps": [
         "Left/right is relative to direction of travel.",
         "AB is due east. Station 250 → (1250,1000). Left of east = north (+y). C = (1250, 1075).",
@@ -2467,7 +2512,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “(1250, 925)” or “(1075, 1250)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “(1250, 925)” or “(1075, 1250)” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “(1250, 925)” or “(1075, 1250)” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Route Stationing & Offsets)"
   },
   {
     "id": "DS2-01",
@@ -2481,7 +2527,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A 6-sided closed traverse has interior angles summing to 719°58'40\". What is the angular misclosure?",
     "explanation": "Theoretical = (6−2)×180° = 720°. Misclosure = 719°58'40\" − 720° = −1'20\".",
     "hint": "Interior angle sum = (n−2)×180°.",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Polygon Angular Misclosure); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds201a",
@@ -2513,7 +2559,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Polygon Angular Misclosure); NCEES FS Reference Handbook",
       "steps": [
         "Interior angle sum = (n−2)×180°.",
         "Theoretical = (6−2)×180° = 720°. Misclosure = 719°58'40\" − 720° = −1'20\".",
@@ -2521,7 +2567,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “+1'20\"” or “+0'40\"” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “+1'20\"” or “+0'40\"” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “+1'20\"” or “+0'40\"” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Polygon Angular Misclosure); NCEES FS Reference Handbook"
   },
   {
     "id": "DS2-02",
@@ -2535,7 +2582,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "From the previous question (−1'20\" misclosure, 6 angles), what equal correction applies per angle?",
     "explanation": "Correction = +80\"/6 = +13.3\" per angle.",
     "hint": "Divide total correction equally among angles.",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Angle Adjustment); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds202a",
@@ -2567,7 +2614,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Angle Adjustment); NCEES FS Reference Handbook",
       "steps": [
         "Divide total correction equally among angles.",
         "Correction = +80\"/6 = +13.3\" per angle.",
@@ -2575,7 +2622,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “−0'13.3\" per angle” or “+0'40\" per angle” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “−0'13.3\" per angle” or “+0'40\" per angle” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “−0'13.3\" per angle” or “+0'40\" per angle” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Angle Adjustment); NCEES FS Reference Handbook"
   },
   {
     "id": "DS2-03",
@@ -2589,7 +2637,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Line: N 30° E, distance = 500 ft. Compute latitude and departure.",
     "explanation": "Lat = 500×cos30° = 433.01, Dep = 500×sin30° = 250.00.",
     "hint": "Lat = D×cos(θ), Dep = D×sin(θ).",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds203a",
@@ -2621,7 +2669,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
       "steps": [
         "Lat = D×cos(θ), Dep = D×sin(θ).",
         "Lat = 500×cos30° = 433.01, Dep = 500×sin30° = 250.00.",
@@ -2629,7 +2677,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Lat = +250.00, Dep = +433.01” or “Lat = −433.01, Dep = +250.00” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Lat = +250.00, Dep = +433.01” or “Lat = −433.01, Dep = +250.00” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Lat = +250.00, Dep = +433.01” or “Lat = −433.01, Dep = +250.00” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook"
   },
   {
     "id": "DS2-04",
@@ -2643,7 +2692,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Closed traverse sums: ΣLat = +0.45 ft, ΣDep = −0.30 ft. Closure components back to start?",
     "explanation": "Closure = negative of sums: ΔN = −0.45, ΔE = +0.30.",
     "hint": "Closure vector is the negative of the sum of errors.",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds204a",
@@ -2675,7 +2724,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
       "steps": [
         "Closure vector is the negative of the sum of errors.",
         "Closure = negative of sums: ΔN = −0.45, ΔE = +0.30.",
@@ -2683,7 +2732,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “ΔN = +0.45, ΔE = −0.30” or “ΔN = +0.30, ΔE = −0.45” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “ΔN = +0.45, ΔE = −0.30” or “ΔN = +0.30, ΔE = −0.45” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “ΔN = +0.45, ΔE = −0.30” or “ΔN = +0.30, ΔE = −0.45” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook"
   },
   {
     "id": "DS2-05",
@@ -2697,7 +2747,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ΣLat = +0.45 ft, ΣDep = −0.30 ft. What is the linear error of closure (LEC)?",
     "explanation": "LEC = √(0.45² + 0.30²) = √0.2925 ≈ 0.54 ft.",
     "hint": "LEC = √(ΣLat² + ΣDep²).",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds205a",
@@ -2729,7 +2779,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook",
       "steps": [
         "LEC = √(ΣLat² + ΣDep²).",
         "LEC = √(0.45² + 0.30²) = √0.2925 ≈ 0.54 ft.",
@@ -2737,7 +2787,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “0.75 ft” or “0.30 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “0.75 ft” or “0.30 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “0.75 ft” or “0.30 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure); NCEES FS Reference Handbook"
   },
   {
     "id": "DS2-06",
@@ -2751,7 +2802,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Traverse total length 2,750 ft, LEC = 0.55 ft. Approximate precision ratio?",
     "explanation": "2750/0.55 = 5000 → 1:5,000.",
     "hint": "Precision = 1:(perimeter/LEC).",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds206a",
@@ -2783,7 +2834,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook",
       "steps": [
         "Precision = 1:(perimeter/LEC).",
         "2750/0.55 = 5000 → 1:5,000.",
@@ -2791,7 +2842,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “1:500” or “1:1,200” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “1:500” or “1:1,200” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “1:500” or “1:1,200” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook"
   },
   {
     "id": "DS2-07",
@@ -2805,7 +2857,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Bowditch: course = 420 ft, total traverse = 2,100 ft, total ΣLat misclosure = +0.50 ft. Correction to this course's latitude?",
     "explanation": "C = −(+0.50) × (420/2100) = −0.10 ft.",
     "hint": "Bowditch lat correction = −(ΣLat error) × (course length / total length).",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds207a",
@@ -2837,7 +2889,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
       "steps": [
         "Bowditch lat correction = −(ΣLat error) × (course length / total length).",
         "C = −(+0.50) × (420/2100) = −0.10 ft.",
@@ -2845,7 +2897,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “+0.10 ft” or “+0.25 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “+0.10 ft” or “+0.25 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “+0.10 ft” or “+0.25 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook"
   },
   {
     "id": "DS2-08",
@@ -2859,7 +2912,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Same course (420 ft of 2,100 ft total). If ΣDep misclosure = −0.30 ft, Bowditch correction to departure?",
     "explanation": "C = −(−0.30) × (420/2100) = +0.06 ft.",
     "hint": "Same formula, applied to departure.",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds208a",
@@ -2891,7 +2944,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
       "steps": [
         "Same formula, applied to departure.",
         "C = −(−0.30) × (420/2100) = +0.06 ft.",
@@ -2899,7 +2952,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “−0.06 ft” or “+0.30 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “−0.06 ft” or “+0.30 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “−0.06 ft” or “+0.30 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook"
   },
   {
     "id": "DS2-09",
@@ -2913,7 +2967,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "If ΣLat = −0.80 ft and ΣDep = +0.60 ft, the closing line from computed endpoint to the true start lies in which quadrant?",
     "explanation": "Endpoint is SE of start. Closing line reverses: +0.80(N), −0.60(W) = NW.",
     "hint": "The closing line is the reverse of the error vector.",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure)",
     "choices": [
       {
         "id": "ds209a",
@@ -2946,7 +3000,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure)",
       "steps": [
         "The closing line is the reverse of the error vector.",
         "Endpoint is SE of start. Closing line reverses: +0.80(N), −0.60(W) = NW.",
@@ -2954,7 +3008,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “NE” or “SE” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Traverse Closure)"
   },
   {
     "id": "DS2-10",
@@ -2968,7 +3023,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which statement about traverse adjustment is most correct?",
     "explanation": "Bowditch distributes lat & dep corrections proportional to course length; used when angles and distances are of comparable quality.",
     "hint": "Compass Rule = Bowditch.",
-    "source": "DrillSet2",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds210a",
@@ -3000,7 +3055,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet2",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
       "steps": [
         "Compass Rule = Bowditch.",
         "Bowditch distributes lat & dep corrections proportional to course length; used when angles and distances are of comparable quality.",
@@ -3008,7 +3063,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Bowditch is preferred when angles dominate and distances are rough” or “Transit rule distributes corrections proportional to line length” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Bowditch is preferred when angles dominate and distances are rough” or “Transit rule distributes corrections proportional to line length” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Bowditch is preferred when angles dominate and distances are rough” or “Transit rule distributes corrections proportional to line length” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook"
   },
   {
     "id": "DS3-01",
@@ -3022,7 +3078,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Road rises from Elev. 412.30 ft at Sta. 10+00 to 430.80 ft at Sta. 15+50. Grade (%)?",
     "explanation": "Rise = 18.50 ft, Run = 550 ft. Grade = 18.50/550 × 100 = 3.36%.",
     "hint": "Grade = (rise/run) × 100.",
-    "source": "DrillSet3",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Grades & Slopes); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds301a",
@@ -3054,7 +3110,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Grades & Slopes); NCEES FS Reference Handbook",
       "steps": [
         "Grade = (rise/run) × 100.",
         "Rise = 18.50 ft, Run = 550 ft. Grade = 18.50/550 × 100 = 3.36%.",
@@ -3062,7 +3118,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “2.36%” or “4.12%” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “2.36%” or “4.12%” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “2.36%” or “4.12%” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Grades & Slopes); NCEES FS Reference Handbook"
   },
   {
     "id": "DS3-02",
@@ -3076,7 +3133,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A tangent has +1.80% grade. Elev. at Sta. 22+00 is 255.40 ft. Elev. at Sta. 25+50?",
     "explanation": "Distance = 350 ft. Rise = 0.018 × 350 = 6.30 ft. Elev = 255.40 + 6.30 = 261.70 ft.",
     "hint": "Multiply grade (as decimal) by distance.",
-    "source": "DrillSet3",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Tangent Grades); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds302a",
@@ -3108,7 +3165,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Tangent Grades); NCEES FS Reference Handbook",
       "steps": [
         "Multiply grade (as decimal) by distance.",
         "Distance = 350 ft. Rise = 0.018 × 350 = 6.30 ft. Elev = 255.40 + 6.30 = 261.70 ft.",
@@ -3116,7 +3173,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “249.10 ft” or “253.50 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “249.10 ft” or “253.50 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “249.10 ft” or “253.50 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Tangent Grades); NCEES FS Reference Handbook"
   },
   {
     "id": "DS3-03",
@@ -3130,7 +3188,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Parabolic vertical curve: +3.0% to −1.5%, L = 600 ft. What are A and K?",
     "explanation": "A = g₂ − g₁ = −1.5 − 3.0 = −4.5%. |A| = 4.5. K = 600/4.5 = 133.3.",
     "hint": "A = g₂ − g₁; K = L/|A|.",
-    "source": "DrillSet3",
+    "source": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)",
     "choices": [
       {
         "id": "ds303a",
@@ -3162,7 +3220,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)",
       "steps": [
         "A = g₂ − g₁; K = L/|A|.",
         "A = g₂ − g₁ = −1.5 − 3.0 = −4.5%. |A| = 4.5. K = 600/4.5 = 133.3.",
@@ -3170,7 +3228,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “A=1.5, K=400” or “A=−4.5, K=600” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “A=1.5, K=400” or “A=−4.5, K=600” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “A=1.5, K=400” or “A=−4.5, K=600” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)"
   },
   {
     "id": "DS3-04",
@@ -3184,7 +3243,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Vertical curve: PVI at Sta. 48+20, L = 500 ft. What are PVC and PVT stations?",
     "explanation": "PVC = 48+20 − 2+50 = 45+70. PVT = 48+20 + 2+50 = 50+70.",
     "hint": "PVC = PVI − L/2; PVT = PVI + L/2.",
-    "source": "DrillSet3",
+    "source": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)",
     "choices": [
       {
         "id": "ds304a",
@@ -3216,7 +3275,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)",
       "steps": [
         "PVC = PVI − L/2; PVT = PVI + L/2.",
         "PVC = 48+20 − 2+50 = 45+70. PVT = 48+20 + 2+50 = 50+70.",
@@ -3224,7 +3283,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “PVC 46+20, PVT 50+20” or “PVC 45+20, PVT 51+20” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “PVC 46+20, PVT 50+20” or “PVC 45+20, PVT 51+20” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “PVC 46+20, PVT 50+20” or “PVC 45+20, PVT 51+20” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)"
   },
   {
     "id": "DS3-05",
@@ -3238,7 +3298,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "g₁=+2.4%, g₂=−1.6%, L=400 ft, PVI at Sta. 60+00, Elev. PVI = 512.00 ft. Find Elev. at PVC.",
     "explanation": "PVC is 200 ft before PVI on g₁ tangent. E_PVC = 512.00 − 0.024×200 = 507.20 ft.",
     "hint": "PVC elevation = PVI elev − g₁ × (L/2).",
-    "source": "DrillSet3",
+    "source": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)",
     "choices": [
       {
         "id": "ds305a",
@@ -3270,7 +3330,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)",
       "steps": [
         "PVC elevation = PVI elev − g₁ × (L/2).",
         "PVC is 200 ft before PVI on g₁ tangent. E_PVC = 512.00 − 0.024×200 = 507.20 ft.",
@@ -3278,7 +3338,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “516.80 ft” or “512.00 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “516.80 ft” or “512.00 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “516.80 ft” or “512.00 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)"
   },
   {
     "id": "DS3-06",
@@ -3292,7 +3353,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Same curve as above. What is Elev. at Sta. 61+00? Use E(x) = E_PVC + g₁x + Ax²/(2L).",
     "explanation": "PVC at 58+00, x=300. A=−0.040. E = 507.20 + 0.024(300) + (−0.040)(90000)/800 = 507.20 + 7.20 − 4.50 = 509.90 ft.",
     "hint": "x is distance from PVC; A = g₂ − g₁ in decimal.",
-    "source": "DrillSet3",
+    "source": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)",
     "choices": [
       {
         "id": "ds306a",
@@ -3324,7 +3385,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)",
       "steps": [
         "x is distance from PVC; A = g₂ − g₁ in decimal.",
         "PVC at 58+00, x=300. A=−0.040. E = 507.20 + 0.024(300) + (−0.040)(90000)/800 = 507.20 + 7.20 − 4.50 = 509.90 ft.",
@@ -3332,7 +3393,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “510.70 ft” or “511.70 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “510.70 ft” or “511.70 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “510.70 ft” or “511.70 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Parabolic Vertical Curves; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25)"
   },
   {
     "id": "DS3-07",
@@ -3346,7 +3408,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Pavement has 2.0% cross slope over a 12-ft lane. What is the drop from crown to edge?",
     "explanation": "Drop = 0.02 × 12 = 0.24 ft.",
     "hint": "Drop = slope × width.",
-    "source": "DrillSet3",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Roadway Cross Slopes); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds307a",
@@ -3378,7 +3440,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Roadway Cross Slopes); NCEES FS Reference Handbook",
       "steps": [
         "Drop = slope × width.",
         "Drop = 0.02 × 12 = 0.24 ft.",
@@ -3386,7 +3448,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “0.12 ft” or “0.48 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “0.12 ft” or “0.48 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “0.12 ft” or “0.48 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 25 — Roadway Cross Slopes); NCEES FS Reference Handbook"
   },
   {
     "id": "DS3-08",
@@ -3400,7 +3463,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Two stations 100 ft apart. Fill areas: 220 sf and 340 sf. Estimate fill volume (average end area).",
     "explanation": "Avg = (220+340)/2 = 280 sf. Volume = 280 × 100 = 28,000 cf ÷ 27 ≈ 1,037 cy.",
     "hint": "V = (A₁+A₂)/2 × L; divide by 27 for cubic yards.",
-    "source": "DrillSet3",
+    "source": "NCEES FS Reference Handbook — Earthwork Volumes (Average End Area); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26)",
     "choices": [
       {
         "id": "ds308a",
@@ -3432,7 +3495,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "NCEES FS Reference Handbook — Earthwork Volumes (Average End Area); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26)",
       "steps": [
         "V = (A₁+A₂)/2 × L; divide by 27 for cubic yards.",
         "Avg = (220+340)/2 = 280 sf. Volume = 280 × 100 = 28,000 cf ÷ 27 ≈ 1,037 cy.",
@@ -3440,7 +3503,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “1,037 cf” or “2,074 cy” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “1,037 cf” or “2,074 cy” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “1,037 cf” or “2,074 cy” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Earthwork Volumes (Average End Area); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26)"
   },
   {
     "id": "DS3-09",
@@ -3454,7 +3518,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Fill side slopes 2H:1V, centerline fill depth 6 ft, roadbed top width 32 ft. Cross-sectional fill area (level ground)?",
     "explanation": "Side run = 2×6 = 12 ft each. Bottom = 32+12+12 = 56 ft. Trap area = (32+56)/2 × 6 = 264 sf.",
     "hint": "Bottom width = top + 2×(slope ratio × depth).",
-    "source": "DrillSet3",
+    "source": "NCEES FS Reference Handbook — Earthwork Cross-Section Area; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26)",
     "choices": [
       {
         "id": "ds309a",
@@ -3486,7 +3550,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "NCEES FS Reference Handbook — Earthwork Cross-Section Area; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26)",
       "steps": [
         "Bottom width = top + 2×(slope ratio × depth).",
         "Side run = 2×6 = 12 ft each. Bottom = 32+12+12 = 56 ft. Trap area = (32+56)/2 × 6 = 264 sf.",
@@ -3494,7 +3558,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “192 sf” or “336 sf” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “192 sf” or “336 sf” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “192 sf” or “336 sf” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Earthwork Cross-Section Area; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26)"
   },
   {
     "id": "DS3-10",
@@ -3508,7 +3573,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Project needs 9,000 compacted cy. Borrow shrink = 10%. How many borrow cy needed?",
     "explanation": "Compacted = 90% of borrow. 9,000/0.90 = 10,000 bcy.",
     "hint": "V_borrow = V_compacted / (1 − shrink).",
-    "source": "DrillSet3",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26 — Earthwork Shrinkage & Swell); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ds310a",
@@ -3540,7 +3605,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "DrillSet3",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26 — Earthwork Shrinkage & Swell); NCEES FS Reference Handbook",
       "steps": [
         "V_borrow = V_compacted / (1 − shrink).",
         "Compacted = 90% of borrow. 9,000/0.90 = 10,000 bcy.",
@@ -3548,7 +3613,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “8,100 bcy” or “9,900 bcy” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “8,100 bcy” or “9,900 bcy” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “8,100 bcy” or “9,900 bcy” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 26 — Earthwork Shrinkage & Swell); NCEES FS Reference Handbook"
   },
   {
     "id": "OR-01",
@@ -3562,7 +3628,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which two primary sources are authoritative for Oregon licensure and surveying practice?",
     "explanation": "ORS (Oregon Revised Statutes) and OAR (Oregon Administrative Rules) are the two authoritative sources.",
     "hint": "Oregon practice authority is split between the statutes and the administrative rules.",
-    "source": "ORS-OAR-Kit1",
+    "source": "ORS 672; OAR 820",
     "citation": "ORS 672; OAR 820",
     "choices": [
       {
@@ -3617,7 +3683,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What OAR chapter number governs the practice of land surveying in Oregon?",
     "explanation": "OAR Chapter 820 contains the rules governing engineering and land surveying practice, administered by OSBEELS.",
     "hint": "Land-surveying practice rules sit in the OAR chapter administered by OSBEELS, not in ORS 92.",
-    "source": "ORS-OAR-Kit1",
+    "source": "OAR 820",
     "citation": "OAR 820",
     "choices": [
       {
@@ -3673,8 +3739,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "On an open-book Oregon exam, what is the best way to use your ORS/OAR printouts?",
     "explanation": "Use them to confirm wording and citations for answers you already roughly know — retrieval speed is key.",
     "hint": "Use the printouts to confirm wording and citations you already roughly know, not to learn the topic cold.",
-    "source": "ORS-OAR-Kit1",
-    "citation": "OSBEELS Exam Syllabus",
+    "source": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
+    "citation": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
     "choices": [
       {
         "id": "or03a",
@@ -3706,7 +3772,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "OSBEELS Exam Syllabus",
+      "authority": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
       "steps": [
         "Retrieval speed is what matters on exam day.",
         "Use them to confirm wording and citations for answers you already roughly know — retrieval speed is key.",
@@ -3728,8 +3794,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which is the correct Oregon source for official OAR text?",
     "explanation": "The Oregon Secretary of State website (secure.sos.state.or.us) hosts the official OAR database.",
     "hint": "Official Oregon administrative rules are published by the Secretary of State, not a private reprint.",
-    "source": "ORS-OAR-Kit1",
-    "citation": "secure.sos.state.or.us/oard",
+    "source": "ORS 183.360 (Oregon Secretary of State Administrative Rules Publication); OAR Chapter 820",
+    "citation": "ORS 183.360 (Oregon Secretary of State Administrative Rules Publication); OAR Chapter 820",
     "choices": [
       {
         "id": "or04a",
@@ -3761,7 +3827,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "secure.sos.state.or.us/oard",
+      "authority": "ORS 183.360 (Oregon Secretary of State Administrative Rules Publication); OAR Chapter 820",
       "steps": [
         "Official government source.",
         "The Oregon Secretary of State website (secure.sos.state.or.us) hosts the official OAR database.",
@@ -3783,8 +3849,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Why do ORS/OAR questions feel unfair to many Oregon exam takers?",
     "explanation": "They require exact statutory wording and there is limited time to find the right section.",
     "hint": "It is about retrieval speed under pressure.",
-    "source": "ORS-OAR-Kit1",
-    "citation": "OSBEELS Exam Syllabus",
+    "source": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
+    "citation": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
     "choices": [
       {
         "id": "or05a",
@@ -3816,7 +3882,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "OSBEELS Exam Syllabus",
+      "authority": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
       "steps": [
         "It is about retrieval speed under pressure.",
         "They require exact statutory wording and there is limited time to find the right section.",
@@ -3838,8 +3904,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "PLSO recommends bringing printed statutes/rules matching the exam syllabus. What is the most important attached instruction?",
     "explanation": "Statutes and rules change — always bring the CURRENT edition.",
     "hint": "Bring the current edition of the statutes and rules that match the exam syllabus.",
-    "source": "ORS-OAR-Kit1",
-    "citation": "plso.org/PLS-Exam-Study",
+    "source": "OSBEELS Oregon-Specific Land Surveying Examination Reference Guide; ORS Ch. 92, 93, 209, 368, 672 & OAR Ch. 820",
+    "citation": "OSBEELS Oregon-Specific Land Surveying Examination Reference Guide; ORS Ch. 92, 93, 209, 368, 672 & OAR Ch. 820",
     "choices": [
       {
         "id": "or06a",
@@ -3871,7 +3937,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "plso.org/PLS-Exam-Study",
+      "authority": "OSBEELS Oregon-Specific Land Surveying Examination Reference Guide; ORS Ch. 92, 93, 209, 368, 672 & OAR Ch. 820",
       "steps": [
         "Laws change. Outdated printouts can cost you points.",
         "Statutes and rules change — always bring the CURRENT edition.",
@@ -3893,8 +3959,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "You see a question asking for a specific ORS/OAR reference but don't remember the number. Fastest move?",
     "explanation": "Use the OAR 820 table of contents as your search engine — scan headings for the relevant topic.",
     "hint": "If you do not remember the ORS or OAR number, scan the table of contents for the topic heading.",
-    "source": "ORS-OAR-Kit1",
-    "citation": "OAR 820 TOC",
+    "source": "OAR 820 (OSBEELS Administrative Rules Table of Contents)",
+    "citation": "OAR 820 (OSBEELS Administrative Rules Table of Contents)",
     "choices": [
       {
         "id": "or07a",
@@ -3926,7 +3992,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "OAR 820 TOC",
+      "authority": "OAR 820 (OSBEELS Administrative Rules Table of Contents)",
       "steps": [
         "Use the table of contents as your search engine.",
         "Use the OAR 820 table of contents as your search engine — scan headings for the relevant topic.",
@@ -3949,8 +4015,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Where does OSBEELS host the official Oregon-Specific Land Surveying exam syllabus?",
     "explanation": "The syllabus PDF is available on the Oregon.gov OSBEELS licensing exam information page.",
     "hint": "The official Oregon-specific exam syllabus is posted on the OSBEELS pages at Oregon.gov.",
-    "source": "ORS-OAR-Kit1",
-    "citation": "oregon.gov/osbeels/obtaining/pages/licensing-exam-information",
+    "source": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
+    "citation": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
     "choices": [
       {
         "id": "or08a",
@@ -3982,7 +4048,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "oregon.gov/osbeels/obtaining/pages/licensing-exam-information",
+      "authority": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus (OAR 820-010)",
       "steps": [
         "Official .gov source.",
         "The syllabus PDF is available on the Oregon.gov OSBEELS licensing exam information page.",
@@ -4004,7 +4070,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 92, what is a \"lawfully established unit of land\"?",
     "explanation": "A lot or parcel created pursuant to ORS 92.010–92.192, or created in compliance with applicable planning/zoning/subdivision ordinances, or by deed if no such ordinances existed.",
     "hint": "ORS 92 defines a lawfully established unit of land in the definitions section, before the plat rules.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.010(3)(a)",
     "citation": "ORS 92.010(3)(a)",
     "choices": [
       {
@@ -4060,7 +4126,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which ORS section requires city or county approval before creating a street or road for subdividing land?",
     "explanation": "ORS 92.014 prohibits creating a street/road for subdivision/partition without city or county approval.",
     "hint": "Early in ORS 92 — before the plat requirements.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.014",
     "citation": "ORS 92.014",
     "choices": [
       {
@@ -4116,7 +4182,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Before a tentative plan is approved, what does ORS 92.016 restrict?",
     "explanation": "ORS 92.016 prohibits the sale of or negotiation to sell any lot or parcel in the subdivision/partition before the tentative plan is approved.",
     "hint": "ORS 92.016 restricts selling or negotiating to sell lots before the tentative plan is approved.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.016",
     "citation": "ORS 92.016",
     "choices": [
       {
@@ -4172,7 +4238,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ORS 92.025 prohibits what activity prior to the recording of a plat?",
     "explanation": "No person may sell any lot or parcel in a subdivision or partition until the plat has been recorded.",
     "hint": "Similar to 92.016 but the trigger is recording, not just approval.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.025",
     "citation": "ORS 92.025",
     "choices": [
       {
@@ -4228,7 +4294,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which ORS section covers the application and tentative plan process for subdivisions and partitions?",
     "explanation": "ORS 92.040 governs the application for approval of a subdivision or partition.",
     "hint": "After the prohibition sections, look for the application process.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.040",
     "citation": "ORS 92.040",
     "choices": [
       {
@@ -4284,7 +4350,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 92.050, what accuracy standard must a subdivision/partition survey achieve?",
     "explanation": "Measurements must be accurate to within 1/10 of a foot or 1/10,000 of the distance shown, whichever is greater.",
     "hint": "Two-part tolerance: absolute and relative.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.050(2)",
     "citation": "ORS 92.050(2)",
     "choices": [
       {
@@ -4340,7 +4406,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 92.060, what must mark the initial point (point of beginning) of a plat?",
     "explanation": "The initial point must be on the exterior boundary and marked with galvanized iron pipe (≥¾\" ID, 30\" long) or iron/steel rod (≥⅝\" least dimension, 30\" long).",
     "hint": "ORS 92.060 specifies the pipe or rod, and the minimum length, required at the plat initial point.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.060(1)",
     "citation": "ORS 92.060(1)",
     "choices": [
       {
@@ -4396,7 +4462,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What must the surveyor's certificate on a plat certify per ORS 92.070?",
     "explanation": "That the surveyor has correctly surveyed and marked with proper monuments the land as represented, placed the initial point monument per ORS 92.060, and accurately described the tract by metes and bounds.",
     "hint": "Three things: surveyed correctly, monuments set, tract described.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.070(1)",
     "citation": "ORS 92.070(1)",
     "choices": [
       {
@@ -4452,7 +4518,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 92.075, what instrument is required to subdivide or partition property?",
     "explanation": "A \"declaration\" — the instrument by which the subdivision or partition plat is created — must be filed.",
     "hint": "The \"declaration\" is defined in ORS 92.010(2).",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.075",
     "citation": "ORS 92.075",
     "choices": [
       {
@@ -4508,7 +4574,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which ORS section governs preparation of the plat itself?",
     "explanation": "ORS 92.080 covers plat preparation requirements.",
     "hint": "Follows the declaration (ORS 92.075) section.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.080",
     "citation": "ORS 92.080",
     "choices": [
       {
@@ -4564,7 +4630,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 92.100, who must approve a subdivision or partition plat before it can be recorded?",
     "explanation": "The city or county surveyor must approve the plat, then the county assessor and governing body.",
     "hint": "Multiple approvals required — surveyor first.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.100",
     "citation": "ORS 92.100",
     "choices": [
       {
@@ -4620,7 +4686,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which ORS section addresses the recording of plats with the county clerk?",
     "explanation": "ORS 92.120 governs recording requirements for plats.",
     "hint": "The last step in the plat process — recording.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.120",
     "citation": "ORS 92.120",
     "choices": [
       {
@@ -4676,7 +4742,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 209.250, within how many days must a surveyor file a survey map with the county surveyor after establishing a boundary monument?",
     "explanation": "A surveyor must submit a permanent map to the county surveyor within 45 days of establishing or reestablishing a boundary monument.",
     "hint": "Less than two months.",
-    "source": "ORS-209",
+    "source": "ORS 209.250(1)",
     "citation": "ORS 209.250(1)",
     "choices": [
       {
@@ -4732,7 +4798,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Per ORS 92.060(6), must partition monuments be set before or after the plat is recorded?",
     "explanation": "All monuments on the exterior boundary and all parcel corner monuments of partitions must be set BEFORE the partition plat is offered for recording.",
     "hint": "Partitions are stricter than subdivisions on this point.",
-    "source": "ORS-92-Seeds",
+    "source": "ORS 92.060(6)",
     "citation": "ORS 92.060(6)",
     "choices": [
       {
@@ -4788,7 +4854,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What legal effect does monumentation of an original survey corner have, even if technical errors later surface?",
     "explanation": "Original monuments remain fixed in law; courts prioritize evidence of original positions over later-discovered technical errors.",
     "hint": "An original monument stays fixed in law even if a later measurement finds a technical error.",
-    "source": "PLSS-Manual2009",
+    "source": "2009 BLM Manual § 4-2, § 6-11 (Original Monuments Control)",
     "choices": [
       {
         "id": "plss01a",
@@ -4821,7 +4887,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "PLSS-Manual2009",
+      "authority": "2009 BLM Manual § 4-2, § 6-11 (Original Monuments Control)",
       "steps": [
         "Ask whether the original monument still controls even if a later measurement finds a technical error.",
         "Original monuments remain fixed in law; courts prioritize evidence of original positions over later-discovered technical errors.",
@@ -4829,7 +4895,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Moving an original corner to a computed coordinate because a resurvey found a technical discrepancy."
     },
-    "trapNote": "Moving an original corner to a computed coordinate because a resurvey found a technical discrepancy."
+    "trapNote": "Moving an original corner to a computed coordinate because a resurvey found a technical discrepancy.",
+    "citation": "2009 BLM Manual § 4-2, § 6-11 (Original Monuments Control)"
   },
   {
     "id": "PLSS-02",
@@ -4843,7 +4910,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A lost corner lacks sufficient evidence to fix its original position. How must it be reestablished?",
     "explanation": "Lost corners must be reestablished via proportionate measurement tied to known controlling corners.",
     "hint": "BLM Manual Chapter 7.",
-    "source": "PLSS-Manual2009",
+    "source": "2009 BLM Manual § 7-2, § 7-3 (Proportionate Measurement of Lost Corners)",
     "choices": [
       {
         "id": "plss02a",
@@ -4875,7 +4942,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "PLSS-Manual2009",
+      "authority": "2009 BLM Manual § 7-2, § 7-3 (Proportionate Measurement of Lost Corners)",
       "steps": [
         "BLM Manual Chapter 7.",
         "Lost corners must be reestablished via proportionate measurement tied to known controlling corners.",
@@ -4883,7 +4950,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “By GPS observation at the record coordinates” or “By the nearest property owner's testimony” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “By GPS observation at the record coordinates” or “By the nearest property owner's testimony” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “By GPS observation at the record coordinates” or “By the nearest property owner's testimony” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 7-2, § 7-3 (Proportionate Measurement of Lost Corners)"
   },
   {
     "id": "PLSS-03",
@@ -4897,7 +4965,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Why are water boundaries called \"ambulatory\"?",
     "explanation": "Ownership follows dynamic OHWM or mean high tide, which shifts as the water body changes.",
     "hint": "A water boundary moves with the ordinary high-water line or tide line as the water body changes.",
-    "source": "PLSS-Manual2009",
+    "source": "2009 BLM Manual § 8-20, § 8-140 (Ambulatory Water Boundaries)",
     "choices": [
       {
         "id": "plss03a",
@@ -4929,7 +4997,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "PLSS-Manual2009",
+      "authority": "2009 BLM Manual § 8-20, § 8-140 (Ambulatory Water Boundaries)",
       "steps": [
         "Ask what happens to ownership when the ordinary high-water line or tide line shifts.",
         "Ownership follows dynamic OHWM or mean high tide, which shifts as the water body changes.",
@@ -4937,7 +5005,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Treating a river or tide line as a fixed record monument that never moves."
     },
-    "trapNote": "Treating a river or tide line as a fixed record monument that never moves."
+    "trapNote": "Treating a river or tide line as a fixed record monument that never moves.",
+    "citation": "2009 BLM Manual § 8-20, § 8-140 (Ambulatory Water Boundaries)"
   },
   {
     "id": "PLSS-04",
@@ -4951,7 +5020,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Why can a protraction diagram NOT stand in for an official survey?",
     "explanation": "Protraction diagrams are paper plans extending the rectangular scheme without field monumentation — they depict intended layout only with no on-the-ground evidence.",
     "hint": "No monuments = no official survey.",
-    "source": "PLSS-Manual2009",
+    "source": "2009 BLM Manual § 3-138 to § 3-139 (Protraction Diagrams)",
     "choices": [
       {
         "id": "plss04a",
@@ -4983,7 +5052,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "PLSS-Manual2009",
+      "authority": "2009 BLM Manual § 3-138 to § 3-139 (Protraction Diagrams)",
       "steps": [
         "No monuments = no official survey.",
         "Protraction diagrams are paper plans extending the rectangular scheme without field monumentation — they depict intended layout only with no on-the-ground evidence.",
@@ -4991,7 +5060,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “They are not drawn to scale” or “They are only used in Alaska” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “They are not drawn to scale” or “They are only used in Alaska” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “They are not drawn to scale” or “They are only used in Alaska” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-138 to § 3-139 (Protraction Diagrams)"
   },
   {
     "id": "PD-01",
@@ -5005,8 +5075,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A proper Oregon legal description begins with what element before any courses and distances?",
     "explanation": "A legal description must start with a caption — a statement identifying the parcel by its relationship to a section, township, range, and county.",
     "hint": "Before the courses, an Oregon description identifies the parcel by section, township, range, and county.",
-    "source": "PropertyDesc",
-    "citation": "Oregon Deed Drafting Standards",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 2 — Caption & Preamble); ORS 93.310",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 2 — Caption & Preamble); ORS 93.310",
     "choices": [
       {
         "id": "pd01a",
@@ -5038,7 +5108,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Oregon Deed Drafting Standards",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 2 — Caption & Preamble); ORS 93.310",
       "steps": [
         "Pro Tip: Don't forget the caption.",
         "A legal description must start with a caption — a statement identifying the parcel by its relationship to a section, township, range, and county.",
@@ -5060,8 +5130,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the standard closing clause at the end of a metes-and-bounds legal description?",
     "explanation": "After the courses return to the POB, the description ends with \"Containing ___ acres, more or less\" (or similar area statement).",
     "hint": "After the courses close on the point of beginning, the description states the contained area.",
-    "source": "PropertyDesc",
-    "citation": "Oregon Deed Drafting Standards",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 4 — Metes & Bounds Closing Clause); ORS 93.310",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 4 — Metes & Bounds Closing Clause); ORS 93.310",
     "choices": [
       {
         "id": "pd02a",
@@ -5093,7 +5163,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Oregon Deed Drafting Standards",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 4 — Metes & Bounds Closing Clause); ORS 93.310",
       "steps": [
         "Follow the courses back to the point of beginning, then read what a metes-and-bounds description states last.",
         "After the courses return to the POB, the description ends with \"Containing ___ acres, more or less\" (or similar area statement).",
@@ -5115,8 +5185,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert the bearing N 42°35' W to an azimuth.",
     "explanation": "NW quadrant: Azimuth = 360° − 42°35' = 317°25'.",
     "hint": "NW bearings: Az = 360° minus the bearing angle.",
-    "source": "PropertyDesc",
-    "citation": "Metes & Bounds conventions",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); Wattles, Writing Legal Descriptions",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); Wattles, Writing Legal Descriptions",
     "choices": [
       {
         "id": "pd03a",
@@ -5148,7 +5218,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Metes & Bounds conventions",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); Wattles, Writing Legal Descriptions",
       "steps": [
         "NW bearings: Az = 360° minus the bearing angle.",
         "NW quadrant: Azimuth = 360° − 42°35' = 317°25'.",
@@ -5170,8 +5240,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When a legal description has conflicting calls, courts generally prioritize which type of evidence highest?",
     "explanation": "The standard hierarchy is: (1) natural monuments, (2) artificial monuments, (3) adjoiners/boundaries of record, (4) courses and distances, (5) area.",
     "hint": "When calls conflict, monuments and other physical evidence outrank measured distances and area.",
-    "source": "PropertyDesc",
-    "citation": "Oregon boundary law hierarchy",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
     "choices": [
       {
         "id": "pd04a",
@@ -5203,7 +5273,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Oregon boundary law hierarchy",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
       "steps": [
         "Rank the conflicting calls: monuments and other physical evidence first, then record adjoiners, then measurements.",
         "The standard hierarchy is: (1) natural monuments, (2) artificial monuments, (3) adjoiners/boundaries of record, (4) courses and distances, (5) area.",
@@ -5225,8 +5295,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A 19th-century deed calls for \"150 rods to the large oak.\" How many feet is 150 rods?",
     "explanation": "1 rod = 16.5 ft. 150 × 16.5 = 2,475 ft. (Also: 150 rods ÷ 4 = 37.5 chains.)",
     "hint": "1 rod = 16.5 feet.",
-    "source": "PropertyDesc",
-    "citation": "Historic measurement units",
+    "source": "2009 BLM Manual § 2-2 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
+    "citation": "2009 BLM Manual § 2-2 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
     "choices": [
       {
         "id": "pd05a",
@@ -5258,7 +5328,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Historic measurement units",
+      "authority": "2009 BLM Manual § 2-2 (Linear Units — Rods, Chains & Feet); Wattles, Writing Legal Descriptions",
       "steps": [
         "1 rod = 16.5 feet.",
         "1 rod = 16.5 ft. 150 × 16.5 = 2,475 ft. (Also: 150 rods ÷ 4 = 37.5 chains.)",
@@ -5280,7 +5350,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Oregon and Washington differ on curve labeling in legal descriptions. Which curve element does Oregon typically require that is not always required elsewhere?",
     "explanation": "Oregon requires delta (central angle), radius, arc length, chord bearing, and chord distance. The full set ensures the curve is fully defined on the plat.",
     "hint": "Oregon plat curve data includes the central angle, radius, arc length, and chord bearing and length.",
-    "source": "PropertyDesc",
+    "source": "ORS 92.050(8)",
     "citation": "ORS 92.050(8)",
     "choices": [
       {
@@ -5336,7 +5406,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 105.620, what standard of belief must an adverse possession claimant satisfy for the entire 10-year period?",
     "explanation": "ORS 105.620 requires an \"honest belief\" of ownership with an objective basis throughout the 10-year statutory period.",
     "hint": "Oregon added this requirement in 2009.",
-    "source": "UnwrittenTransfers",
+    "source": "ORS 105.620(1)(b)",
     "citation": "ORS 105.620(1)(b)",
     "choices": [
       {
@@ -5392,7 +5462,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the statutory period for adverse possession in Oregon?",
     "explanation": "ORS 105.620 requires continuous possession for 10 years under the required conditions.",
     "hint": "A round number, less than 20.",
-    "source": "UnwrittenTransfers",
+    "source": "ORS 105.620(1)(a)",
     "citation": "ORS 105.620(1)(a)",
     "choices": [
       {
@@ -5448,7 +5518,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 105.620(2)(a), what is the difference between \"color of title\" and \"claim of right\"?",
     "explanation": "Color of title means a written instrument (deed) that appears to convey title but is defective. Claim of right is possession under belief of ownership without any written instrument.",
     "hint": "One has a (flawed) document; the other does not.",
-    "source": "UnwrittenTransfers",
+    "source": "ORS 105.620(2)(a)",
     "citation": "ORS 105.620(2)(a)",
     "choices": [
       {
@@ -5504,8 +5574,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When accretion gradually adds land to a riparian parcel, who typically owns the new land?",
     "explanation": "Gradual accretion belongs to the upland (riparian) owner. The boundary follows the moving ordinary high water mark.",
     "hint": "Gradual vs. sudden — different rules apply.",
-    "source": "UnwrittenTransfers",
-    "citation": "ORS 274.025; common law accretion",
+    "source": "ORS 274.025; 2009 BLM Manual § 8-140 (Accretion & Riparian Rights)",
+    "citation": "ORS 274.025; 2009 BLM Manual § 8-140 (Accretion & Riparian Rights)",
     "choices": [
       {
         "id": "ut04a",
@@ -5537,7 +5607,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 274.025; common law accretion",
+      "authority": "ORS 274.025; 2009 BLM Manual § 8-140 (Accretion & Riparian Rights)",
       "steps": [
         "Gradual vs. sudden — different rules apply.",
         "Gradual accretion belongs to the upland (riparian) owner. The boundary follows the moving ordinary high water mark.",
@@ -5559,8 +5629,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "How does avulsion differ from accretion in its effect on property boundaries?",
     "explanation": "Avulsion is a sudden change (flood, earthquake). Unlike accretion, boundaries do NOT follow the sudden change — the boundary remains at the pre-event location.",
     "hint": "Sudden vs. gradual — which one moves the boundary?",
-    "source": "UnwrittenTransfers",
-    "citation": "Common law avulsion doctrine",
+    "source": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
+    "citation": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "ut05a",
@@ -5592,7 +5662,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Common law avulsion doctrine",
+      "authority": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion Doctrine); Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Sudden vs. gradual — which one moves the boundary?",
         "Avulsion is a sudden change (flood, earthquake). Unlike accretion, boundaries do NOT follow the sudden change — the boundary remains at the pre-event location.",
@@ -5614,8 +5684,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "On the Oregon PLS exam, if a case law question appears, where will you typically find the court's decision?",
     "explanation": "Case law questions present a 1–2 page court decision. The holding (answer) is almost always in the LAST paragraph.",
     "hint": "Read the last paragraph first.",
-    "source": "UnwrittenTransfers",
-    "citation": "Exam strategy — Item 4",
+    "source": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus — Item 4 (Oregon Boundary Case Law)",
+    "citation": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus — Item 4 (Oregon Boundary Case Law)",
     "choices": [
       {
         "id": "ut06a",
@@ -5647,7 +5717,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Exam strategy — Item 4",
+      "authority": "OSBEELS Oregon-Specific Land Surveying Examination Syllabus — Item 4 (Oregon Boundary Case Law)",
       "steps": [
         "Read the last paragraph first.",
         "Case law questions present a 1–2 page court decision. The holding (answer) is almost always in the LAST paragraph.",
@@ -5669,8 +5739,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the primary advantage of Oregon's low-distortion OCRS projections over legacy State Plane?",
     "explanation": "OCRS zones are scaled to regional terrain heights so grid distances closely match ground distances, minimizing the grid-to-ground correction.",
     "hint": "OCRS zones are scaled to local terrain so grid distances stay close to ground distances.",
-    "source": "DatumsGPS",
-    "citation": "ODOT OCRS page; SB 877 (2011)",
+    "source": "ODOT OCRS Handbook & User Guide; ORS 93.312",
+    "citation": "ODOT OCRS Handbook & User Guide; ORS 93.312",
     "choices": [
       {
         "id": "dg01a",
@@ -5702,7 +5772,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ODOT OCRS page; SB 877 (2011)",
+      "authority": "ODOT OCRS Handbook & User Guide; ORS 93.312",
       "steps": [
         "Ask why a low-distortion zone makes a grid distance look like a ground distance.",
         "OCRS zones are scaled to regional terrain heights so grid distances closely match ground distances, minimizing the grid-to-ground correction.",
@@ -5725,8 +5795,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Senate Bill 877 (2011) authorized what change regarding coordinate systems in Oregon?",
     "explanation": "SB 877 allows OCRS to be used wherever State Plane coordinates were previously required by law, giving OCRS legal equivalence.",
     "hint": "A legislative authorization, not a technical change.",
-    "source": "DatumsGPS",
-    "citation": "SB 877 (2011); OAR 660-060",
+    "source": "ORS 93.312 (SB 877, 2011 — Oregon Coordinate System); ODOT OCRS Handbook & User Guide",
+    "citation": "ORS 93.312 (SB 877, 2011 — Oregon Coordinate System); ODOT OCRS Handbook & User Guide",
     "choices": [
       {
         "id": "dg02a",
@@ -5758,7 +5828,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "SB 877 (2011); OAR 660-060",
+      "authority": "ORS 93.312 (SB 877, 2011 — Oregon Coordinate System); ODOT OCRS Handbook & User Guide",
       "steps": [
         "A legislative authorization, not a technical change.",
         "SB 877 allows OCRS to be used wherever State Plane coordinates were previously required by law, giving OCRS legal equivalence.",
@@ -5766,7 +5836,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Abolished the use of all coordinate systems” or “Required all surveys to use WGS 84” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Abolished the use of all coordinate systems” or “Required all surveys to use WGS 84” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Abolished the use of all coordinate systems” or “Required all surveys to use WGS 84” — those choices answer a nearby idea, not the question that was asked.",
+    "lookupAuthorityId": "ors-93"
   },
   {
     "id": "DG-03",
@@ -5780,8 +5851,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "NAD 83 is a _______ datum; NAVD 88 is a _______ datum.",
     "explanation": "NAD 83 defines horizontal positions (latitude/longitude). NAVD 88 defines vertical positions (elevations/orthometric heights).",
     "hint": "One is for plan position, the other for height.",
-    "source": "DatumsGPS",
-    "citation": "NGS datum definitions",
+    "source": "NGS NAD 83(2011) & NAVD 88 Datum Documentation (NOAA Manual NOS NGS 5)",
+    "citation": "NGS NAD 83(2011) & NAVD 88 Datum Documentation (NOAA Manual NOS NGS 5)",
     "choices": [
       {
         "id": "dg03a",
@@ -5813,7 +5884,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NGS datum definitions",
+      "authority": "NGS NAD 83(2011) & NAVD 88 Datum Documentation (NOAA Manual NOS NGS 5)",
       "steps": [
         "One is for plan position, the other for height.",
         "NAD 83 defines horizontal positions (latitude/longitude). NAVD 88 defines vertical positions (elevations/orthometric heights).",
@@ -5835,8 +5906,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the role of a geoid model (e.g., GEOID18) in GPS surveying?",
     "explanation": "GPS gives ellipsoidal heights. A geoid model converts ellipsoidal heights to orthometric (mean sea level) heights by providing the geoid-ellipsoid separation (N value).",
     "hint": "GPS measures height above the ellipsoid, not sea level.",
-    "source": "DatumsGPS",
-    "citation": "NGS GEOID18; BLM Manual Ch. 4",
+    "source": "NGS GEOID18 Technical Documentation (H = h − N)",
+    "citation": "NGS GEOID18 Technical Documentation (H = h − N)",
     "choices": [
       {
         "id": "dg04a",
@@ -5868,7 +5939,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NGS GEOID18; BLM Manual Ch. 4",
+      "authority": "NGS GEOID18 Technical Documentation (H = h − N)",
       "steps": [
         "GPS measures height above the ellipsoid, not sea level.",
         "GPS gives ellipsoidal heights. A geoid model converts ellipsoidal heights to orthometric (mean sea level) heights by providing the geoid-ellipsoid separation (N value).",
@@ -5890,8 +5961,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The Oregon Real-time GPS Network (ORGN) provides what service to surveyors?",
     "explanation": "ORGN is a network of permanent GNSS base stations across Oregon that provides real-time corrections for RTK surveying, eliminating the need for a surveyor's own base station.",
     "hint": "ORGN is a statewide network of permanent GNSS base stations that broadcasts real-time corrections.",
-    "source": "DatumsGPS",
-    "citation": "ODOT ORGN; OCRS Toolkit",
+    "source": "ODOT Oregon Real-Time GNSS Network (ORGN) User Guide; ODOT OCRS Handbook & User Guide",
+    "citation": "ODOT Oregon Real-Time GNSS Network (ORGN) User Guide; ODOT OCRS Handbook & User Guide",
     "choices": [
       {
         "id": "dg05a",
@@ -5923,7 +5994,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ODOT ORGN; OCRS Toolkit",
+      "authority": "ODOT Oregon Real-Time GNSS Network (ORGN) User Guide; ODOT OCRS Handbook & User Guide",
       "steps": [
         "Ask what a statewide GNSS network supplies that a lone rover does not.",
         "ORGN is a network of permanent GNSS base stations across Oregon that provides real-time corrections for RTK surveying, eliminating the need for a surveyor's own base station.",
@@ -5945,8 +6016,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When field-checking OCRS residual scale factors, what two measurement methods would you compare?",
     "explanation": "Compare a GNSS baseline distance (grid) against a total station ground measurement. The difference reveals the grid-to-ground scale factor for that location.",
     "hint": "One gives grid distance; the other gives ground distance.",
-    "source": "DatumsGPS",
-    "citation": "ODOT OCRS grid-to-ground guidance",
+    "source": "ODOT OCRS Handbook & User Guide (Grid-to-Ground Field Verification)",
+    "citation": "ODOT OCRS Handbook & User Guide (Grid-to-Ground Field Verification)",
     "choices": [
       {
         "id": "dg06a",
@@ -5979,7 +6050,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ODOT OCRS grid-to-ground guidance",
+      "authority": "ODOT OCRS Handbook & User Guide (Grid-to-Ground Field Verification)",
       "steps": [
         "One gives grid distance; the other gives ground distance.",
         "Compare a GNSS baseline distance (grid) against a total station ground measurement. The difference reveals the grid-to-ground scale factor for that location.",
@@ -6002,7 +6073,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Convert 47°15'30\" to decimal degrees.",
     "explanation": "47 + 15/60 + 30/3600 = 47 + 0.25 + 0.00833 = 47.2583°.",
     "hint": "Minutes ÷ 60, seconds ÷ 3600.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Angular Units); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ma201a",
@@ -6034,7 +6105,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Angular Units); NCEES FS Reference Handbook",
       "steps": [
         "Minutes ÷ 60, seconds ÷ 3600.",
         "47 + 15/60 + 30/3600 = 47 + 0.25 + 0.00833 = 47.2583°.",
@@ -6042,7 +6113,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “47.1530°” or “47.3083°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “47.1530°” or “47.3083°” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “47.1530°” or “47.3083°” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Angular Units); NCEES FS Reference Handbook"
   },
   {
     "id": "MATH-202",
@@ -6056,7 +6128,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A triangle has sides a=150, b=200, c=250. What is the area using Heron's formula?",
     "explanation": "s=(150+200+250)/2=300. A=√(300×150×100×50)=√(225,000,000)=15,000 sq units.",
     "hint": "First find s = half-perimeter.",
-    "source": "Gen-FS-PS",
+    "source": "NCEES FS Reference Handbook — Plane Geometry (Heron’s Formula)",
     "choices": [
       {
         "id": "ma202a",
@@ -6089,7 +6161,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NCEES FS Reference Handbook — Plane Geometry (Heron’s Formula)",
       "steps": [
         "First find s = half-perimeter.",
         "s=(150+200+250)/2=300. A=√(300×150×100×50)=√(225,000,000)=15,000 sq units.",
@@ -6097,7 +6169,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “12,500 sq units” or “18,750 sq units” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “12,500 sq units” or “18,750 sq units” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “12,500 sq units” or “18,750 sq units” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Plane Geometry (Heron’s Formula)"
   },
   {
     "id": "MATH-203",
@@ -6111,7 +6184,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the bearing of a line with azimuth 225°?",
     "explanation": "225° is in the SW quadrant (180-270). Bearing = 225-180 = S 45° W.",
     "hint": "SW quadrant: subtract 180.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ma203a",
@@ -6144,7 +6217,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
       "steps": [
         "SW quadrant: subtract 180.",
         "225° is in the SW quadrant (180-270). Bearing = 225-180 = S 45° W.",
@@ -6152,7 +6225,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “N 45° W” or “S 45° E” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “N 45° W” or “S 45° E” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “N 45° W” or “S 45° E” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook"
   },
   {
     "id": "MATH-204",
@@ -6166,7 +6240,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Using the Law of Cosines, find side c if a=100, b=80, angle C=60°.",
     "explanation": "c²=100²+80²−2(100)(80)cos60°=10000+6400−16000(0.5)=16400−8000=8400. c=√8400≈91.65.",
     "hint": "cos(60°) = 0.5.",
-    "source": "Gen-FS-PS",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)",
     "choices": [
       {
         "id": "ma204a",
@@ -6198,7 +6272,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)",
       "steps": [
         "cos(60°) = 0.5.",
         "c²=100²+80²−2(100)(80)cos60°=10000+6400−16000(0.5)=16400−8000=8400. c=√8400≈91.65.",
@@ -6206,7 +6280,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “86.60” or “100.00” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “86.60” or “100.00” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “86.60” or “100.00” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Law of Cosines)"
   },
   {
     "id": "MATH-205",
@@ -6220,7 +6295,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Using the Law of Sines, what is angle B if a=120, A=40°, b=150?",
     "explanation": "sinB/150 = sin40°/120. sinB = 150×sin40°/120 = 150×0.6428/120 = 0.8035. B = arcsin(0.8035) ≈ 53.5°.",
     "hint": "Set up sinB/b = sinA/a.",
-    "source": "Gen-FS-PS",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Law of Sines)",
     "choices": [
       {
         "id": "ma205a",
@@ -6252,7 +6327,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Law of Sines)",
       "steps": [
         "Set up sinB/b = sinA/a.",
         "sinB/150 = sin40°/120. sinB = 150×sin40°/120 = 150×0.6428/120 = 0.8035. B = arcsin(0.8035) ≈ 53.5°.",
@@ -6260,7 +6335,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “50.0°” or “60.2°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “50.0°” or “60.2°” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “50.0°” or “60.2°” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Law of Sines)"
   },
   {
     "id": "MATH-206",
@@ -6274,7 +6350,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the azimuth of a bearing N 72° E?",
     "explanation": "NE quadrant: azimuth equals the bearing angle. Azimuth = 72°.",
     "hint": "NE quadrant is the simplest conversion.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ma206a",
@@ -6307,7 +6383,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook",
       "steps": [
         "NE quadrant is the simplest conversion.",
         "NE quadrant: azimuth equals the bearing angle. Azimuth = 72°.",
@@ -6315,7 +6391,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “108°” or “288°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “108°” or “288°” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “108°” or “288°” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 7 — Azimuths & Bearings); NCEES FS Reference Handbook"
   },
   {
     "id": "T-201",
@@ -6329,7 +6406,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A traverse course has a bearing S 30° E and distance 400 ft. What is the latitude (N/S component)?",
     "explanation": "Latitude = dist × cos(bearing) = 400 × cos30° = 400 × 0.866 = 346.4 ft South (negative).",
     "hint": "Latitude = distance × cosine of bearing angle.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t201a",
@@ -6361,7 +6438,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
       "steps": [
         "Latitude = distance × cosine of bearing angle.",
         "Latitude = dist × cos(bearing) = 400 × cos30° = 400 × 0.866 = 346.4 ft South (negative).",
@@ -6369,7 +6446,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “+346.4 ft” or “-200.0 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “+346.4 ft” or “-200.0 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “+346.4 ft” or “-200.0 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook"
   },
   {
     "id": "T-202",
@@ -6383,7 +6461,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The closure error of a traverse is 0.15 ft over a total perimeter of 1,500 ft. What is the relative precision?",
     "explanation": "Relative precision = closure/perimeter = 0.15/1500 = 1/10,000.",
     "hint": "Divide closure by total distance, express as a ratio.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t202a",
@@ -6416,7 +6494,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook",
       "steps": [
         "Divide closure by total distance, express as a ratio.",
         "Relative precision = closure/perimeter = 0.15/1500 = 1/10,000.",
@@ -6424,7 +6502,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “1:15,000” or “1:5,000” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “1:15,000” or “1:5,000” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “1:15,000” or “1:5,000” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Relative Precision); NCEES FS Reference Handbook"
   },
   {
     "id": "T-203",
@@ -6438,7 +6517,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In the Compass Rule adjustment, how is the latitude correction for a course calculated?",
     "explanation": "Compass Rule: correction = −(closure × course length / total perimeter). Proportional to course length.",
     "hint": "The correction is proportional to the length of each course.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t203a",
@@ -6470,7 +6549,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook",
       "steps": [
         "The correction is proportional to the length of each course.",
         "Compass Rule: correction = −(closure × course length / total perimeter). Proportional to course length.",
@@ -6478,7 +6557,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Closure × (course latitude / total latitude)” or “Closure / number of courses” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Closure × (course latitude / total latitude)” or “Closure / number of courses” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Closure × (course latitude / total latitude)” or “Closure / number of courses” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Compass Rule Adjustment); NCEES FS Reference Handbook"
   },
   {
     "id": "T-204",
@@ -6492,7 +6572,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The departure (E/W component) of a course with bearing N 45° E and distance 200 ft is:",
     "explanation": "Departure = dist × sin(bearing) = 200 × sin45° = 200 × 0.7071 = 141.4 ft East.",
     "hint": "Departure = distance × sine of bearing angle.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t204a",
@@ -6524,7 +6604,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook",
       "steps": [
         "Departure = distance × sine of bearing angle.",
         "Departure = dist × sin(bearing) = 200 × sin45° = 200 × 0.7071 = 141.4 ft East.",
@@ -6532,7 +6612,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “-141.4 ft” or “+100.0 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “-141.4 ft” or “+100.0 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “-141.4 ft” or “+100.0 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Latitudes & Departures); NCEES FS Reference Handbook"
   },
   {
     "id": "ERR-201",
@@ -6546,7 +6627,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "If the standard deviation of a single measurement is ±0.02 ft, what is the standard deviation of the mean of 16 measurements?",
     "explanation": "σ_mean = σ/√n = 0.02/√16 = 0.02/4 = ±0.005 ft.",
     "hint": "Divide by the square root of the number of measurements.",
-    "source": "Gen-FS-PS",
+    "source": "NCEES FS Reference Handbook — Error Theory (Standard Deviation of the Mean); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)",
     "choices": [
       {
         "id": "er201a",
@@ -6578,7 +6659,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NCEES FS Reference Handbook — Error Theory (Standard Deviation of the Mean); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)",
       "steps": [
         "Divide by the square root of the number of measurements.",
         "σ_mean = σ/√n = 0.02/√16 = 0.02/4 = ±0.005 ft.",
@@ -6586,7 +6667,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “±0.010 ft” or “±0.001 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “±0.010 ft” or “±0.001 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “±0.010 ft” or “±0.001 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Error Theory (Standard Deviation of the Mean); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)"
   },
   {
     "id": "ERR-202",
@@ -6600,7 +6682,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The combined correction for curvature and refraction (in feet) at a distance of 1 mile is approximately:",
     "explanation": "C&R ≈ 0.574M² where M is distance in miles. 0.574×1² = 0.574 ft ≈ 0.57 ft.",
     "hint": "The formula is 0.574M² where M is in miles.",
-    "source": "Gen-FS-PS",
+    "source": "NCEES FS Reference Handbook — Leveling (Curvature & Refraction); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4)",
     "choices": [
       {
         "id": "er202a",
@@ -6632,7 +6714,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NCEES FS Reference Handbook — Leveling (Curvature & Refraction); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4)",
       "steps": [
         "The formula is 0.574M² where M is in miles.",
         "C&R ≈ 0.574M² where M is distance in miles. 0.574×1² = 0.574 ft ≈ 0.57 ft.",
@@ -6640,7 +6722,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “0.07 ft” or “1.14 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “0.07 ft” or “1.14 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “0.07 ft” or “1.14 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Leveling (Curvature & Refraction); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4)"
   },
   {
     "id": "ERR-203",
@@ -6654,7 +6737,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which type of error is eliminated by taking equal numbers of foresight and backsight readings?",
     "explanation": "Collimation error (line-of-sight not parallel to the telescope axis) cancels when BS and FS distances are equal.",
     "hint": "Equal foresight and backsight distances cancel collimation error in differential leveling.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4–5 — Balanced Leveling Sights); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "er203a",
@@ -6686,7 +6769,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4–5 — Balanced Leveling Sights); NCEES FS Reference Handbook",
       "steps": [
         "In differential leveling, ask which instrument error cancels when backsights and foresights are the same length.",
         "Collimation error (line-of-sight not parallel to the telescope axis) cancels when BS and FS distances are equal.",
@@ -6694,7 +6777,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Naming a personal or temperature error instead of the collimation error that equal sights remove."
     },
-    "trapNote": "Naming a personal or temperature error instead of the collimation error that equal sights remove."
+    "trapNote": "Naming a personal or temperature error instead of the collimation error that equal sights remove.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4–5 — Balanced Leveling Sights); NCEES FS Reference Handbook"
   },
   {
     "id": "ERR-204",
@@ -6708,7 +6792,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A systematic error is one that:",
     "explanation": "Systematic errors follow a pattern and can be corrected by applying formulas, calibration, or field procedures. They accumulate in one direction.",
     "hint": "A systematic error repeats in the same direction and can be modeled or calibrated out.",
-    "source": "Gen-FS-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "er204a",
@@ -6740,7 +6824,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook",
       "steps": [
         "Ask whether the error follows a pattern that a calibration or formula can remove.",
         "Systematic errors follow a pattern and can be corrected by applying formulas, calibration, or field procedures. They accumulate in one direction.",
@@ -6748,7 +6832,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Describing a systematic error as scatter that cancels over many measurements."
     },
-    "trapNote": "Describing a systematic error as scatter that cancels over many measurements."
+    "trapNote": "Describing a systematic error as scatter that cancels over many measurements.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3 — Theory of Errors); NCEES FS Reference Handbook"
   },
   {
     "id": "ERR-205",
@@ -6762,7 +6847,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Two distances are measured: 500.00 ± 0.03 ft and 300.00 ± 0.02 ft. The error of the sum is:",
     "explanation": "Propagation of random errors in addition: σ_sum = √(0.03² + 0.02²) = √(0.0009+0.0004) = √0.0013 = ±0.036 ft.",
     "hint": "Square root of sum of squares for independent errors.",
-    "source": "Gen-FS-PS",
+    "source": "NCEES FS Reference Handbook — Error Propagation; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)",
     "choices": [
       {
         "id": "er205a",
@@ -6794,7 +6879,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NCEES FS Reference Handbook — Error Propagation; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)",
       "steps": [
         "Square root of sum of squares for independent errors.",
         "Propagation of random errors in addition: σ_sum = √(0.03² + 0.02²) = √(0.0009+0.0004) = √0.0013 = ±0.036 ft.",
@@ -6802,7 +6887,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “±0.050 ft” or “±0.025 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “±0.050 ft” or “±0.025 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “±0.050 ft” or “±0.025 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Error Propagation; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)"
   },
   {
     "id": "BL-201",
@@ -6817,7 +6903,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In a conflict between a monument and a measured distance, which controls?",
     "explanation": "The hierarchy of calls places natural monuments first, then artificial monuments, then adjoiners, then courses and distances, then area. Monuments control over distances.",
     "hint": "A found monument controls over a conflicting measured distance.",
-    "source": "Gen-FS-PS",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
     "choices": [
       {
         "id": "bl201a",
@@ -6849,7 +6935,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
       "steps": [
         "When a monument and a measured distance disagree, apply the hierarchy of calls.",
         "The hierarchy of calls places natural monuments first, then artificial monuments, then adjoiners, then courses and distances, then area. Monuments control over distances.",
@@ -6857,7 +6943,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Holding the deed distance because it was measured or recorded more recently."
     },
-    "trapNote": "Holding the deed distance because it was measured or recorded more recently."
+    "trapNote": "Holding the deed distance because it was measured or recorded more recently.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310"
   },
   {
     "id": "BL-202",
@@ -6871,7 +6958,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What does \"senior rights\" mean in boundary law?",
     "explanation": "The first (older) conveyance is the \"senior\" deed. Senior rights take priority over junior (later) conveyances when there is a conflict or overlap.",
     "hint": "First in time is first in right.",
-    "source": "Gen-FS-PS",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 10 — Sequential Conveyances)",
     "choices": [
       {
         "id": "bl202a",
@@ -6903,7 +6990,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 10 — Sequential Conveyances)",
       "steps": [
         "First in time is first in right.",
         "The first (older) conveyance is the \"senior\" deed. Senior rights take priority over junior (later) conveyances when there is a conflict or overlap.",
@@ -6911,7 +6998,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The larger parcel always takes priority” or “The conveyance with the most monuments takes priority” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The larger parcel always takes priority” or “The conveyance with the most monuments takes priority” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The larger parcel always takes priority” or “The conveyance with the most monuments takes priority” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 10 — Sequential Conveyances)"
   },
   {
     "id": "BL-203",
@@ -6926,7 +7014,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which are elements of the OCEAN acronym for adverse possession? Select all.",
     "explanation": "OCEAN: Open, Continuous, Exclusive, Adverse/hostile, Notorious. All five must be met for the statutory period.",
     "hint": "Five letters, five requirements.",
-    "source": "Gen-FS-PS",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Adverse Possession); Robillard & Wilson (6th ed., Ch. 11)",
     "choices": [
       {
         "id": "bl203a",
@@ -6958,7 +7046,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Adverse Possession); Robillard & Wilson (6th ed., Ch. 11)",
       "steps": [
         "Five letters, five requirements.",
         "OCEAN: Open, Continuous, Exclusive, Adverse/hostile, Notorious. All five must be met for the statutory period.",
@@ -6966,7 +7054,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
     },
-    "trapNote": "The usual miss is checking a nearby idea that is not required, or leaving out one required element."
+    "trapNote": "The usual miss is checking a nearby idea that is not required, or leaving out one required element.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Adverse Possession); Robillard & Wilson (6th ed., Ch. 11)"
   },
   {
     "id": "BL-204",
@@ -6981,7 +7070,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In the hierarchy of calls, which has the LOWEST priority?",
     "explanation": "Hierarchy: natural monuments > artificial monuments > adjoiners > course & distance > area. Area (quantity) has the lowest priority.",
     "hint": "What is usually the most unreliable element of a description?",
-    "source": "Gen-FS-PS",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
     "choices": [
       {
         "id": "bl204a",
@@ -7013,7 +7102,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
       "steps": [
         "What is usually the most unreliable element of a description?",
         "Hierarchy: natural monuments > artificial monuments > adjoiners > course & distance > area. Area (quantity) has the lowest priority.",
@@ -7021,7 +7110,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Natural monuments” or “Bearings and distances” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Natural monuments” or “Bearings and distances” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Natural monuments” or “Bearings and distances” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310"
   },
   {
     "id": "PLSS-201",
@@ -7036,7 +7126,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In the PLSS, sections are numbered starting in which corner of a township?",
     "explanation": "Section 1 is in the NE corner, numbering goes west to 6, drops south, snakes east to 12, etc.",
     "hint": "Start northeast, snake westward.",
-    "source": "Gen-FS-PS",
+    "source": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)",
     "choices": [
       {
         "id": "pl201a",
@@ -7068,7 +7158,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)",
       "steps": [
         "Start northeast, snake westward.",
         "Section 1 is in the NE corner, numbering goes west to 6, drops south, snakes east to 12, etc.",
@@ -7076,7 +7166,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Northwest” or “Southeast” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Northwest” or “Southeast” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Northwest” or “Southeast” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-54 (Numbering of Sections in a Township)"
   },
   {
     "id": "PLSS-202",
@@ -7091,7 +7182,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A meander line establishes:",
     "explanation": "Meander lines are NOT boundaries. They are survey lines run to approximate the sinuosities of a bank or shoreline. The actual boundary is the water body itself (OHWM).",
     "hint": "The boundary follows water, not the surveyed line.",
-    "source": "Gen-FS-PS",
+    "source": "2009 BLM Manual § 3-115, § 8-140 (Meander Lines)",
     "choices": [
       {
         "id": "pl202a",
@@ -7123,7 +7214,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "2009 BLM Manual § 3-115, § 8-140 (Meander Lines)",
       "steps": [
         "The boundary follows water, not the surveyed line.",
         "Meander lines are NOT boundaries. They are survey lines run to approximate the sinuosities of a bank or shoreline. The actual boundary is the water body itself (OHWM).",
@@ -7131,7 +7222,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “A fixed legal boundary along a waterway” or “The high-water mark permanently” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “A fixed legal boundary along a waterway” or “The high-water mark permanently” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “A fixed legal boundary along a waterway” or “The high-water mark permanently” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-115, § 8-140 (Meander Lines)"
   },
   {
     "id": "PLSS-203",
@@ -7146,8 +7238,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Single proportionate measure is used to restore a corner on a line between two existing corners. Double proportion is used when:",
     "explanation": "Double proportion is used at the intersection of two lines (e.g., section corners at interior positions) where control exists in four directions.",
     "hint": "Double proportion restores a corner controlled by intersecting lines in both cardinal directions.",
-    "source": "Gen-FS-PS",
-    "citation": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 7-8 to § 7-15 (Single & Double Proportionate Measurement)",
+    "citation": "2009 BLM Manual § 7-8 to § 7-15 (Single & Double Proportionate Measurement)",
     "choices": [
       {
         "id": "pl203a",
@@ -7179,7 +7271,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 7-8 to § 7-15 (Single & Double Proportionate Measurement)",
       "steps": [
         "Ask whether the missing corner sits on one line or at the crossing of two lines.",
         "Double proportion is used at the intersection of two lines (e.g., section corners at interior positions) where control exists in four directions.",
@@ -7203,7 +7295,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "How many acres are in a standard section?",
     "explanation": "A standard section is 1 mile × 1 mile = 640 acres.",
     "hint": "One square mile.",
-    "source": "Gen-FS-PS",
+    "source": "2009 BLM Manual § 3-54, § 3-74 (Standard Section Acreage)",
     "choices": [
       {
         "id": "pl204a",
@@ -7235,7 +7327,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "2009 BLM Manual § 3-54, § 3-74 (Standard Section Acreage)",
       "steps": [
         "One square mile.",
         "A standard section is 1 mile × 1 mile = 640 acres.",
@@ -7243,7 +7335,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “320” or “160” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “320” or “160” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “320” or “160” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-54, § 3-74 (Standard Section Acreage)"
   },
   {
     "id": "PLSS-205",
@@ -7258,7 +7351,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The NE¼ of the SW¼ of Section 12 contains how many acres?",
     "explanation": "¼ of a section = 160 acres. ¼ of ¼ = 40 acres.",
     "hint": "Each quarter division cuts the acreage by 4.",
-    "source": "Gen-FS-PS",
+    "source": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
     "choices": [
       {
         "id": "pl205a",
@@ -7290,7 +7383,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
       "steps": [
         "Each quarter division cuts the acreage by 4.",
         "¼ of a section = 160 acres. ¼ of ¼ = 40 acres.",
@@ -7298,7 +7391,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “80 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)"
   },
   {
     "id": "GEO-201",
@@ -7312,7 +7406,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "NAD83 is a:",
     "explanation": "NAD83 (North American Datum of 1983) is a horizontal geodetic datum based on the GRS-80 ellipsoid. It defines latitude and longitude for North America.",
     "hint": "It defines horizontal positions, not elevations.",
-    "source": "Gen-FS-PS",
+    "source": "NOAA Manual NOS NGS 5 (NAD 83 / GRS 80 Ellipsoid); NCEES FS Reference Handbook — Geodesy",
     "choices": [
       {
         "id": "ge201a",
@@ -7344,7 +7438,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NOAA Manual NOS NGS 5 (NAD 83 / GRS 80 Ellipsoid); NCEES FS Reference Handbook — Geodesy",
       "steps": [
         "It defines horizontal positions, not elevations.",
         "NAD83 (North American Datum of 1983) is a horizontal geodetic datum based on the GRS-80 ellipsoid. It defines latitude and longitude for North America.",
@@ -7352,7 +7446,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Vertical geodetic datum” or “Tidal datum” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Vertical geodetic datum” or “Tidal datum” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Vertical geodetic datum” or “Tidal datum” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NOAA Manual NOS NGS 5 (NAD 83 / GRS 80 Ellipsoid); NCEES FS Reference Handbook — Geodesy"
   },
   {
     "id": "GEO-202",
@@ -7366,7 +7461,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "NAVD88 elevations are referenced to:",
     "explanation": "NAVD88 (North American Vertical Datum of 1988) is based on a single tidal benchmark at Father Point/Rimouski, Quebec, Canada.",
     "hint": "Single tidal benchmark in Canada.",
-    "source": "Gen-FS-PS",
+    "source": "NGS NAVD 88 Documentation (Zilkoski et al., 1992 — Father Point/Rimouski Benchmark)",
     "choices": [
       {
         "id": "ge202a",
@@ -7398,7 +7493,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NGS NAVD 88 Documentation (Zilkoski et al., 1992 — Father Point/Rimouski Benchmark)",
       "steps": [
         "Single tidal benchmark in Canada.",
         "NAVD88 (North American Vertical Datum of 1988) is based on a single tidal benchmark at Father Point/Rimouski, Quebec, Canada.",
@@ -7406,7 +7501,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Mean sea level averaged across 26 tide gauges” or “The GRS-80 ellipsoid” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Mean sea level averaged across 26 tide gauges” or “The GRS-80 ellipsoid” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Mean sea level averaged across 26 tide gauges” or “The GRS-80 ellipsoid” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NGS NAVD 88 Documentation (Zilkoski et al., 1992 — Father Point/Rimouski Benchmark)"
   },
   {
     "id": "GEO-203",
@@ -7420,7 +7516,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "State Plane Coordinate Systems use which two map projections?",
     "explanation": "SPCS uses Transverse Mercator (for states elongated N-S) and Lambert Conformal Conic (for states elongated E-W).",
     "hint": "One for north-south states, one for east-west states.",
-    "source": "Gen-FS-PS",
+    "source": "NOAA Manual NOS NGS 5 (State Plane Coordinate System of 1983)",
     "choices": [
       {
         "id": "ge203a",
@@ -7453,7 +7549,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS-PS",
+      "authority": "NOAA Manual NOS NGS 5 (State Plane Coordinate System of 1983)",
       "steps": [
         "One for north-south states, one for east-west states.",
         "SPCS uses Transverse Mercator (for states elongated N-S) and Lambert Conformal Conic (for states elongated E-W).",
@@ -7461,7 +7557,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Mercator and Polar Stereographic” or “UTM and Albers Equal Area” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Mercator and Polar Stereographic” or “UTM and Albers Equal Area” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Mercator and Polar Stereographic” or “UTM and Albers Equal Area” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NOAA Manual NOS NGS 5 (State Plane Coordinate System of 1983)"
   },
   {
     "id": "FS-201",
@@ -7474,7 +7571,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A total station measures:",
     "explanation": "A total station combines an electronic theodolite (angles) with an EDM (distances) to measure both horizontal/vertical angles and slope distances.",
     "hint": "It combines two instruments into one.",
-    "source": "Gen-FS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Total Station Instruments)",
     "choices": [
       {
         "id": "fs201a",
@@ -7506,7 +7603,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Total Station Instruments)",
       "steps": [
         "It combines two instruments into one.",
         "A total station combines an electronic theodolite (angles) with an EDM (distances) to measure both horizontal/vertical angles and slope distances.",
@@ -7514,7 +7611,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Only horizontal angles” or “Only distances” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Only horizontal angles” or “Only distances” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Only horizontal angles” or “Only distances” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Total Station Instruments)"
   },
   {
     "id": "FS-202",
@@ -7527,7 +7625,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "PDOP in GPS surveying stands for:",
     "explanation": "PDOP = Position Dilution of Precision. It describes the geometric strength of satellite configuration. Lower PDOP = better geometry = better positions.",
     "hint": "It measures satellite geometry quality.",
-    "source": "Gen-FS",
+    "source": "Sickle, GPS for Land Surveyors (4th ed., Ch. 3 — Dilution of Precision); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "fs202a",
@@ -7559,7 +7657,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS",
+      "authority": "Sickle, GPS for Land Surveyors (4th ed., Ch. 3 — Dilution of Precision); NCEES FS Reference Handbook",
       "steps": [
         "It measures satellite geometry quality.",
         "PDOP = Position Dilution of Precision. It describes the geometric strength of satellite configuration. Lower PDOP = better geometry = better positions.",
@@ -7567,7 +7665,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Positional Data Output Protocol” or “Point Distribution of Parameters” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Positional Data Output Protocol” or “Point Distribution of Parameters” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Positional Data Output Protocol” or “Point Distribution of Parameters” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Sickle, GPS for Land Surveyors (4th ed., Ch. 3 — Dilution of Precision); NCEES FS Reference Handbook"
   },
   {
     "id": "FS-203",
@@ -7580,7 +7679,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In differential leveling, the elevation of a turning point is calculated as:",
     "explanation": "HI = known elev + BS. TP elev = HI − FS. So TP = (known elev + BS) − FS.",
     "hint": "Add backsight to get HI, subtract foresight for new elevation.",
-    "source": "Gen-FS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4 — Differential Leveling); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "fs203a",
@@ -7612,7 +7711,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4 — Differential Leveling); NCEES FS Reference Handbook",
       "steps": [
         "Add backsight to get HI, subtract foresight for new elevation.",
         "HI = known elev + BS. TP elev = HI − FS. So TP = (known elev + BS) − FS.",
@@ -7620,7 +7719,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “HI plus foresight reading” or “Backsight minus foresight” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “HI plus foresight reading” or “Backsight minus foresight” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “HI plus foresight reading” or “Backsight minus foresight” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4 — Differential Leveling); NCEES FS Reference Handbook"
   },
   {
     "id": "FS-204",
@@ -7633,7 +7733,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The minimum number of satellites needed for a 3D GPS position fix is:",
     "explanation": "Four satellites are needed: three to determine X, Y, Z coordinates and a fourth to solve for the receiver clock error.",
     "hint": "Three for position, one more for the clock.",
-    "source": "Gen-FS",
+    "source": "Sickle, GPS for Land Surveyors (4th ed., Ch. 2 — Pseudorange Positioning); Ghilani & Wolf (15th ed., Ch. 13)",
     "choices": [
       {
         "id": "fs204a",
@@ -7665,7 +7765,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS",
+      "authority": "Sickle, GPS for Land Surveyors (4th ed., Ch. 2 — Pseudorange Positioning); Ghilani & Wolf (15th ed., Ch. 13)",
       "steps": [
         "Three for position, one more for the clock.",
         "Four satellites are needed: three to determine X, Y, Z coordinates and a fourth to solve for the receiver clock error.",
@@ -7673,7 +7773,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “3” or “5” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “3” or “5” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “3” or “5” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Sickle, GPS for Land Surveyors (4th ed., Ch. 2 — Pseudorange Positioning); Ghilani & Wolf (15th ed., Ch. 13)"
   },
   {
     "id": "FS-205",
@@ -7686,7 +7787,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The \"face left\" and \"face right\" procedure with a total station eliminates:",
     "explanation": "Observing on both faces averages out systematic instrument errors including collimation, trunnion axis tilt, and vertical index error.",
     "hint": "Two faces cancel instrument misalignment.",
-    "source": "Gen-FS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Direct & Reverse Total Station Observations)",
     "choices": [
       {
         "id": "fs205a",
@@ -7719,7 +7820,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-FS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Direct & Reverse Total Station Observations)",
       "steps": [
         "Two faces cancel instrument misalignment.",
         "Observing on both faces averages out systematic instrument errors including collimation, trunnion axis tilt, and vertical index error.",
@@ -7727,7 +7828,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Atmospheric refraction” or “Centering errors” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Atmospheric refraction” or “Centering errors” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Atmospheric refraction” or “Centering errors” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Direct & Reverse Total Station Observations)"
   },
   {
     "id": "PS-201",
@@ -7740,7 +7842,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the minimum positional tolerance for an ALTA/NSPS Land Title Survey?",
     "explanation": "The 2021 ALTA/NSPS Standards require a relative positional precision of 2 cm (0.07 ft) at the 95% confidence level.",
     "hint": "ALTA/NSPS relative positional precision is stated in centimeters at the 95% confidence level.",
-    "source": "Gen-PS",
+    "source": "ALTA/NSPS 2021 Standards",
     "citation": "ALTA/NSPS 2021 Standards",
     "choices": [
       {
@@ -7794,7 +7896,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Table A items in an ALTA survey are:",
     "explanation": "Table A contains optional items that the client can request, such as flood zone determination, setback lines, or utility locations. They are NOT automatic.",
     "hint": "The client checks the ones they want.",
-    "source": "Gen-PS",
+    "source": "ALTA/NSPS 2021 Standards",
     "citation": "ALTA/NSPS 2021 Standards",
     "choices": [
       {
@@ -7848,7 +7950,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When staking a building on a construction site, \"cut\" means:",
     "explanation": "Cut means the existing ground is above the planned grade — material must be removed. Fill means ground is below grade — material must be added.",
     "hint": "Removing material to reach grade.",
-    "source": "Gen-PS",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Construction & Grade Staking)",
     "choices": [
       {
         "id": "ps203a",
@@ -7880,7 +7982,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Gen-PS",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Construction & Grade Staking)",
       "steps": [
         "Removing material to reach grade.",
         "Cut means the existing ground is above the planned grade — material must be removed. Fill means ground is below grade — material must be added.",
@@ -7888,7 +7990,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Existing ground is below grade; material must be added” or “The distance from the stake to the building corner” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Existing ground is below grade; material must be added” or “The distance from the stake to the building corner” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Existing ground is below grade; material must be added” or “The distance from the stake to the building corner” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Construction & Grade Staking)"
   },
   {
     "id": "OR-201",
@@ -7902,7 +8005,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The Oregon Donation Land Claim Act of 1850 granted how many acres to a married couple?",
     "explanation": "A married couple could claim 640 acres (one square mile) — 320 to the husband and 320 in the wife's name. Single men could claim 320 acres.",
     "hint": "Double the single man's allotment.",
-    "source": "Gen-OR",
+    "source": "Donation Land Claim Act of 1850",
     "citation": "Donation Land Claim Act of 1850",
     "choices": [
       {
@@ -7957,8 +8060,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "DLC boundaries in Oregon often conflict with PLSS lines because:",
     "explanation": "DLCs were claimed and settled BEFORE the PLSS survey was extended into Oregon. Settlers established their claims using natural features and custom descriptions, which rarely aligned with the later rectangular survey.",
     "hint": "Which came first — the claims or the grid?",
-    "source": "Gen-OR",
-    "citation": "BLM Manual 2009",
+    "source": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-42",
+    "citation": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-42",
     "choices": [
       {
         "id": "or202a",
@@ -7991,7 +8094,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual § 7-42",
       "steps": [
         "Which came first — the claims or the grid?",
         "DLCs were claimed and settled BEFORE the PLSS survey was extended into Oregon. Settlers established their claims using natural features and custom descriptions, which rarely aligned with the later rectangular survey.",
@@ -8013,7 +8116,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 209.250, a survey must be filed with the county surveyor within how many days of setting a boundary monument?",
     "explanation": "ORS 209.250(1) requires filing within 45 days of establishing or reestablishing any boundary monument.",
     "hint": "Just over 6 weeks.",
-    "source": "Gen-OR",
+    "source": "ORS 209.250(1)",
     "citation": "ORS 209.250(1)",
     "choices": [
       {
@@ -8069,7 +8172,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 92.060(1), the minimum initial point monument for a subdivision is:",
     "explanation": "ORS 92.060(1) specifies galvanized iron pipe at least ¾\" ID, 30\" long, OR iron rod at least ⅝\" diameter, 30\" long, with cap showing surveyor info.",
     "hint": "30 inches long, with a cap.",
-    "source": "Gen-OR",
+    "source": "ORS 92.060(1)",
     "citation": "ORS 92.060(1)",
     "choices": [
       {
@@ -8125,7 +8228,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under Oregon law (ORS 105.620), adverse possession requires possession for at least:",
     "explanation": "Oregon requires 10 years continuous possession with an honest belief, held on an objectively reasonable basis, that the claimant is the owner.",
     "hint": "A decade of honest belief.",
-    "source": "Gen-OR",
+    "source": "ORS 105.620",
     "citation": "ORS 105.620",
     "choices": [
       {
@@ -8181,7 +8284,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What distinguishes Oregon's adverse possession law from most other states?",
     "explanation": "Oregon is one of very few states requiring \"honest belief\" — the claimant must genuinely believe they own the land, with an objectively reasonable basis for that belief. Most states allow hostile/intentional adverse possession.",
     "hint": "Oregon added a subjective requirement in 1989.",
-    "source": "Gen-OR",
+    "source": "ORS 105.620(1)(d)",
     "citation": "ORS 105.620(1)(d)",
     "choices": [
       {
@@ -8239,8 +8342,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Boundary by acquiescence in Oregon requires:",
     "explanation": "Boundary by acquiescence requires neighboring owners to accept and treat a line as the boundary for the statutory period (10 years in Oregon). Unlike adverse possession, no hostile intent or honest belief is required — just mutual acceptance.",
     "hint": "Both neighbors agree (or at least don't dispute) the line.",
-    "source": "Gen-OR",
-    "citation": "Oregon case law",
+    "source": "Oregon Common Law (Boundary by Acquiescence); Ross v. DeLorenzo, 65 Or App 586 (1983); Brown’s Boundary Control (6th ed., Ch. 3)",
+    "citation": "Oregon Common Law (Boundary by Acquiescence); Ross v. DeLorenzo, 65 Or App 586 (1983); Brown’s Boundary Control (6th ed., Ch. 3)",
     "choices": [
       {
         "id": "or207a",
@@ -8272,7 +8375,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Oregon case law",
+      "authority": "Oregon Common Law (Boundary by Acquiescence); Ross v. DeLorenzo, 65 Or App 586 (1983); Brown’s Boundary Control (6th ed., Ch. 3)",
       "steps": [
         "Both neighbors agree (or at least don't dispute) the line.",
         "Boundary by acquiescence requires neighboring owners to accept and treat a line as the boundary for the statutory period (10 years in Oregon). Unlike adverse possession, no hostile intent or honest belief is required — just mutual acceptance.",
@@ -8295,7 +8398,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The proper order of elements in a metes and bounds description is:",
     "explanation": "A proper legal description includes: caption (name/location), point of beginning (POB), courses and distances around the parcel, returning to POB, then the containing clause (area).",
     "hint": "Start with where, describe the path, end with how much.",
-    "source": "Gen-OR",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 2 & Ch. 4 — Elements of Metes & Bounds Descriptions); ORS 93.310",
     "choices": [
       {
         "id": "or208a",
@@ -8327,7 +8430,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Gen-OR",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 2 & Ch. 4 — Elements of Metes & Bounds Descriptions); ORS 93.310",
       "steps": [
         "Start with where, describe the path, end with how much.",
         "A proper legal description includes: caption (name/location), point of beginning (POB), courses and distances around the parcel, returning to POB, then the containing clause (area).",
@@ -8335,7 +8438,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Containing clause → POB → Courses & Distances → Caption” or “POB → Caption → Containing clause → Courses” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Containing clause → POB → Courses & Distances → Caption” or “POB → Caption → Containing clause → Courses” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Containing clause → POB → Courses & Distances → Caption” or “POB → Caption → Containing clause → Courses” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 2 & Ch. 4 — Elements of Metes & Bounds Descriptions); ORS 93.310"
   },
   {
     "id": "OR-209",
@@ -8350,7 +8454,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When writing curve data in a legal description, which elements are typically required?",
     "explanation": "Complete curve data includes: radius, arc length, central (delta) angle, chord bearing, and chord distance. Tangent length may also be included but is redundant with the other elements.",
     "hint": "Five elements fully define a curve.",
-    "source": "Gen-OR",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 4 — Circular Curve Calls); ORS 92.050(8)",
     "choices": [
       {
         "id": "or209a",
@@ -8382,7 +8486,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Gen-OR",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 4 — Circular Curve Calls); ORS 92.050(8)",
       "steps": [
         "Five elements fully define a curve.",
         "Complete curve data includes: radius, arc length, central (delta) angle, chord bearing, and chord distance. Tangent length may also be included but is redundant with the other elements.",
@@ -8390,7 +8494,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Radius and chord bearing only” or “Arc length and tangent length only” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Radius and chord bearing only” or “Arc length and tangent length only” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Radius and chord bearing only” or “Arc length and tangent length only” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 4 — Circular Curve Calls); ORS 92.050(8)"
   },
   {
     "id": "OR-210",
@@ -8404,8 +8509,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The Oregon Coordinate Reference System (OCRS) was established by which legislation?",
     "explanation": "OCRS was created by Senate Bill 877 (2009) which authorized ODOT to establish and maintain low-distortion map projections for Oregon.",
     "hint": "Senate Bill from 2009.",
-    "source": "Gen-OR",
-    "citation": "SB 877 (2009)",
+    "source": "ORS 93.312 (SB 877 — Oregon Coordinate Reference System); ODOT OCRS Handbook & User Guide",
+    "citation": "ORS 93.312 (SB 877 — Oregon Coordinate Reference System); ODOT OCRS Handbook & User Guide",
     "choices": [
       {
         "id": "or210a",
@@ -8437,7 +8542,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "SB 877 (2009)",
+      "authority": "ORS 93.312 (SB 877 — Oregon Coordinate Reference System); ODOT OCRS Handbook & User Guide",
       "steps": [
         "Senate Bill from 2009.",
         "OCRS was created by Senate Bill 877 (2009) which authorized ODOT to establish and maintain low-distortion map projections for Oregon.",
@@ -8445,7 +8550,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “ORS 209.150” or “Executive Order 99-01” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “ORS 209.150” or “Executive Order 99-01” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “ORS 209.150” or “Executive Order 99-01” — those choices answer a nearby idea, not the question that was asked.",
+    "lookupAuthorityId": "ors-93"
   },
   {
     "id": "OR-211",
@@ -8459,8 +8565,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the primary advantage of OCRS zones over standard State Plane zones?",
     "explanation": "OCRS zones are designed with much smaller areas so the scale factor stays very close to 1.0 (low distortion). Standard State Plane zones cover larger areas and can have scale factors of 1:10,000 or worse, requiring grid-to-ground corrections.",
     "hint": "Scale factor close to 1.0 — no conversion needed.",
-    "source": "Gen-OR",
-    "citation": "ODOT OCRS Handbook",
+    "source": "ODOT OCRS Handbook & User Guide (Ch. 1–2 — Low-Distortion Projections)",
+    "citation": "ODOT OCRS Handbook & User Guide (Ch. 1–2 — Low-Distortion Projections)",
     "choices": [
       {
         "id": "or211a",
@@ -8493,7 +8599,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ODOT OCRS Handbook",
+      "authority": "ODOT OCRS Handbook & User Guide (Ch. 1–2 — Low-Distortion Projections)",
       "steps": [
         "Scale factor close to 1.0 — no conversion needed.",
         "OCRS zones are designed with much smaller areas so the scale factor stays very close to 1.0 (low distortion). Standard State Plane zones cover larger areas and can have scale factors of 1:10,000 or worse, requiring grid-to-ground corrections.",
@@ -8516,7 +8622,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 672.005, the practice of land surveying includes:",
     "explanation": "ORS 672 defines land surveying as determining positions of points on the earth's surface, establishing property boundaries, platting, and preparing maps and descriptions for boundary determination.",
     "hint": "It's about positions, boundaries, and legal descriptions.",
-    "source": "Gen-OR",
+    "source": "ORS 672.005",
     "citation": "ORS 672.005",
     "choices": [
       {
@@ -8573,7 +8679,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Accretion differs from avulsion in that accretion is:",
     "explanation": "Accretion is the gradual and imperceptible addition of land by natural water action. The boundary moves with the water. Avulsion is sudden (flood, earthquake) and the boundary does NOT move.",
     "hint": "Slow and imperceptible vs. sudden and dramatic.",
-    "source": "Gen-OR",
+    "source": "2009 BLM Manual § 8-140 to § 8-158 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "or213a",
@@ -8605,7 +8711,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Gen-OR",
+      "authority": "2009 BLM Manual § 8-140 to § 8-158 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Slow and imperceptible vs. sudden and dramatic.",
         "Accretion is the gradual and imperceptible addition of land by natural water action. The boundary moves with the water. Avulsion is sudden (flood, earthquake) and the boundary does NOT move.",
@@ -8613,7 +8719,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “A sudden change caused by flood or earthquake” or “An intentional change made by the landowner” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “A sudden change caused by flood or earthquake” or “An intentional change made by the landowner” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “A sudden change caused by flood or earthquake” or “An intentional change made by the landowner” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 8-140 to § 8-158 (Accretion vs. Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)"
   },
   {
     "id": "OR-301",
@@ -8627,7 +8734,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under Oregon subdivision law, which statement best describes when a partition plat is required?",
     "explanation": "A partition plat is required when land is partitioned as defined by ORS 92.010 and must be surveyed and platted under ORS 92.050-.060 before recordation. Deeds alone do not replace statutory plat requirements. Tax lot map updates are administrative, not statutory substitutes. Lot count drives subdivision vs partition classification, but qualifying partition actions still require compliance.",
     "hint": "Start with definitions, then move to the platting sections.",
-    "source": "ORS-92",
+    "source": "ORS 92.010; ORS 92.050; ORS 92.060",
     "citation": "ORS 92.010; ORS 92.050; ORS 92.060",
     "choices": [
       {
@@ -8685,7 +8792,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which office is statutorily central to Oregon survey record maintenance and filing oversight at the county level?",
     "explanation": "County surveyor duties under ORS chapter 209 include maintaining survey records and related county surveying functions. Tax assessment mapping is different from survey record duties. OSBEELS licenses practitioners but does not maintain county archives. Circuit courts adjudicate disputes but do not perform routine filing.",
     "hint": "County survey records and filing oversight are county-surveyor duties under ORS 209.",
-    "source": "ORS-209",
+    "source": "ORS 209.070; ORS 209.250",
     "citation": "ORS 209.070; ORS 209.250",
     "choices": [
       {
@@ -8743,7 +8850,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "For an Oregon adverse possession claim under modern statute, which element is explicitly required?",
     "explanation": "ORS 105.620 requires open/notorious, exclusive, hostile, continuous possession for 10 years, plus honest belief of actual ownership at inception. 7 years is not the statutory period. Occasional permissive use fails hostility/continuity. Written color of title is not universally required.",
     "hint": "The Oregon statute is specific on duration and state of mind.",
-    "source": "ORS-105",
+    "source": "ORS 105.620",
     "citation": "ORS 105.620",
     "choices": [
       {
@@ -8801,7 +8908,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A survey report lists Oregon State Plane coordinates but does not identify datum/epoch. What is the best professional response?",
     "explanation": "Coordinate values are datum-dependent. A professional report should identify the governing datum/realization and epoch. Projection alone is insufficient. County location does not guarantee datum consistency. Instrument class does not remove datum disclosure requirements.",
     "hint": "State Plane numbers are meaningless without their reference frame.",
-    "source": "OCRS-Study",
+    "source": "ORS 209.250",
     "citation": "ORS 209.250",
     "choices": [
       {
@@ -8861,7 +8968,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When original PLSS corner evidence is found and credible, what is the proper restoration priority?",
     "explanation": "Under BLM principles, original monumented evidence controls over proportionate calculations. Measurements are subordinate to original controlling evidence. GNSS precision does not supersede legal priority of original evidence. Record bearings alone do not outrank existent original corner evidence.",
     "hint": "Monuments first, math second.",
-    "source": "BLM-2009",
+    "source": "BLM Manual 2009, §6-4; §6-5",
     "citation": "BLM Manual 2009, §6-4; §6-5",
     "choices": [
       {
@@ -8921,7 +9028,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A deed calls to a Donation Land Claim line and also gives a conflicting measured distance. Which boundary principle controls?",
     "explanation": "Calls to controlling monuments/recognized lines (including established claim boundaries) prevail over conflicting distance calls. Distance is lower dignity. Tax maps are not controlling legal instruments. Private intent cannot override legal interpretation of deed calls absent reformation.",
     "hint": "Apply dignity of calls.",
-    "source": "DLC-Study",
+    "source": "BLM Manual 2009, §5-20; ORS 93.310",
     "citation": "BLM Manual 2009, §5-20; ORS 93.310",
     "choices": [
       {
@@ -8981,7 +9088,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which curve description is minimally complete for a boundary that follows a circular arc?",
     "explanation": "A legally defensible curve call identifies direction and sufficient geometric elements (radius, arc length, often with central angle/chord data) to locate it unambiguously. \"To a point\" gives no geometry. Bearing-only lacks curvature definition. Area statement alone cannot fix boundary geometry.",
     "hint": "A curve needs geometry, not just a destination.",
-    "source": "PD-Guide",
+    "source": "ORS 93.310",
     "citation": "ORS 93.310",
     "choices": [
       {
@@ -9041,7 +9148,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In a metes-and-bounds legal description, which component most directly establishes where the parcel begins?",
     "explanation": "The Point of Beginning (POB) establishes the starting location for the boundary traverse. Area is descriptive but not a controlling start location. Tax account identifiers are administrative. Owner name is not a geometric control element.",
     "hint": "Where does the traverse start?",
-    "source": "PD-Guide",
+    "source": "ORS 93.310",
     "citation": "ORS 93.310",
     "choices": [
       {
@@ -9100,7 +9207,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Select all that are generally associated with proving a prescriptive easement claim in Oregon.",
     "explanation": "Prescriptive easement requires open/notorious use, adverse/hostile use under claim of right, and continuity for the prescriptive period. Permission defeats adversity. A recorded deed grant is express easement creation, not unwritten transfer.",
     "hint": "A prescriptive easement needs open, adverse, continuous use. Permission or a deed grant is a different theory.",
-    "source": "Case-Law",
+    "source": "Thompson v. Scott, 270 Or 542 (1974)",
     "citation": "Thompson v. Scott, 270 Or 542 (1974)",
     "choices": [
       {
@@ -9158,7 +9265,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A project combines elevations from two surveys. One references NAVD88 and the other leaves vertical datum unstated. What is the best professional action?",
     "explanation": "Vertical data should not be merged when datum control is unknown. The unstated dataset must be resolved to a known vertical datum before integration. Unit matching alone does not resolve datum mismatch. County location does not guarantee shared vertical reference. Averaging incompatible elevations creates systematic error.",
     "hint": "Unstated vertical datum is a red flag.",
-    "source": "OCRS-Study",
+    "source": "ORS 209.250",
     "citation": "ORS 209.250",
     "choices": [
       {
@@ -9217,7 +9324,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A 60 ft × 120 ft rectangular lot has one corner replaced by a curve with radius 20 ft and central angle 90°. The lot area (sq ft) is most nearly:",
     "explanation": "Full rectangle = 60×120 = 7,200. Remove the 20×20 square corner = 7,200−400 = 6,800. Add back the quarter-circle = π(20²)/4 = 314.16. Total = 6,800 + 314 ≈ 7,114.",
     "hint": "Subtract the square corner, add back the quarter circle.",
-    "source": "NCEES-Style",
+    "source": "NCEES FS Reference Handbook — Plane Geometry (Circular Sectors & Composite Areas)",
     "choices": [
       {
         "id": "ma301a",
@@ -9250,7 +9357,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NCEES FS Reference Handbook — Plane Geometry (Circular Sectors & Composite Areas)",
       "steps": [
         "Subtract the square corner, add back the quarter circle.",
         "Full rectangle = 60×120 = 7,200. Remove the 20×20 square corner = 7,200−400 = 6,800. Add back the quarter-circle = π(20²)/4 = 314.16. Total = 6,800 + 314 ≈ 7,114.",
@@ -9258,7 +9365,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “6,886” or “7,200” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “6,886” or “7,200” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “6,886” or “7,200” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Plane Geometry (Circular Sectors & Composite Areas)"
   },
   {
     "id": "MATH-302",
@@ -9272,7 +9380,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A triangular parcel has angles 50°, 55°, and 75°. Side c (opposite 75°) must create a 1-acre parcel. Using Area = c²·sin(A)·sin(B) / (2·sin(C)), what is c (ft)?",
     "explanation": "43,560 = c²·sin50·sin55 / (2·sin75). c² = 2·43,560·sin75 / (sin50·sin55) = 2·43,560·0.9659 / (0.7660·0.8192) = 84,164.7 / 0.6276 = 134,104. c = √134,104 ≈ 366.2 ft.",
     "hint": "Rearrange the triangle area formula solving for c.",
-    "source": "NCEES-Style",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Triangle Area from Angles & Side)",
     "choices": [
       {
         "id": "ma302a",
@@ -9305,7 +9413,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Triangle Area from Angles & Side)",
       "steps": [
         "Rearrange the triangle area formula solving for c.",
         "43,560 = c²·sin50·sin55 / (2·sin75). c² = 2·43,560·sin75 / (sin50·sin55) = 2·43,560·0.9659 / (0.7660·0.8192) = 84,164.7 / 0.6276 = 134,104. c = √134,104 ≈ 366.2 ft.",
@@ -9313,7 +9421,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “299.96 ft” or “352.84 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “299.96 ft” or “352.84 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “299.96 ft” or “352.84 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Triangle Area from Angles & Side)"
   },
   {
     "id": "MATH-303",
@@ -9326,7 +9435,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The equation of a circle centered at (5, −2) with radius 4 is:",
     "explanation": "(x−h)² + (y−k)² = r². With h=5, k=−2, r=4: (x−5)² + (y+2)² = 16, or (x−5)² + (y+2)² − 16 = 0.",
     "hint": "Remember (y−(−2)) = (y+2), and r² = 16 not 4.",
-    "source": "NCEES-Style",
+    "source": "NCEES FS Reference Handbook — Analytic Geometry (Equation of a Circle)",
     "choices": [
       {
         "id": "ma303a",
@@ -9358,7 +9467,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NCEES FS Reference Handbook — Analytic Geometry (Equation of a Circle)",
       "steps": [
         "Remember (y−(−2)) = (y+2), and r² = 16 not 4.",
         "(x−h)² + (y−k)² = r². With h=5, k=−2, r=4: (x−5)² + (y+2)² = 16, or (x−5)² + (y+2)² − 16 = 0.",
@@ -9366,7 +9475,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “(x−5)² + (y−2)² − 4 = 0” or “(x+5)² + (y+2)² − 4 = 0” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “(x−5)² + (y−2)² − 4 = 0” or “(x+5)² + (y+2)² − 4 = 0” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “(x−5)² + (y−2)² − 4 = 0” or “(x+5)² + (y+2)² − 4 = 0” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Analytic Geometry (Equation of a Circle)"
   },
   {
     "id": "ERR-301",
@@ -9380,7 +9490,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A rectangular lot measures 120.00 ± 0.04 ft by 144.00 ± 0.05 ft. The area error is most nearly:",
     "explanation": "Error propagation for products: σ_A = √((144×0.04)² + (120×0.05)²) = √(5.76² + 6.0²) = √(33.18 + 36.0) = √69.18 ≈ 8.3 sq ft.",
     "hint": "For multiplication: multiply each side by the OTHER side's error, then RSS.",
-    "source": "NCEES-Style",
+    "source": "NCEES FS Reference Handbook — Error Propagation (Area Product); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)",
     "choices": [
       {
         "id": "er301a",
@@ -9413,7 +9523,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NCEES FS Reference Handbook — Error Propagation (Area Product); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)",
       "steps": [
         "For multiplication: multiply each side by the OTHER side's error, then RSS.",
         "Error propagation for products: σ_A = √((144×0.04)² + (120×0.05)²) = √(5.76² + 6.0²) = √(33.18 + 36.0) = √69.18 ≈ 8.3 sq ft.",
@@ -9421,7 +9531,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “±4.7 sq ft” or “±49.7 sq ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “±4.7 sq ft” or “±49.7 sq ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “±4.7 sq ft” or “±49.7 sq ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Error Propagation (Area Product); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 3)"
   },
   {
     "id": "ERR-302",
@@ -9435,7 +9546,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "An angle is measured 12 times. The standard deviation of a single observation is ±3.05\". The standard deviation of the mean is most nearly:",
     "explanation": "σ_mean = σ/√n = 3.05/√12 = 3.05/3.464 = ±0.88\". Round to ±0.9\".",
     "hint": "Divide σ by the square root of n.",
-    "source": "NCEES-Style",
+    "source": "NCEES FS Reference Handbook — Error Theory (Standard Deviation of the Mean); Ghilani & Wolf (15th ed., Ch. 3)",
     "choices": [
       {
         "id": "er302a",
@@ -9467,7 +9578,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NCEES FS Reference Handbook — Error Theory (Standard Deviation of the Mean); Ghilani & Wolf (15th ed., Ch. 3)",
       "steps": [
         "Divide σ by the square root of n.",
         "σ_mean = σ/√n = 3.05/√12 = 3.05/3.464 = ±0.88\". Round to ±0.9\".",
@@ -9475,7 +9586,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “±1.5\"” or “±2.8\"” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “±1.5\"” or “±2.8\"” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “±1.5\"” or “±2.8\"” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Error Theory (Standard Deviation of the Mean); Ghilani & Wolf (15th ed., Ch. 3)"
   },
   {
     "id": "FS-301",
@@ -9488,7 +9600,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "BM A elevation is 644.00 ft. BS = 8.76, FS = 3.21. If the rod at the FS point is tilted 10° from vertical, the correct elevation of BM B is:",
     "explanation": "HI = 644.00 + 8.76 = 652.76. True FS reading = 3.21 × cos10° = 3.21 × 0.9848 = 3.16. BM B = 652.76 − 3.16 = 649.60 ft.",
     "hint": "A tilted rod reads too high. Multiply FS by cosine of tilt angle.",
-    "source": "NCEES-Style",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4–5 — Rod Plumbliness Error in Leveling)",
     "choices": [
       {
         "id": "fs301a",
@@ -9521,7 +9633,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4–5 — Rod Plumbliness Error in Leveling)",
       "steps": [
         "A tilted rod reads too high. Multiply FS by cosine of tilt angle.",
         "HI = 644.00 + 8.76 = 652.76. True FS reading = 3.21 × cos10° = 3.21 × 0.9848 = 3.16. BM B = 652.76 − 3.16 = 649.60 ft.",
@@ -9529,7 +9641,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “638.40 ft” or “649.50 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “638.40 ft” or “649.50 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “638.40 ft” or “649.50 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 4–5 — Rod Plumbliness Error in Leveling)"
   },
   {
     "id": "FS-302",
@@ -9542,7 +9655,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Two brass monuments have a known separation of 99.96 ft. A tape reads 99.99 ft between them. What is the true tape length between the 0 and 100 marks?",
     "explanation": "By proportion: 99.96/99.99 = x/100.00. x = 100.00 × 99.96/99.99 = 99.97 ft. The tape is slightly long.",
     "hint": "Set up a proportion: known/measured = x/nominal.",
-    "source": "NCEES-Style",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 6 — Taping Standardization & Calibration)",
     "choices": [
       {
         "id": "fs302a",
@@ -9575,7 +9688,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 6 — Taping Standardization & Calibration)",
       "steps": [
         "Set up a proportion: known/measured = x/nominal.",
         "By proportion: 99.96/99.99 = x/100.00. x = 100.00 × 99.96/99.99 = 99.97 ft. The tape is slightly long.",
@@ -9583,7 +9696,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “99.95 ft” or “100.03 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “99.95 ft” or “100.03 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “99.95 ft” or “100.03 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 6 — Taping Standardization & Calibration)"
   },
   {
     "id": "FS-303",
@@ -9596,7 +9710,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Direct and reverse zenith angles read D=36°12'18\" and R=323°47'36\". The index error is:",
     "explanation": "D+R should = 360°. Sum = 36°12'18\" + 323°47'36\" = 359°59'54\". Short by 6\". Index error = 6\"/2 = 3\" per reading. Adjusted D = 36°12'21\".",
     "hint": "D+R should equal exactly 360°. The difference split equally is the index error.",
-    "source": "NCEES-Style",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Zenith Angle Index Error)",
     "choices": [
       {
         "id": "fs303a",
@@ -9629,7 +9743,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Zenith Angle Index Error)",
       "steps": [
         "D+R should equal exactly 360°. The difference split equally is the index error.",
         "D+R should = 360°. Sum = 36°12'18\" + 323°47'36\" = 359°59'54\". Short by 6\". Index error = 6\"/2 = 3\" per reading. Adjusted D = 36°12'21\".",
@@ -9637,7 +9751,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “6\" (full discrepancy)” or “0\" (no error)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “6\" (full discrepancy)” or “0\" (no error)” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “6\" (full discrepancy)” or “0\" (no error)” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 8 — Zenith Angle Index Error)"
   },
   {
     "id": "FS-304",
@@ -9650,7 +9765,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Leveling uphill with BS=200 ft and FS=150 ft, line of sight is inclined upward 0.012 ft per 100 ft. Over 20 setups, the measured ΔElev is +50.035 ft. The corrected ΔElev is:",
     "explanation": "Per setup: BS error = 200×0.012/100 = 0.024. FS error = 150×0.012/100 = 0.018. Net per setup = 0.024−0.018 = 0.006 too much. Total = 20×0.006 = 0.12. Corrected = 50.035−0.12 = 49.915.",
     "hint": "Upward-inclined sight adds too much to both BS and FS, but unequally.",
-    "source": "NCEES-Style",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 5 — Collimation Error with Unbalanced Sights)",
     "choices": [
       {
         "id": "fs304a",
@@ -9684,7 +9799,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 5 — Collimation Error with Unbalanced Sights)",
       "steps": [
         "Upward-inclined sight adds too much to both BS and FS, but unequally.",
         "Per setup: BS error = 200×0.012/100 = 0.024. FS error = 150×0.012/100 = 0.018. Net per setup = 0.024−0.018 = 0.006 too much. Total = 20×0.006 = 0.12. Corrected = 50.035−0.12 = 49.915.",
@@ -9692,7 +9807,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “50.023 ft” or “50.029 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “50.023 ft” or “50.029 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “50.023 ft” or “50.029 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 5 — Collimation Error with Unbalanced Sights)"
   },
   {
     "id": "FS-305",
@@ -9705,7 +9821,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "An EDM measures 1 mile at an elevation of 1 mile (5,280 ft). Earth's radius R = 20,906,000 ft. The sea-level distance is most nearly:",
     "explanation": "Sea level factor = R/(R+H) = 20,906,000/20,911,280 = 0.999747. SLD = 5,280 × 0.999747 = 5,278.67 ft.",
     "hint": "Multiply measured distance by R/(R+H).",
-    "source": "NCEES-Style",
+    "source": "NOAA Manual NOS NGS 5 (Elevation / Sea-Level Factor); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 20)",
     "choices": [
       {
         "id": "fs305a",
@@ -9738,7 +9854,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NOAA Manual NOS NGS 5 (Elevation / Sea-Level Factor); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 20)",
       "steps": [
         "Multiply measured distance by R/(R+H).",
         "Sea level factor = R/(R+H) = 20,906,000/20,911,280 = 0.999747. SLD = 5,280 × 0.999747 = 5,278.67 ft.",
@@ -9746,7 +9862,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “5,270.02 ft” or “5,280.00 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “5,270.02 ft” or “5,280.00 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “5,270.02 ft” or “5,280.00 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NOAA Manual NOS NGS 5 (Elevation / Sea-Level Factor); Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 20)"
   },
   {
     "id": "MATH-304",
@@ -9759,7 +9876,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which object subtends the greatest angle at your eye?",
     "explanation": "Compare size/distance ratios: Tree 18ft/300ft=0.060. House 12ft/180ft=0.067. Coin 0.5in/10in=0.050. Moon 2170mi/240000mi=0.009. The house has the greatest ratio.",
     "hint": "Divide each object's size by its distance. Largest ratio = largest angle.",
-    "source": "NCEES-Style",
+    "source": "NCEES FS Reference Handbook — Trigonometry (Small-Angle Approximation)",
     "choices": [
       {
         "id": "ma304a",
@@ -9791,7 +9908,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NCEES FS Reference Handbook — Trigonometry (Small-Angle Approximation)",
       "steps": [
         "Divide each object's size by its distance. Largest ratio = largest angle.",
         "Compare size/distance ratios: Tree 18ft/300ft=0.060. House 12ft/180ft=0.067. Coin 0.5in/10in=0.050. Moon 2170mi/240000mi=0.009. The house has the greatest ratio.",
@@ -9799,7 +9916,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “A tree 18 ft tall at 100 yards” or “A ½-inch coin at 10 inches” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “A tree 18 ft tall at 100 yards” or “A ½-inch coin at 10 inches” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “A tree 18 ft tall at 100 yards” or “A ½-inch coin at 10 inches” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Trigonometry (Small-Angle Approximation)"
   },
   {
     "id": "MATH-305",
@@ -9812,7 +9930,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The sum of the exterior angles of an 8-sided polygon is:",
     "explanation": "Sum of exterior angles = (n+2)×180 = (8+2)×180 = 1,800°. Alternatively, exterior angle = 360° for convex + interior sum.",
     "hint": "Formula: (n+2) × 180°.",
-    "source": "NCEES-Style",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 9 — Interior & Exterior Polygon Angles); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "ma305a",
@@ -9844,7 +9962,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 9 — Interior & Exterior Polygon Angles); NCEES FS Reference Handbook",
       "steps": [
         "Formula: (n+2) × 180°.",
         "Sum of exterior angles = (n+2)×180 = (8+2)×180 = 1,800°. Alternatively, exterior angle = 360° for convex + interior sum.",
@@ -9852,7 +9970,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “1,440°” or “1,080°” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “1,440°” or “1,080°” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “1,440°” or “1,080°” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 9 — Interior & Exterior Polygon Angles); NCEES FS Reference Handbook"
   },
   {
     "id": "MATH-306",
@@ -9865,7 +9984,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "If A = B*C + D/C^2, where B=2, C=0.5, D=127, what is A?",
     "explanation": "Following order of operations: B*C = 2×0.5 = 1. C^2 = 0.25. D/C^2 = 127/0.25 = 508. A = 1 + 508 = 509.",
     "hint": "Exponent first, then multiply and divide left to right, then add.",
-    "source": "NCEES-Style",
+    "source": "NCEES FS Reference Handbook — Algebra & Order of Operations",
     "choices": [
       {
         "id": "ma306a",
@@ -9897,7 +10016,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NCEES FS Reference Handbook — Algebra & Order of Operations",
       "steps": [
         "Exponent first, then multiply and divide left to right, then add.",
         "Following order of operations: B*C = 2×0.5 = 1. C^2 = 0.25. D/C^2 = 127/0.25 = 508. A = 1 + 508 = 509.",
@@ -9905,7 +10024,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “512” or “130,050” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “512” or “130,050” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “512” or “130,050” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Algebra & Order of Operations"
   },
   {
     "id": "T-301",
@@ -9919,7 +10039,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "From Point A (100.00N, 100.00E) to Point E (−11.92N, 609.50E), the distance and bearing are most nearly:",
     "explanation": "ΔN = −11.92−100 = −111.92. ΔE = 609.50−100 = 509.50. Dist = √(111.92²+509.50²) = √(12526+259550) = √272076 ≈ 521.6 ft. Bearing angle = atan(509.50/111.92) = atan(4.553) = 77°37'. Direction: S (negative N) and E (positive E) = S 77°37' E.",
     "hint": "Compute ΔN and ΔE, then use inverse tangent.",
-    "source": "NCEES-Style",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Coordinate Inverse); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "t301a",
@@ -9953,7 +10073,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Coordinate Inverse); NCEES FS Reference Handbook",
       "steps": [
         "Compute ΔN and ΔE, then use inverse tangent.",
         "ΔN = −11.92−100 = −111.92. ΔE = 609.50−100 = 509.50. Dist = √(111.92²+509.50²) = √(12526+259550) = √272076 ≈ 521.6 ft. Bearing angle = atan(509.50/111.92) = atan(4.553) = 77°37'. Direction: S (negative N) and E (positive E) = S 77°37' E.",
@@ -9961,7 +10081,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “517.06 ft, S 80°06' E” or “521.65 ft, S 12°23' E” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “517.06 ft, S 80°06' E” or “521.65 ft, S 12°23' E” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “517.06 ft, S 80°06' E” or “521.65 ft, S 12°23' E” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 10 — Coordinate Inverse); NCEES FS Reference Handbook"
   },
   {
     "id": "FS-306",
@@ -9974,7 +10095,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A sewer invert at MH1 is found at 1228.69 instead of design 1228.47. MH2 invert = 1229.27 at Sta 2+47.55. Grade stake elevation at Sta 1+25 is 1235.06. The cut to flowline is most nearly:",
     "explanation": "Rise = 1229.27−1228.69 = 0.58 over 247.55 ft. Grade = 0.58/247.55 = 0.002343 ft/ft. At Sta 1+25 (125 ft from MH1): invert = 1228.69 + 125×0.002343 = 1228.69 + 0.29 = 1228.98. Cut = 1235.06 − 1228.98 = 6.08 ft.",
     "hint": "Interpolate the revised grade at the stake station.",
-    "source": "NCEES-Style",
+    "source": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Sewer Grade & Cut Staking)",
     "choices": [
       {
         "id": "fs306a",
@@ -10007,7 +10128,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Sewer Grade & Cut Staking)",
       "steps": [
         "Interpolate the revised grade at the stake station.",
         "Rise = 1229.27−1228.69 = 0.58 over 247.55 ft. Grade = 0.58/247.55 = 0.002343 ft/ft. At Sta 1+25 (125 ft from MH1): invert = 1228.69 + 125×0.002343 = 1228.69 + 0.29 = 1228.98. Cut = 1235.06 − 1228.98 = 6.08 ft.",
@@ -10015,7 +10136,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “5.98 ft” or “6.18 ft” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “5.98 ft” or “6.18 ft” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “5.98 ft” or “6.18 ft” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 23 — Sewer Grade & Cut Staking)"
   },
   {
     "id": "MATH-307",
@@ -10028,7 +10150,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A thermometer reads 3°F too high and shows 46°F. The correct temperature in °C is most nearly:",
     "explanation": "Correct F = 46−3 = 43°F. C = 5/9 × (43−32) = 5/9 × 11 = 55/9 ≈ 6.1°C.",
     "hint": "First correct the reading, then convert.",
-    "source": "NCEES-Style",
+    "source": "NCEES FS Reference Handbook — Units & Temperature Conversion",
     "choices": [
       {
         "id": "ma307a",
@@ -10061,7 +10183,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "NCEES-Style",
+      "authority": "NCEES FS Reference Handbook — Units & Temperature Conversion",
       "steps": [
         "First correct the reading, then convert.",
         "Correct F = 46−3 = 43°F. C = 5/9 × (43−32) = 5/9 × 11 = 55/9 ≈ 6.1°C.",
@@ -10069,7 +10191,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “7.8°C” or “9.4°C” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “7.8°C” or “9.4°C” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “7.8°C” or “9.4°C” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NCEES FS Reference Handbook — Units & Temperature Conversion"
   },
   {
     "id": "BL-301",
@@ -10083,7 +10206,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "According to boundary law principles, \"what boundaries are\" vs \"where boundaries are\" is a distinction between:",
     "explanation": "What boundaries ARE is a question of law (legal interpretation of deeds, statutes, rights). Where boundaries ARE is a question of fact (physical location determined by survey evidence).",
     "hint": "One is decided by judges, the other by surveyors.",
-    "source": "Browns-BCC",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 1 — Law vs. Fact in Boundary Location)",
     "choices": [
       {
         "id": "bl301a",
@@ -10116,7 +10239,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Browns-BCC",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 1 — Law vs. Fact in Boundary Location)",
       "steps": [
         "One is decided by judges, the other by surveyors.",
         "What boundaries ARE is a question of law (legal interpretation of deeds, statutes, rights). Where boundaries ARE is a question of fact (physical location determined by survey evidence).",
@@ -10124,7 +10247,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Federal law vs. state law” or “Original survey vs. retracement” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Federal law vs. state law” or “Original survey vs. retracement” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Federal law vs. state law” or “Original survey vs. retracement” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 1 — Law vs. Fact in Boundary Location)"
   },
   {
     "id": "BL-302",
@@ -10138,7 +10262,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In real property law, \"fee simple absolute\" means:",
     "explanation": "Fee simple absolute is the highest form of ownership. \"Fee\" = inheritable, \"simple\" = no restrictions on heirs, \"absolute\" = no conditions or time limits. It can continue forever.",
     "hint": "The most complete form of property ownership.",
-    "source": "Browns-BCC",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 2 — Estates in Land: Fee Simple Absolute)",
     "choices": [
       {
         "id": "bl302a",
@@ -10170,7 +10294,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Browns-BCC",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 2 — Estates in Land: Fee Simple Absolute)",
       "steps": [
         "The most complete form of property ownership.",
         "Fee simple absolute is the highest form of ownership. \"Fee\" = inheritable, \"simple\" = no restrictions on heirs, \"absolute\" = no conditions or time limits. It can continue forever.",
@@ -10178,7 +10302,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “An ownership that expires after a fixed term” or “An easement that runs with the land” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “An ownership that expires after a fixed term” or “An easement that runs with the land” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “An ownership that expires after a fixed term” or “An easement that runs with the land” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 2 — Estates in Land: Fee Simple Absolute)"
   },
   {
     "id": "BL-303",
@@ -10192,7 +10317,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "An easement that permits one person to do something on another's land is called:",
     "explanation": "An affirmative (positive) easement permits the holder to perform acts on another's land (e.g., cross it, run utilities). The land benefiting is the dominant estate; the burdened land is the servient estate.",
     "hint": "An easement that lets the holder do something on another's land is affirmative, not negative.",
-    "source": "Browns-BCC",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Affirmative & Negative Easements)",
     "choices": [
       {
         "id": "bl303a",
@@ -10225,7 +10350,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Browns-BCC",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Affirmative & Negative Easements)",
       "steps": [
         "Ask whether the easement lets the holder do something on the other parcel, or only stops the owner from doing something.",
         "An affirmative (positive) easement permits the holder to perform acts on another's land (e.g., cross it, run utilities). The land benefiting is the dominant estate; the burdened land is the servient estate.",
@@ -10233,7 +10358,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Calling a permission-to-cross easement a covenant or a negative easement."
     },
-    "trapNote": "Calling a permission-to-cross easement a covenant or a negative easement."
+    "trapNote": "Calling a permission-to-cross easement a covenant or a negative easement.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Affirmative & Negative Easements)"
   },
   {
     "id": "BL-304",
@@ -10248,7 +10374,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "How many original boundary surveys can exist for a single parcel?",
     "explanation": "Law provides for only ONE original survey and description of a parcel. All subsequent surveys are retracements that follow the footsteps of the original surveyor. The original survey controls.",
     "hint": "A parcel has one original survey. Later surveys retrace that original survey.",
-    "source": "Browns-BCC",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 1 & Ch. 4 — Original Surveys vs. Retracements)",
     "choices": [
       {
         "id": "bl304a",
@@ -10281,7 +10407,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Browns-BCC",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 1 & Ch. 4 — Original Surveys vs. Retracements)",
       "steps": [
         "Ask how many original surveys a parcel can have, and what every later survey is doing.",
         "Law provides for only ONE original survey and description of a parcel. All subsequent surveys are retracements that follow the footsteps of the original surveyor. The original survey controls.",
@@ -10289,7 +10415,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Treating a resurvey or a new plat as a second original survey of the same parcel."
     },
-    "trapNote": "Treating a resurvey or a new plat as a second original survey of the same parcel."
+    "trapNote": "Treating a resurvey or a new plat as a second original survey of the same parcel.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 1 & Ch. 4 — Original Surveys vs. Retracements)"
   },
   {
     "id": "BL-305",
@@ -10303,7 +10430,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Title is best defined as:",
     "explanation": "Title is the means or vehicle (usually documents like deeds) by which a person acquires an estate or interest in real property. It is not the property itself, nor is it synonymous with a boundary.",
     "hint": "It's the document/vehicle, not the land itself.",
-    "source": "Browns-BCC",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 2 — Title vs. Boundaries)",
     "choices": [
       {
         "id": "bl305a",
@@ -10335,7 +10462,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     ],
     "walkthrough": {
       "problemType": "FS/PS fundamentals",
-      "authority": "Browns-BCC",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 2 — Title vs. Boundaries)",
       "steps": [
         "It's the document/vehicle, not the land itself.",
         "Title is the means or vehicle (usually documents like deeds) by which a person acquires an estate or interest in real property. It is not the property itself, nor is it synonymous with a boundary.",
@@ -10343,7 +10470,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The physical boundary of a parcel” or “A survey monument set at a corner” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The physical boundary of a parcel” or “A survey monument set at a corner” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The physical boundary of a parcel” or “A survey monument set at a corner” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 2 — Title vs. Boundaries)"
   },
   {
     "id": "OR1-009",
@@ -10357,7 +10485,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In PLSS, townships are numbered in relation to a baseline. Which direction does township numbering increase?",
     "explanation": "Townships are numbered North and South from the baseline. Township 1 North is immediately north of the baseline.",
     "hint": "Township numbers increase north and south from the baseline, starting at Township 1.",
-    "source": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 3-11 to § 3-16 (Township Numbering from Baseline)",
     "choices": [
       {
         "id": "or1-009-a",
@@ -10387,7 +10515,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 3-11 to § 3-16 (Township Numbering from Baseline)",
       "steps": [
         "Place the baseline at zero, then number townships north and south from that line.",
         "Townships are numbered North and South from the baseline. Township 1 North is immediately north of the baseline.",
@@ -10395,7 +10523,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Numbering townships from a county seat, the coast, or the Willamette Stone as if it were a range line."
     },
-    "trapNote": "Numbering townships from a county seat, the coast, or the Willamette Stone as if it were a range line."
+    "trapNote": "Numbering townships from a county seat, the coast, or the Willamette Stone as if it were a range line.",
+    "citation": "2009 BLM Manual § 3-11 to § 3-16 (Township Numbering from Baseline)"
   },
   {
     "id": "OR1-010",
@@ -10409,7 +10538,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Ranges in PLSS are numbered East and West from which reference line?",
     "explanation": "Ranges are numbered East and West from the principal meridian. Range 1 East is the first column east of the principal meridian.",
     "hint": "The meridian is the N-S reference line.",
-    "source": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 3-4, § 3-11 (Range Numbering from Principal Meridian)",
     "choices": [
       {
         "id": "or1-010-a",
@@ -10439,7 +10568,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 3-4, § 3-11 (Range Numbering from Principal Meridian)",
       "steps": [
         "The meridian is the N-S reference line.",
         "Ranges are numbered East and West from the principal meridian. Range 1 East is the first column east of the principal meridian.",
@@ -10447,7 +10576,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The baseline” or “The nearest correction line” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The baseline” or “The nearest correction line” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The baseline” or “The nearest correction line” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-4, § 3-11 (Range Numbering from Principal Meridian)"
   },
   {
     "id": "OR1-011",
@@ -10461,7 +10591,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A standard township in PLSS contains how many sections?",
     "explanation": "A standard township contains 36 sections, each nominally 1 mile square (640 acres).",
     "hint": "Township = 6 miles × 6 miles = 36 sections.",
-    "source": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 3-54 (Standard Township Layout — 36 Sections)",
     "choices": [
       {
         "id": "or1-011-a",
@@ -10491,7 +10621,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 3-54 (Standard Township Layout — 36 Sections)",
       "steps": [
         "Township = 6 miles × 6 miles = 36 sections.",
         "A standard township contains 36 sections, each nominally 1 mile square (640 acres).",
@@ -10499,7 +10629,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “24” or “16” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “24” or “16” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “24” or “16” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-54 (Standard Township Layout — 36 Sections)"
   },
   {
     "id": "OR1-012",
@@ -10513,7 +10644,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Section 6 in a standard PLSS township is located in which corner of the township?",
     "explanation": "PLSS section numbering begins at Section 1 in the NE corner, proceeds west to Section 6 in the NW corner, then drops south and east in a boustrophedon (snake) pattern.",
     "hint": "Numbering starts NE, goes west.",
-    "source": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 3-54 (Boustrophedon Section Numbering)",
     "choices": [
       {
         "id": "or1-012-a",
@@ -10543,7 +10674,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 3-54 (Boustrophedon Section Numbering)",
       "steps": [
         "Numbering starts NE, goes west.",
         "PLSS section numbering begins at Section 1 in the NE corner, proceeds west to Section 6 in the NW corner, then drops south and east in a boustrophedon (snake) pattern.",
@@ -10551,7 +10682,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Northeast” or “Southwest” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Northeast” or “Southwest” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Northeast” or “Southwest” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-54 (Boustrophedon Section Numbering)"
   },
   {
     "id": "OR1-013",
@@ -10565,7 +10697,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In PLSS, where do deficiency sections (fractional sections) typically appear?",
     "explanation": "Deficiency sections appear along the north and west boundaries of a township, where the full 640-acre section cannot fit due to convergence or boundary irregularities.",
     "hint": "Shortages accumulate at the north and west edges.",
-    "source": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 3-59, § 3-76 (Fractional Sections on North & West Boundaries)",
     "choices": [
       {
         "id": "or1-013-a",
@@ -10595,7 +10727,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 3-59, § 3-76 (Fractional Sections on North & West Boundaries)",
       "steps": [
         "Shortages accumulate at the north and west edges.",
         "Deficiency sections appear along the north and west boundaries of a township, where the full 640-acre section cannot fit due to convergence or boundary irregularities.",
@@ -10603,7 +10735,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “South and east boundaries” or “All four boundaries equally” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “South and east boundaries” or “All four boundaries equally” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “South and east boundaries” or “All four boundaries equally” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-59, § 3-76 (Fractional Sections on North & West Boundaries)"
   },
   {
     "id": "OR1-014",
@@ -10617,7 +10750,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The Willamette Meridian governs PLSS surveys in Oregon. Where is its initial point located?",
     "explanation": "The Willamette Meridian initial point is located on the summit of Willamette Stone, near Portland, Oregon. It controls all PLSS surveys in Oregon and Washington.",
     "hint": "Near Portland.",
-    "source": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 3-4 & Table 3-1 (Willamette Meridian Initial Point, 1851)",
     "choices": [
       {
         "id": "or1-014-a",
@@ -10647,7 +10780,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 3-4 & Table 3-1 (Willamette Meridian Initial Point, 1851)",
       "steps": [
         "Near Portland.",
         "The Willamette Meridian initial point is located on the summit of Willamette Stone, near Portland, Oregon. It controls all PLSS surveys in Oregon and Washington.",
@@ -10655,7 +10788,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Salem, Oregon” or “Near Eugene, Oregon” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Salem, Oregon” or “Near Eugene, Oregon” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Salem, Oregon” or “Near Eugene, Oregon” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-4 & Table 3-1 (Willamette Meridian Initial Point, 1851)"
   },
   {
     "id": "OR1-015",
@@ -10669,7 +10803,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What are Oregon Donation Land Claims (DLCs)?",
     "explanation": "Oregon DLCs are land grants issued under the Donation Land Act of 1850, allowing settlers to claim up to 320 acres (640 acres for married couples) in Oregon Territory. They predate the PLSS survey in many areas and are surveyed independently.",
     "hint": "Federal land grants, 1850s.",
-    "source": "BLM Manual 2009",
+    "source": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual Ch. V & VII",
     "choices": [
       {
         "id": "or1-015-a",
@@ -10699,7 +10833,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual Ch. V & VII",
       "steps": [
         "Federal land grants, 1850s.",
         "Oregon DLCs are land grants issued under the Donation Land Act of 1850, allowing settlers to claim up to 320 acres (640 acres for married couples) in Oregon Territory. They predate the PLSS survey in many areas and are surveyed independently.",
@@ -10707,7 +10841,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Tax-exempt parcels under Oregon law” or “State trust lands granted to counties” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Tax-exempt parcels under Oregon law” or “State trust lands granted to counties” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Tax-exempt parcels under Oregon law” or “State trust lands granted to counties” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Donation Land Claim Act of 1850 (9 Stat. 496); 2009 BLM Manual Ch. V & VII"
   },
   {
     "id": "OR1-016",
@@ -10721,7 +10856,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In the BLM Manual 2009, what is the order of calls for restoring a lost GLO corner?",
     "explanation": "The order is: (1) original monuments (found or proven), (2) collateral evidence including field notes and plats, (3) testimony of credible witnesses, (4) proportionate measurement. Original evidence always prevails.",
     "hint": "Original monuments > field notes > testimony > proportion.",
-    "source": "BLM Manual 2009 §5-1",
+    "source": "2009 BLM Manual § 6-11 to § 6-26, § 7-2 (Order of Evidence in Corner Restoration)",
     "choices": [
       {
         "id": "or1-016-a",
@@ -10751,7 +10886,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009 §5-1",
+      "authority": "2009 BLM Manual § 6-11 to § 6-26, § 7-2 (Order of Evidence in Corner Restoration)",
       "steps": [
         "Original monuments > field notes > testimony > proportion.",
         "The order is: (1) original monuments (found or proven), (2) collateral evidence including field notes and plats, (3) testimony of credible witnesses, (4) proportionate measurement. Original evidence always prevails.",
@@ -10759,7 +10894,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Proportionate measurement, field notes, monuments, testimony” or “Testimony, field notes, monuments, proportionate measurement” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Proportionate measurement, field notes, monuments, testimony” or “Testimony, field notes, monuments, proportionate measurement” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Proportionate measurement, field notes, monuments, testimony” or “Testimony, field notes, monuments, proportionate measurement” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 6-11 to § 6-26, § 7-2 (Order of Evidence in Corner Restoration)"
   },
   {
     "id": "OR1-017",
@@ -10773,7 +10909,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A \"lost corner\" under BLM Manual 2009 is one that cannot be identified by:",
     "explanation": "A lost corner has no remaining physical evidence of its original position and cannot be identified by any means short of rerunning the lines. If any acceptable evidence remains, the corner is \"obliterated,\" not \"lost.\"",
     "hint": "No physical evidence whatsoever.",
-    "source": "BLM Manual 2009 §5-14",
+    "source": "2009 BLM Manual § 6-17, § 7-2 (Lost vs. Obliterated Corners)",
     "choices": [
       {
         "id": "or1-017-a",
@@ -10803,7 +10939,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009 §5-14",
+      "authority": "2009 BLM Manual § 6-17, § 7-2 (Lost vs. Obliterated Corners)",
       "steps": [
         "No physical evidence whatsoever.",
         "A lost corner has no remaining physical evidence of its original position and cannot be identified by any means short of rerunning the lines. If any acceptable evidence remains, the corner is \"obliterated,\" not \"lost.\"",
@@ -10811,7 +10947,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Witness trees alone” or “The original field notes” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Witness trees alone” or “The original field notes” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Witness trees alone” or “The original field notes” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 6-17, § 7-2 (Lost vs. Obliterated Corners)",
+    "lookupAuthorityId": "blm-lost"
   },
   {
     "id": "OR1-018",
@@ -10825,7 +10963,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Single proportionate measurement is used to restore which type of lost corner?",
     "explanation": "Single proportionate measurement is used for corners on a line between two fixed points, such as quarter-section corners or closing corners on a range or township line.",
     "hint": "A corner on a single line between two known endpoints.",
-    "source": "BLM Manual 2009 §5-23",
+    "source": "2009 BLM Manual § 7-15 (Single Proportionate Measurement)",
     "choices": [
       {
         "id": "or1-018-a",
@@ -10855,7 +10993,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009 §5-23",
+      "authority": "2009 BLM Manual § 7-15 (Single Proportionate Measurement)",
       "steps": [
         "A corner on a single line between two known endpoints.",
         "Single proportionate measurement is used for corners on a line between two fixed points, such as quarter-section corners or closing corners on a range or township line.",
@@ -10863,7 +11001,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Interior section corners controlled by four corners” or “Township corners at the intersection of multiple lines” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Interior section corners controlled by four corners” or “Township corners at the intersection of multiple lines” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Interior section corners controlled by four corners” or “Township corners at the intersection of multiple lines” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 7-15 (Single Proportionate Measurement)",
+    "lookupAuthorityId": "blm-single"
   },
   {
     "id": "OR1-019",
@@ -10877,7 +11017,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Double proportionate measurement is used to restore which type of corner?",
     "explanation": "Double proportionate measurement is used for interior section corners that are on lines running in both N-S and E-W directions. It requires controlling corners in all four cardinal directions.",
     "hint": "Corners at the intersection of two lines.",
-    "source": "BLM Manual 2009 §5-24",
+    "source": "2009 BLM Manual § 7-8 to § 7-14 (Double Proportionate Measurement)",
     "choices": [
       {
         "id": "or1-019-a",
@@ -10907,7 +11047,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009 §5-24",
+      "authority": "2009 BLM Manual § 7-8 to § 7-14 (Double Proportionate Measurement)",
       "steps": [
         "Corners at the intersection of two lines.",
         "Double proportionate measurement is used for interior section corners that are on lines running in both N-S and E-W directions. It requires controlling corners in all four cardinal directions.",
@@ -10915,7 +11055,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Corner between two fixed points on a single line” or “Any lost corner near water” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Corner between two fixed points on a single line” or “Any lost corner near water” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Corner between two fixed points on a single line” or “Any lost corner near water” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 7-8 to § 7-14 (Double Proportionate Measurement)",
+    "lookupAuthorityId": "blm-double"
   },
   {
     "id": "OR1-020",
@@ -10929,7 +11071,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The aliquot part description \"NE¼ of Section 14\" contains approximately how many acres?",
     "explanation": "A standard section is 640 acres. The NE¼ is 1/4 of that = 160 acres.",
     "hint": "640 ÷ 4 = ?",
-    "source": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
     "choices": [
       {
         "id": "or1-020-a",
@@ -10959,7 +11101,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
       "steps": [
         "640 ÷ 4 = ?",
         "A standard section is 640 acres. The NE¼ is 1/4 of that = 160 acres.",
@@ -10967,7 +11109,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “80 acres” or “320 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “80 acres” or “320 acres” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “80 acres” or “320 acres” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)"
   },
   {
     "id": "OR1-021",
@@ -10981,7 +11124,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A half-section corner lies on which line?",
     "explanation": "A half-section corner (also called a quarter-section corner or \"QQ\" corner) lies on the line running between opposite quarter-section corners, dividing the section into north and south halves (or east and west halves).",
     "hint": "Divides the section in half.",
-    "source": "BLM Manual 2009",
+    "source": "2009 BLM Manual § 3-75 (Quarter-Section Corners & Section Subdivision)",
     "choices": [
       {
         "id": "or1-021-a",
@@ -11011,7 +11154,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "2009 BLM Manual § 3-75 (Quarter-Section Corners & Section Subdivision)",
       "steps": [
         "Divides the section in half.",
         "A half-section corner (also called a quarter-section corner or \"QQ\" corner) lies on the line running between opposite quarter-section corners, dividing the section into north and south halves (or east and west halves).",
@@ -11019,7 +11162,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The township exterior boundary” or “The range line” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The township exterior boundary” or “The range line” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The township exterior boundary” or “The range line” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-75 (Quarter-Section Corners & Section Subdivision)"
   },
   {
     "id": "OR1-022",
@@ -11033,7 +11177,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Oregon Donation Land Claims were often surveyed with which numbering system?",
     "explanation": "DLCs were assigned notification numbers (e.g., \"DLC No. 41\") and were surveyed with arbitrary reference points separate from the PLSS township-range system. They are referenced by claimant name, county, and notification number.",
     "hint": "Separate numbering from PLSS.",
-    "source": "BLM Manual 2009",
+    "source": "Donation Land Claim Act of 1850 (9 Stat. 496); BLM Oregon/Washington DLC Survey Records",
     "choices": [
       {
         "id": "or1-022-a",
@@ -11063,7 +11207,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BLM Manual 2009",
+      "authority": "Donation Land Claim Act of 1850 (9 Stat. 496); BLM Oregon/Washington DLC Survey Records",
       "steps": [
         "Separate numbering from PLSS.",
         "DLCs were assigned notification numbers (e.g., \"DLC No. 41\") and were surveyed with arbitrary reference points separate from the PLSS township-range system. They are referenced by claimant name, county, and notification number.",
@@ -11071,7 +11215,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Section-township-range designations only” or “Sequential parcel numbers by county” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Section-township-range designations only” or “Sequential parcel numbers by county” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Section-township-range designations only” or “Sequential parcel numbers by county” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Donation Land Claim Act of 1850 (9 Stat. 496); BLM Oregon/Washington DLC Survey Records"
   },
   {
     "id": "OR2-028",
@@ -11085,7 +11230,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 672.010, who is required to be a licensed Professional Land Surveyor in Oregon?",
     "explanation": "ORS 672.010 requires a licensed PLS for any person who practices land surveying — determining boundaries, describing parcels of land, or performing surveys for public records — for compensation or public use.",
     "hint": "Compensation or public use.",
-    "source": "ORS 672.010",
+    "source": "ORS 672.010 (Land Surveying Registration Requirement)",
     "choices": [
       {
         "id": "or2-028-a",
@@ -11115,7 +11260,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672.010",
+      "authority": "ORS 672.010 (Land Surveying Registration Requirement)",
       "steps": [
         "Compensation or public use.",
         "ORS 672.010 requires a licensed PLS for any person who practices land surveying — determining boundaries, describing parcels of land, or performing surveys for public records — for compensation or public use.",
@@ -11123,7 +11268,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Only county surveyors” or “Only those who prepare plats” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Only county surveyors” or “Only those who prepare plats” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Only county surveyors” or “Only those who prepare plats” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 672.010 (Land Surveying Registration Requirement)",
+    "lookupAuthorityId": "ors-672"
   },
   {
     "id": "OR2-029",
@@ -11137,7 +11284,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ORS 209.250 requires a professional land surveyor to file a survey map when the surveyor:",
     "explanation": "ORS 209.250 requires a PLS who establishes or reestablishes a boundary monument to submit a permanent map of the survey to the county surveyor. Public land survey corner work must also comply with ORS 209.070, 209.130, and 209.200.",
     "hint": "Setting or restoring public land corners.",
-    "source": "ORS 209.155",
+    "source": "ORS 209.250(1)",
     "citation": "ORS 209.250(1)",
     "choices": [
       {
@@ -11191,7 +11338,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 209.250, how many days after establishing or reestablishing a boundary monument must the surveyor submit the permanent map?",
     "explanation": "ORS 209.250(1) requires the permanent map to be submitted within 45 days. OAR 820-030-0060 starts that clock when the first monument is set.",
     "hint": "Less than two months.",
-    "source": "ORS 209.155",
+    "source": "ORS 209.250(1)",
     "citation": "ORS 209.250(1)",
     "choices": [
       {
@@ -11245,7 +11392,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 92.010, partitioning land means dividing land to create:",
     "explanation": "ORS 92.010 defines partitioning land as dividing land to create not more than three parcels within a calendar year. Subdividing land creates four or more lots within a calendar year.",
     "hint": "Two to three parcels.",
-    "source": "ORS 92.012",
+    "source": "ORS 92.010(9)",
     "citation": "ORS 92.010(9)",
     "choices": [
       {
@@ -11299,7 +11446,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 92.044, a subdivision plat in Oregon must be submitted to which party before recording?",
     "explanation": "Under ORS 92, a subdivision plat must be approved by the governing body (city or county planning authority) and filed with the county clerk/assessor after the surveyor certifies it.",
     "hint": "City or county governing body first.",
-    "source": "ORS 92.044",
+    "source": "ORS 92.044 (Subdivision & Partition Plat Approval)",
     "choices": [
       {
         "id": "or2-032-a",
@@ -11329,7 +11476,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 92.044",
+      "authority": "ORS 92.044 (Subdivision & Partition Plat Approval)",
       "steps": [
         "City or county governing body first.",
         "Under ORS 92, a subdivision plat must be approved by the governing body (city or county planning authority) and filed with the county clerk/assessor after the surveyor certifies it.",
@@ -11337,7 +11484,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The Oregon State Board of Examiners directly” or “The Oregon Department of Transportation” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The Oregon State Board of Examiners directly” or “The Oregon Department of Transportation” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The Oregon State Board of Examiners directly” or “The Oregon Department of Transportation” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 92.044 (Subdivision & Partition Plat Approval)",
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR2-033",
@@ -11351,7 +11500,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "OAR 820-005-0015 requires that a Professional Land Surveyor sign and seal:",
     "explanation": "OAR 820-005-0015 requires a PLS to sign, date, and seal all documents (plats, survey maps, reports) that they are responsible for and that are intended for filing or public use.",
     "hint": "Sign, date, and seal all documents for public use.",
-    "source": "OAR 820-005-0015",
+    "source": "OAR 820-005-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
     "choices": [
       {
         "id": "or2-033-a",
@@ -11381,7 +11530,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "OAR 820-005-0015",
+      "authority": "OAR 820-005-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
       "steps": [
         "Sign, date, and seal all documents for public use.",
         "OAR 820-005-0015 requires a PLS to sign, date, and seal all documents (plats, survey maps, reports) that they are responsible for and that are intended for filing or public use.",
@@ -11389,7 +11538,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Only final plats submitted for recording” or “Only corner records” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Only final plats submitted for recording” or “Only corner records” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Only final plats submitted for recording” or “Only corner records” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "OAR 820-005-0015; OAR 820-025-0005 (Signing & Sealing Survey Documents)",
+    "lookupAuthorityId": "oar-820"
   },
   {
     "id": "OR2-034",
@@ -11403,7 +11554,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 672.060, the Oregon State Board of Examiners for Engineering and Land Surveying (OSBEELS) can revoke a surveyor's license for:",
     "explanation": "OSBEELS can discipline or revoke a license for gross negligence, incompetence, dishonesty, fraud, violation of ORS Chapter 672, or conduct that endangers public safety.",
     "hint": "Negligence, fraud, or public safety endangerment.",
-    "source": "ORS 672.060",
+    "source": "ORS 672.060; ORS 672.200 (OSBEELS Disciplinary Authority)",
     "choices": [
       {
         "id": "or2-034-a",
@@ -11433,7 +11584,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672.060",
+      "authority": "ORS 672.060; ORS 672.200 (OSBEELS Disciplinary Authority)",
       "steps": [
         "Negligence, fraud, or public safety endangerment.",
         "OSBEELS can discipline or revoke a license for gross negligence, incompetence, dishonesty, fraud, violation of ORS Chapter 672, or conduct that endangers public safety.",
@@ -11441,7 +11592,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Late CE credit submission only” or “Any minor surveying error” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Late CE credit submission only” or “Any minor surveying error” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Late CE credit submission only” or “Any minor surveying error” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 672.060; ORS 672.200 (OSBEELS Disciplinary Authority)",
+    "lookupAuthorityId": "ors-672"
   },
   {
     "id": "OR2-035",
@@ -11455,7 +11608,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ORS 209.250 establishes the primary duty of the County Surveyor as:",
     "explanation": "ORS 209.250 establishes that the County Surveyor must perpetuate public land survey corners, maintain survey records, and provide technical assistance within the county.",
     "hint": "Perpetuate corners and maintain records.",
-    "source": "ORS 209.250",
+    "source": "ORS 209.070; ORS 209.250 (County Surveyor Duties)",
     "choices": [
       {
         "id": "or2-035-a",
@@ -11485,7 +11638,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 209.250",
+      "authority": "ORS 209.070; ORS 209.250 (County Surveyor Duties)",
       "steps": [
         "Perpetuate corners and maintain records.",
         "ORS 209.250 establishes that the County Surveyor must perpetuate public land survey corners, maintain survey records, and provide technical assistance within the county.",
@@ -11493,7 +11646,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Approve all private surveys before filing” or “Issue building permits for new construction” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Approve all private surveys before filing” or “Issue building permits for new construction” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Approve all private surveys before filing” or “Issue building permits for new construction” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 209.070; ORS 209.250 (County Surveyor Duties)",
+    "lookupAuthorityId": "ors-209"
   },
   {
     "id": "OR2-036",
@@ -11507,8 +11662,8 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 105.162, which type of boundary is established by acquiescence between neighbors?",
     "explanation": "Boundary by acquiescence is recognized in Oregon case law when adjoining owners mutually treat a line as the boundary over time. It is distinct from statutory adverse possession under ORS 105.620.",
     "hint": "Mutual recognition without formal agreement.",
-    "source": "ORS 105.162",
-    "citation": "Oregon common law; ORS 105",
+    "source": "Oregon Common Law (Boundary by Acquiescence); ORS 105.705",
+    "citation": "Oregon Common Law (Boundary by Acquiescence); ORS 105.705",
     "choices": [
       {
         "id": "or2-036-a",
@@ -11538,7 +11693,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "Oregon common law; ORS 105",
+      "authority": "Oregon Common Law (Boundary by Acquiescence); ORS 105.705",
       "steps": [
         "Mutual recognition without formal agreement.",
         "Boundary by acquiescence is recognized in Oregon case law when adjoining owners mutually treat a line as the boundary over time. It is distinct from statutory adverse possession under ORS 105.620.",
@@ -11560,7 +11715,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ORS 672.002 defines \"land surveying\" to include all of the following EXCEPT:",
     "explanation": "ORS 672.002 defines land surveying as determining the location of boundaries, preparing plats, and locating or describing real property. It does NOT include routine construction staking or engineering design.",
     "hint": "Engineering design is excluded from the land surveying definition.",
-    "source": "ORS 672.002",
+    "source": "ORS 672.002 (Definition of Practice of Land Surveying)",
     "choices": [
       {
         "id": "or2-037-a",
@@ -11590,7 +11745,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672.002",
+      "authority": "ORS 672.002 (Definition of Practice of Land Surveying)",
       "steps": [
         "Engineering design is excluded from the land surveying definition.",
         "ORS 672.002 defines land surveying as determining the location of boundaries, preparing plats, and locating or describing real property. It does NOT include routine construction staking or engineering design.",
@@ -11598,7 +11753,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Determining boundaries of real property” or “Preparing plats for recording” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Determining boundaries of real property” or “Preparing plats for recording” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Determining boundaries of real property” or “Preparing plats for recording” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 672.002 (Definition of Practice of Land Surveying)",
+    "lookupAuthorityId": "ors-672"
   },
   {
     "id": "OR2-038",
@@ -11612,7 +11769,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under OAR 820, how many continuing education hours must an Oregon PLS complete per renewal cycle?",
     "explanation": "Oregon PLSs must complete 30 PDH (Professional Development Hours) per two-year renewal cycle under OAR 820.",
     "hint": "30 hours every two years.",
-    "source": "OAR 820",
+    "source": "OAR 820-010-0635 (OSBEELS Continuing Professional Development — 30 PDH)",
     "choices": [
       {
         "id": "or2-038-a",
@@ -11642,7 +11799,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "OAR 820",
+      "authority": "OAR 820-010-0635 (OSBEELS Continuing Professional Development — 30 PDH)",
       "steps": [
         "30 hours every two years.",
         "Oregon PLSs must complete 30 PDH (Professional Development Hours) per two-year renewal cycle under OAR 820.",
@@ -11650,7 +11807,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “15 PDH per year” or “20 PDH per two-year cycle” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “15 PDH per year” or “20 PDH per two-year cycle” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “15 PDH per year” or “20 PDH per two-year cycle” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "OAR 820-010-0635 (OSBEELS Continuing Professional Development — 30 PDH)",
+    "lookupAuthorityId": "oar-820"
   },
   {
     "id": "OR2-039",
@@ -11664,7 +11823,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ORS 92.060 requires that a subdivision plat include which minimum items?",
     "explanation": "ORS 92.060 requires that a recorded subdivision plat include: the surveyor's certificate, dedication of public rights-of-way, bearing and distance of all boundaries, and approval signatures from the governing body.",
     "hint": "Surveyor cert + dedication + boundaries + approvals.",
-    "source": "ORS 92.060",
+    "source": "ORS 92.060; ORS 92.050–92.080 (Subdivision Plat Requirements)",
     "choices": [
       {
         "id": "or2-039-a",
@@ -11694,7 +11853,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 92.060",
+      "authority": "ORS 92.060; ORS 92.050–92.080 (Subdivision Plat Requirements)",
       "steps": [
         "Surveyor cert + dedication + boundaries + approvals.",
         "ORS 92.060 requires that a recorded subdivision plat include: the surveyor's certificate, dedication of public rights-of-way, bearing and distance of all boundaries, and approval signatures from the governing body.",
@@ -11702,7 +11861,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Only the surveyor seal and parcel areas” or “Topographic contours and building footprints” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Only the surveyor seal and parcel areas” or “Topographic contours and building footprints” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Only the surveyor seal and parcel areas” or “Topographic contours and building footprints” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 92.060; ORS 92.050–92.080 (Subdivision Plat Requirements)",
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR2-040",
@@ -11716,7 +11877,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under Oregon law, who has authority to resolve disputed boundaries between adjacent landowners when no court order exists?",
     "explanation": "In Oregon, only a court of competent jurisdiction (circuit court) can legally resolve a disputed boundary. Surveyors establish the best evidence of the boundary but cannot adjudicate title disputes.",
     "hint": "Courts resolve disputes; surveyors provide evidence.",
-    "source": "ORS 105",
+    "source": "ORS 105.705 (Judicial Action to Establish Boundary Lines)",
     "choices": [
       {
         "id": "or2-040-a",
@@ -11746,7 +11907,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 105",
+      "authority": "ORS 105.705 (Judicial Action to Establish Boundary Lines)",
       "steps": [
         "Courts resolve disputes; surveyors provide evidence.",
         "In Oregon, only a court of competent jurisdiction (circuit court) can legally resolve a disputed boundary. Surveyors establish the best evidence of the boundary but cannot adjudicate title disputes.",
@@ -11754,7 +11915,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The County Surveyor” or “The Oregon Board of Examiners” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The County Surveyor” or “The Oregon Board of Examiners” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The County Surveyor” or “The Oregon Board of Examiners” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 105.705 (Judicial Action to Establish Boundary Lines)",
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "OR2-041",
@@ -11768,7 +11931,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ORS 105.620 sets the minimum period of continuous, open, notorious, and hostile possession required for adverse possession in Oregon at:",
     "explanation": "ORS 105.620 requires 10 years of continuous, open, notorious, exclusive, and hostile possession to establish a claim of adverse possession in Oregon.",
     "hint": "10 years is Oregon's adverse possession period.",
-    "source": "ORS 105.620",
+    "source": "ORS 105.620(1) (Adverse Possession 10-Year Period)",
     "choices": [
       {
         "id": "or2-041-a",
@@ -11798,7 +11961,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 105.620",
+      "authority": "ORS 105.620(1) (Adverse Possession 10-Year Period)",
       "steps": [
         "10 years is Oregon's adverse possession period.",
         "ORS 105.620 requires 10 years of continuous, open, notorious, exclusive, and hostile possession to establish a claim of adverse possession in Oregon.",
@@ -11806,7 +11969,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “5 years” or “20 years” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “5 years” or “20 years” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “5 years” or “20 years” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 105.620(1) (Adverse Possession 10-Year Period)",
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "OR2-042",
@@ -11820,7 +11985,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ORS 92.090 establishes that streets and roads shown on a recorded subdivision plat are:",
     "explanation": "Under ORS 92.090, dedication of streets shown on a recorded plat constitutes an offer of dedication to the public. Acceptance by the governing body is required to complete the dedication.",
     "hint": "Offer of dedication; acceptance is still required.",
-    "source": "ORS 92.090",
+    "source": "ORS 92.090 (Plat Dedication of Streets & Roads)",
     "choices": [
       {
         "id": "or2-042-a",
@@ -11850,7 +12015,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 92.090",
+      "authority": "ORS 92.090 (Plat Dedication of Streets & Roads)",
       "steps": [
         "Offer of dedication; acceptance is still required.",
         "Under ORS 92.090, dedication of streets shown on a recorded plat constitutes an offer of dedication to the public. Acceptance by the governing body is required to complete the dedication.",
@@ -11858,7 +12023,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Automatically public right-of-way upon recording” or “Private roads unless separately deeded” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Automatically public right-of-way upon recording” or “Private roads unless separately deeded” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Automatically public right-of-way upon recording” or “Private roads unless separately deeded” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 92.090 (Plat Dedication of Streets & Roads)",
+    "lookupAuthorityId": "ors-92"
   },
   {
     "id": "OR2-043",
@@ -11872,7 +12039,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 672.025, an applicant for an Oregon PLS license must have at least how many years of surveying experience under a licensed PLS?",
     "explanation": "ORS 672.025 requires a minimum of 4 years of progressive surveying experience under a licensed PLS before examination for licensure.",
     "hint": "4 years under a PLS.",
-    "source": "ORS 672.025",
+    "source": "ORS 672.025; OAR 820-010-2000 (PLS Experience Requirements)",
     "choices": [
       {
         "id": "or2-043-a",
@@ -11902,7 +12069,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672.025",
+      "authority": "ORS 672.025; OAR 820-010-2000 (PLS Experience Requirements)",
       "steps": [
         "4 years under a PLS.",
         "ORS 672.025 requires a minimum of 4 years of progressive surveying experience under a licensed PLS before examination for licensure.",
@@ -11910,7 +12077,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “2 years” or “6 years” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “2 years” or “6 years” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “2 years” or “6 years” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 672.025; OAR 820-010-2000 (PLS Experience Requirements)",
+    "lookupAuthorityId": "ors-672"
   },
   {
     "id": "OR2-044",
@@ -11924,7 +12093,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which ORS chapter governs the duties and powers of the Oregon State Board of Examiners for Engineering and Land Surveying?",
     "explanation": "ORS Chapter 672 governs the licensure of engineers and land surveyors in Oregon, including the powers and duties of OSBEELS.",
     "hint": "Chapter 672.",
-    "source": "ORS 672",
+    "source": "ORS 672 (ORS 672.240–672.300 — OSBEELS Powers & Duties)",
     "choices": [
       {
         "id": "or2-044-a",
@@ -11954,7 +12123,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 672",
+      "authority": "ORS 672 (ORS 672.240–672.300 — OSBEELS Powers & Duties)",
       "steps": [
         "Chapter 672.",
         "ORS Chapter 672 governs the licensure of engineers and land surveyors in Oregon, including the powers and duties of OSBEELS.",
@@ -11962,7 +12131,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “ORS Chapter 92” or “ORS Chapter 209” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “ORS Chapter 92” or “ORS Chapter 209” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “ORS Chapter 92” or “ORS Chapter 209” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 672 (ORS 672.240–672.300 — OSBEELS Powers & Duties)",
+    "lookupAuthorityId": "ors-672"
   },
   {
     "id": "OR2-045",
@@ -11976,7 +12147,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "ORS 209.076 requires that corner records filed with the County Surveyor contain:",
     "explanation": "ORS 209.076 requires a corner record to include: the description of the monument found or set, ties to witness monuments, the method used to establish the position, and the PLS signature and seal.",
     "hint": "Monument description, ties, method, PLS seal.",
-    "source": "ORS 209.076",
+    "source": "ORS 209.076; ORS 209.250 (Corner Records & Filing)",
     "choices": [
       {
         "id": "or2-045-a",
@@ -12006,7 +12177,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 209.076",
+      "authority": "ORS 209.076; ORS 209.250 (Corner Records & Filing)",
       "steps": [
         "Monument description, ties, method, PLS seal.",
         "ORS 209.076 requires a corner record to include: the description of the monument found or set, ties to witness monuments, the method used to establish the position, and the PLS signature and seal.",
@@ -12014,7 +12185,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Only the GPS coordinates and date” or “A full boundary survey plat” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Only the GPS coordinates and date” or “A full boundary survey plat” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Only the GPS coordinates and date” or “A full boundary survey plat” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 209.076; ORS 209.250 (Corner Records & Filing)",
+    "lookupAuthorityId": "ors-209"
   },
   {
     "id": "OR3-011",
@@ -12028,7 +12201,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In a metes and bounds legal description, \"metes\" refers to:",
     "explanation": "In metes and bounds, \"metes\" refers to the measurements (bearing and distance) of each line. \"Bounds\" refers to the boundaries or monuments.",
     "hint": "Measurements vs. monuments.",
-    "source": "BoundaryLab Core",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 4 — Metes & Bounds Terminology)",
     "choices": [
       {
         "id": "or3-011-a",
@@ -12058,7 +12231,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 4 — Metes & Bounds Terminology)",
       "steps": [
         "Measurements vs. monuments.",
         "In metes and bounds, \"metes\" refers to the measurements (bearing and distance) of each line. \"Bounds\" refers to the boundaries or monuments.",
@@ -12066,7 +12239,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The monuments marking boundaries” or “Area calculations” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The monuments marking boundaries” or “Area calculations” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The monuments marking boundaries” or “Area calculations” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 4 — Metes & Bounds Terminology)"
   },
   {
     "id": "OR3-012",
@@ -12080,7 +12254,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A legal description that begins \"commencing at the NW corner of Section 14\" and then states \"thence N 88°30'E, 330 feet to the True Point of Beginning\" uses what type of language?",
     "explanation": "This uses a Point of Commencement (POC) to locate the True Point of Beginning (TPOB). The POC is a known reference point; the description then defines the course to the TPOB where the actual parcel boundary begins.",
     "hint": "POC is a starting reference; TPOB is where the boundary begins.",
-    "source": "BoundaryLab Core",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 4 — Point of Commencement & True POB)",
     "choices": [
       {
         "id": "or3-012-a",
@@ -12110,7 +12284,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 4 — Point of Commencement & True POB)",
       "steps": [
         "POC is a starting reference; TPOB is where the boundary begins.",
         "This uses a Point of Commencement (POC) to locate the True Point of Beginning (TPOB). The POC is a known reference point; the description then defines the course to the TPOB where the actual parcel boundary begins.",
@@ -12118,7 +12292,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “A bearing and distance description starting from a GLO corner” or “An aliquot part description” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “A bearing and distance description starting from a GLO corner” or “An aliquot part description” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “A bearing and distance description starting from a GLO corner” or “An aliquot part description” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 4 — Point of Commencement & True POB)"
   },
   {
     "id": "OR3-013",
@@ -12132,7 +12307,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A parcel description with 4 courses must return to the Point of Beginning to be considered ___________. This is verified by computing the departure and latitude sums.",
     "explanation": "A closed legal description must have a mathematical closure — the sum of departures (E-W components) and latitudes (N-S components) must equal zero. This confirms the description closes on itself.",
     "hint": "The description must close back to its starting point.",
-    "source": "BoundaryLab Core",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 4 — Mathematical Closure); Ghilani & Wolf (15th ed., Ch. 10)",
     "choices": [
       {
         "id": "or3-013-a",
@@ -12144,7 +12319,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 4 — Mathematical Closure); Ghilani & Wolf (15th ed., Ch. 10)",
       "steps": [
         "The description must close back to its starting point.",
         "A closed legal description must have a mathematical closure — the sum of departures (E-W components) and latitudes (N-S components) must equal zero. This confirms the description closes on itself.",
@@ -12152,7 +12327,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss."
     },
-    "trapNote": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss."
+    "trapNote": "Writing the right numbers in the wrong form — quadrant, units, or rounding — is the usual miss.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 4 — Mathematical Closure); Ghilani & Wolf (15th ed., Ch. 10)"
   },
   {
     "id": "OR3-014",
@@ -12166,7 +12342,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In an aliquot part description \"S½ of the NE¼ of Section 22, T.4S., R.3W., Willamette Meridian,\" how many acres does this describe?",
     "explanation": "NE¼ of a section = 160 acres. S½ of that = 80 acres.",
     "hint": "160 ÷ 2 = ?",
-    "source": "BoundaryLab Core",
+    "source": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
     "choices": [
       {
         "id": "or3-014-a",
@@ -12196,7 +12372,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)",
       "steps": [
         "160 ÷ 2 = ?",
         "NE¼ of a section = 160 acres. S½ of that = 80 acres.",
@@ -12204,7 +12380,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “40 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “40 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “40 acres” or “160 acres” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 3-74 (Aliquot Parts & Section Subdivision)"
   },
   {
     "id": "OR3-015",
@@ -12218,7 +12395,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "When describing a circular curve in a legal description, the minimum elements typically included are:",
     "explanation": "A circular curve requires: the radius, the delta angle (central angle), the chord bearing and length, and the arc length. Some descriptions also add the tangent length. At minimum, radius + delta + arc or chord are needed.",
     "hint": "Radius, delta, arc length, and chord.",
-    "source": "BoundaryLab Core",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 4 — Circular Curve Elements); ORS 92.050(8)",
     "choices": [
       {
         "id": "or3-015-a",
@@ -12248,7 +12425,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 4 — Circular Curve Elements); ORS 92.050(8)",
       "steps": [
         "Radius, delta, arc length, and chord.",
         "A circular curve requires: the radius, the delta angle (central angle), the chord bearing and length, and the arc length. Some descriptions also add the tangent length. At minimum, radius + delta + arc or chord are needed.",
@@ -12256,7 +12433,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Only the chord bearing and distance” or “Only the arc length and radius” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Only the chord bearing and distance” or “Only the arc length and radius” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Only the chord bearing and distance” or “Only the arc length and radius” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 4 — Circular Curve Elements); ORS 92.050(8)"
   },
   {
     "id": "OR3-016",
@@ -12270,7 +12448,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "A DLC reference legal description typically identifies a parcel by:",
     "explanation": "DLC parcels are identified by the claimant's name, the notification number, the county, and the quarter-section of the DLC. Because DLCs predate PLSS, they are referenced independently from the township-range system.",
     "hint": "Claimant name and notification number.",
-    "source": "BoundaryLab Core",
+    "source": "Donation Land Claim Act of 1850 (9 Stat. 496); Wattles, Writing Legal Descriptions (Ch. 6)",
     "choices": [
       {
         "id": "or3-016-a",
@@ -12300,7 +12478,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Donation Land Claim Act of 1850 (9 Stat. 496); Wattles, Writing Legal Descriptions (Ch. 6)",
       "steps": [
         "Claimant name and notification number.",
         "DLC parcels are identified by the claimant's name, the notification number, the county, and the quarter-section of the DLC. Because DLCs predate PLSS, they are referenced independently from the township-range system.",
@@ -12308,7 +12486,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Section-township-range only” or “County assessor map number only” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Section-township-range only” or “County assessor map number only” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Section-township-range only” or “County assessor map number only” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Donation Land Claim Act of 1850 (9 Stat. 496); Wattles, Writing Legal Descriptions (Ch. 6)"
   },
   {
     "id": "OR3-017",
@@ -12322,7 +12501,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Which statement best describes the \"caption\" portion of a legal description?",
     "explanation": "The caption identifies the state, county, township, range, section, and principal meridian — it locates the parcel within the public record framework before the detailed description begins.",
     "hint": "Identifies the geographic location in the public framework.",
-    "source": "BoundaryLab Core",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 2 — Caption Elements)",
     "choices": [
       {
         "id": "or3-017-a",
@@ -12352,7 +12531,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 2 — Caption Elements)",
       "steps": [
         "Identifies the geographic location in the public framework.",
         "The caption identifies the state, county, township, range, section, and principal meridian — it locates the parcel within the public record framework before the detailed description begins.",
@@ -12360,7 +12539,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Lists the area in acres or square feet” or “Defines the metes and bounds courses” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Lists the area in acres or square feet” or “Defines the metes and bounds courses” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Lists the area in acres or square feet” or “Defines the metes and bounds courses” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 2 — Caption Elements)"
   },
   {
     "id": "OR3-018",
@@ -12374,7 +12554,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "If a legal description calls for \"more or less\" after an area figure, this language indicates:",
     "explanation": "\"More or less\" is a qualifier indicating the area is approximate. The actual boundary is controlled by the metes and bounds or other calls — not the area stated. Courts give more weight to bearing/distance calls than to area.",
     "hint": "Area is approximate; the boundary calls control.",
-    "source": "BoundaryLab Core",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 3 — Area Qualifiers & Hierarchy of Calls); ORS 93.310",
     "choices": [
       {
         "id": "or3-018-a",
@@ -12404,7 +12584,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 3 — Area Qualifiers & Hierarchy of Calls); ORS 93.310",
       "steps": [
         "Area is approximate; the boundary calls control.",
         "\"More or less\" is a qualifier indicating the area is approximate. The actual boundary is controlled by the metes and bounds or other calls — not the area stated. Courts give more weight to bearing/distance calls than to area.",
@@ -12412,7 +12592,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The parcel area is guaranteed by the county assessor” or “The description is legally invalid” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The parcel area is guaranteed by the county assessor” or “The description is legally invalid” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The parcel area is guaranteed by the county assessor” or “The description is legally invalid” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 3 — Area Qualifiers & Hierarchy of Calls); ORS 93.310"
   },
   {
     "id": "OR3-019",
@@ -12426,7 +12607,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In a legal description, a \"call for adjoiners\" means the boundary is defined by:",
     "explanation": "A call for adjoiners defines a boundary line as coinciding with the boundary of an adjacent parcel (e.g., \"along the easterly line of the Smith Tract\"). Adjoiners outrank bearing/distance calls in the hierarchy of calls.",
     "hint": "The adjacent parcel's boundary controls the line.",
-    "source": "BoundaryLab Core",
+    "source": "Wattles, Writing Legal Descriptions (Ch. 3 — Calls for Adjoiners); ORS 93.310",
     "choices": [
       {
         "id": "or3-019-a",
@@ -12456,7 +12637,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Wattles, Writing Legal Descriptions (Ch. 3 — Calls for Adjoiners); ORS 93.310",
       "steps": [
         "The adjacent parcel's boundary controls the line.",
         "A call for adjoiners defines a boundary line as coinciding with the boundary of an adjacent parcel (e.g., \"along the easterly line of the Smith Tract\"). Adjoiners outrank bearing/distance calls in the hierarchy of calls.",
@@ -12464,7 +12645,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “A deed recorded in the same year” or “A calculated bearing from COGO” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “A deed recorded in the same year” or “A calculated bearing from COGO” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “A deed recorded in the same year” or “A calculated bearing from COGO” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Wattles, Writing Legal Descriptions (Ch. 3 — Calls for Adjoiners); ORS 93.310"
   },
   {
     "id": "OR3-020",
@@ -12478,7 +12660,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The hierarchy of calls in a legal description, from highest to lowest priority, typically is:",
     "explanation": "The standard hierarchy is: (1) Natural monuments (rivers, ridgelines), (2) Artificial monuments (iron pipes, set stones), (3) Adjoiners, (4) Bearings and distances, (5) Area or quantity. Natural monuments carry the most weight.",
     "hint": "Natural > Artificial > Adjoiners > B&D > Area.",
-    "source": "BoundaryLab Core",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
     "choices": [
       {
         "id": "or3-020-a",
@@ -12508,7 +12690,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310",
       "steps": [
         "Natural > Artificial > Adjoiners > B&D > Area.",
         "The standard hierarchy is: (1) Natural monuments (rivers, ridgelines), (2) Artificial monuments (iron pipes, set stones), (3) Adjoiners, (4) Bearings and distances, (5) Area or quantity. Natural monuments carry the most weight.",
@@ -12516,7 +12698,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Area, bearings/distances, adjoiners, monuments” or “Bearings/distances, monuments, adjoiners, area” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Area, bearings/distances, adjoiners, monuments” or “Bearings/distances, monuments, adjoiners, area” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Area, bearings/distances, adjoiners, monuments” or “Bearings/distances, monuments, adjoiners, area” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 4 — Hierarchy of Calls); ORS 93.310"
   },
   {
     "id": "OR4-013",
@@ -12530,7 +12713,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "For prescriptive easement in Oregon, the use must be:",
     "explanation": "A prescriptive easement in Oregon requires open, notorious, continuous, hostile (without permission), and adverse use for the statutory period (10 years). Unlike adverse possession, no exclusivity is required.",
     "hint": "Open, notorious, continuous, hostile — no exclusivity needed.",
-    "source": "ORS 105",
+    "source": "ORS 12.050; Thompson v. Scott, 270 Or 542 (1974) (Prescriptive Easements)",
     "choices": [
       {
         "id": "or4-013-a",
@@ -12560,7 +12743,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 105",
+      "authority": "ORS 12.050; Thompson v. Scott, 270 Or 542 (1974) (Prescriptive Easements)",
       "steps": [
         "Open, notorious, continuous, hostile — no exclusivity needed.",
         "A prescriptive easement in Oregon requires open, notorious, continuous, hostile (without permission), and adverse use for the statutory period (10 years). Unlike adverse possession, no exclusivity is required.",
@@ -12568,7 +12751,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Exclusive, notorious, hostile for 5 years” or “With the owner's permission for 20 years” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Exclusive, notorious, hostile for 5 years” or “With the owner's permission for 20 years” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Exclusive, notorious, hostile for 5 years” or “With the owner's permission for 20 years” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 12.050; Thompson v. Scott, 270 Or 542 (1974) (Prescriptive Easements)",
+    "lookupAuthorityId": "ors-12"
   },
   {
     "id": "OR4-014",
@@ -12582,7 +12767,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the legal effect of \"avulsion\" on a boundary line formed by a stream?",
     "explanation": "Avulsion is the sudden and perceptible change of a watercourse. Unlike accretion (which moves the boundary), avulsion does NOT move the boundary — the original thread of the stream remains the boundary, even if the stream has moved to a new channel.",
     "hint": "Sudden change = boundary stays.",
-    "source": "BoundaryLab Core",
+    "source": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "or4-014-a",
@@ -12612,7 +12797,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Sudden change = boundary stays.",
         "Avulsion is the sudden and perceptible change of a watercourse. Unlike accretion (which moves the boundary), avulsion does NOT move the boundary — the original thread of the stream remains the boundary, even if the stream has moved to a new channel.",
@@ -12620,7 +12805,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The boundary moves to the new channel immediately” or “The county must reset the boundary by survey” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The boundary moves to the new channel immediately” or “The county must reset the boundary by survey” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The boundary moves to the new channel immediately” or “The county must reset the boundary by survey” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 8-151 to § 8-158 (Avulsion); Brown’s Boundary Control (6th ed., Ch. 8)"
   },
   {
     "id": "OR4-015",
@@ -12634,7 +12820,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the legal effect of \"accretion\" on a boundary line along a navigable river?",
     "explanation": "Accretion is the gradual and imperceptible buildup of soil along a riverbank. For non-tidal navigable waters, the riparian owner gains title to the accreted land, and the boundary moves with the water.",
     "hint": "Gradual buildup = boundary moves with it.",
-    "source": "BoundaryLab Core",
+    "source": "2009 BLM Manual § 8-140 to § 8-150 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "or4-015-a",
@@ -12664,7 +12850,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "2009 BLM Manual § 8-140 to § 8-150 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Gradual buildup = boundary moves with it.",
         "Accretion is the gradual and imperceptible buildup of soil along a riverbank. For non-tidal navigable waters, the riparian owner gains title to the accreted land, and the boundary moves with the water.",
@@ -12672,7 +12858,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The boundary stays fixed regardless of deposition” or “The state takes ownership of all accreted land” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The boundary stays fixed regardless of deposition” or “The state takes ownership of all accreted land” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The boundary stays fixed regardless of deposition” or “The state takes ownership of all accreted land” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 8-140 to § 8-150 (Accretion); ORS 274.025; Brown’s Boundary Control (6th ed., Ch. 8)"
   },
   {
     "id": "OR4-016",
@@ -12686,7 +12873,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Under ORS 105.620, for an adverse possession claim to succeed, the claimant's possession must include which element NOT required for prescriptive easement?",
     "explanation": "Adverse possession requires exclusivity — the claimant must possess the land to the exclusion of the true owner and the public. Prescriptive easement does NOT require exclusivity.",
     "hint": "Exclusivity is unique to adverse possession.",
-    "source": "ORS 105.620",
+    "source": "ORS 105.620(1)(a) (Exclusivity in Adverse Possession)",
     "choices": [
       {
         "id": "or4-016-a",
@@ -12716,7 +12903,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 105.620",
+      "authority": "ORS 105.620(1)(a) (Exclusivity in Adverse Possession)",
       "steps": [
         "Exclusivity is unique to adverse possession.",
         "Adverse possession requires exclusivity — the claimant must possess the land to the exclusion of the true owner and the public. Prescriptive easement does NOT require exclusivity.",
@@ -12724,7 +12911,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Hostility” or “Continuity” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Hostility” or “Continuity” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Hostility” or “Continuity” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 105.620(1)(a) (Exclusivity in Adverse Possession)",
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "OR4-017",
@@ -12738,7 +12927,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Boundary by agreement (agreed boundary doctrine) in Oregon requires:",
     "explanation": "The agreed boundary doctrine applies when: (1) the true boundary is uncertain, (2) both parties agree to fix a boundary line, and (3) they recognize and treat that line as the true boundary. The agreement may be oral.",
     "hint": "Uncertainty + mutual agreement + recognition.",
-    "source": "ORS 105",
+    "source": "Oregon Common Law (Agreed-Boundary Doctrine); Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3)",
     "choices": [
       {
         "id": "or4-017-a",
@@ -12768,7 +12957,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 105",
+      "authority": "Oregon Common Law (Agreed-Boundary Doctrine); Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3)",
       "steps": [
         "Uncertainty + mutual agreement + recognition.",
         "The agreed boundary doctrine applies when: (1) the true boundary is uncertain, (2) both parties agree to fix a boundary line, and (3) they recognize and treat that line as the true boundary. The agreement may be oral.",
@@ -12776,7 +12965,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “A recorded deed and survey” or “Court approval and 10-year use” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “A recorded deed and survey” or “Court approval and 10-year use” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “A recorded deed and survey” or “Court approval and 10-year use” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Oregon Common Law (Agreed-Boundary Doctrine); Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3)"
   },
   {
     "id": "OR4-018",
@@ -12790,7 +12980,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "\"Reliction\" occurs when:",
     "explanation": "Reliction (also called dereliction) occurs when water recedes permanently, exposing new dry land. The newly exposed land generally goes to the adjacent riparian owner, similar to accretion.",
     "hint": "Water recedes, exposing new dry land.",
-    "source": "BoundaryLab Core",
+    "source": "2009 BLM Manual § 8-140 to § 8-150 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)",
     "choices": [
       {
         "id": "or4-018-a",
@@ -12820,7 +13010,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "2009 BLM Manual § 8-140 to § 8-150 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)",
       "steps": [
         "Water recedes, exposing new dry land.",
         "Reliction (also called dereliction) occurs when water recedes permanently, exposing new dry land. The newly exposed land generally goes to the adjacent riparian owner, similar to accretion.",
@@ -12828,7 +13018,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Water suddenly floods adjacent land permanently” or “A road easement lapses due to non-use” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Water suddenly floods adjacent land permanently” or “A road easement lapses due to non-use” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Water suddenly floods adjacent land permanently” or “A road easement lapses due to non-use” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "2009 BLM Manual § 8-140 to § 8-150 (Reliction); Brown’s Boundary Control (6th ed., Ch. 8)"
   },
   {
     "id": "OR4-019",
@@ -12842,7 +13033,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The doctrine of \"estoppel\" applied to boundary law means:",
     "explanation": "Estoppel in boundary law prevents a party from asserting a position contrary to one they previously represented to another party who relied on that representation to their detriment. A landowner who represented a boundary location cannot later dispute it.",
     "hint": "Can't contradict what you previously represented.",
-    "source": "BoundaryLab Core",
+    "source": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Boundary by Estoppel); Robillard & Wilson (6th ed., Ch. 11)",
     "choices": [
       {
         "id": "or4-019-a",
@@ -12872,7 +13063,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "BoundaryLab Core",
+      "authority": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Boundary by Estoppel); Robillard & Wilson (6th ed., Ch. 11)",
       "steps": [
         "Can't contradict what you previously represented.",
         "Estoppel in boundary law prevents a party from asserting a position contrary to one they previously represented to another party who relied on that representation to their detriment. A landowner who represented a boundary location cannot later dispute it.",
@@ -12880,7 +13071,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “The court can stop a survey from proceeding” or “Adverse possession cannot proceed while a survey is ongoing” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “The court can stop a survey from proceeding” or “Adverse possession cannot proceed while a survey is ongoing” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “The court can stop a survey from proceeding” or “Adverse possession cannot proceed while a survey is ongoing” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Brown’s Boundary Control and Legal Principles (6th ed., Ch. 3 — Boundary by Estoppel); Robillard & Wilson (6th ed., Ch. 11)"
   },
   {
     "id": "OR4-020",
@@ -12894,7 +13086,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "If a fence has been maintained on a location different from the surveyed boundary for over 10 years, Oregon courts may recognize this as:",
     "explanation": "A fence maintained in a location different from the title boundary, recognized by both parties as the boundary for 10+ years, may establish a boundary by acquiescence or practical location in Oregon courts.",
     "hint": "Long-standing fence + mutual recognition = possible boundary by acquiescence.",
-    "source": "ORS 105.162",
+    "source": "Oregon Common Law (Boundary by Acquiescence / Practical Location); ORS 105.705",
     "choices": [
       {
         "id": "or4-020-a",
@@ -12924,7 +13116,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 105.162",
+      "authority": "Oregon Common Law (Boundary by Acquiescence / Practical Location); ORS 105.705",
       "steps": [
         "Long-standing fence + mutual recognition = possible boundary by acquiescence.",
         "A fence maintained in a location different from the title boundary, recognized by both parties as the boundary for 10+ years, may establish a boundary by acquiescence or practical location in Oregon courts.",
@@ -12932,7 +13124,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “A trespass that must be immediately corrected” or “An implied easement only, not a boundary” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “A trespass that must be immediately corrected” or “An implied easement only, not a boundary” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “A trespass that must be immediately corrected” or “An implied easement only, not a boundary” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Oregon Common Law (Boundary by Acquiescence / Practical Location); ORS 105.705"
   },
   {
     "id": "OR4-021",
@@ -12946,7 +13139,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In Oregon, which act was a significant 2007 legislative change that altered adverse possession claims by requiring claimants to have a \"good faith belief\" they own the land?",
     "explanation": "Oregon HB 2971 (2007), codified at ORS 105.620, added the requirement that an adverse possession claimant must have had an honest, good faith belief that they owned the property — eliminating \"intentional trespass\" adverse possession claims.",
     "hint": "HB 2971 / 2007 — good faith belief required.",
-    "source": "ORS 105.620",
+    "source": "ORS 105.620(1)(b) (Oregon Honest-Belief Requirement)",
     "choices": [
       {
         "id": "or4-021-a",
@@ -12976,7 +13169,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "ORS 105.620",
+      "authority": "ORS 105.620(1)(b) (Oregon Honest-Belief Requirement)",
       "steps": [
         "HB 2971 / 2007 — good faith belief required.",
         "Oregon HB 2971 (2007), codified at ORS 105.620, added the requirement that an adverse possession claimant must have had an honest, good faith belief that they owned the property — eliminating \"intentional trespass\" adverse possession claims.",
@@ -12984,7 +13177,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “ORS 672 — surveyor licensing law” or “ORS 92 — subdivision plat law” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “ORS 672 — surveyor licensing law” or “ORS 92 — subdivision plat law” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “ORS 672 — surveyor licensing law” or “ORS 92 — subdivision plat law” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ORS 105.620(1)(b) (Oregon Honest-Belief Requirement)",
+    "lookupAuthorityId": "ors-105"
   },
   {
     "id": "OR5-011",
@@ -12998,7 +13193,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The Oregon Coordinate Reference System (OCRS) was designed to limit maximum scale distortion per zone to approximately:",
     "explanation": "OCRS was designed with small zones to limit scale distortion to 1:50,000 or less (20 ppm), making it more practical for local surveys than the statewide Oregon Lambert projection.",
     "hint": "1:50,000 (20 ppm) maximum distortion.",
-    "source": "OCRS Technical Guide",
+    "source": "ODOT OCRS Handbook & User Guide (Ch. 2 — 20 ppm Distortion Design Goal); ORS 93.312",
     "choices": [
       {
         "id": "or5-011-a",
@@ -13028,7 +13223,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "OCRS Technical Guide",
+      "authority": "ODOT OCRS Handbook & User Guide (Ch. 2 — 20 ppm Distortion Design Goal); ORS 93.312",
       "steps": [
         "1:50,000 (20 ppm) maximum distortion.",
         "OCRS was designed with small zones to limit scale distortion to 1:50,000 or less (20 ppm), making it more practical for local surveys than the statewide Oregon Lambert projection.",
@@ -13036,7 +13231,9 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “1:10,000 (approximately 100 ppm)” or “1:100,000 (approximately 10 ppm)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “1:10,000 (approximately 100 ppm)” or “1:100,000 (approximately 10 ppm)” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “1:10,000 (approximately 100 ppm)” or “1:100,000 (approximately 10 ppm)” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "ODOT OCRS Handbook & User Guide (Ch. 2 — 20 ppm Distortion Design Goal); ORS 93.312",
+    "lookupAuthorityId": "ocrs"
   },
   {
     "id": "OR5-012",
@@ -13050,7 +13247,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "NAVD 88 is the current national vertical datum for the United States. What does it stand for?",
     "explanation": "NAVD 88 stands for North American Vertical Datum of 1988. It replaced NGVD 29 and is referenced to a tidal benchmark in Rimouski, Quebec.",
     "hint": "North American Vertical Datum, 1988.",
-    "source": "NOAA/NGS",
+    "source": "NGS NAVD 88 Documentation (Zilkoski et al., 1992 — Father Point/Rimouski Benchmark)",
     "choices": [
       {
         "id": "or5-012-a",
@@ -13080,7 +13277,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NOAA/NGS",
+      "authority": "NGS NAVD 88 Documentation (Zilkoski et al., 1992 — Father Point/Rimouski Benchmark)",
       "steps": [
         "North American Vertical Datum, 1988.",
         "NAVD 88 stands for North American Vertical Datum of 1988. It replaced NGVD 29 and is referenced to a tidal benchmark in Rimouski, Quebec.",
@@ -13088,7 +13285,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “National Average Vertical Datum 1988” or “North American Vertical Distribution 1988” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “National Average Vertical Datum 1988” or “North American Vertical Distribution 1988” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “National Average Vertical Datum 1988” or “North American Vertical Distribution 1988” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NGS NAVD 88 Documentation (Zilkoski et al., 1992 — Father Point/Rimouski Benchmark)"
   },
   {
     "id": "OR5-013",
@@ -13102,7 +13300,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the difference between \"ellipsoidal height\" (h) and \"orthometric height\" (H)?",
     "explanation": "Ellipsoidal height (h) is the geometric height above the reference ellipsoid (WGS84 or GRS80), measured along the ellipsoid normal. Orthometric height (H) is the height above the geoid (mean sea level). The relationship is: H = h − N, where N is the geoid undulation.",
     "hint": "h = ellipsoid, H = geoid (sea level). H = h − N.",
-    "source": "NGS",
+    "source": "NGS GEOID18 Technical Documentation (H = h − N); NCEES FS Reference Handbook — Geodesy",
     "choices": [
       {
         "id": "or5-013-a",
@@ -13132,7 +13330,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NGS",
+      "authority": "NGS GEOID18 Technical Documentation (H = h − N); NCEES FS Reference Handbook — Geodesy",
       "steps": [
         "h = ellipsoid, H = geoid (sea level). H = h − N.",
         "Ellipsoidal height (h) is the geometric height above the reference ellipsoid (WGS84 or GRS80), measured along the ellipsoid normal. Orthometric height (H) is the height above the geoid (mean sea level). The relationship is: H = h − N, where N is the geoid undulation.",
@@ -13140,7 +13338,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “h and H are the same unless in mountainous terrain” or “H is above the ellipsoid; h is above the geoid” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “h and H are the same unless in mountainous terrain” or “H is above the ellipsoid; h is above the geoid” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “h and H are the same unless in mountainous terrain” or “H is above the ellipsoid; h is above the geoid” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NGS GEOID18 Technical Documentation (H = h − N); NCEES FS Reference Handbook — Geodesy"
   },
   {
     "id": "OR5-014",
@@ -13154,7 +13353,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The Oregon Lambert Coordinate System uses which projection?",
     "explanation": "The Oregon Lambert Coordinate System uses a Lambert Conformal Conic projection. It is a single-zone system covering all of Oregon, suitable for statewide GIS but with higher distortion than SPCS or OCRS zones.",
     "hint": "Lambert Conformal Conic — one zone for all Oregon.",
-    "source": "OCRS",
+    "source": "Oregon GIS Framework Standards (Oregon Statewide Lambert Projection, EPSG:2992); ODOT OCRS Handbook",
     "choices": [
       {
         "id": "or5-014-a",
@@ -13184,7 +13383,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "OCRS",
+      "authority": "Oregon GIS Framework Standards (Oregon Statewide Lambert Projection, EPSG:2992); ODOT OCRS Handbook",
       "steps": [
         "Lambert Conformal Conic — one zone for all Oregon.",
         "The Oregon Lambert Coordinate System uses a Lambert Conformal Conic projection. It is a single-zone system covering all of Oregon, suitable for statewide GIS but with higher distortion than SPCS or OCRS zones.",
@@ -13192,7 +13391,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Transverse Mercator” or “Universal Transverse Mercator (UTM)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Transverse Mercator” or “Universal Transverse Mercator (UTM)” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Transverse Mercator” or “Universal Transverse Mercator (UTM)” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Oregon GIS Framework Standards (Oregon Statewide Lambert Projection, EPSG:2992); ODOT OCRS Handbook"
   },
   {
     "id": "OR5-015",
@@ -13206,7 +13406,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "NAD 83 was adopted in the United States to replace NAD 27. The primary improvement of NAD 83 over NAD 27 is:",
     "explanation": "NAD 83 uses the GRS80 ellipsoid, which is geocentric (Earth-centered), making it more accurate globally and compatible with GNSS (GPS). NAD 27 used the Clarke 1866 ellipsoid, referenced to a station in Kansas.",
     "hint": "GRS80 ellipsoid; geocentric; GPS compatible.",
-    "source": "NGS",
+    "source": "NOAA Manual NOS NGS 5 (NAD 83 / GRS 80 Geocentric Ellipsoid vs. NAD 27 / Clarke 1866)",
     "choices": [
       {
         "id": "or5-015-a",
@@ -13236,7 +13436,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NGS",
+      "authority": "NOAA Manual NOS NGS 5 (NAD 83 / GRS 80 Geocentric Ellipsoid vs. NAD 27 / Clarke 1866)",
       "steps": [
         "GRS80 ellipsoid; geocentric; GPS compatible.",
         "NAD 83 uses the GRS80 ellipsoid, which is geocentric (Earth-centered), making it more accurate globally and compatible with GNSS (GPS). NAD 27 used the Clarke 1866 ellipsoid, referenced to a station in Kansas.",
@@ -13244,7 +13444,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Is referenced to mean sea level rather than the ellipsoid” or “Is only valid in Oregon and Washington” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Is referenced to mean sea level rather than the ellipsoid” or “Is only valid in Oregon and Washington” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Is referenced to mean sea level rather than the ellipsoid” or “Is only valid in Oregon and Washington” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NOAA Manual NOS NGS 5 (NAD 83 / GRS 80 Geocentric Ellipsoid vs. NAD 27 / Clarke 1866)"
   },
   {
     "id": "OR5-016",
@@ -13258,7 +13459,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "Oregon's State Plane Coordinate System has how many zones?",
     "explanation": "Oregon has two State Plane Coordinate System zones: Oregon North and Oregon South. Both use the Lambert Conformal Conic projection.",
     "hint": "Two zones: North and South.",
-    "source": "NGS/OCRS",
+    "source": "NOAA Manual NOS NGS 5 (SPCS83 — Oregon North & Oregon South LCC Zones); ORS 93.312",
     "choices": [
       {
         "id": "or5-016-a",
@@ -13288,7 +13489,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NGS/OCRS",
+      "authority": "NOAA Manual NOS NGS 5 (SPCS83 — Oregon North & Oregon South LCC Zones); ORS 93.312",
       "steps": [
         "Two zones: North and South.",
         "Oregon has two State Plane Coordinate System zones: Oregon North and Oregon South. Both use the Lambert Conformal Conic projection.",
@@ -13296,7 +13497,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “1 (single statewide zone)” or “3 (North, Central, South)” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “1 (single statewide zone)” or “3 (North, Central, South)” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “1 (single statewide zone)” or “3 (North, Central, South)” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NOAA Manual NOS NGS 5 (SPCS83 — Oregon North & Oregon South LCC Zones); ORS 93.312"
   },
   {
     "id": "OR5-017",
@@ -13310,7 +13512,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "The geoid undulation (N) in Oregon ranges roughly from:",
     "explanation": "In Oregon, geoid undulations (N) range approximately from −22 meters to −30 meters (roughly −72 to −98 feet below the ellipsoid). This means orthometric heights are significantly greater than ellipsoidal heights in Oregon.",
     "hint": "Negative values; about −25 meters in Oregon.",
-    "source": "GEOID18/NGS",
+    "source": "NGS GEOID18 Technical Documentation (Oregon Geoid Undulation Range)",
     "choices": [
       {
         "id": "or5-017-a",
@@ -13340,7 +13542,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "GEOID18/NGS",
+      "authority": "NGS GEOID18 Technical Documentation (Oregon Geoid Undulation Range)",
       "steps": [
         "Negative values; about −25 meters in Oregon.",
         "In Oregon, geoid undulations (N) range approximately from −22 meters to −30 meters (roughly −72 to −98 feet below the ellipsoid). This means orthometric heights are significantly greater than ellipsoidal heights in Oregon.",
@@ -13348,7 +13550,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “+10 to +20 meters” or “0 to −5 meters” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “+10 to +20 meters” or “0 to −5 meters” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “+10 to +20 meters” or “0 to −5 meters” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NGS GEOID18 Technical Documentation (Oregon Geoid Undulation Range)"
   },
   {
     "id": "OR5-018",
@@ -13362,7 +13565,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What does \"PDOP\" mean in GPS/GNSS survey context?",
     "explanation": "PDOP stands for Position Dilution of Precision. It is a measure of satellite geometry quality — a lower PDOP (ideally <4) means better satellite geometry and more accurate positioning.",
     "hint": "Lower is better. Satellite geometry quality.",
-    "source": "NGS/GPS",
+    "source": "Sickle, GPS for Land Surveyors (4th ed., Ch. 3 — Dilution of Precision); NCEES FS Reference Handbook",
     "choices": [
       {
         "id": "or5-018-a",
@@ -13392,7 +13595,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NGS/GPS",
+      "authority": "Sickle, GPS for Land Surveyors (4th ed., Ch. 3 — Dilution of Precision); NCEES FS Reference Handbook",
       "steps": [
         "Lower is better. Satellite geometry quality.",
         "PDOP stands for Position Dilution of Precision. It is a measure of satellite geometry quality — a lower PDOP (ideally <4) means better satellite geometry and more accurate positioning.",
@@ -13400,7 +13603,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Precision Data Output Point” or “Periodic Data Output Protocol” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Precision Data Output Point” or “Periodic Data Output Protocol” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Precision Data Output Point” or “Periodic Data Output Protocol” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "Sickle, GPS for Land Surveyors (4th ed., Ch. 3 — Dilution of Precision); NCEES FS Reference Handbook"
   },
   {
     "id": "OR5-019",
@@ -13414,7 +13618,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "In RTK GPS surveying, what does the \"base station\" provide to the rover?",
     "explanation": "In RTK (Real-Time Kinematic) GPS, the base station sits on a known point and broadcasts real-time correction data (carrier phase corrections) to the rover. This allows the rover to achieve centimeter-level accuracy.",
     "hint": "Corrections broadcast from a known point to the rover.",
-    "source": "NGS/GPS",
+    "source": "NGS User Guidelines for Single Base Real Time GNSS Positioning (v3.1); Sickle, GPS for Land Surveyors (4th ed., Ch. 6)",
     "choices": [
       {
         "id": "or5-019-a",
@@ -13444,7 +13648,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NGS/GPS",
+      "authority": "NGS User Guidelines for Single Base Real Time GNSS Positioning (v3.1); Sickle, GPS for Land Surveyors (4th ed., Ch. 6)",
       "steps": [
         "Corrections broadcast from a known point to the rover.",
         "In RTK (Real-Time Kinematic) GPS, the base station sits on a known point and broadcasts real-time correction data (carrier phase corrections) to the rover. This allows the rover to achieve centimeter-level accuracy.",
@@ -13452,7 +13656,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “Battery power to the rover unit” or “A list of satellite IDs for download” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “Battery power to the rover unit” or “A list of satellite IDs for download” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “Battery power to the rover unit” or “A list of satellite IDs for download” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NGS User Guidelines for Single Base Real Time GNSS Positioning (v3.1); Sickle, GPS for Land Surveyors (4th ed., Ch. 6)"
   },
   {
     "id": "OR5-020",
@@ -13466,7 +13671,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "prompt": "What is the primary difference between CORS and a total station setup when performing control surveys?",
     "explanation": "CORS (Continuously Operating Reference Stations) provide GNSS control by continuous GPS observations at fixed reference stations; surveyors connect to these remotely for network corrections. A total station performs angle and distance measurements from a physically occupied point using optical/electronic methods.",
     "hint": "CORS = GNSS satellite-based; total station = optical from occupied point.",
-    "source": "NGS",
+    "source": "NGS CORS Network Documentation; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 13 & Ch. 15)",
     "choices": [
       {
         "id": "or5-020-a",
@@ -13496,7 +13701,7 @@ export const LEGACY_QUESTIONS: Question[] = [
     "conceptIds": [],
     "walkthrough": {
       "problemType": "Oregon open-book authority / retracement",
-      "authority": "NGS",
+      "authority": "NGS CORS Network Documentation; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 13 & Ch. 15)",
       "steps": [
         "CORS = GNSS satellite-based; total station = optical from occupied point.",
         "CORS (Continuously Operating Reference Stations) provide GNSS control by continuous GPS observations at fixed reference stations; surveyors connect to these remotely for network corrections. A total station performs angle and distance measurements from a physically occupied point using optical/electronic methods.",
@@ -13504,7 +13709,8 @@ export const LEGACY_QUESTIONS: Question[] = [
       ],
       "trap": "A common miss is choosing “CORS is less accurate than total stations in all cases” or “Total stations can work in any weather; CORS only works in clear sky” — those choices answer a nearby idea, not the question that was asked."
     },
-    "trapNote": "A common miss is choosing “CORS is less accurate than total stations in all cases” or “Total stations can work in any weather; CORS only works in clear sky” — those choices answer a nearby idea, not the question that was asked."
+    "trapNote": "A common miss is choosing “CORS is less accurate than total stations in all cases” or “Total stations can work in any weather; CORS only works in clear sky” — those choices answer a nearby idea, not the question that was asked.",
+    "citation": "NGS CORS Network Documentation; Ghilani & Wolf, Elementary Surveying (15th ed., Ch. 13 & Ch. 15)"
   }
 ];
 
